@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Integrative Mode of Neurognostic Structures",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Winkelman approaches consciousness through neurophenomenology, letting first-person experience and neurobiology constrain each other, with mind and brain both expressing structures inherent in the human organism. Humans have several biologically based modes of consciousness: waking, deep sleep, dreaming and a fourth integrative mode underlying altered states. Experience is the organism's model of the world, built from neurognostic structures, which are innate, genetically predisposed forms of knowing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-j-winkelman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-j-winkelman"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/winkelmans-integrative-mode-of-neurognostic-structures"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

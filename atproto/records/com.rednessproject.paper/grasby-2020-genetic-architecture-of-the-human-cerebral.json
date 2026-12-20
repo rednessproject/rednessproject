@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The genetic architecture of the human cerebral cortex",
+  "year": 2020,
+  "venue": "Science",
+  "doi": "10.1126/science.aay6690",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katrina L. Grasby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neda Jahanshad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jodie N. Painter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucía Colodro‐Conde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janita Bralten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derrek P. Hibar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 919,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Three laws of qualia: what neurology tells us about the biological functions of consciousness",
+  "year": 1997,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W192844966",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vilayanur Subramanian Ramachandran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

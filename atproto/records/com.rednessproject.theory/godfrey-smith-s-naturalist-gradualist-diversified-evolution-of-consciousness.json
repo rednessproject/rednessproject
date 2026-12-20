@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Naturalist, Gradualist, Diversified Evolution of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Peter Godfrey-Smith treats consciousness as an evolved form of subjectivity that arose gradually over deep time and took different forms across animal life. It began with organisms' need to sense their environment and act, linked through reafferent self-monitoring. Experience is neither all-or-nothing nor arranged on one scale but varies along several dimensions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-godfrey-smith"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-godfrey-smith"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2019-evolving-across-the-explanatory-gap",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2016-other-minds-the-octopus-the-sea",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2018-varieties-of-subjectivity"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/godfrey-smith-s-naturalist-gradualist-diversified-evolution-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

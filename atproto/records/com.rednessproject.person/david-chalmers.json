@@ -1,0 +1,123 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Chalmers",
+  "aliases": [
+    "David J. Chalmers",
+    "Chalmers"
+  ],
+  "lifespan": "b. 1966",
+  "title": "University Professor of Philosophy and Neural Science",
+  "institution": "New York University",
+  "website": "https://consc.net",
+  "bio": {
+    "text": "Named the 'hard problem' of consciousness and developed the zombie, fading-qualia and meta-problem arguments; co-director of NYU's Center for Mind, Brain and Consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 60,
+          "byteEnd": 66
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 68,
+          "byteEnd": 81
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 86,
+          "byteEnd": 98
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-meta-problem-of-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 131,
+          "byteEnd": 171
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-brain-and-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:b5y3sxjpkhmukvm6vrtbowx2",
+  "social": {
+    "bluesky": "davidchalmers.bsky.social",
+    "evidence": {
+      "note": "https://aiweekly.co/whos-who/person/davidchalmers-bsky-social",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4190-3161",
+    "wikidata": "Q366123",
+    "openalex": "A5103215889",
+    "googleScholar": "o8AfF3MAAAAJ",
+    "googleScholarSource": "web search (high confidence): University Professor of Philosophy, New York University; consciousness (other same-name profile is a Monash chemist)",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Chalmers"
+  },
+  "external": {
+    "description": "Australian philosopher and cognitive scientist",
+    "institution": "New York University",
+    "website": "https://consc.net"
+  },
+  "metrics": {
+    "works": 227,
+    "citations": 37440,
+    "hIndex": 72,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih3stecyxn3nxkuuuliye4ivaj4lyeoi7vbjatt567aedyg2e7dl4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 23890
+    },
+    "author": "DannyGolcman",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:David_chalmers.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-facing-up-to-the-problem-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-absent-qualia-fading-qualia-dancing-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1998-extended-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2018-meta-problem-of-consciousness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1998-extended-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2010-character-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-facing-up-to-the-problem-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2002-does-conceivability-entail-possibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2001-conceptual-analysis-and-reductive-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bourget-2013-what-do-philosophers-believe",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2012-constructing-the-world"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

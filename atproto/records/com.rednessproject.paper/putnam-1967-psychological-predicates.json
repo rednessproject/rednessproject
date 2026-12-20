@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "PSYCHOLOGICAL PREDICATES",
+  "year": 1967,
+  "venue": "University of Pittsburgh Press eBooks",
+  "doi": "10.2307/jj.6380610.6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+    }
+  ],
+  "citedByCount": 1028,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

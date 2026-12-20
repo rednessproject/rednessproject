@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gating of Human Theta Oscillations by a Working Memory Task",
+  "year": 2001,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.21-09-03175.2001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sridhar Raghavachari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel S. Rizzuto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy B. Caplan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew P. Kirschen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Blaise F. D. Bourgeois"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 890,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

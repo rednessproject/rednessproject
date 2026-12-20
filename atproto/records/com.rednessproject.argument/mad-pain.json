@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Mad Pain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "David Lewis, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could an ordinary experience of pain have radically atypical behavioral and cognitive consequences?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Pain may be defined by its typical role in a population, so an individual with atypical causes and effects can still feel pain."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/causal-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1980-mad-pain-and-martian-pain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

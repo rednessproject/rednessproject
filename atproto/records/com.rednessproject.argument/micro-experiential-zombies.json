@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Micro-Experiential Zombies",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Philip Goff, 2009",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could all the fundamental components of a person be conscious while the person as a whole is not?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2009-why-panpsychism-doesnt-help-us-explain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

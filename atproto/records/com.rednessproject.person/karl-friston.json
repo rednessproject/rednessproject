@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Karl Friston",
+  "title": "Professor of Imaging Neuroscience; Active Inference theory lead",
+  "institution": "University College London",
+  "bio": {
+    "text": "Neuroscientist behind the free energy principle and active inference. He represents the Active Inference account of consciousness in INTREPID.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 133,
+          "byteEnd": 141
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7984-8909",
+    "wikidata": "Q6371926",
+    "openalex": "A5086852785",
+    "googleScholar": "q_4u0aoAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Karl_J._Friston"
+  },
+  "external": {
+    "description": "British neuroscientist",
+    "institution": "Wellcome Centre for Human Neuroimaging",
+    "website": "https://fil.ion.ucl.ac.uk/~karl/"
+  },
+  "metrics": {
+    "works": 2003,
+    "citations": 341630,
+    "hIndex": 273,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifwcucthm7bxthfrujh3ha7jqleqqkj7h4g6hjuj5nj4dpe2xy2oa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 17083
+    },
+    "author": "Kfriston",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Friston_Karl_621-0270.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2017-active-inference-a-process-theory"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2010-free-energy-principle-a-unified-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-1994-statistical-parametric-maps-in-functional-imaging",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ashburner-2000-voxel-based-morphometry-the-methods",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ashburner-2005-unified-segmentation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2005-theory-of-cortical-responses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2003-dynamic-causal-modelling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/good-2001-voxel-based-morphometric-study-of-ageing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-1996-movement-related-effects-in-fmri-time"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

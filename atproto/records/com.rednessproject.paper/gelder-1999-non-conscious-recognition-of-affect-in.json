@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Non-conscious recognition of affect in the absence of striate cortex",
+  "year": 1999,
+  "venue": "Neuroreport",
+  "doi": "10.1097/00001756-199912160-00007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Béatrice de Gelder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean Vroomen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gilles Pourtois"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+    }
+  ],
+  "citedByCount": 562,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

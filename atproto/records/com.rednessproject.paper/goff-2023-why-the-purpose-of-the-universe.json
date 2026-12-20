@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why? The Purpose of the Universe",
+  "year": 2023,
+  "doi": "10.1093/oso/9780198883760.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "citedByCount": 119,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

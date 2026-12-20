@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Biological origins of color categorization",
+  "year": 2017,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1612881114",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alice E. Skelton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gemma Catchpole"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua T. Abbott"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenny-bosten"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    }
+  ],
+  "citedByCount": 190,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

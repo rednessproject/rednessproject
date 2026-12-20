@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Uri Koriski",
+  "title": "Former PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Mudrik lab alumnus and co-author with Mudrik and Hirschhorn on ecological validity in consciousness research."
+  },
+  "identifiers": {
+    "googleScholar": "exwma5kAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Profile spelled 'Uri Korisky', PhD student, Tel Aviv University; consciousness, perception; papers with L. Mudrik"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

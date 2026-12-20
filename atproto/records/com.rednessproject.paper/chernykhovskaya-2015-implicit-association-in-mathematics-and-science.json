@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit Association in Mathematics and Science.",
+  "year": 2015,
+  "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+  "openalex": "W2404173094",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuliya Chernykhovskaya"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carolyn-dicey-jennings"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maryam Sadat Tabatabaeian"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

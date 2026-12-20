@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Varieties of Self-Transcendent Experience",
+  "year": 2017,
+  "venue": "Review of General Psychology",
+  "doi": "10.1037/gpr0000102",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Haidt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph W. Hood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David R. Vago"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew B. Newberg"
+    }
+  ],
+  "citedByCount": 891,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

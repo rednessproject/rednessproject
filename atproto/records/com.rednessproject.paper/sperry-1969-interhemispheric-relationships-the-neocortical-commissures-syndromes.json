@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interhemispheric relationships: the neocortical commissures; syndromes of hemisphere disconnection",
+  "year": 1969,
+  "venue": "CaltechAUTHORS (California Institute of Technology)",
+  "openalex": "W115632716",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph E. Bogen"
+    }
+  ],
+  "citedByCount": 581,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

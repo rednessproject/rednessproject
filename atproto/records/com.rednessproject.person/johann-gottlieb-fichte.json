@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Johann Gottlieb Fichte",
+  "identifiers": {
+    "wikidata": "Q102585",
+    "wikipedia": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Fichte"
+  },
+  "external": {
+    "description": "German philosopher (1762–1814)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigm2mjdwurojgfchgyultxuyxveamy52dw5zqhzlj3bo345ihp2li"
+      },
+      "mimeType": "image/jpeg",
+      "size": 42877
+    },
+    "author": "Albrecht Fürchtegott Schultheiß",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Johann_Gottlieb_Fichte_by_Friedrich_Bury.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

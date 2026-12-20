@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Behavioural Processes across Psychological Disorders: A Transdiagnostic Approach to Research and Treatment",
+  "year": 2004,
+  "venue": "Research Explorer (The University of Manchester)",
+  "openalex": "W2108443882",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allison G. Harvey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward R. Watkins"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roz Shafran"
+    }
+  ],
+  "citedByCount": 454,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Approaches to Consciousness",
+  "year": 2020,
+  "url": "https://plato.stanford.edu/archives/sum2020/entries/qt-consciousness/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

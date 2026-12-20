@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Universal Knowledge Field",
+  "kind": "theory",
+  "abbreviation": "UKF",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Meijer proposes a Universal Knowledge Field, a holographic-like store holding all information present or developing in the universe, including both consciousness and matter. Harmonic electromagnetic frequencies organize systems, and a superfluid background field guides reality and the synchronization of brain and heart. Human awareness belongs to this field through a holofractal memory workspace linking past and future.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dirk-k-f-meijer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dirk-k-f-meijer"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/meijer-2018-universal-consciousness-collective-evidence-on-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/meijer-s-universal-knowledge-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

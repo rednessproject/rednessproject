@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual Cycles",
+  "year": 2016,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2016.07.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    }
+  ],
+  "citedByCount": 749,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

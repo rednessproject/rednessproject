@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Next Generation Cloud Computing Architecture: Enabling Real-Time Dynamism for Shared Distributed Physical Infrastructure",
+  "year": 2010,
+  "venue": "IEEE International Conference on Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE)",
+  "doi": "10.1109/wetice.2010.14",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vijay M. Sarathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Purnendu Narayan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    }
+  ],
+  "citedByCount": 114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

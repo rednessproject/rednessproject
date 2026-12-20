@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conditional Neural Processes",
+  "year": 2018,
+  "venue": "International Conference on Machine Learning",
+  "doi": "10.48550/arxiv.1807.01613",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marta Garnelo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Rosenbaum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris J. Maddison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiago Ramalho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Saxton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 763,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

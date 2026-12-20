@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Calum Chace",
+  "social": {
+    "x": "cccalum"
+  },
+  "identifiers": {
+    "wikidata": "Q26702921",
+    "wikipedia": "https://en.wikipedia.org/wiki/Calum_Chace"
+  },
+  "external": {
+    "description": "English writer and speaker"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid3yez4cnrpu5tlqdmep7n5f3k3r7tn67viiku6nbmbdu5wuqtunq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 44937
+    },
+    "author": "Web Summit",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Calum_Chace_(55647635012)_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

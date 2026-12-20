@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scale-free brain activity: past, present, and future",
+  "year": 2014,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2014.04.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    }
+  ],
+  "citedByCount": 936,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

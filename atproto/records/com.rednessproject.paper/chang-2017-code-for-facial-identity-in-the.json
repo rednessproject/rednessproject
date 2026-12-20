@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Code for Facial Identity in the Primate Brain",
+  "year": 2017,
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2017.05.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Le Chang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+    }
+  ],
+  "citedByCount": 748,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

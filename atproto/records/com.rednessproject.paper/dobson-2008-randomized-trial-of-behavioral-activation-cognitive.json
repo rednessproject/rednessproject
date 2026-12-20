@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the prevention of relapse and recurrence in major depression.",
+  "year": 2008,
+  "venue": "Journal of Consulting and Clinical Psychology",
+  "doi": "10.1037/0022-006x.76.3.468",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith Stephen Dobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven D. Hollon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sona-dimidjian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen B. Schmaling"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert J. Kohlenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Gallop"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 676,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

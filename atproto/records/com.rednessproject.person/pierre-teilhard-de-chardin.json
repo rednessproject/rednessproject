@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pierre Teilhard de Chardin",
+  "identifiers": {
+    "wikidata": "Q189564",
+    "openalex": "A5149017092",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin"
+  },
+  "external": {
+    "description": "French philosopher, Jesuit priest, and paleontologist"
+  },
+  "metrics": {
+    "works": 92,
+    "citations": 165,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreialamuew4a6q4y3btrcgnkbqadrxcjgtmceq73comazodgzxv2dfu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 44404
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TeilhardP_1955.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1948-le-phenomene-humain-p-teilhard-de",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1965-phenomenon-of-man-pierre-teihard-de",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1952-sur-la-nature-et-la-signification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1948-la-question-de-lhomme-fossile",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1947-une-interpretation-biologique-plausible-de-lhistoire",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1947-un-colloque-scientifique-sur-levolution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1933-la-signification-et-la-valeur-constructrice",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1955-oeuvres-1-le-phenomene-humain-tome"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

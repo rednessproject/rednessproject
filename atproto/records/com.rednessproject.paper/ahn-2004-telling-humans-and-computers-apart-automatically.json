@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Telling humans and computers apart automatically",
+  "year": 2004,
+  "venue": "Communications of the ACM",
+  "doi": "10.1145/966389.966390",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luis von Ahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Langford"
+    }
+  ],
+  "citedByCount": 933,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Widespread transcription at neuronal activity-regulated enhancers",
+  "year": 2010,
+  "venue": "Nature",
+  "doi": "10.1038/nature09033",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tae-Kyung Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Hemberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jesse M. Gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allen M. Costa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel M. Bear"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jing Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2699,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

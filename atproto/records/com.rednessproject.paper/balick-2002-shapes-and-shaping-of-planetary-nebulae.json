@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shapes and Shaping of Planetary Nebulae",
+  "year": 2002,
+  "venue": "Annual Review of Astronomy and Astrophysics",
+  "doi": "10.1146/annurev.astro.40.060401.093849",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce Balick"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    }
+  ],
+  "citedByCount": 742,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

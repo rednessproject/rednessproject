@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Consciousness Switch",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "If consciousness were switched off while leaving physical dynamics unchanged, would anything observable differ?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/causal-decoupling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies",
+      "relation": "variant-of"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

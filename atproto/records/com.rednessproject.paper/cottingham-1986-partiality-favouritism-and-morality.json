@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Partiality, Favouritism and Morality",
+  "year": 1986,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.2307/2220190",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-cottingham"
+    }
+  ],
+  "citedByCount": 218,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Loops, Knots, Gauge Theories and Quantum Gravity",
+  "year": 1996,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511524431",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abhay Ashtekar"
+    }
+  ],
+  "citedByCount": 311,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

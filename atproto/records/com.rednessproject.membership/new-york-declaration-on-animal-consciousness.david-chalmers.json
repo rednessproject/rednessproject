@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/new-york-declaration-on-animal-consciousness",
+  "position": 4,
+  "role": "moderator, launch event (scientific methodology panel)",
+  "joined": "2024",
+  "source": "https://sites.google.com/nyu.edu/nydeclaration/launch-event",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

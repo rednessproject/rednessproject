@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "György Buzsáki",
+  "identifiers": {
+    "orcid": "0000-0002-3100-4800",
+    "wikidata": "Q20478352",
+    "openalex": "A5043247282",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gy%C3%B6rgy_Buzs%C3%A1ki"
+  },
+  "external": {
+    "description": "Hungarian American neuroscientist",
+    "institution": "NYU Langone Health"
+  },
+  "metrics": {
+    "works": 644,
+    "citations": 147107,
+    "hIndex": 174,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2004-neuronal-oscillations-in-cortical-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2006-rhythms-of-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2012-origin-of-extracellular-fields-and-currents",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2002-theta-oscillations-in-the-hippocampus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freund-1996-interneurons-of-the-hippocampus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2012-mechanisms-of-gamma-oscillations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2013-memory-navigation-and-theta-rhythm-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2004-large-scale-recording-of-neuronal-ensembles"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

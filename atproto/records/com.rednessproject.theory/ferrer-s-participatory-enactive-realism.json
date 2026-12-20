@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Participatory Enactive Realism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Ferrer moves the question away from which basic substance, matter or consciousness, comes first, and toward the co-creative relationship between humans and the mystery of the Real. Experience is an embodied, relational event tied to the field between persons, between body and environment, and between the human and the Real. Neither mind nor matter is primary; participatory events bring reality about through interaction.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-ferrer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-ferrer"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrer-2026-participatory-framework-for-transpersonal-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrer-2001-revisioning-transpersonal-theory-a-participatory-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrer-2008-spiritual-knowing-as-participatory-enaction-an"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ferrer-s-participatory-enactive-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

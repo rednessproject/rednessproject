@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness: matter or EMF?",
+  "year": 2023,
+  "doi": "10.3389/fnhum.2022.1024934",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CS4HS: an outreach program for high school CS teachers",
+  "year": 2007,
+  "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+  "doi": "10.1145/1227310.1227320",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas J. Cortina"
+    }
+  ],
+  "citedByCount": 84,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

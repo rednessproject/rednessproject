@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A dynamic model of neurovascular coupling: Implications for blood vessel dilation and constriction",
+  "year": 2010,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2010.01.102",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ying Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yi Feng Pan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve A. Billings"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Coca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason Berwick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

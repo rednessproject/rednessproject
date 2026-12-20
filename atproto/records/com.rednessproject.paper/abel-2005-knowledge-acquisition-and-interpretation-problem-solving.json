@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Knowledge acquisition and interpretation problem-solving methods for visual expertise: S study of petroleum-reservoir evaluation",
+  "year": 2005,
+  "venue": "Journal of Petroleum Science and Engineering",
+  "doi": "10.1016/j.petrol.2004.11.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mara Abel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luís A. L. Silva"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luiz Fernando De Ros"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

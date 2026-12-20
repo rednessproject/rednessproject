@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Biological complexity facilitates tuning of the neuronal parameter space",
+  "year": 2023,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1011212",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marius Schneider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander D. Bird"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jochen Triesch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Jedlička"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hermann Cuntz"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

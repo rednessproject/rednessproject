@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Covert Cognition in Disorders of Consciousness: A Meta-Analysis",
+  "year": 2020,
+  "venue": "Brain Sciences",
+  "doi": "10.3390/brainsci10120930",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Schnakers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michaela Hirsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Enrique Noé"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roberto Lloréns"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas Lejeune"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vigneswaran Veeramuthu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 68,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

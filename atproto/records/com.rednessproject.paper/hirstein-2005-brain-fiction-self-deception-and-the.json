@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain fiction: self-deception and the riddle of confabulation",
+  "year": 2005,
+  "venue": "Choice Reviews Online",
+  "doi": "10.5860/choice.42-6536",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

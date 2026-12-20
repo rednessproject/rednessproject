@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Organizing Systems at All Levels of Complexity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Biologist Rupert Sheldrake's view, covered here in its panpsychist form, holds that consciousness exists at every level of nature, from atoms to the whole universe. Self-organising systems with open possibilities use mind-like processes mediated by electrical fields. Non-biological systems such as stars and galaxies would have forms of consciousness quite unlike human awareness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 26
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-sheldrake"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-sheldrake"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-resonance-and-morphic-fields-an-introductionhttps",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-2021-is-the-sun-conscious"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sheldrake-s-self-organizing-systems-at-all-levels-of-complexity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

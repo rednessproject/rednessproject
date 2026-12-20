@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "High-level perception, representation, and analogy: A critique of artificial intelligence methodology",
+  "year": 1992,
+  "venue": "Journal of Experimental & Theoretical Artificial Intelligence",
+  "doi": "10.1080/09528139208953747",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert M. French"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "citedByCount": 388,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

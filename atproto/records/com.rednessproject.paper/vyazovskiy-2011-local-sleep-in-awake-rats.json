@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Local sleep in awake rats",
+  "year": 2011,
+  "venue": "Nature",
+  "doi": "10.1038/nature10009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladyslav V. Vyazovskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin C. Hanlon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Nir"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 987,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/erc-numerous",
+  "position": 1,
+  "role": "Principal Investigator",
+  "institution": "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+  "joined": "2023",
+  "source": "https://www.ebi.ac.uk/europepmc/GristAPI/rest/get/query=gid:101052963&resultType=core&format=json",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

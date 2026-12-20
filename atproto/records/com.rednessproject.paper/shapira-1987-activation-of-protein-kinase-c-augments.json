@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Activation of protein kinase C augments evoked transmitter release",
+  "year": 1987,
+  "venue": "Nature",
+  "doi": "10.1038/325058a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roy Shapira"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shai D. Silberberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rami Rahamimoff"
+    }
+  ],
+  "citedByCount": 217,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

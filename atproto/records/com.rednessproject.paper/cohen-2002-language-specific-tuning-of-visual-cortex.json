@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Language‐specific tuning of visual cortex? Functional properties of the Visual Word Form Area",
+  "year": 2002,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awf094",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stéphane Lehéricy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Florence Chochon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cathy Lemer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sophie Rivaud-Péchoux"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 1416,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

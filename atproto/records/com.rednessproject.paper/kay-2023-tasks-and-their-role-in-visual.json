@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tasks and their role in visual neuroscience",
+  "year": 2023,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2023.03.022",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kendrick Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathryn Bonnen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mike J. Arcaro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David L. Barack"
+    }
+  ],
+  "citedByCount": 77,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

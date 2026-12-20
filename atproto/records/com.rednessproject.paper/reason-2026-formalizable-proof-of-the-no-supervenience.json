@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A formalizable proof of the no-supervenience theorem: a diagonal limitation on the viability of physicalist theories of consciousness",
+  "year": 2026,
+  "doi": "10.56280/1776355882",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-m-reason"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

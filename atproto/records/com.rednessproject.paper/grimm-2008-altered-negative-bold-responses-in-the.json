@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Altered Negative BOLD Responses in the Default-Mode Network during Emotion Processing in Depressed Subjects",
+  "year": 2008,
+  "venue": "Neuropsychopharmacology",
+  "doi": "10.1038/npp.2008.81",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Grimm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Boesiger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes Beck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Schuepbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Bermpohl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Walter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 389,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

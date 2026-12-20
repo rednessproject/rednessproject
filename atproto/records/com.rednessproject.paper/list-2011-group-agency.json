@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Group Agency",
+  "year": 2011,
+  "venue": "Oxford University Press",
+  "doi": "10.1093/acprof:oso/9780199591565.001.0001",
+  "openalex": "W4252316183",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip Pettit"
+    }
+  ],
+  "citedByCount": 1500,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

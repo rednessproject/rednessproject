@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predicting Criminal Recidivism with Support Vector Machine",
+  "year": 2010,
+  "venue": "International Conference on Management and Service Science (MASS)",
+  "doi": "10.1109/icmss.2010.5575352",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ping Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rick Mathieu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jie Ke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

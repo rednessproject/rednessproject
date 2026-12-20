@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Uniqueness of optimal strategies in Captain Lotto games",
+  "year": 2017,
+  "venue": "International Journal of Game Theory",
+  "doi": "10.1007/s00182-017-0578-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

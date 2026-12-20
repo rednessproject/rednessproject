@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CHILDREN IN KIBBUTZIM: THIRTEEN YEARS AFTER*",
+  "year": 1966,
+  "venue": "Journal of Child Psychology and Psychiatry",
+  "doi": "10.1111/j.1469-7610.1966.tb02244.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elizabeth-irvine"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

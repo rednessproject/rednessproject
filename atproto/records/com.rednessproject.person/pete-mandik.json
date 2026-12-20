@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pete Mandik",
+  "account": "did:plc:vp3rxscss7dx33fluzk623kh",
+  "social": {
+    "bluesky": "petemandik.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/petemandik.bsky.social (bio links petemandik.net)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5024913558"
+  },
+  "external": {
+    "institution": "William Paterson University"
+  },
+  "metrics": {
+    "works": 42,
+    "citations": 629,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2016-meta-illusionism-and-qualia-quietism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2007-shit-happens",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2002-selective-representing-and-world-making",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2005-action-oriented-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2011-color-consciousness-conceptualism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2013-this-is-philosophy-of-mind-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2003-varieties-of-representation-in-evolved-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2001-mental-representation-and-the-subjectivity-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

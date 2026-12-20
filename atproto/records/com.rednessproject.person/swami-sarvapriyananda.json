@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Swami Sarvapriyananda",
+  "social": {
+    "x": "sarvapriyananda",
+    "evidence": {
+      "note": "https://www.wikidata.org/wiki/Q99543109 (X username property)",
+      "confidence": "medium"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

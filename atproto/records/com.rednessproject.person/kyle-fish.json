@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kyle Fish",
+  "identifiers": {
+    "openalex": "A5123209938"
+  },
+  "external": {
+    "institution": "Anthropic (United States)"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 844,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lu-2026-assistant-axis-situating-and-stabilizing-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sofroniew-2026-emotion-concepts-and-their-function-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chiu-2026-will-ai-tell-lies-to-save"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

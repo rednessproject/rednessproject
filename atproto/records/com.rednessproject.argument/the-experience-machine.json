@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Experience Machine",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Robert Nozick, 1974",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience alone is sufficient for a valuable life, independently of external reality."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "argues",
+      "claim": "Experience alone is not enough for a good life: people also want contact with reality."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1974-anarchy-state-and-utopia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

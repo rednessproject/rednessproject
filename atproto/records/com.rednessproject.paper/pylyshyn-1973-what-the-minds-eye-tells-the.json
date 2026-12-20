@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What the mind's eye tells the mind's brain: A critique of mental imagery.",
+  "year": 1973,
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0034650",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 1699,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

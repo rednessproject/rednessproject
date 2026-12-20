@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Eternal Conjecture",
+  "kind": "theory",
+  "abbreviation": "EC",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "The Eternal Conjecture starts from the principle that if anything exists, something has always existed, since existence cannot come from absolute nothing. Because this eternal Source underlies everything, including our first-person consciousness, Hartford argues the Source must itself be minded, or we could not be.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 247,
+          "byteEnd": 255
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-downing-hartford"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-downing-hartford"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hartford-s-minded-eternal-conjecture"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bernard Carr",
+  "identifiers": {
+    "wikidata": "Q2897646",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Carr"
+  },
+  "external": {
+    "description": "British professor of mathematics and astronomy (born 1949)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreic5kigjtmc4nw3krnrqcjqhaasvmnbzwrtvis5okgf3iijabylixy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 84617
+    },
+    "author": "Mystic Meg",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bernard-carr.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

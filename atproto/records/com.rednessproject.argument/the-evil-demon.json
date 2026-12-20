@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Evil Demon",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "René Descartes, 1641",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether all experiences and beliefs could be systematically fabricated."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/descartes-1641-meditations-on-first-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

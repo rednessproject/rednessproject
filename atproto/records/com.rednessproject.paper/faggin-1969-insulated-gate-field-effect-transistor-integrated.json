@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Insulated gate field effect transistor integrated circuits with silicon gates",
+  "year": 1969,
+  "venue": "IEEE Transactions on Electron Devices",
+  "doi": "10.1109/t-ed.1969.16611",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/federico-faggin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. Klein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. L. Vadasz"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

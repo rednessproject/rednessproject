@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Social concepts are represented in the superior anterior temporal cortex",
+  "year": 2007,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0607061104",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roland Zahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Krüeger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward D. Huey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Griselda J. Garrido"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordan Henry Grafman"
+    }
+  ],
+  "citedByCount": 583,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

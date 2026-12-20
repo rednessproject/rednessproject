@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic Link Exchange Protocol (DLEP) Control-Plane-Based Pause Extension",
+  "year": 2019,
+  "doi": "10.17487/rfc8651",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bow-Nan Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

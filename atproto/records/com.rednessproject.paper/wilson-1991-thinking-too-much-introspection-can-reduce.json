@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thinking too much: Introspection can reduce the quality of preferences and decisions.",
+  "year": 1991,
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.60.2.181",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy D. Wilson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 1577,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

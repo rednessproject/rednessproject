@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The resonant brain: how attentive conscious seeing regulates action sequences that interact with attentive cognitive learning, recognition, and prediction",
+  "year": 2019,
+  "doi": "10.3758/s13414-019-01789-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

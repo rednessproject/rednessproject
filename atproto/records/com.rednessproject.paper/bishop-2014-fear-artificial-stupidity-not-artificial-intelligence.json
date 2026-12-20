@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fear artificial stupidity, not artificial intelligence",
+  "year": 2014,
+  "venue": "Goldsmiths (University of London)",
+  "openalex": "W2325409115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

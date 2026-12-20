@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Descartes: Meditations on First Philosophy: With Selections from the Objections and Replies",
+  "year": 1996,
+  "openalex": "W2492032670",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-cottingham"
+    }
+  ],
+  "citedByCount": 210,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

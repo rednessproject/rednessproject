@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of object identity and reward outcome in the corticohippocampal hierarchy: double dissociation between perirhinal and secondary visual cortex",
+  "year": 2023,
+  "venue": "NVA (Nasjonalt vitenarkiv)",
+  "openalex": "W7239280064",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julien Fiorilli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Marchesi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thijs R Ruikes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rhys Buckton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ingrid Reiten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Earl K. Miller",
+  "account": "did:plc:llojyojekfb3vzxl44txm65v",
+  "social": {
+    "bluesky": "earlkmiller.bsky.social",
+    "x": "MillerLabMIT",
+    "evidence": {
+      "note": "https://ekmillerlab.mit.edu/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0582-6958",
+    "wikidata": "Q5325947",
+    "openalex": "A5084251670",
+    "googleScholar": "hv8jgk8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Earl_K._Miller"
+  },
+  "external": {
+    "description": "American cognitive neuroscientist and memory researcher",
+    "institution": "Massachusetts Institute of Technology"
+  },
+  "metrics": {
+    "works": 332,
+    "citations": 60828,
+    "hIndex": 94,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreif7j4nnxgxnlkdkuber5v3jtthcpffnpijautl4y3nnu2uqye6up4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 36548
+    },
+    "author": "Neocx",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Earl-miller-photo-3.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2001-integrative-theory-of-prefrontal-cortex-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buschman-2007-top-down-versus-bottom-up-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2000-prefontral-cortex-and-cognitive-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rigotti-2013-importance-of-mixed-selectivity-in-complex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-1996-neural-mechanisms-of-visual-working-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chelazzi-1993-neural-basis-for-visual-search-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freedman-2001-categorical-representation-of-visual-stimuli-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallis-2001-single-neurons-in-prefrontal-cortex-encode"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

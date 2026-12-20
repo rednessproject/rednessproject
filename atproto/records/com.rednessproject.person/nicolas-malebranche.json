@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicolas Malebranche",
+  "identifiers": {
+    "wikidata": "Q309818",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Malebranche"
+  },
+  "external": {
+    "description": "French philosopher"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifm5o2zjmcybc3zq2rymcm7saoaca5sa7p3emqs5p66imiar4uks4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 19322
+    },
+    "author": "Paul Jourdy / After Jean-Baptiste Santerre",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nicolas_Malebranche_-_Versailles_MV_2929.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

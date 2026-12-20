@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From Infinity to Man: the Fundamental Ideas of Kabbalah within the Framework of Information Theory and Quantum Physics",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eduard-shyfrin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

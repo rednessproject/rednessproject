@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Francis Herbert (F. H.) Bradley",
+  "identifiers": {
+    "openalex": "A5010884665"
+  },
+  "metrics": {
+    "works": 14,
+    "citations": 5,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bradley-1995-le-strade-dimenticate-vie-di-lizza",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bradley-1922-principles-of-logic-2-d-edition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

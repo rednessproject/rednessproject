@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Mechanisms of Visual Attention: How Top-Down Feedback Highlights Relevant Locations",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1139140",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivan N. Pigarev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trichur Raman Vidyasagar"
+    }
+  ],
+  "citedByCount": 500,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

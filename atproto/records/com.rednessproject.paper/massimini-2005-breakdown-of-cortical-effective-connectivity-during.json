@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Breakdown of Cortical Effective Connectivity During Sleep",
+  "year": 2005,
+  "venue": "Science",
+  "doi": "10.1126/science.1117256",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabio Ferrarelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reto Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve K. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harpreet Singh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 1748,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

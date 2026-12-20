@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Naturalizing the Mind",
+  "year": 1995,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/4872.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cnrs Editions"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "François Récanati"
+    }
+  ],
+  "citedByCount": 2640,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

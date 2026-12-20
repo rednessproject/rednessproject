@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind Mediating Possibles to Actuals",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Stuart Kauffman holds that quantum measurement turns real Possibles (Res potentia) into real Actuals (Res extensa). Since no classical system can mirror the open range of possible uses, mind and consciousness must be partly quantum. Mind collapses the wave function and so turns potential states into experienced events. Treating Heisenberg's potentia as real lets him avoid both materialism and substance dualism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-kauffman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-kauffman"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kauffman-2019-what-are-breakthroughs-in-science-part",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2020-quantum-aspects-of-the-brain-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roli-2022-what-is-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kauffman-s-mind-mediating-possibles-to-actuals"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

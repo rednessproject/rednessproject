@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The science of art: A neurological theory of aesthetic experience",
+  "year": 1999,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W1601754034",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vilayanur Subramanian Ramachandran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "citedByCount": 1128,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

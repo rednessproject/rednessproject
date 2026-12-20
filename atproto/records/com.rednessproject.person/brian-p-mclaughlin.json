@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Brian P. McLaughlin",
+  "identifiers": {
+    "wikidata": "Q97451260",
+    "openalex": "A5030090138"
+  },
+  "external": {
+    "description": "philosopher",
+    "institution": "Rutgers, The State University of New Jersey"
+  },
+  "metrics": {
+    "works": 111,
+    "citations": 4362,
+    "hIndex": 31,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fodor-1990-connectionism-and-the-problem-of-systematicity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclaughlin-1992-rise-and-fall-of-british-emergentism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-1999-there-are-fewer-things-in-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgee-1995-distinctions-without-a-difference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclaughlin-1997-emergence-and-supervenience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclaughlin-1995-varieties-of-supervenience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclaughlin-1998-is-content-externalism-compatible-with-privileged",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclaughlin-2009-oxford-handbook-of-philosophy-of-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

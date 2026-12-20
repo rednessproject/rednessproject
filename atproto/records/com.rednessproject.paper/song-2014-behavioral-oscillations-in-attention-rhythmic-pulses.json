@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Behavioral Oscillations in Attention: Rhythmic α Pulses Mediated through θ Band",
+  "year": 2014,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.4856-13.2014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kun Song"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ming Meng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lin Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ke Zhou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/huan-luo"
+    }
+  ],
+  "citedByCount": 212,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

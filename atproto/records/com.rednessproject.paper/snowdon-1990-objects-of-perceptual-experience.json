@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Objects of Perceptual Experience",
+  "year": 1990,
+  "venue": "Aristotelian Society Supplementary Volume",
+  "doi": "10.1093/aristoteliansupp/64.1.121",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Snowdon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-robinson"
+    }
+  ],
+  "citedByCount": 190,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

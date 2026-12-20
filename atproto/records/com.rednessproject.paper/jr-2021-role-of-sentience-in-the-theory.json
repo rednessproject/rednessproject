@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of sentience in the theory of consciousness and medical practice",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfredo-pereira-jr"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scorekeeping in a language game",
+  "year": 1979,
+  "venue": "Journal of Philosophical Logic",
+  "doi": "10.1007/bf00258436",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+    }
+  ],
+  "citedByCount": 2784,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

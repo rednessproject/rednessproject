@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The einstein-podolsky-rosen paradox in the brain: the transferred potential",
+  "year": 1994,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Grinberg-Zylberbaum, et al"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

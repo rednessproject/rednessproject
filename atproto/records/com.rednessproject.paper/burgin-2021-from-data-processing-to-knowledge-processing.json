@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From data Processing to Knowledge Processing: Working with Operational Schemas by Autopoietic Machines",
+  "year": 2021,
+  "venue": "Big Data and Cognitive Computing",
+  "doi": "10.3390/bdcc5010013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Burgin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

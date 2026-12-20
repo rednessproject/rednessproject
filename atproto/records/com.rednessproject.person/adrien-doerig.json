@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adrien Doerig",
+  "title": "Researcher in computational neuroscience",
+  "bio": {
+    "text": "Formulated the unfolding argument against causal-structure theories of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 15,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:mwhkui23q6es3gk6c73fimte",
+  "social": {
+    "bluesky": "adriendoerig.bsky.social",
+    "x": "AdrienDoerig",
+    "useXAvatar": true
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5120-9750",
+    "wikidata": "Q87700352",
+    "openalex": "A5021679728",
+    "googleScholar": "YA6DPIcAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Osnabrück University"
+  },
+  "metrics": {
+    "works": 87,
+    "citations": 1863,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-unfolding-argument-why-iit-and-other",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2021-hard-criteria-for-empirical-theories-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2023-neuroconnectionist-research-programme",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2021-hard-criteria-for-empirical-theories-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-unfolding-argument-why-iit-and-other",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2025-high-level-visual-representations-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herzog-2020-all-in-good-time-long-lasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/concerned-2025-what-makes-a-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-beyond-boumas-window-how-to-explain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/daoudi-2019-feature-integration-within-discrete-time-windows"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

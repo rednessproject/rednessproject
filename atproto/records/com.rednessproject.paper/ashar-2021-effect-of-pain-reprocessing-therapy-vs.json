@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of Pain Reprocessing Therapy vs Placebo and Usual Care for Patients With Chronic Back Pain: A Randomized Clinical Trial",
+  "year": 2021,
+  "venue": "JAMA Psychiatry",
+  "doi": "10.1001/jamapsychiatry.2021.2669",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoni K. Ashar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alan Gordon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Howard H. Schubiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christie Uipi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen Knight"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachary G. Anderson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 401,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

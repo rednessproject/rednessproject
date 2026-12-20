@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Demystifying Membership Inference Attacks in Machine Learning as a Service",
+  "year": 2019,
+  "venue": "IEEE Transactions on Services Computing",
+  "doi": "10.1109/tsc.2019.2897554",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stacey Truex"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mehmet Emre Gürsoy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lei Yu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wenqi Wei"
+    }
+  ],
+  "citedByCount": 530,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A gap in Nisbett and Wilson’s findings? A first-person access to our cognitive processes",
+  "year": 2013,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2013.02.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne Remillieux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Béatrice Cahour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shirley Carter‐Thomas"
+    }
+  ],
+  "citedByCount": 221,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

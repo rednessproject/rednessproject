@@ -1,0 +1,56 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jonathan Birch",
+  "aliases": [
+    "Jonathan BIrch"
+  ],
+  "institution": "London School of Economics and Political Science",
+  "account": "did:plc:jcpywimbzma4ngwoiqksv3zt",
+  "social": {
+    "bluesky": "birchlse.bsky.social",
+    "x": "birchlse"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7517-4759",
+    "wikidata": "Q57902533",
+    "openalex": "A5053207196",
+    "googleScholar": "uUFuYvYAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Birch_(philosopher)"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "London School of Economics and Political Science",
+    "website": "http://personal.lse.ac.uk/birchj1/"
+  },
+  "metrics": {
+    "works": 174,
+    "citations": 7519,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigcbuvy3paw6czzynjun5vrpuf4nuvieadku27wl3ncfzba566h3m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 48016
+    },
+    "author": "Jonathan Birch",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jonathan_Birch.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-dimensions-of-animal-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2017-animal-sentience-and-the-precautionary-principle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2024-edge-of-sentience-risk-and-precaution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2021-review-of-the-evidence-of-sentience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-search-for-invertebrate-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crump-2022-sentience-in-decapod-crustaceans-a-general"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

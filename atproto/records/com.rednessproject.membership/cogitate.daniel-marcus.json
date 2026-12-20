@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-marcus",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 42,
+  "role": "collaborator",
+  "section": "Collaborators",
+  "institution": "Flywheel; Washington University School of Medicine",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Lead investigator of linked TWCF grant 0486 (electronic lab notebook, 2020-09 to 2023-08)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

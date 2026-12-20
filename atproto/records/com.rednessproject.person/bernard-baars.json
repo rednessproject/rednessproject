@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bernard Baars",
+  "social": {
+    "x": "BernardJBaars",
+    "evidence": {
+      "note": "https://podcasts.apple.com/us/podcast/on-consciousness-with-bernard-baars/id1498805983",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9497-6746",
+    "wikidata": "Q822277",
+    "openalex": "A5059485790",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Baars"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Florida Atlantic University",
+    "website": "http://MBScience.org"
+  },
+  "metrics": {
+    "works": 260,
+    "citations": 17254,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-1988-cognitive-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-2005-global-workspace-theory-of-consciousness-toward",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-2002-conscious-access-hypothesis-origins-and-recent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-1997-in-the-theater-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-2003-how-conscious-experience-and-working-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-1986-cognitive-revolution-in-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-1997-in-the-theatre-of-consciousness-global",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-2003-brain-conscious-experience-and-the-observing"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Empty, Illusory Phenomenal Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Buddhist thought, placed among idealisms because it developed alongside Indian traditions though only some schools are idealist, treats consciousness as a dependently arisen process with no enduring self behind it. Schools disagree on its status. Jay Garfield's Madhyamaka-based reading holds that phenomenal consciousness, understood as an immediately given inner what-it-is-like, is a cognitive illusion, although experiencing does occur."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2015-engaging-buddhism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2016-illusionism-and-givenness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/buddhism-s-empty-illusory-phenomenal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Double-Blind Comparison of Olanzapine Versus Risperidone in the Treatment of Schizophrenia and Other Psychotic Disorders",
+  "year": 1997,
+  "venue": "Journal of Clinical Psychopharmacology",
+  "doi": "10.1097/00004714-199710000-00010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan H. Hamilton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy J. Kuntz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janet H. Potvin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott W. Andersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 750,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

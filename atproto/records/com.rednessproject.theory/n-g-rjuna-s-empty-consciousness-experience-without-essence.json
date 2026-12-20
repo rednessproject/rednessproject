@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Empty Consciousness: Experience Without Essence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "For Nāgārjuna every phenomenon lacks intrinsic nature, because anything that depends on causes, parts or concepts cannot have a nature of its own. Experience is not denied, but it has no intrinsic nature, no ultimate subject who owns it and no self-illuminating core. It arises only from a sense faculty, an object and conditions, and so is as empty as the objects it reveals.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nagarjuna"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nagarjuna"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/n-g-rjuna-s-empty-consciousness-experience-without-essence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

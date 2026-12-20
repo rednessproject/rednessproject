@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coupling Between Neuronal Firing, Field Potentials, and fMRI in Human Auditory Cortex",
+  "year": 2005,
+  "venue": "Science",
+  "doi": "10.1126/science.1110913",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roy Mukamel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hagar Gelbard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amos Arieli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Hasson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itzhak Fried"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 1129,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

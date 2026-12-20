@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pre-stimulus alpha oscillations encode stimulus-specific visual predictions",
+  "year": 2024,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.1101/2024.03.13.584593",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dorottya-hetenyi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joost Haarsma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

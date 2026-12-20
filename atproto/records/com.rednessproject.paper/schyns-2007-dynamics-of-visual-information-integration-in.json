@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamics of Visual Information Integration in the Brain for Categorizing Facial Expressions",
+  "year": 2007,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2007.08.048",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe G. Schyns"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucy-petro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie L. Smith"
+    }
+  ],
+  "citedByCount": 304,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

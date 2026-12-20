@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Homology and Specificity of Natural Sound-Encoding in Human and Monkey Auditory Cortex",
+  "year": 2018,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhy243",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Erb"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Federico De Martino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rainer Goebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Vanduffel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elia Formisano"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

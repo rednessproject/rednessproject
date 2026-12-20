@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michaela Klímová",
+  "institution": "Northeastern University",
+  "identifiers": {
+    "orcid": "0000-0001-9661-7571",
+    "openalex": "A5070134917",
+    "googleScholar": "1rHJVngAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Duke University; vision, perception, consciousness. Affiliation differs from Northeastern"
+  },
+  "external": {
+    "institution": "Boston University",
+    "website": "https://www.arc-ethos.org"
+  },
+  "metrics": {
+    "works": 41,
+    "citations": 99,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pan-2022-arousal-based-pupil-modulation-is-dictated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pan-2024-effects-of-emotional-arousal-on-pupil",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klimova-2021-specificity-of-orientation-tuned-normalization-within",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cicero-2024-differential-cortical-and-subcortical-visual-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klimova-2017-grouping-by-feature-of-cross-modal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klimova-2014-what-is-lost-during-dreamless-sleep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiecek-2026-spatial-frequency-tuning-follows-scale-invariance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiecek-2024-are-visual-deficits-in-amblyopia-driven"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

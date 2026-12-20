@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.prediction",
+  "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+  "scenario": "Room system running a Chinese-speaking program",
+  "verdicts": [
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/functionalism",
+      "label": "Functionalism",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+      "label": "IIT",
+      "verdict": "not-conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/searle-s-biological-naturalism",
+      "label": "Biological naturalism",
+      "verdict": "not-conscious"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

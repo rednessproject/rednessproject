@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness as Intransitive Self-Consciousness: Two Views and an Argument",
+  "year": 2003,
+  "venue": "Canadian Journal of Philosophy",
+  "doi": "10.1080/00455091.2003.10716537",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uriah-kriegel"
+    }
+  ],
+  "citedByCount": 232,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

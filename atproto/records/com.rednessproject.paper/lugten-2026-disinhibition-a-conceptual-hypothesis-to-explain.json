@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Disinhibition: A Conceptual Hypothesis to Explain Near-Death Experiences And Out-of-Body Experiences",
+  "year": 2026,
+  "venue": "The Journal of Neurobehavioral Sciences",
+  "doi": "10.32739/jnbs.13.2.291",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-lugten"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Psychedelic Theories of Consciousness",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "This section covers theories drawn from psychedelic experience, which has long been used for spiritual purposes. Such states can bring intensified color, distorted time, dissolution of self and body, visions of beings, and a sense that everything is alive, connected and one. Some attribute the origin of religion to ritual use of these substances, and each culture has interpreted the experiences in its own way, including as union with cosmic consciousness."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/psychedelic-theories-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

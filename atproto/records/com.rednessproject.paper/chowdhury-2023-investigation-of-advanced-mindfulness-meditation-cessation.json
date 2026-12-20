@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Investigation of advanced mindfulness meditation “cessation” experiences using EEG spectral analysis in an intensively sampled case study",
+  "year": 2023,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2023.108694",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Avijit Chowdhury"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Remko van Lutterveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heleen A. Slagter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel M. Ingram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew D. Sacchet"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "XSPECT",
+  "fullName": "Expecting Ourselves: Embodied Prediction and the Construction of Conscious Experience",
+  "url": "https://cordis.europa.eu/project/id/692739",
+  "description": {
+    "text": "XSPECT was an ERC Advanced Grant led by philosopher Andy Clark that used the predictive-processing view of the brain to explain the nature and origins of conscious experience in embodied agents that predict their own states. It had three strands: prediction and embodied action, interoceptive prediction of bodily states, and reflective self-awareness arising when predictive machinery models the self. The final report lists 46 published papers, around 150 talks, and the book The Experience Machine (2022), and notes that the work led to the ERC Synergy Grant XSCAPE (951631). Beneficiaries were the Universities of Edinburgh and Sussex and Victoria University of Wellington.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 52,
+          "byteEnd": 62
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "European Research Council (grant 692739; EU contribution EUR 1,391,134)"
+  },
+  "program": {
+    "text": "ERC Advanced Grant (ERC-ADG-2015)"
+  },
+  "start": "2017-01-01",
+  "end": "2021-09-30",
+  "status": "completed",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing"
+  ],
+  "timeline": [
+    {
+      "date": "2017-01-01",
+      "description": {
+        "text": "Grant starts."
+      },
+      "source": "https://cordis.europa.eu/project/id/692739"
+    },
+    {
+      "date": "2021-09-30",
+      "description": {
+        "text": "Grant ends; final report lists 46 papers, three workshops and one international conference, and the follow-on ERC Synergy Grant XSCAPE (ERC-2020-SyG 951631)."
+      },
+      "source": "https://cordis.europa.eu/project/id/692739/reporting"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2019-consciousness-as-generative-entanglement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kj-2020-representation-wars-enacting-an-armistice-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deane-2020-losing-ourselves-active-inference-depersonalization-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

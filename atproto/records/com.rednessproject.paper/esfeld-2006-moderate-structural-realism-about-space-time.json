@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Moderate structural realism about space-time",
+  "year": 2006,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-006-9076-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Lam"
+    }
+  ],
+  "citedByCount": 319,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

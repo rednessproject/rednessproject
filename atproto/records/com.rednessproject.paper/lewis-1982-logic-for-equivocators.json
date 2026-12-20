@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Logic for Equivocators",
+  "year": 1982,
+  "venue": "Noûs",
+  "doi": "10.2307/2216219",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+    }
+  ],
+  "citedByCount": 635,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

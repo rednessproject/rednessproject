@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Non-Duality",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Spira teaches that behind the variety of experience lies one infinite, indivisible reality made of pure consciousness, from which all objects and selves take their seemingly separate existence. Knowing the real nature of one's own mind reveals that the self and ultimate reality are the same, a recognition he says is shared across major spiritual traditions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-spira"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-spira"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/spira-s-non-duality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

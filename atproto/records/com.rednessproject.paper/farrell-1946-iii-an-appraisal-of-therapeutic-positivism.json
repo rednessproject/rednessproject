@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "III.—AN APPRAISAL OF THERAPEUTIC POSITIVISM (II.)",
+  "year": 1946,
+  "venue": "Mind",
+  "doi": "10.1093/mind/lv.219.133",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

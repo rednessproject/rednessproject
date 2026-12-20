@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language and Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "This entry sees a close link between language and consciousness, whose two main aspects are thought and sensation. Thoughts organize the rational flow of consciousness, and language, built in the brain from symbolic syntax and vocabulary, structures and communicates inner and outer experience. Consciousness can nonetheless exist without language."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-hickey"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2023-life-and-language-beyond-earth"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hickey-s-language-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

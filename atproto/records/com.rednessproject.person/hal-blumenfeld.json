@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hal Blumenfeld",
+  "institution": "Yale School of Medicine",
+  "bio": {
+    "text": "Neurologist; fMRI site PI at Yale and contributor to the original experimental conceptualization."
+  },
+  "social": {
+    "x": "HBlumenfeld"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0812-8132",
+    "wikidata": "Q29051827",
+    "openalex": "A5032210497",
+    "googleScholar": "6oR4-dMAAAAJ",
+    "googleScholarSource": "web search (high confidence): Verified email at yale.edu; epilepsy and consciousness",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hal_Blumenfeld"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Yale University",
+    "website": "https://medicine.yale.edu/lab/blumenfeld/"
+  },
+  "metrics": {
+    "works": 281,
+    "citations": 16050,
+    "hIndex": 70,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beniczky-2025-updated-classification-of-epileptic-seizures-position",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumenfeld-2005-cellular-and-network-mechanisms-of-spike",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumenfeld-2002-neuroanatomy-through-clinical-cases",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumenfeld-2012-impaired-consciousness-in-epilepsy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumenfeld-2009-cortical-and-subcortical-networks-in-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/norden-2002-role-of-subcortical-structures-in-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2002-cerebral-energetics-and-spiking-frequency-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

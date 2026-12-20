@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "SUBJECTIVE REFERRAL OF THE TIMING FOR A CONSCIOUS SENSORY EXPERIENCE: A FUNCTIONAL ROLE FOR THE SOMATOSENSORY SPECIFIC PROJECTION SYSTEM IN MAN",
+  "year": 1979,
+  "venue": "Brain",
+  "doi": "10.1093/brain/102.1.193",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. W. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bertram Feinstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis K. Pearl"
+    }
+  ],
+  "citedByCount": 656,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

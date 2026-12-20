@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "En el umbral de la caverna",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.23716594",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillermo-brand-deisler"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

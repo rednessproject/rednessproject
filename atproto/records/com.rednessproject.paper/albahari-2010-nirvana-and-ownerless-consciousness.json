@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nirvana and Ownerless Consciousness",
+  "year": 2010,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199593804.003.0004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wrapped One-Class Riemannian EEG classifier for BCI-based detection of anesthetic states",
+  "year": 2026,
+  "venue": "HAL",
+  "openalex": "W7167661383",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valérie Marissens Cueva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thibault de Surrel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurent Bougrain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seyed Javad Bidgoli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ana-maria-cebolla-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

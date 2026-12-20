@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GWTC-4.0: Population Properties of Merging Compact Binaries",
+  "year": 2026,
+  "venue": "The Astrophysical Journal Letters",
+  "doi": "10.3847/2041-8213/ae771e",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Abac"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. Abouelfettouh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Acernese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Adamcewicz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Adhicary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 391,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

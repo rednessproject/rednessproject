@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Reconstructed Self After Death",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Peter van Inwagen, 1978",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether physically reconstructing a previously existing person restores the same subject."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1978-possibility-of-resurrection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

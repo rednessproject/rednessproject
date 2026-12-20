@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stress, anxiety, depression, and resilience in Canadian farmers",
+  "year": 2019,
+  "venue": "Social Psychiatry and Psychiatric Epidemiology",
+  "doi": "10.1007/s00127-019-01738-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andria Jones‐Bitton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colleen O. Best"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer MacTavish"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sandra Hoy"
+    }
+  ],
+  "citedByCount": 227,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

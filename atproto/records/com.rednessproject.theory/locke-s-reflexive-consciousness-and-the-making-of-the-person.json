@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Reflexive Consciousness and the Making of the Person",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "For John Locke, consciousness is an immediate awareness built into every perception, not a separate faculty or a higher-order act, and experience starts from passively received simple ideas such as a colour or a pain. He located personal identity in continuity of consciousness rather than in a body or soul, making the person a morally accountable unit, while staying neutral on whether the underlying substance is material.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/locke-s-reflexive-consciousness-and-the-making-of-the-person"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

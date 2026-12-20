@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Anterior Forebrain Mesocircuit of Conscious Recovery",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Nicholas Schiff's mesocircuit hypothesis explains loss and recovery of consciousness after widespread brain injury through a forebrain loop joining central thalamus, frontal cortex, striatum and globus pallidus interna. Damage at many sites lowers excitatory drive across this loop, which settles into a self-reinforcing low-activity state, and recovery follows when surviving networks regain enough activity to restore thalamocortical and corticostriatal function.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-schiff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-schiff"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schiff-s-anterior-forebrain-mesocircuit-of-conscious-recovery"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

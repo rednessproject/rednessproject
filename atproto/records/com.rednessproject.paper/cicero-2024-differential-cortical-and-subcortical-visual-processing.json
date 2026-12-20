@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Differential cortical and subcortical visual processing with eyes shut",
+  "year": 2024,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00073.2024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas G. Cicero"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura D. Lewis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam Ling"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

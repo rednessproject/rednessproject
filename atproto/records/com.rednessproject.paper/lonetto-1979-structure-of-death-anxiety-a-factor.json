@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Structure of Death Anxiety: A Factor Analytic Study",
+  "year": 1979,
+  "venue": "Journal of Personality Assessment",
+  "doi": "10.1207/s15327752jpa4304_9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Lonetto"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. William Mercer"
+    }
+  ],
+  "citedByCount": 70,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The validity of first-person descriptions as authenticity and coherence",
+  "year": 2009,
+  "venue": "HAL",
+  "openalex": "W2342804918",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    }
+  ],
+  "citedByCount": 191,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

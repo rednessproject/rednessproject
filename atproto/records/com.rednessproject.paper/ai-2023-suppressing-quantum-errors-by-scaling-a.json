@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+  "year": 2023,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-022-05434-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Google Quantum AI"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rajeev Acharya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. L. Aleǐner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. M. Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trond I. Andersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Ansmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1955,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

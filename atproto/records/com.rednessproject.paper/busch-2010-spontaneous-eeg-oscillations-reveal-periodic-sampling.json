@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spontaneous EEG oscillations reveal periodic sampling of visual attention",
+  "year": 2010,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1004801107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niko A. Busch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    }
+  ],
+  "citedByCount": 657,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

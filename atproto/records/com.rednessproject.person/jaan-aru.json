@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jaan Aru",
+  "title": "Associate Professor of Artificial Intelligence",
+  "institution": "University of Tartu",
+  "bio": {
+    "text": "Neuroscientist working on dendritic integration and consciousness; co-author of the brain-activity replay thought experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 84,
+          "byteEnd": 105
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:pesund73gzmi4skufhb2mtye",
+  "social": {
+    "bluesky": "jaanaru.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3927-452X",
+    "wikidata": "Q16404278",
+    "openalex": "A5087072092"
+  },
+  "external": {
+    "description": "Estonian neuroscientist and psychologist (born 1984)",
+    "institution": "University of Tartu"
+  },
+  "metrics": {
+    "works": 122,
+    "citations": 6193,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreib6447fq3fq244rk57zluyxrhnhh2xokxpq4tq43wcbhc4lj3siv4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 74832
+    },
+    "author": "Jaan Aru",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaan-Aru.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2022-does-brain-activity-cause-consciousness-a"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tampuu-2017-multiagent-cooperation-and-competition-with-deep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2011-distilling-the-neural-correlates-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2014-untangling-cross-frequency-coupling-in-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2020-cellular-mechanisms-of-conscious-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roux-2013-phase-of-thalamic-alpha-activity-modulates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2023-feasibility-of-artificial-consciousness-through-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/storm-2024-integrative-multiscale-view-on-neural-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2019-coupling-the-state-and-contents-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

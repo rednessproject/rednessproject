@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Evolving Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Sri Aurobindo saw the evolution of consciousness as central to the meaning of the world and human purpose. Consciousness is the foundation of existence without denying the reality of matter, and reality is tiered as matter, life, mind, supermind and spirit, all expressions of Divine Consciousness. Evolution brings out this already-involved consciousness in stages, aiming at a supramental consciousness that becomes as natural to life as mind is now.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sri-aurobindo"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sri-aurobindo"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sri-aurobindo-s-evolving-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

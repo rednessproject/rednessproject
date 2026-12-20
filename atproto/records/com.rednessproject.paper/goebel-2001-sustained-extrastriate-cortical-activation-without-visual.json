@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sustained extrastriate cortical activation without visual awareness revealed by fMRI studies of hemianopic patients",
+  "year": 2001,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(01)00069-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rainer Goebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Friedhelm E. Zanella"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petra Stoerig"
+    }
+  ],
+  "citedByCount": 262,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

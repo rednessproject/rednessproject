@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gamma band activity and the P3 reflect post-perceptual processes, not visual awareness",
+  "year": 2014,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2014.07.024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer A. Padwal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Fennelly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antígona Martínez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven A. Hillyard"
+    }
+  ],
+  "citedByCount": 259,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

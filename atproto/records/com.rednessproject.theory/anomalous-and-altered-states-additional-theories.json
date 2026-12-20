@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Anomalous and Altered States Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "This section collects further theories concerning anomalous or altered states of consciousness that are not covered in the individual entries."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/anomalous-and-altered-states-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

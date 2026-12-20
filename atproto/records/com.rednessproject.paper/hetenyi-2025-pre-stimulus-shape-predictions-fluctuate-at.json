@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pre-stimulus shape predictions fluctuate at alpha rhythms and bias subsequent perception",
+  "year": 2025,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.25.9.1925",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dorottya-hetenyi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional Connectivity of Human Striatum: A Resting State fMRI Study",
+  "year": 2008,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhn041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adriana Di Martino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anouk Scheres"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel S. Margulies"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clare A. M. Kelly"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zarrar E. Shehzad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1181,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

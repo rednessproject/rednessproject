@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "INTELLIGENT IDEALISM FOUNDATION PAPERS - Twelve Papers (1-12)",
+  "year": 2026,
+  "url": "https://drive.google.com/drive/folders/1MxELcVbgFKmTchH9mFy3sfgoX3CLgGwg",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-h-forrest"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

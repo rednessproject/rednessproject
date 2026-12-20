@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Freedom and Animal Welfare",
+  "year": 2021,
+  "venue": "Animals",
+  "doi": "10.3390/ani11041148",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter Veit"
+    }
+  ],
+  "citedByCount": 87,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "In the Space of Reasons: Selected Essays of Wilfrid Sellars",
+  "year": 2007,
+  "openalex": "W566471195",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin A. Scharp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert B. Brandom"
+    }
+  ],
+  "citedByCount": 199,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

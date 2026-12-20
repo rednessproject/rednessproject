@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aniruddh Patel",
+  "institution": "Tufts University",
+  "identifiers": {
+    "orcid": "0000-0003-2229-9341",
+    "wikidata": "Q104540635",
+    "openalex": "A5001080729",
+    "googleScholar": "XidyyJkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aniruddh_D._Patel"
+  },
+  "external": {
+    "description": "cognitive psychologist",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "https://as.tufts.edu/psychology/people/faculty/aniruddh-patel"
+  },
+  "metrics": {
+    "works": 150,
+    "citations": 16470,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2003-language-music-syntax-and-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2007-music-language-and-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2011-why-would-musical-training-benefit-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-1998-processing-syntactic-relations-in-language-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2014-evolutionary-neuroscience-of-musical-beat-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ding-2017-temporal-modulations-in-speech-and-music",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2009-experimental-evidence-for-synchronization-to-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2002-empirical-comparison-of-rhythm-in-language"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Phenomenology of Thought",
+  "year": 2011,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199579938.003.0005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "citedByCount": 65,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

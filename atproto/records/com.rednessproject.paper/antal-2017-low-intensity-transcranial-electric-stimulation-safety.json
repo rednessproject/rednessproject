@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines",
+  "year": 2017,
+  "venue": "Clinical Neurophysiology",
+  "doi": "10.1016/j.clinph.2017.06.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Antal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivan Alekseichuk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marom Bikson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jürgen Brockmöller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "André R. Brunoni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert E. Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1489,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

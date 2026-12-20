@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Breakdown of Functional Connectivity in Frontoparietal Networks Underlies Behavioral Deficits in Spatial Neglect",
+  "year": 2007,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2007.02.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abraham Z. Snyder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin L. Vincent"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian A. Epstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gordon L. Shulman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maurizio Corbetta"
+    }
+  ],
+  "citedByCount": 1028,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

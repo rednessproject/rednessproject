@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Updatable Oblivious Key Management for Storage Systems",
+  "year": 2019,
+  "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+  "doi": "10.1145/3319535.3363196",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stanisław Jarecki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugo Krawczyk"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-resch"
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

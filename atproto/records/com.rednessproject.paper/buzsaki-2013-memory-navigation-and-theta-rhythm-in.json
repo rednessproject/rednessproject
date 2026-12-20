@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Memory, navigation and theta rhythm in the hippocampal-entorhinal system",
+  "year": 2013,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.3304",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edvard Ingjald Moser"
+    }
+  ],
+  "citedByCount": 2202,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

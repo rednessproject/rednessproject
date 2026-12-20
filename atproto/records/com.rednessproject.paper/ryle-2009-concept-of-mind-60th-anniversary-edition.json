@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Concept of Mind: 60th Anniversary Edition",
+  "year": 2009,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9780203875858",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+    }
+  ],
+  "citedByCount": 777,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

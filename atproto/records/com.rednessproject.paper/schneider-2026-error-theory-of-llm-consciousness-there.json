@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The error theory of LLM consciousness: there is no evidence that standard LLMs are conscious",
+  "year": 2026,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x25103920",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

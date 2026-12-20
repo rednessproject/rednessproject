@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "IX—Moment Universals and Personal Identity",
+  "year": 1978,
+  "venue": "Proceedings of the Aristotelian Society (Hardback)",
+  "doi": "10.1093/aristotelian/78.1.141",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

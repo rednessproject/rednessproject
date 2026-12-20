@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Signal Detection Theory Analysis of Type 1 and Type 2 Data: Meta-d′, Response-Specific Meta-d′, and the Unequal Variance SDT Model",
+  "year": 2014,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-3-642-45190-4_3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 247,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

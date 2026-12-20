@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep Cycle Oscillation: Reciprocal Discharge by Two Brainstem Neuronal Groups",
+  "year": 1975,
+  "venue": "Science",
+  "doi": "10.1126/science.1094539",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert W. McCarley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Wyzinski"
+    }
+  ],
+  "citedByCount": 1377,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

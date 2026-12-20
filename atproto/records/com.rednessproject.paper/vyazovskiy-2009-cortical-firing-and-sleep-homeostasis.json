@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical Firing and Sleep Homeostasis",
+  "year": 2009,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2009.08.024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladyslav V. Vyazovskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaniv M. Lazimy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ugo Faraguna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve K. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin C. Williams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 833,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

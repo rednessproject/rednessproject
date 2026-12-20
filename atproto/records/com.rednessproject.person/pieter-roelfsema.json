@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pieter Roelfsema",
+  "institution": "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+  "identifiers": {
+    "orcid": "0000-0002-1625-0034",
+    "wikidata": "Q41044081",
+    "openalex": "A5008620732",
+    "googleScholar": "y7weYdYAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "cognitive scientist",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 336,
+    "citations": 25618,
+    "hIndex": 71,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibkuf2vs67grrv33ufdem2qjp6hzb5azr64snx5wh5jz4dopbxolm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 30842
+    },
+    "author": "Deborah Alfarez",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pieter_roelfsema-1701785258.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2000-distinct-modes-of-vision-offered-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mashour-2020-conscious-processing-and-the-global-neuronal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richards-2019-deep-learning-framework-for-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelfsema-1997-visuomotor-integration-is-associated-with-zero",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kerkoerle-2014-alpha-and-gamma-oscillations-characterize-feedback",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/christophel-2017-distributed-nature-of-working-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelfsema-1998-object-based-attention-in-the-primary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olivers-2011-different-states-in-visual-working-memory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

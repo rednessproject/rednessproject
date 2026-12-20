@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Who Is I?",
+  "year": 2002,
+  "venue": "Philosophical Studies",
+  "doi": "10.1023/a:1013111419036",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eros Corazza"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Gorvett"
+    }
+  ],
+  "citedByCount": 157,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

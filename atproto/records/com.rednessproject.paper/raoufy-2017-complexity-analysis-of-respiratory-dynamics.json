@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Complexity Analysis of Respiratory Dynamics",
+  "year": 2017,
+  "venue": "American Journal of Respiratory and Critical Care Medicine",
+  "doi": "10.1164/rccm.201701-0026le",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Reza Raoufy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tara-ghafari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ali Reza Mani"
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

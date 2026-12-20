@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep and emotion processing in paediatric posttraumatic stress disorder: A pilot investigation",
+  "year": 2021,
+  "venue": "Journal of Sleep Research",
+  "doi": "10.1111/jsr.13261",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Castelnovo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bethany Flaherty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Prehn‐Kristensen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth M. Benca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

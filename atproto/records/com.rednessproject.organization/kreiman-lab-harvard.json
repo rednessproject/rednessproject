@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Kreiman lab",
+  "kind": "lab",
+  "institution": "Boston Children's Hospital, Harvard Medical School",
+  "institutionRor": [
+    "00dvg7y05",
+    "03vek6s52"
+  ],
+  "location": "Boston, MA, USA",
+  "description": {
+    "text": "iEEG data collection site."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "\"Panpsychism\", the stanford Encyclopedia of philosophy",
+  "year": 2022,
+  "url": "https://plato.stanford.edu/archives/sum2022/entries/panpsychism/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip Goff, William Seager, Sean Allen-Hermanson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

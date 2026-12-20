@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher Whyte",
+  "institution": "Monash University",
+  "account": "did:plc:tbh2scuglgcaaopnnqiudzbi",
+  "social": {
+    "bluesky": "christopherjwhyte.bsky.social",
+    "x": "chrisjackwhyte",
+    "evidence": {
+      "note": "https://bsky.app/profile/christopherjwhyte.bsky.social (theoretical neuroscientist, consciousness, USYD postdoc); X handle tagged as coauthor of active-inference consciousness paper with Hohwy https://x.com/KarlFristonNews/status/1844374912938672435",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4627-0503",
+    "wikidata": "Q3997272",
+    "openalex": "A5040892490",
+    "googleScholar": "Mo2Aan8AAAAJ",
+    "googleScholarSource": "web search (medium confidence): Profile name Christopher J. Whyte, postdoc at University of Sydney (not Monash); theoretical/computational neuroscience, consciousness, thalamocortical activity. The other same-name profile is a cyber-conflict scholar",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Whyte"
+  },
+  "external": {
+    "description": "Scottish writer",
+    "institution": "The University of Sydney",
+    "website": "http://www.aboutchristopherwhyte.com/"
+  },
+  "metrics": {
+    "works": 44,
+    "citations": 949,
+    "hIndex": 13,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid4mr7x3s2ciid37kmk73og2c3jktytzztwrh3qyixqjvoxn5sq6q"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37466
+    },
+    "author": "Andrei Romanenko",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Christopher_Whyte.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2022-step-by-step-tutorial-on-active",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2024-thalamic-contributions-to-the-state-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2020-predictive-global-neuronal-workspace-a-formal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/munn-2023-thalamocortical-substrate-for-integrated-information-via",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2019-integrating-the-global-neuronal-workspace-into",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2026-on-the-minimal-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2022-active-inference-model-of-conscious-access",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2025-burst-dependent-thalamocortical-substrate-for-perceptual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

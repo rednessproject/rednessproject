@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Builes",
+  "identifiers": {
+    "orcid": "0000-0002-7302-3284",
+    "openalex": "A5008744038"
+  },
+  "external": {
+    "institution": "Princeton University"
+  },
+  "metrics": {
+    "works": 32,
+    "citations": 422,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2021-ontology-and-arbitrariness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2022-in-defense-of-countabilism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2024-modal-idealism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2021-world-just-is-the-way-it",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2023-humean-non-humeanism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2022-lawful-persistence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2019-puzzle-about-rates-of-change",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2023-eight-arguments-for-first-person-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variational ecology and the physics of sentient systems",
+  "year": 2019,
+  "venue": "Physics of Life Reviews",
+  "doi": "10.1016/j.plrev.2018.12.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell J. D. Ramstead"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-constant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Benjamin Badcock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 163,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

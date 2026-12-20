@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Significance of Electromagnetic Potentials in the Quantum Theory",
+  "year": 1959,
+  "venue": "Physical Review",
+  "doi": "10.1103/physrev.115.485",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yakir Aharonov"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+    }
+  ],
+  "citedByCount": 8614,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

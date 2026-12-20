@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-mason",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/amcs",
+  "position": 4,
+  "role": "board vice chairperson",
+  "source": "https://amcs-community.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

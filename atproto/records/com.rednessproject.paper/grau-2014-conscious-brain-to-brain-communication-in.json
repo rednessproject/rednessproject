@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious Brain-to-Brain Communication in Humans Using Non-Invasive Technologies",
+  "year": 2014,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0105225",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carles Grau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Romuald Ginhoux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alejandro Riera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thanh Lam Nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hubert Chauvat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Berg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 257,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Critiques of Integrated Information Theory",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "This entry covers objections to Integrated Information Theory. A main criticism targets its counterintuitive predictions that some objects which show no sign of awareness would be conscious. The early exchange between quantum computer scientist Scott Aaronson and Giulio Tononi is highlighted as an example.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 32,
+          "byteEnd": 61
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 245,
+          "byteEnd": 259
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 264,
+          "byteEnd": 277
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aaronson-2014-why-i-am-not-an-integrated"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/critiques-of-integrated-information-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

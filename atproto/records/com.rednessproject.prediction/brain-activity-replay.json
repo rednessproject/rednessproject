@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.prediction",
+  "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay",
+  "scenario": "Passive neural replay",
+  "verdicts": [
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/functionalism",
+      "label": "Functionalism",
+      "verdict": "conditional"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+      "label": "IIT",
+      "verdict": "not-conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/searle-s-biological-naturalism",
+      "label": "Biological naturalism",
+      "verdict": "conditional"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+      "label": "Recurrent processing",
+      "verdict": "conscious"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

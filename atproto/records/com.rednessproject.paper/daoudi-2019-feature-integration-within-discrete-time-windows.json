@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Feature integration within discrete time windows",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-019-12919-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leila Drissi-Daoudi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    }
+  ],
+  "citedByCount": 61,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

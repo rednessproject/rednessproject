@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/rosie-campbell",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/eleos-ai-research",
+  "position": 2,
+  "role": "managing director; board treasurer",
+  "source": "https://eleosai.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

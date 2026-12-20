@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Murray Shanahan",
+  "account": "did:plc:sson3fjcgmcgtin2zcgjs6j6",
+  "social": {
+    "bluesky": "mpshanahan.bsky.social",
+    "x": "mpshanahan",
+    "evidence": {
+      "note": "https://www.doc.ic.ac.uk/~mpsha/ (Imperial homepage lists 'Twitter: @mpshanahan'); Bluesky bio: Professor at Imperial College London, Principal Scientist at Google DeepMind",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5984-2964",
+    "wikidata": "Q23770411",
+    "openalex": "A5072322524",
+    "googleScholar": "00bnGpAAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Murray_Shanahan"
+  },
+  "external": {
+    "description": "artificial intelligence researcher",
+    "institution": "University of London",
+    "website": "http://www.doc.ic.ac.uk/~mpsha/"
+  },
+  "metrics": {
+    "works": 226,
+    "citations": 17560,
+    "hIndex": 60,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2014-entropic-brain-a-theory-of-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanahan-2023-role-play-with-large-language-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanahan-2024-talking-about-large-language-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dilokthanakul-2016-deep-unsupervised-clustering-with-gaussian-mixture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garnelo-2018-conditional-neural-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/creswell-2023-selection-inference-exploiting-large-language-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanahan-1999-event-calculus-explained",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanahan-2015-technological-singularity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

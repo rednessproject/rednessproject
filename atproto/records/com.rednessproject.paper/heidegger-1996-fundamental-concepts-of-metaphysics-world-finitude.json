@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Fundamental Concepts of Metaphysics: World, Finitude, Solitude",
+  "year": 1996,
+  "venue": "Indiana University Press eBooks",
+  "doi": "10.2979/3513.0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William McNeill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Walker"
+    }
+  ],
+  "citedByCount": 928,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

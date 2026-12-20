@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Orienting of attention in left unilateral neglect",
+  "year": 2002,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/s0149-7634(01)00065-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sylvie Chokron"
+    }
+  ],
+  "citedByCount": 369,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

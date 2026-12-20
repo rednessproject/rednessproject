@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Floris de Lange",
+  "institution": "Donders Institute, Radboud University Nijmegen",
+  "bio": {
+    "text": "Cognitive neuroscientist; fMRI site PI at the Donders Centre for Cognitive Neuroimaging."
+  },
+  "account": "did:plc:7n6krclzvhybrsr2vqxyi2yj",
+  "social": {
+    "bluesky": "predictivebrain.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6730-1452",
+    "wikidata": "Q47331408",
+    "openalex": "A5091104349",
+    "googleScholar": "5z1S51MAAAAJ",
+    "googleScholarSource": "web search (high confidence): PI at Donders Institute, Radboud University; cognitive neuroscience, perception, expectation",
+    "wikipedia": "https://en.wikipedia.org/wiki/Floris_de_Lange"
+  },
+  "external": {
+    "description": "Dutch researcher (born 1977)",
+    "institution": "University of Bonn",
+    "website": "http://www.predictivebrainlab.com"
+  },
+  "metrics": {
+    "works": 451,
+    "citations": 22895,
+    "hIndex": 77,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lange-2018-how-do-expectations-shape-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/summerfield-2014-expectation-in-perceptual-decision-making-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kok-2012-less-is-more-expectation-sharpens-representations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albers-2013-shared-representations-for-working-memory-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ouden-2012-how-prediction-errors-shape-perception-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kok-2011-attention-reverses-the-effect-of-prediction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heilbron-2022-hierarchy-of-linguistic-predictions-during-natural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fritsche-2017-opposite-effects-of-recent-history-on"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

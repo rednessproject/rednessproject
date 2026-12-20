@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Body-Swap Illusion",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Valeria Petkova & Henrik Ehrsson, 2008",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the sense of embodiment can be transferred to another body."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "tests",
+      "claim": "Felt ownership and location of one's body can be transferred to another body with synchronised sensory input."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/rubber-hand-illusion",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petkova-2008-if-i-were-you-perceptual-illusion"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

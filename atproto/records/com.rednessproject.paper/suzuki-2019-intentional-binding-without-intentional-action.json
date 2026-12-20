@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intentional Binding Without Intentional Action",
+  "year": 2019,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797619842191",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keisuke Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Lush"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    }
+  ],
+  "citedByCount": 184,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

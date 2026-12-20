@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The cortical topography of human swallowing musculature in health and disease",
+  "year": 1996,
+  "venue": "Nature Medicine",
+  "doi": "10.1038/nm1196-1217",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaheen Hamdy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qasim Aziz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Rothwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Krish D. Singh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josephine D. Barlow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David G. Hughes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 589,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

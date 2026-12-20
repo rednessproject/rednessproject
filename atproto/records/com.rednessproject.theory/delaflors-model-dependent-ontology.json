@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Model Dependent Ontology",
+  "kind": "theory",
+  "abbreviation": "MDO",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Model Dependent Ontology tries to account for consciousness by dissolving conceptual divisions without committing to any basic substance, material, mental or other. Consciousness is not primitive but an organization called Cognition 2, through which experience is rendered as language, self and world, so the world is part of what it renders rather than outside it. It is meant less as a rival theory than as a device, like an extended Zen koan, for clearing the ground for theories."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-delaflor"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/delaflors-model-dependent-ontology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

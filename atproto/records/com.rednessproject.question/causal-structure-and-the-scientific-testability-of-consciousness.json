@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Causal structure and the scientific testability of consciousness",
+  "question": {
+    "text": "Can a theory of consciousness be tested when systems with identical behaviour can differ in causal structure?"
+  },
+  "position": 3,
+  "notes": [
+    {
+      "text": "These are particularly interesting because they move beyond traditional philosophy and directly challenge contemporary scientific theories of consciousness."
+    },
+    {
+      "text": "The unfolding argument and the substitution argument are especially important because they challenge the relationship between theoretical predictions about consciousness and the evidence available to scientists. Their conclusions remain contested.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 4,
+            "byteEnd": 22
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 31,
+            "byteEnd": 52
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/substitution-argument"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The neural replay experiment is different: rather than holding behavior constant, it attempts to hold neural activity constant while changing the mechanisms producing it."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

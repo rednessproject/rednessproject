@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jan Holmgren",
+  "identifiers": {
+    "orcid": "0000-0003-1784-5918",
+    "wikidata": "Q5811529",
+    "openalex": "A5070753697",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jan_Holmgren"
+  },
+  "external": {
+    "description": "Swedish physician, microbiologist, and immunologist",
+    "institution": "University of Gothenburg"
+  },
+  "metrics": {
+    "works": 572,
+    "citations": 35348,
+    "hIndex": 101,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-2005-mucosal-immunity-and-vaccines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mutreja-2011-evidence-for-several-waves-of-global",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-1981-actions-of-cholera-toxin-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-1973-tissue-receptor-for-cholera-exotoxin-postulated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clemens-2017-cholera",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycke-1986-strong-adjuvant-properties-of-cholera-toxin",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-1975-interaction-of-cholera-toxin-and-membrane",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-1993-cholera-toxin-and-cholera-b-subunit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

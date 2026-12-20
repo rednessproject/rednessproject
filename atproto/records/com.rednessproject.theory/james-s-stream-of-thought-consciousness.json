@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Stream of Thought/Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "James described consciousness as a stream of thought: a continuous, personal, ever-changing and selective flow directed at objects. Vague fringes, transitions, relations, bodily feelings, attention, emotion and will belong to it as much as its focal contents. Because it treats consciousness as lived, dynamic, perspectival, temporal and shaped by interests, the account is seen as an early form of phenomenology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/james-s-stream-of-thought-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

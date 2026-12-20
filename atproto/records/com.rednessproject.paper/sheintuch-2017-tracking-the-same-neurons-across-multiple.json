@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tracking the Same Neurons across Multiple Days in Ca2+ Imaging Data",
+  "year": 2017,
+  "venue": "Cell Reports",
+  "doi": "10.1016/j.celrep.2017.10.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liron Sheintuch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alon Rubin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noa Brande-Eilat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nitzan Geva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noa Sadeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Or Pinchasof"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 407,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

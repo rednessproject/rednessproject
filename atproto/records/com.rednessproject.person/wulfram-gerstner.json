@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wulfram Gerstner",
+  "title": "Professor of Computational Neuroscience",
+  "institution": "EPFL",
+  "bio": {
+    "text": "Computational neuroscientist; co-author of the small network argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 47,
+          "byteEnd": 69
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/small-network-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4344-2189",
+    "wikidata": "Q49264318",
+    "openalex": "A5003480477",
+    "googleScholar": "dqBH37QAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wulfram_Gerstner"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "École Polytechnique Fédérale de Lausanne",
+    "website": "http://lcn.epfl.ch/~gerstner/"
+  },
+  "metrics": {
+    "works": 525,
+    "citations": 36086,
+    "hIndex": 86,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiamfytjhjklx364lxu7lslrwycvmewla7kejmhvqtpcwfoy6zosxe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 25499
+    },
+    "author": "EPFL-MEDIACOM",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:EPFL_2018_Wulfram_Gerstner_Portrait.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gerstner-2002-spiking-neuron-models-single-neurons-populations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gerstner-2014-neuronal-dynamics-from-single-neurons-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brette-2005-adaptive-exponential-integrate-and-fire-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gerstner-1996-neuronal-learning-rule-for-sub-millisecond",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vogels-2011-inhibitory-plasticity-balances-excitation-and-inhibition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/millan-2004-noninvasive-brain-actuated-control-of-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kempter-1999-hebbian-learning-and-spiking-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pfister-2006-triplets-of-spikes-in-a-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

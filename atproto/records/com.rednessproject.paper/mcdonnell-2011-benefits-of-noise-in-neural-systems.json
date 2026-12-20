@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The benefits of noise in neural systems: bridging theory and experiment",
+  "year": 2011,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3061",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark D. McDonnell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    }
+  ],
+  "citedByCount": 870,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

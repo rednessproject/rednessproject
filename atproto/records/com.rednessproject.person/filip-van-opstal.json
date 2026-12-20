@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Filip Van Opstal",
+  "institution": "University of Amsterdam",
+  "identifiers": {
+    "orcid": "0000-0002-4886-409X",
+    "wikidata": "Q88880861",
+    "openalex": "A5041391519",
+    "googleScholar": "7ujxFk0AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 127,
+    "citations": 2693,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/notebaert-2009-post-error-slowing-an-orienting-account",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charles-2013-distinct-brain-mechanisms-for-conscious-versus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/opstal-2008-dissecting-the-symbolic-distance-effect-comparison",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gheysen-2010-hippocampal-contribution-to-early-and-later",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/desender-2014-feeling-the-conflict-the-crucial-role",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/verguts-2005-dissociation-of-the-distance-effect-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/opstal-2009-neural-representation-of-extensively-trained-ordered",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/opstal-2011-origins-of-the-numerical-distance-effect"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Compatibility of Materialism and Survival: The “Falling Elevator” Model",
+  "year": 1999,
+  "venue": "Faith and Philosophy",
+  "doi": "10.5840/faithphil199916220",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "The Society of Christian Philosophers"
+    }
+  ],
+  "citedByCount": 154,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

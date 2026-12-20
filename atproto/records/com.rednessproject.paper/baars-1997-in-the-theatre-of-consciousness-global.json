@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "IN THE THEATRE OF CONSCIOUSNESS Global Workspace Theory, A Rigorous Scientific Theory of Consciousness.",
+  "year": 1997,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W2311923914",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "citedByCount": 479,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

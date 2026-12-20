@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Charles Tart",
+  "identifiers": {
+    "wikidata": "Q204634",
+    "openalex": "A5035330369",
+    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Tart"
+  },
+  "external": {
+    "description": "American experimental psychologist (1937-)",
+    "institution": "Sofia University"
+  },
+  "metrics": {
+    "works": 154,
+    "citations": 3720,
+    "hIndex": 27,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreica3eezcxjlx2seexgy27wjt52if2kcvnl5kd2jhjzsqsb4b56idm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 71277
+    },
+    "author": "Judy Tart",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Charles_Tart.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grof-1985-beyond-the-brain-birth-death-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1975-states-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1972-states-of-consciousness-and-state-specific",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1970-marijuana-intoxication-common-experiences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1969-altered-states-of-consciousness-a-book",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hilgard-1966-responsiveness-to-suggestions-following-waking-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1970-self-report-scales-of-hypnotic-depth",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-2009-end-of-materialism-how-evidence-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Back to square one: the bodily roots of conscious experiences in early life",
+  "year": 2021,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niab037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Ciaunica"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan T. Delafield‐Butt"
+    }
+  ],
+  "citedByCount": 97,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

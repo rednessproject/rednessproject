@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Selection of relevant features and examples in machine learning",
+  "year": 1997,
+  "venue": "Artificial Intelligence",
+  "doi": "10.1016/s0004-3702(97)00063-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pat Langley"
+    }
+  ],
+  "citedByCount": 3938,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

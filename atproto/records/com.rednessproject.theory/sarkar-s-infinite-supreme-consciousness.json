@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Infinite Supreme Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Prabhat Ranjan Sarkar's philosophy, set out in his 1962 Ananda Sutram, takes ultimate reality to be infinite, uncaused, unqualified Supreme Consciousness, made up of a cognitive principle (Shiva or Purusha) and a creative principle (Shakti or Prakriti). Creation descends from subtle consciousness into matter and then returns through evolving minds. The spiritual aim is to merge back into Supreme Consciousness through moral living and disciplined intuitive practice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/prabhat-ranjan-sarkar"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/prabhat-ranjan-sarkar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-gauthier"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gauthier-2022-microvita-cosmic-seeds-of-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gauthier-2026-tanmatras-the-missing-link-between-matter",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sarkar-1962-ananda-sutram"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sarkar-s-infinite-supreme-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Place of Qualia in a Relational Universe",
+  "year": 2020,
+  "url": "https://philpapers.org/archive/SMOTPO-3.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

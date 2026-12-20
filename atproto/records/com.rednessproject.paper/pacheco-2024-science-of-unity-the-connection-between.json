@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Science of Unity: The Connection between Science and Spirituality: Multiverses, Hidden Dimensions, Consciousness, Free Will and Evolution",
+  "year": 2024,
+  "url": "https://a.co/d/9Kn7yHN",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paulo-de-luca-pacheco"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

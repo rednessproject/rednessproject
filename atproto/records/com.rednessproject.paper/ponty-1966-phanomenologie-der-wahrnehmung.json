@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phänomenologie der Wahrnehmung",
+  "year": 1966,
+  "venue": "De Gruyter eBooks",
+  "doi": "10.1515/9783110871470",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    }
+  ],
+  "citedByCount": 1676,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

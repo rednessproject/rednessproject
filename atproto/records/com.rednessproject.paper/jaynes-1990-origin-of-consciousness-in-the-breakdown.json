@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The origin of consciousness in the breakdown of the bicameral mind",
+  "year": 1990,
+  "venue": "Houghton Mifflin eBooks",
+  "openalex": "W2046078144",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "citedByCount": 1782,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

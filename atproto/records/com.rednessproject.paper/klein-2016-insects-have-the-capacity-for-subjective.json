@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Insects have the capacity for subjective experience",
+  "year": 2016,
+  "venue": "Animal Sentience",
+  "doi": "10.51291/2377-7478.1113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew B. Barron"
+    }
+  ],
+  "citedByCount": 275,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

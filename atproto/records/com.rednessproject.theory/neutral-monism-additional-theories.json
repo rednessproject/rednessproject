@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neutral Monism Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "This section lists further theories whose authors present them as neutral monisms, or that appear to be neutral monisms."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/neutral-monism-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

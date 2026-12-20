@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of sexual arousal in homosexual and heterosexual men.",
+  "year": 2007,
+  "venue": "Behavioral Neuroscience",
+  "doi": "10.1037/0735-7044.121.2.237",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bennett Barch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Michael Bailey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Darren R. Gitelman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd B. Parrish"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Reber"
+    }
+  ],
+  "citedByCount": 133,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

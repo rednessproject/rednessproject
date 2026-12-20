@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From neuron to mind",
+  "year": 1989,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

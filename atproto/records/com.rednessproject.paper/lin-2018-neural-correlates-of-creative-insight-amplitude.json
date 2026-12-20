@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of creative insight: Amplitude of low-frequency fluctuation of resting-state brain activity predicts creative insight",
+  "year": 2018,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0203071",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiabao Lin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xuan-cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaoying Dai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yajue Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lei Mo"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

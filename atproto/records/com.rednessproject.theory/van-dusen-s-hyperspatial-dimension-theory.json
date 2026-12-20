@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hyperspatial Dimension Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Wilson Van Dusen argues that the mind is not housed in ordinary four-dimensional space-time but is identical with operations in real higher-dimensional spaces. Phenomenal consciousness is not produced by the brain; it is a differentiated 'line of awareness' running through these levels. The brain serves as its lowest, physical anchor."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wilson-m-van-dusen"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/van-dusen-s-hyperspatial-dimension-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

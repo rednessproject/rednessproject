@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Thomas Nagel",
+  "lifespan": "b. 1937",
+  "title": "University Professor Emeritus of Philosophy and Law",
+  "institution": "New York University",
+  "bio": {
+    "text": "Philosopher of mind and ethics who argued that physicalist accounts leave out the subjective character of experience."
+  },
+  "identifiers": {
+    "wikidata": "Q350239",
+    "openalex": "A5110317248",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Nagel"
+  },
+  "external": {
+    "description": "American philosopher",
+    "website": "http://www.nyu.edu/gsas/dept/philo/faculty/nagel/"
+  },
+  "metrics": {
+    "works": 62,
+    "citations": 1458,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigl4bk4tvxmh5msgxnnnh3btkkfvee2uu7zssmyeoqtbscbr4667e"
+      },
+      "mimeType": "image/jpeg",
+      "size": 32666
+    },
+    "author": "Nagelt",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Thomas_Nagel_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1974-what-is-it-like-to-be",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1986-view-from-nowhere",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-2012-mind-and-cosmos"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1986-view-from-nowhere",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1970-death",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1987-what-does-it-all-mean",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1999-das-letzte-wort",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-2012-subjective-and-objective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gebauer-2016-eine-abhandlung-uber-gleichheit-und-parteilichkeit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-2015-53-the-view-from-nowhere",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-2008-9-moralische-verpflichtung-und-rationales-selbstinteresse"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

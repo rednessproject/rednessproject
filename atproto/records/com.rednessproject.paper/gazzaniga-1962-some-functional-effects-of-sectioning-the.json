@@ -1,0 +1,21 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Some Functional Effects of Sectioning the Cerebral Commissures in Man",
+  "year": 1962,
+  "venue": "PNAS",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph Bogen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

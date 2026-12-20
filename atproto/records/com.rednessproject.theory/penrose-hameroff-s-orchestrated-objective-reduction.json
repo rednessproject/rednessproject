@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Orchestrated Objective Reduction",
+  "kind": "theory",
+  "abbreviation": "OrchOR",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Roger Penrose and Stuart Hameroff's Orchestrated Objective Reduction places the origin of consciousness in the gap between quantum and classical physics. Orchestrated quantum reductions in neuronal microtubules avoid decoherence and allow non-computational processing that yields unified conscious moments, making consciousness a product of quantum gravity effects.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2023-neuroscience-needs-a-revolution-to-understand",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2014-conscious-microtub-orch-or-j-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2014-quantum-physics-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/penrose-hameroff-s-orchestrated-objective-reduction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

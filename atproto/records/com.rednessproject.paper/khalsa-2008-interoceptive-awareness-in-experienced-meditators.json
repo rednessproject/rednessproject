@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interoceptive awareness in experienced meditators",
+  "year": 2008,
+  "venue": "Psychophysiology",
+  "doi": "10.1111/j.1469-8986.2008.00666.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sahib S. Khalsa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Lutz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Tranel"
+    }
+  ],
+  "citedByCount": 352,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

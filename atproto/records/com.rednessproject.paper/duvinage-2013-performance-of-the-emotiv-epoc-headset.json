@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Performance of the Emotiv Epoc headset for P300-based applications",
+  "year": 2013,
+  "venue": "BioMedical Engineering OnLine",
+  "doi": "10.1186/1475-925x-12-56",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthieu Duvinage"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. Castermans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathieu Petieau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Hoellinger"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thierry Dutoit"
+    }
+  ],
+  "citedByCount": 436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

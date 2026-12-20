@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "11. Reasons and Persons",
+  "year": 1986,
+  "venue": "Stanford University Press eBooks",
+  "doi": "10.1515/9781503622036-013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+    }
+  ],
+  "citedByCount": 2767,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Could Extended Objects Be Made Out of Simple Parts? An Argument for \"Atomless Gunk\"",
+  "year": 1996,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2108463",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    }
+  ],
+  "citedByCount": 219,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

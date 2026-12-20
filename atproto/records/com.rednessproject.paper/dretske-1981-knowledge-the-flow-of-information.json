@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Knowledge & the flow of information",
+  "year": 1981,
+  "venue": "The MIT Press eBooks",
+  "openalex": "W1491858524",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    }
+  ],
+  "citedByCount": 2622,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

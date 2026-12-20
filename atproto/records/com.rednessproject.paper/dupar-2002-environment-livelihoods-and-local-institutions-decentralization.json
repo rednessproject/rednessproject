@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Environment, Livelihoods and Local Institutions: Decentralization in Mainland Southeast Asia",
+  "year": 2002,
+  "venue": "Digital Library Of The Commons Repository (Indiana University)",
+  "openalex": "W1532515897",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mairi Dupar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathan Badenoch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D.T. Ha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Li-na An"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nguyễn Quang Dũng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

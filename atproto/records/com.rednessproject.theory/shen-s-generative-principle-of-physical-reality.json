@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Generative Principle of Physical Reality",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Shen proposes that the universe is a structure of constraints that consciousness places on itself so that experience can happen. Since every experience requires distinguishing one state from another, the structure of consciousness is said to connect directly with modern physics, making consciousness the explanation rather than the thing to be explained.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/qiang-tony-shen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/qiang-tony-shen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shen-2026-consciousness-constrained-cosmology-a-constraint-based"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shen-s-generative-principle-of-physical-reality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

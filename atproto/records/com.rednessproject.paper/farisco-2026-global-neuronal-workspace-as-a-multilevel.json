@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Global Neuronal Workspace as a multilevel model of conscious processing.",
+  "year": 2026,
+  "doi": "10.1016/j.tics.2026.03.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Pierre Changeux, Michele Farisco"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

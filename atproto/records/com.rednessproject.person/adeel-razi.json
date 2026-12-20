@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adeel Razi",
+  "institution": "Monash University",
+  "account": "did:plc:cmn2mgbq4fijsf66pnzoxsxj",
+  "social": {
+    "bluesky": "adeelrazi.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0779-9439",
+    "wikidata": "Q42369644",
+    "openalex": "A5045981641",
+    "googleScholar": "VG3onZwAAAAJ",
+    "googleScholarSource": "http://www.adeelrazi.org"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "https://research.monash.edu/en/persons/fa06e32d-824f-463b-9633-11011cb7455d"
+  },
+  "metrics": {
+    "works": 219,
+    "citations": 11056,
+    "hIndex": 51,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lurie-2019-questions-and-controversies-in-the-study",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2015-bayesian-model-reduction-and-empirical-bayes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2013-dcm-for-resting-state-fmri",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kagan-2022-in-vitro-neurons-learn-and-exhibit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rasheed-2020-machine-learning-for-predicting-epileptic-seizures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rasheed-2022-explainable-trustworthy-and-ethical-machine-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zeidman-2019-guide-to-group-effective-connectivity-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/razi-2014-construct-validation-of-a-dcm-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

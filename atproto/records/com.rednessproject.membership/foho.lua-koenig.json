@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 10,
+  "role": "postdoc (with Biyu He)",
+  "section": "FOHO-HO",
+  "institution": "New York University",
+  "source": "https://www.arc-foho.org/foho-ho",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

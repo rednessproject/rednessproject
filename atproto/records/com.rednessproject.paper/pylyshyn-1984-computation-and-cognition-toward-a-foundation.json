@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computation and Cognition: Toward a Foundation for Cognitive Science",
+  "year": 1984,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/2004.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 2502,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

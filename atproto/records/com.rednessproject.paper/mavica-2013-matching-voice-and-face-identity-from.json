@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Matching voice and face identity from static images.",
+  "year": 2013,
+  "venue": "Journal of Experimental Psychology Human Perception & Performance",
+  "doi": "10.1037/a0030945",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lauren Mavica"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

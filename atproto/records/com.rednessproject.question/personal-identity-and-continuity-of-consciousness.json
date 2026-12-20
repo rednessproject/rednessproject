@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Personal identity and continuity of consciousness",
+  "question": {
+    "text": "What makes a particular conscious subject remain the same subject over time?"
+  },
+  "position": 4,
+  "notes": [
+    {
+      "text": "An important distinction here is between psychological continuity, physical continuity and phenomenal continuity. A system might preserve the first two without it being obvious that the same experiencing subject survives."
+    },
+    {
+      "text": "Parfit's experiments are particularly rich in this respect."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

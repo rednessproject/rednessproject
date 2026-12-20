@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Image enhancement using a contrast measure in the compressed domain",
+  "year": 2003,
+  "venue": "IEEE Signal Processing Letters",
+  "doi": "10.1109/lsp.2003.817178",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinshan Tang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott T. Acton"
+    }
+  ],
+  "citedByCount": 302,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

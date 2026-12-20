@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spiking Neuron Models: Single Neurons, Populations, Plasticity",
+  "year": 2002,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511815706",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Werner M. Kistler"
+    }
+  ],
+  "citedByCount": 5446,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

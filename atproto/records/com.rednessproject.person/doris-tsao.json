@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Doris Tsao",
+  "social": {
+    "x": "doristsao"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1083-1919",
+    "wikidata": "Q30135012",
+    "openalex": "A5023431990",
+    "googleScholar": "SejsFgkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Doris_Tsao"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Howard Hughes Medical Institute",
+    "website": "https://tsaolab.caltech.edu"
+  },
+  "metrics": {
+    "works": 106,
+    "citations": 13256,
+    "hIndex": 48,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifj4przn6th3raegxas6wo5pvn5tu2ehaezhg3tje2rhtfbkhriyq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24659
+    },
+    "author": "Giantnanoassembler",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Doris_Tsao.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsao-2006-cortical-region-consisting-entirely-of-face",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsao-2008-mechanisms-of-face-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freiwald-2010-functional-compartmentalization-and-viewpoint-generalization-withi",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chang-2017-code-for-facial-identity-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsao-2003-faces-and-objects-in-macaque-cerebral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsao-2008-comparing-face-patch-systems-in-macaques",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zador-2023-catalyzing-next-generation-artificial-intelligence-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freiwald-2009-face-feature-space-in-the-macaque"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

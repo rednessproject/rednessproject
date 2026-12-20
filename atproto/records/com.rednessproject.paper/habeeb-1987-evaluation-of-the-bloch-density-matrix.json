@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evaluation of the Bloch density matrix for a charged oscillator in a magnetic field by canonical transformations",
+  "year": 1987,
+  "venue": "Journal of Physics A Mathematical and General",
+  "doi": "10.1088/0305-4470/20/16/029",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

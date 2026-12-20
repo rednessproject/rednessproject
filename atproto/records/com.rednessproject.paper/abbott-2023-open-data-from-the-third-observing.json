@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Open Data from the Third Observing Run of LIGO, Virgo, KAGRA, and GEO",
+  "year": 2023,
+  "venue": "The Astrophysical Journal Supplement Series",
+  "doi": "10.3847/1538-4365/acdc9f",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Abbott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Abe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Acernese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Adhicary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. Adhikari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 481,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

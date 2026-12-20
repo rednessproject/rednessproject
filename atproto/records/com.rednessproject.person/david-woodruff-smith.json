@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Woodruff Smith",
+  "identifiers": {
+    "openalex": "A5103477618"
+  },
+  "external": {
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 140,
+    "citations": 2364,
+    "hIndex": 22,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-1982-husserl-and-intentionality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2006-husserl",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2013-husserl",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-1986-structure-of-self-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2004-mind-world-essays-in-phenomenology-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-1989-circle-of-acquaintance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-1995-mind-and-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-1971-intentionality-via-intensions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adam Barrett",
+  "identifiers": {
+    "orcid": "0000-0003-4174-7779",
+    "openalex": "A5012720030"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 71,
+    "citations": 9174,
+    "hIndex": 34,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfinkel-2014-knowing-your-own-heart-distinguishing-interoceptive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2009-granger-causality-and-transfer-entropy-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2015-granger-causality-analysis-in-neuroscience-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schartner-2017-increased-spontaneous-meg-signal-diversity-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schartner-2015-complexity-of-multi-dimensional-spontaneous-eeg",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2010-multivariate-granger-causality-and-generalized-variance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2015-exploration-of-synergistic-and-redundant-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2011-practical-measures-of-integrated-information-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

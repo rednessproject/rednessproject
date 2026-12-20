@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Prince and the Cobbler",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "John Locke, 1694",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If two bodies exchange their psychological contents, where does personal identity go?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Consciousness and memory: the person goes with them, not with the body."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/locke-1690-essay-concerning-human-understanding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

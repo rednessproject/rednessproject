@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shira Fink",
+  "title": "MSc student, Mudrik Lab",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "bio": {
+    "text": "Researches anxiety and individual differences in unconscious processing."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

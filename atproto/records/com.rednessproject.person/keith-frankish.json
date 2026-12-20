@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Keith Frankish",
+  "account": "did:plc:3s2chfwpiqw4yehshol4oy43",
+  "social": {
+    "bluesky": "keithfrankish.com",
+    "x": "keithfrankish"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0968-2944",
+    "wikidata": "Q74901139",
+    "openalex": "A5052938596",
+    "wikipedia": "https://en.wikipedia.org/wiki/Keith_Frankish"
+  },
+  "external": {
+    "description": "British philosopher of mind, known for his illusionist stance",
+    "institution": "University of Sheffield",
+    "website": "http://www.keithfrankish.com/"
+  },
+  "metrics": {
+    "works": 90,
+    "citations": 2582,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2010-dual-process-and-dual-system-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2017-illusionism-as-a-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2004-mind-and-supermind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2009-systems-and-levels-dual-system-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2008-partial-belief-and-flat-out-belief",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2012-cambridge-handbook-of-cognitive-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2007-anti-zombie-argument",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2012-quining-diet-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

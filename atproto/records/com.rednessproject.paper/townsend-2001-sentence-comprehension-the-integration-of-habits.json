@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentence Comprehension: The Integration of Habits and Rules",
+  "year": 2001,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/6184.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Townsend"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-bever"
+    }
+  ],
+  "citedByCount": 702,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

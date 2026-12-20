@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/shir-sagy",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mudrik-lab",
+  "position": 10,
+  "role": "MSc student",
+  "source": "https://mudriklab.sites.tau.ac.il/team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

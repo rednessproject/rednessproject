@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Special Issue “On Defining Artificial Intelligence”—Commentaries and Author’s Response",
+  "year": 2020,
+  "venue": "Journal of Artificial General Intelligence",
+  "doi": "10.2478/jagi-2020-0003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dagmar Monett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin W. P. Lewis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristinn R. Þórisson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gianluca Baldassarre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanni Granato"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual Processing of Contour Patterns under Conditions of Inattentional Blindness",
+  "year": 2012,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_00111",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antígona Martínez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven A. Hillyard"
+    }
+  ],
+  "citedByCount": 226,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

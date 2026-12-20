@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Olanzapine versus haloperidol in the treatment of schizophrenia and schizoaffective and schizophreniform disorders: results of an international collaborative trial",
+  "year": 1997,
+  "venue": "American Journal of Psychiatry",
+  "doi": "10.1176/ajp.154.4.457",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary D. Tollefson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P.V. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jamie S. Street"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J A Krueger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Tamura"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 960,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

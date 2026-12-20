@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Advances and applications of machine learning in underwater acoustics",
+  "year": 2023,
+  "venue": "Intelligent Marine Technology and Systems",
+  "doi": "10.1007/s44295-023-00005-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haiqiang Niu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaolei Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonglin Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

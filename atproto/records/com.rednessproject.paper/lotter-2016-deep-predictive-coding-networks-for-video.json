@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deep Predictive Coding Networks for Video Prediction and Unsupervised Learning",
+  "year": 2016,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1605.08104",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William E. Lotter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-kreiman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Cox"
+    }
+  ],
+  "citedByCount": 1082,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

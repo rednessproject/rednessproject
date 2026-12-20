@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Preface to the special issue ‘sentience and consciousness’",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Damasio, Hanna Damasio"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.prediction",
+  "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/superblindsight",
+  "scenario": "Superblindsighter's blind-field vision",
+  "verdicts": [
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/functionalism",
+      "label": "Functionalism",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+      "label": "GNWT",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/rosenthal-s-higher-order-thought",
+      "label": "Higher-order thought",
+      "verdict": "not-conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+      "label": "Recurrent processing",
+      "verdict": "not-conscious"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,62 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Cutaneous Rabbit",
+  "kind": "experiment",
+  "origin": {
+    "text": "Frank Geldard and Carl Sherrick, 1972"
+  },
+  "investigates": {
+    "text": "Whether where a touch is felt can depend on touches that arrive after it."
+  },
+  "scenario": {
+    "text": "A few rapid taps are delivered at the wrist, then a few at the elbow, then a few near the shoulder. Participants report a series of evenly spaced taps hopping up the arm, as if a small animal were running along it, including taps at points between the stimulated sites."
+  },
+  "conclusion": {
+    "text": "Frank Geldard and Carl Sherrick reported that taps are perceived at locations that were never touched. Since the felt position of the second wrist tap depends on the later elbow taps, the brain must fix the experience only after the later input arrives."
+  },
+  "responses": [
+    {
+      "text": "Daniel Dennett and Marcel Kinsbourne, in Time and the Observer (1992), used the effect to argue that there is no fact about whether earlier experience is revised after the fact or delayed until the later input arrives.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "tests",
+      "claim": "Experience of a moment is fixed only after later input arrives, so the stream is not built up instant by instant."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Touches are felt at skin locations that were never stimulated."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/orwellian-vs-stalinesque-revision",
+      "relation": "tests"
+    },
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/color-phi-phenomenon",
+      "relation": "variant-of"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/geldard-1972-cutaneous-rabbit-a-perceptual-illusion"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

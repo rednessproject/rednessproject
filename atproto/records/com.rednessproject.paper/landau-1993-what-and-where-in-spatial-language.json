@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "“What” and “where” in spatial language and spatial cognition",
+  "year": 1993,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00029733",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barbara Landau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1305,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Functionalist Realism About Qualia",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Sydney Shoemaker accepts that qualia are real while keeping a materialist, functionalist theory of mind. Functional organisation fixes whether a state is experiential and how experiences resemble or differ, but specific feels can vary with physical realisation, so spectrum inversion is possible while absent qualia are not. He treats phenomenal character as self-intimating and, later, as representing perceiver-relative appearance properties, while granting that an explanatory gap remains.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 302,
+          "byteEnd": 315
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shoemaker-s-functionalist-realism-about-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

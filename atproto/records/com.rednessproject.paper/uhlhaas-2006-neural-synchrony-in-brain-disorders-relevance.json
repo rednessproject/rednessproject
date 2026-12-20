@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Synchrony in Brain Disorders: Relevance for Cognitive Dysfunctions and Pathophysiology",
+  "year": 2006,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2006.09.020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter J. Uhlhaas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 2425,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

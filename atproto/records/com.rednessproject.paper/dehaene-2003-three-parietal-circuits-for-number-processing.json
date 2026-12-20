@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THREE PARIETAL CIRCUITS FOR NUMBER PROCESSING",
+  "year": 2003,
+  "venue": "Cognitive Neuropsychology",
+  "doi": "10.1080/02643290244000239",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuela Piazza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Pinel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    }
+  ],
+  "citedByCount": 2895,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

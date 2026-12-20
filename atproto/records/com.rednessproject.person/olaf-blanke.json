@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Olaf Blanke",
+  "lifespan": "b. 1969",
+  "title": "Neurologist and neuroscientist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Olaf_Blanke"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 19,
+  "role": "advisor (Scientific Steering Committee)",
+  "section": "Scientific Steering Committee and Advisors",
+  "institution": "University of Pennsylvania",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

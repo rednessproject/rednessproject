@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conflating Abstraction with Empirical Observation: The False Mind-Matter Dichotomy",
+  "year": 2018,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W2883105881",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Feature-Specific Organization of Feedback Pathways in Mouse Visual Cortex",
+  "year": 2017,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2017.11.056",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carey Y. L. Huh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John P. Peach"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/corbett-bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roxana M. Vega"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaul Hestrin"
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

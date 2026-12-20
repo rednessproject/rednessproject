@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From the phenomenology to the mechanisms of consciousness: integrated information theory 3.0",
+  "year": 2014,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1003588",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 1508,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

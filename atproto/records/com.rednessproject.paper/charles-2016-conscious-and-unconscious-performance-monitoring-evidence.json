@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious and unconscious performance monitoring: Evidence from patients with schizophrenia",
+  "year": 2016,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2016.09.056",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raphaël Gaillard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isabelle Amado"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Odile Krebs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Narjès Bendjemaa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

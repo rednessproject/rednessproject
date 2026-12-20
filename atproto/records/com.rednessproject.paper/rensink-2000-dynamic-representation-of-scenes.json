@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Dynamic Representation of Scenes",
+  "year": 2000,
+  "venue": "Visual Cognition",
+  "doi": "10.1080/135062800394667",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+    }
+  ],
+  "citedByCount": 1239,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

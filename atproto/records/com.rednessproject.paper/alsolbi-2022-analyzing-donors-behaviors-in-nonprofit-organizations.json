@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Analyzing Donors Behaviors in Nonprofit Organizations: A Design Science Research Framework",
+  "year": 2022,
+  "venue": "Lecture notes in electrical engineering",
+  "doi": "10.1007/978-981-19-1520-8_62",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idrees Nasser Alsolbi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renu Agarwarl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bhuva Narayan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gnana K. Bharathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Siamak Tafavogh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

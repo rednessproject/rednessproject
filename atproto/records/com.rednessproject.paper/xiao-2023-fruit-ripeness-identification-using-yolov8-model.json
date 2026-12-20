@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fruit ripeness identification using YOLOv8 model",
+  "year": 2023,
+  "venue": "Multimedia Tools and Applications",
+  "doi": "10.1007/s11042-023-16570-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bingjie Xiao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Qi Yan"
+    }
+  ],
+  "citedByCount": 276,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

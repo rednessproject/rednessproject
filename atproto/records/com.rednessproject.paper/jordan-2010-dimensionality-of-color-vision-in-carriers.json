@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The dimensionality of color vision in carriers of anomalous trichromacy",
+  "year": 2010,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/10.8.12",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gabriele Jordan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samir S. Deeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenny-bosten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Dixon Mollon"
+    }
+  ],
+  "citedByCount": 183,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

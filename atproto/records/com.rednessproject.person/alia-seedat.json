@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alia Seedat",
+  "institution": "NYU Langone",
+  "identifiers": {
+    "orcid": "0009-0005-5119-9966",
+    "openalex": "A5092265441",
+    "googleScholar": "58kfL_0AAAAJ",
+    "googleScholarSource": "web search (high confidence): NYU Langone Health; Cogitate Consortium Nature 2025 paper and intracranial EEG dataset"
+  },
+  "external": {
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 497,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michalak-2026-probabilistic-approach-to-functional-organization-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butola-2025-enhanced-distal-signaling-in-human-hippocampal"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

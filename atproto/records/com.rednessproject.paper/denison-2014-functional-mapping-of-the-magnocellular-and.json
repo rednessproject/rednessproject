@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional mapping of the magnocellular and parvocellular subdivisions of human LGN",
+  "year": 2014,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2014.07.019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "An T. Vu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David A. Feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Silver"
+    }
+  ],
+  "citedByCount": 108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

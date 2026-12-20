@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in Local Network Activity Approximated by Reverse Spike-Triggered Local Field Potentials Predict the Focus of Attention",
+  "year": 2020,
+  "venue": "Cerebral Cortex Communications",
+  "doi": "10.1093/texcom/tgaa014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vanessa L. Mock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen Meisenhelter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacqueline R. Hembrook‐Short"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Farran Briggs"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Phenomenon of Man, Trans. Wall, Bernard",
+  "year": 1959,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-teilhard-de-chardin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Parallel recovery of consciousness and sleep in acute traumatic brain injury",
+  "year": 2016,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.0000000000003508",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Dumont"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Arbour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean Paquet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hélène Blais"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Krishna Menon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

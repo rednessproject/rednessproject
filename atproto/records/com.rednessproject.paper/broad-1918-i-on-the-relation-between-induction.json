@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "I.—ON THE RELATION BETWEEN INDUCTION AND PROBABILITY—(Part I.)",
+  "year": 1918,
+  "venue": "Mind",
+  "doi": "10.1093/mind/xxvii.4.389",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cancelling deterministic noise by constructing nonlinear inverses to linear filters",
+  "year": 1996,
+  "venue": "Physica D Nonlinear Phenomena",
+  "doi": "10.1016/0167-2789(95)00218-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D.S. Broomhead"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy P. Huke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-potts"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

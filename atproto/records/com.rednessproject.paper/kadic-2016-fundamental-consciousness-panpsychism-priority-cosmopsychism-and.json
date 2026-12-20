@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fundamental consciousness : panpsychism, priority cosmopsychism and information",
+  "year": 2016,
+  "doi": "10.60644/6281",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

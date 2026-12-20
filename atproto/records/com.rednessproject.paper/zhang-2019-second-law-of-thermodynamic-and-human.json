@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Second Law of Thermodynamic and Human Thinking",
+  "year": 2019,
+  "url": "https://actascientific.com/ASNE/pdf/ASNE-02-0029.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ping-zhang"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

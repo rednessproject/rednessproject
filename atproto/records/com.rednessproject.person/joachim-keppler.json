@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Joachim Keppler",
+  "identifiers": {
+    "orcid": "0000-0001-5801-2299",
+    "openalex": "A5078010803"
+  },
+  "external": {
+    "institution": "Siemens (Germany)",
+    "website": "https://www.diwiss.de/"
+  },
+  "metrics": {
+    "works": 22,
+    "citations": 502,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shani-2018-beyond-combination-how-cosmic-consciousness-grounds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-2022-n-n-dimethyltryptamine-and-amazonian-ayahuasca",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2020-cosmopsychism-and-consciousness-research-a-fresh",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2013-new-perspective-on-the-functioning-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2018-role-of-the-brain-in-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2021-building-blocks-for-the-development-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2020-common-basis-of-memory-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2016-on-the-universal-mechanism-underlying-conscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

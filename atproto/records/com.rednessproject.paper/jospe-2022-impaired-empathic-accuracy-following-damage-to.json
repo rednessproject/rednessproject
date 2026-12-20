@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Impaired empathic accuracy following damage to the left hemisphere",
+  "year": 2022,
+  "venue": "Biological Psychology",
+  "doi": "10.1016/j.biopsycho.2022.108380",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shir Genzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lihi Mansano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Desmond C. Ong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jamil Zaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nachum Soroker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

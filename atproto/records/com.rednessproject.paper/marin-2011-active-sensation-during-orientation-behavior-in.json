@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Active sensation during orientation behavior in the Drosophila larva: more sense than luck",
+  "year": 2011,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/j.conb.2011.11.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthieu Louis"
+    }
+  ],
+  "citedByCount": 110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Le strade dimenticate. Vie di lizza e discesa del marmo nelle alte valli massesi",
+  "year": 1995,
+  "venue": "CINECA IRIS Institutial research information system (University of Pisa)",
+  "openalex": "W2899224985",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-herbert-f-h-bradley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Enrico Medda"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

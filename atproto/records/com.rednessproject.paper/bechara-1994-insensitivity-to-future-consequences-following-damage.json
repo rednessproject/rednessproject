@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Insensitivity to future consequences following damage to human prefrontal cortex",
+  "year": 1994,
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(94)90018-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Bechara"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damásio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven W. Anderson"
+    }
+  ],
+  "citedByCount": 7346,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

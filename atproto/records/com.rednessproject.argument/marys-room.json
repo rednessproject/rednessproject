@@ -1,0 +1,129 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Mary's Room",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Frank Jackson, 1982",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether complete physical knowledge includes knowledge of what experiencing something feels like."
+  },
+  "scenario": {
+    "text": "Mary is a brilliant neuroscientist who has lived her whole life in a black-and-white room, learning about the world through black-and-white books and television. She knows every physical fact about colour vision: the wavelengths, the retinal responses, the neural processing and how people use colour words. One day she leaves the room and sees a red tomato for the first time."
+  },
+  "conclusion": {
+    "text": "Frank Jackson (1982, 1986) argued that Mary learns something new, namely what it is like to see red. Since she already knew all the physical facts, there are facts that are not physical, and physicalism is false.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Ability hypothesis (Laurence Nemirow 1980; David Lewis 1988): Mary gains new abilities to recognise, remember and imagine red, not knowledge of a new fact.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 43,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Acquaintance hypothesis (Earl Conee 1994): Mary becomes directly acquainted with a quality she already knew about, which is a new relation to an old fact."
+    },
+    {
+      "text": "Phenomenal concept strategy (Brian Loar 1990): Mary acquires a new concept of a physical property she already knew under a different description, so she learns a new way of thinking about an old fact."
+    },
+    {
+      "text": "Mary would not be surprised (Daniel Dennett 1991): if she really knew all the physical facts, she could not be tricked by a blue banana, so our sense that she learns something comes from failing to imagine complete physical knowledge. Jackson himself later rejected the argument (1998, 2003).",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 29,
+            "byteEnd": 43
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 124,
+            "byteEnd": 135
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 235,
+            "byteEnd": 242
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: complete physical knowledge leaves out what seeing red is like."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1982-epiphenomenal-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

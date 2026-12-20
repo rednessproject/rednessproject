@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Performance and choice measures in an experimental context reveal strong preferences for self-benefitting compared to pro-environmental outcomes",
+  "year": 2026,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/s72md_v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kusch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ayala Denul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne E Urai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth Krebs"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

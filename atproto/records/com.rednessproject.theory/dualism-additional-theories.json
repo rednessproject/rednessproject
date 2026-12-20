@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dualism Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This section collects further theories arguing that the mind has nonphysical aspects."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/dualism-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

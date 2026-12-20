@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arjun Sridhar",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "orcid": "0009-0000-9152-9863",
+    "openalex": "A5139968541"
+  },
+  "external": {
+    "institution": "Allen Institute"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 34,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2024-shield-skull-shaped-hemispheric-implants-enabling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buccino-2026-efficient-and-reproducible-pipelines-for-spike",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buccino-2026-author-response-efficient-and-reproducible-pipelines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buccino-2026-author-response-efficient-and-reproducible-pipelines-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

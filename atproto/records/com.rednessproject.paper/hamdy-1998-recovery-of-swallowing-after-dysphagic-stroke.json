@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Recovery of swallowing after dysphagic stroke relates to functional reorganization in the intact motor cortex",
+  "year": 1998,
+  "venue": "Gastroenterology",
+  "doi": "10.1016/s0016-5085(98)70081-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaheen Hamdy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qasim Aziz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Rothwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Power"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Krish D. Singh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David A. Nicholson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 419,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time and Free Will: an Essay on the Immediate Data of Consciousness Paperback",
+  "year": 1889,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henri Bergson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

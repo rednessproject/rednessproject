@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Medial and Lateral Networks in Anterior Prefrontal Cortex Support Metacognitive Ability for Memory and Perception",
+  "year": 2013,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0786-13.2013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Smallwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Krzysztof J. Gorgolewski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel S. Margulies"
+    }
+  ],
+  "citedByCount": 365,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

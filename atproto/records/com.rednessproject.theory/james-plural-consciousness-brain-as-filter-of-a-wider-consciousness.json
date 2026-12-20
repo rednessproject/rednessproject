@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Plural Consciousness, Brain as Filter of a Wider Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "James held that ordinary waking consciousness is one form of mind among many, bordered by subliminal, mystical, dissociative, trance, mediumistic, drug-induced and religious experience, and that these unusual cases reveal hidden aspects of mind. He argued that although consciousness clearly depends on the brain, this does not decide whether the brain produces consciousness or only transmits it, a distinction he treated as basic.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/james-plural-consciousness-brain-as-filter-of-a-wider-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

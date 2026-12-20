@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Out-of-Body Illusion",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Henrik Ehrsson, 2007; Bigna Lenggenhager et al., 2007",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Experimental manipulation of perceived self-location."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "tests",
+      "claim": "Perceived self-location can be moved outside the body with conflicting visual and tactile input."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/spatial-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson",
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger",
+    "at://did:web:rednessproject.com/com.rednessproject.person/olaf-blanke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2007-experimental-induction-of-out-of-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lenggenhager-2007-video-ergo-sum-manipulating-bodily-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

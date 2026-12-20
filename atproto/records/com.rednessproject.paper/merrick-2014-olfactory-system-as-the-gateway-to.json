@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The olfactory system as the gateway to the neural correlates of consciousness",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2013.01011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christina M. Merrick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine A. Godwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark W. Geisler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    }
+  ],
+  "citedByCount": 116,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional imaging of ‘theory of mind’",
+  "year": 2003,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/s1364-6613(02)00025-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen L. Gallagher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    }
+  ],
+  "citedByCount": 2557,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

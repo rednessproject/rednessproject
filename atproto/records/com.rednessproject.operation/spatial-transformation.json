@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Spatial transformation",
+  "position": 8,
+  "manipulates": {
+    "text": "Change location or physical distribution."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

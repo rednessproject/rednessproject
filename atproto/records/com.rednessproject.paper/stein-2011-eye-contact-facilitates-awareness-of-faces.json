@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Eye contact facilitates awareness of faces during interocular suppression",
+  "year": 2011,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2011.01.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Atsushi Senju"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marius V. Peelen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    }
+  ],
+  "citedByCount": 167,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

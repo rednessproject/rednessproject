@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Culture of Science: Strange History of the Methodological Thinking in Psychology",
+  "year": 2007,
+  "venue": "Integrative Psychological and Behavioral Science",
+  "doi": "10.1007/s12124-007-9004-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

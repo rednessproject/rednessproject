@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "When Information Becomes an Individual: The Human Self, Evolution, and the Possibility of Non-Biological Artificial Intelligence",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.20729457",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillermo-brand-deisler"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

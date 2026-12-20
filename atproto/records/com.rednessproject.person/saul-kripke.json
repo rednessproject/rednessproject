@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Saul Kripke",
+  "lifespan": "1940–2022",
+  "title": "Philosopher and logician",
+  "institution": "CUNY Graduate Center",
+  "bio": {
+    "text": "Used modal arguments about rigid designation to challenge the identity of pain with any brain state."
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7993-9456",
+    "wikidata": "Q298521",
+    "openalex": "A5048573470",
+    "wikipedia": "https://en.wikipedia.org/wiki/Saul_Kripke"
+  },
+  "external": {
+    "description": "American philosopher and logician (1940–2022)",
+    "institution": "The Graduate Center, CUNY",
+    "website": "https://kripkecenter.commons.gc.cuny.edu"
+  },
+  "metrics": {
+    "works": 93,
+    "citations": 18284,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiek3pv2du3v4bv3x6qwlyl7tvhy2w2oh4slyahhyaze66p444ff5e"
+      },
+      "mimeType": "image/jpeg",
+      "size": 34973
+    },
+    "author": "Oursipan",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kripke.JPG"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1980-naming-and-necessity"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1972-naming-and-necessity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1975-outline-of-a-theory-of-truth",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1982-wittgenstein-on-rules-and-private-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1963-semantical-analysis-of-modal-logic-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1959-completeness-theorem-in-modal-logic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1977-speakers-reference-and-semantic-reference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1965-semantical-analysis-of-intuitionistic-logic-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-2007-puzzle-about-belief"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

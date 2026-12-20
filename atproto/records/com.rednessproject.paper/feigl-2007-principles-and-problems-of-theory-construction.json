@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Principles and Problems of Theory Construction in Psychology.",
+  "year": 2007,
+  "venue": "University of Pittsburgh Press eBooks",
+  "doi": "10.1037/11318-008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "citedByCount": 91,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

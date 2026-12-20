@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophical Foundations of Neuroscience",
+  "year": 2003,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. R. Bennett, P. M. S. Hacker"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

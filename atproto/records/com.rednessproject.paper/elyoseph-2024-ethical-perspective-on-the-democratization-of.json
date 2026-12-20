@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Ethical Perspective on the Democratization of Mental Health With Generative AI",
+  "year": 2024,
+  "venue": "JMIR Mental Health",
+  "doi": "10.2196/58011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zohar Elyoseph"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Gur"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Haber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomer Simon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Angert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Navon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 86,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jean-Pierre Changeux",
+  "identifiers": {
+    "orcid": "0000-0003-0297-1583",
+    "wikidata": "Q910163",
+    "googleScholar": "Bq3F8iIAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jean-Pierre_Changeux"
+  },
+  "external": {
+    "description": "French biologist and neuroscietist (born 1936)",
+    "website": "http://www.college-de-france.fr/site/jean-pierre-changeux/biographie.htm"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibuvz4clmm3aoyluqlpypjh6z667mggcitwnxaxmdxarr354nha5e"
+      },
+      "mimeType": "image/jpeg",
+      "size": 25174
+    },
+    "author": "Jean-Pierre Changeux",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JPChangeux-small.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

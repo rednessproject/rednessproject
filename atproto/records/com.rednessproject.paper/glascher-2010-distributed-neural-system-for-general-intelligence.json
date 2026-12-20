@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distributed neural system for general intelligence revealed by lesion mapping",
+  "year": 2010,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0910397107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Gläscher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roberto Colom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lynn K. Paul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Tranel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Damasio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 305,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

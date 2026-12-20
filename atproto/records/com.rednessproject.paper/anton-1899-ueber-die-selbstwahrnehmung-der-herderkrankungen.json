@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ueber die Selbstwahrnehmung der Herderkrankungen des Gehirns durch den Kranken bei Rindenblindheit und Rindentaubheit",
+  "year": 1899,
+  "venue": "Archiv für Psychiatrie und Nervenkrankheiten",
+  "doi": "10.1007/bf02126945",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-anton"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

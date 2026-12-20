@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The BABAR detector",
+  "year": 2002,
+  "venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+  "doi": "10.1016/s0168-9002(01)02012-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Aubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Bazan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Boucham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Boutigny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isabelle De Bonis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Judith Favier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2165,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

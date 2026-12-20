@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shyfrin, Eduard (n.d.) Kabbalah. Jerus. Post.",
+  "year": 2024,
+  "url": "https://www.jpost.com/kabbalah",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shyfrin, Eduard (n.d.) Kabbalah. Jerus. Post."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

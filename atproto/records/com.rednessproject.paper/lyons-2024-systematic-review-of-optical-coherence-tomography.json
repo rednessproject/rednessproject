@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A systematic review of optical coherence tomography findings in adults with mild traumatic brain injury",
+  "year": 2024,
+  "venue": "Eye",
+  "doi": "10.1038/s41433-023-02845-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hannah Lyons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matilde Sassani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yousef F. Hyder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Thaller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan P. Mollan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Psychological Spectrum",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Derek Parfit, 1984",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "At what point do gradual changes to personality and memory create a different person?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contemporary debates in metaphysics",
+  "year": 2008,
+  "openalex": "W192609958",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Theodore Sider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Hawthorne"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    }
+  ],
+  "citedByCount": 215,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

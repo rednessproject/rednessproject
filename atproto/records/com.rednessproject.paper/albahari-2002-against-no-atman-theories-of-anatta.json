@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Against No-Ātman Theories of Anattā",
+  "year": 2002,
+  "venue": "Asian Philosophy",
+  "doi": "10.1080/09552360220142225",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

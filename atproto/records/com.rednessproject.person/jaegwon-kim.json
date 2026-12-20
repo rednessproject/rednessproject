@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jaegwon Kim",
+  "lifespan": "1934–2019",
+  "title": "William Herbert Perry Faunce Professor of Philosophy",
+  "institution": "Brown University",
+  "bio": {
+    "text": "Developed the causal exclusion argument against non-reductive physicalism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 39
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-causal-exclusion-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0009-0003-2526-1135",
+    "wikidata": "Q180893",
+    "openalex": "A5056865407",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jaegwon_Kim"
+  },
+  "external": {
+    "description": "American philosopher (1934–2019)",
+    "institution": "Seoul National University"
+  },
+  "metrics": {
+    "works": 210,
+    "citations": 16777,
+    "hIndex": 51,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1998-mind-in-a-physical-world"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1993-supervenience-and-mind-selected-philosophical-essays",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1998-mind-in-a-physical-world-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1999-making-sense-of-emergence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1984-concepts-of-supervenience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1992-multiple-realization-and-the-metaphysics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1976-events-as-property-exemplifications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1996-philosophy-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1988-what-is-naturalized-epistemology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

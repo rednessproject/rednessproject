@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Trialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Trialism holds that reality relevant to mind has three basic substances, aspects or realms, rather than one or two. One version reinterprets Descartes, treating the mind-body union as grounding irreducibly psychophysical experience, often in a religious setting. Secular versions include Popper's three interacting worlds of physical reality, subjective experience and objective knowledge, and different trialists give the third category quite different meanings.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 288,
+          "byteEnd": 294
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-cottingham"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-eccles"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1983-descartes-the-soulless-brute",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-2008-cartesian-reflections-essays-on-descartess-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eccles-1973-understanding-of-the-brain"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/trialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

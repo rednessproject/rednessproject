@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Does Brain Activity Cause Consciousness? A Thought Experiment",
+  "year": 2022,
+  "venue": "PLOS Biology",
+  "doi": "10.1371/journal.pbio.3001651",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

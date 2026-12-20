@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spontaneous slow cortical potentials and brain oscillations independently influence conscious visual perception",
+  "year": 2025,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3002964",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

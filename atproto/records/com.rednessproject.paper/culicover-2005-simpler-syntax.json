@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Simpler Syntax",
+  "year": 2005,
+  "doi": "10.1093/acprof:oso/9780199271092.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter W. Culicover"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1094,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

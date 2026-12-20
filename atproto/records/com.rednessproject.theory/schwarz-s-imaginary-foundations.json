@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Imaginary Foundations",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Wolfgang Schwarz argues that an agent who responds optimally to sensory stimulation can benefit from an extra, imaginary dimension in its space of possibilities, whose values stand for the states of its sensors. Perceptual experience makes the agent certain of propositions in this dimension, which partly vindicates the empiricist idea of a sense-datum foundation for knowledge. Because the dimension tracks nothing in the external world, the agent finds facts about its experience that no physical description entails. On this view the appearance of irreducible phenomenal facts has a physicalist explanation, even though the world is entirely physical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-schwarz"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-schwarz"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwarz-2018-imaginary-foundations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwarz-2019-from-sensor-variables-to-phenomenal-facts"
+  ],
+  "sources": [
+    "https://doi.org/10.3998/ergo.12405314.0005.029",
+    "https://www.umsu.de/papers/sensorfacts.pdf"
+  ],
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

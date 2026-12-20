@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Minimalist Ontology of the Natural World",
+  "year": 2017,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9781315142272",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dirk-André Deckert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dustin Lazarovici"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andréa Oldofredi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Vassallo"
+    }
+  ],
+  "citedByCount": 155,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

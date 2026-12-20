@@ -1,0 +1,182 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Philosophical Zombies",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Robert Kirk, 1974; David Chalmers, 1996",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a physically identical human could lack phenomenal experience altogether."
+  },
+  "scenario": {
+    "text": "Imagine a being atom-for-atom identical to you, in a world with the same physical laws, which behaves exactly as you do and even says it is conscious, but has no experience at all. Robert Kirk (1974) introduced zombies into the debate, and David Chalmers (1996) built his conceivability argument on them. Chalmers argued that such a zombie is conceivable without contradiction.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 181,
+          "byteEnd": 192
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 240,
+          "byteEnd": 254
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 272,
+          "byteEnd": 295
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 305,
+          "byteEnd": 313
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "If a zombie is conceivable, it is metaphysically possible; if it is possible, the physical facts do not fix the facts about consciousness, and physicalism is false."
+  },
+  "responses": [
+    {
+      "text": "Zombies are not really conceivable (Daniel Dennett, 'The Unimagined Preposterousness of Zombies', 1995): people who think they imagine a zombie are imagining something less than a full physical duplicate, and on reflection the idea is incoherent.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 36,
+            "byteEnd": 50
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Conceivability without possibility (Brian Loar 1990; Katalin Balog 1999): zombies seem conceivable because phenomenal concepts and physical concepts are independent ways of thinking about the same properties, so the conceivability does not show a real possibility."
+    },
+    {
+      "text": "Anti-zombie argument (Keith Frankish 2007): one can equally conceive of a physical duplicate of our world with only physical properties that is still conscious, and this parity undermines the move from conceivability to possibility.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 22,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Change of mind (Robert Kirk, Zombies and Consciousness, 2005): Kirk himself came to argue that zombies are not possible, because a zombie's physical states would have to support the same perceptual information processing that constitutes consciousness.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 27
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 63,
+            "byteEnd": 67
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: a physically identical being without experience seems conceivable, so physical facts may not fix experience."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+    "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kirk-1974-zombies-v-materialists",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kirk-1974-sentience-and-behaviour"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

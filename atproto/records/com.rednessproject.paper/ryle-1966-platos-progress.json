@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Plato's progress",
+  "year": 1966,
+  "venue": "Cambridge University Press eBooks",
+  "openalex": "W2083039568",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+    }
+  ],
+  "citedByCount": 344,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

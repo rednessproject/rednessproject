@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Blockhead",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Ned Block, 1981",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an enormous lookup table could imitate intelligence without possessing it."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: behaviour produced by a lookup table does not suffice for intelligence; how the behaviour is produced matters."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1981-psychologism-and-behaviorism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

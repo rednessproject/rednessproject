@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rebecca Newberger Goldstein",
+  "social": {
+    "x": "platobooktour",
+    "evidence": {
+      "note": "https://rebeccagoldstein.com/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q766723",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rebecca_Goldstein"
+  },
+  "external": {
+    "description": "American novelist, short story writer, biographer, philosopher (b. 1950)",
+    "website": "http://www.rebeccagoldstein.com"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifrtt6nyc4i7fj4k6746rf4u7a4bnmrd6luy3z7jpcjxvalgjdida"
+      },
+      "mimeType": "image/jpeg",
+      "size": 12879
+    },
+    "author": "same",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rebecca_Goldstein.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

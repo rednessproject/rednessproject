@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Riccati Equations as a Scale-Relativistic Gateway to Quantum Mechanics",
+  "year": 2020,
+  "venue": "Foundations of Physics",
+  "doi": "10.1007/s10701-020-00324-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saeed Naif Turki Al-Rashid"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephan LeBohec"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

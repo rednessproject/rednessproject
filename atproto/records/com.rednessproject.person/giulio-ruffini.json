@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Giulio Ruffini",
+  "institution": "Starlab Barcelona",
+  "account": "did:plc:37bwtlke7dplqitxkzqule6e",
+  "social": {
+    "bluesky": "ruffini.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3084-0177",
+    "wikidata": "Q37643054",
+    "openalex": "A5048003361"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Bethany Global University",
+    "website": "https://bcom.one"
+  },
+  "metrics": {
+    "works": 492,
+    "citations": 11236,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/antal-2017-low-intensity-transcranial-electric-stimulation-safety",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miranda-2012-electric-field-in-the-cortex-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruffini-2013-optimization-of-multifocal-transcranial-current-stimulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flores-2000-4d-tropospheric-tomography-using-gps-slant",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ratti-2017-comparison-of-medical-and-consumer-wireless",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grau-2014-conscious-brain-to-brain-communication-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fonteneau-2019-sham-tdcs-a-hidden-source-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruffini-2012-transcranial-current-brain-stimulation-tcs-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Approximating differentiable relationships between delay embedded dynamical systems with radical basis functions",
+  "year": 1996,
+  "venue": "Aston Publications Explorer (Aston University)",
+  "doi": "10.48780/publications.aston.ac.uk.00010598",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-potts"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

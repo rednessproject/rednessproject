@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Brain Transplant",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Sydney Shoemaker, 1963",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Does identity follow the brain or the original organism?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Identity seems to follow the brain: the person goes where the brain goes."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-prince-and-the-cobbler",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1963-self-knowledge-and-self-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

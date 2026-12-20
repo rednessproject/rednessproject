@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What questions should a comprehensive theory of consciousness consider?",
+  "year": 2025,
+  "doi": "10.21428/8e6ba8ef.abc7b01a",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,2154 @@
+{
+  "anomalous-altered-states": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/anomalous-and-altered-states-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/anomalous-and-altered-states-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/baruss-meaning-fields",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bitbol-s-phenomenological-ontology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/broad-s-emergent-mind-and-psychic-psi-factors",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/campbell-s-theory-of-everything",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/combs-s-chaotic-attractor-and-autopoietic-systems",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dops-s-consciousness-research-and-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dreaming-and-phenomenal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ferrer-s-participatory-enactive-realism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gebsers-ever-present-origin-how-space-time-and-self-change-shape-across-mutations-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/graboi-s-three-aspect-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/grinberg-s-syntergic-neuronal-field-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/harp-s-universal-or-god-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hiller-s-eternal-discarnate-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hobson-s-dreaming-protoconsciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/huxley-s-mind-at-large-filter-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/james-plural-consciousness-brain-as-filter-of-a-wider-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/johnson-and-debold-s-urantia-theocosmic-cosmopsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/josephson-s-psi-informed-models",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jung-s-collective-unconscious-and-synchronicity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/khasho-s-nde-enabled-unified-field-level-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/meditation-and-the-brain",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mishlove-s-beyond-the-brain-filtered-survival-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mossbridge-s-informational-substrate-as-collective-unconscious",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/near-death-experiences-survival-past-lives",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/no-l-s-nested-field-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/psychedelic-theories-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/radin-s-challenge-to-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schlitz-s-theory-of-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schooler-s-general-resonance-theory-and-subjective-time",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sheldrake-s-morphic-fields",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shiah-s-contentless-consciousness-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/swimme-s-cosmogenesis",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tart-s-emergent-interactionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wilber-s-integral-theory",
+      "path": "category"
+    }
+  ],
+  "challenge": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/akselruds-explanatory-faculty-consciousness-as-internalized-explanation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/challenge-theories-additional",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/champagne-s-semiotic-account",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cohen-s-ultra-fine-tuned-personal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/conway-morris-convergent-sentience-beyond-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/crow-s-funhouse-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/davies-s-consciousness-in-the-cosmos",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/delaflors-model-dependent-ontology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/eagleman-s-possibilianism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fodors-principled-abstention-intentionality-bracketing-phenomenality",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gabriel-s-new-realism-and-field-of-sense",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gomez-marin-s-un-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hacker-s-skepticism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hartford-s-minded-eternal-conjecture",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/levin-s-technological-approach-to-mind-everywhere",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/list-s-many-worlds-theory-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mcginn-s-ultimate-mystery-mysterianism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/merriam-s-calculus-of-qualia-as-logical-primitives",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/musser-s-is-it-really-so-hard",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nagasawa-s-mind-body-problem-in-an-infinitely-decomposable-universe",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nagel-s-mind-and-cosmos",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/owen-s-mind-body-powers-ncc-are-philosophically-and-religiously-neutral",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pinker-s-naturalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/raman-s-cosmic-significance",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/reasons-no-go-theorem-against-materialism-supervenience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/rlk-reflections",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/s-harris-s-mystery-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schwitzgebels-unreliable-introspection-indeterminate-boundaries-metaphysical-humility",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shermer-s-known-unknown-and-possibly-unknowable",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/silers-art-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tallis-s-anti-neuromania-skepticism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wittgensteins-grammatical-fiction",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/zuboff-s-universalism",
+      "path": "category"
+    }
+  ],
+  "dualisms": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/aquinas-s-hylomorphism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/aristotle-s-hylomorphism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/avicenna-s-flying-man-and-self-present-soul",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bergson-s-multiplicity-duration-perception-memory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chalmers-naturalistic-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/composite-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/descartes-s-substance-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dualism-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dualisms-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/emergent-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/epiphenomenalism-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/feser-s-neo-thomistic-neo-aristotelian-common-sense-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/god-as-the-supplier-of-souls",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gomatam-s-gv-vedanta-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/haskers-unified-experience-conscious-self-causal-mind-requires-a-brain-generated-nonphysical-substance",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/historical-and-traditional-dualisms",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/indian-personal-consciousness-plural-selves-and-real-matter",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/interactive-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kind-s-dualism-2-0",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/libets-conscious-mental-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lorber-s-soul-and-spirit",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/malebranche-s-divine-occasionalism-inner-sensation-and-phenomenal-experience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mascari-s-qualion-mind-paradigm",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/moreland-s-christian-soul",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nida-ruemelin-s-subject-body-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nonphysical-component-in-the-human-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ny-ya-s-contingent-consciousness-of-the-enduring-self",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/philosophical-history-of-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pitts-s-interactionist-dualism-energy-conservation-and-mental-causation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/popper-and-eccles-interactionist-dualism-three-worlds-and-the-liaison-brain",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/property-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/realms-of-the-soul",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/s-khyas-pure-witness-and-the-material-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/soul-in-indigenous-religions",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/soul-in-islamic-philosophy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/soul-in-the-hebrew-bible-and-jewish-philosophy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/soul-in-the-new-testament-and-christian-philosophy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/steiner-s-esoteric-soul-and-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/stump-s-thomistic-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/swinburne-s-substance-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/theosophy-s-eclectic-soul-and-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/trialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/trumbull-s-memory-of-the-soul",
+      "path": "category"
+    }
+  ],
+  "idealisms": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/a-karas-self-luminous-nondualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/albahari-s-perennial-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/arendsen-s-complex-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bentley-hart-s-consciousness-being-god",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/berkeley-s-immaterialist-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bhart-hari-s-linguistic-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bradley-s-absolute-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/buddhism-s-empty-illusory-phenomenal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/builes-modal-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chopra-s-only-the-whole-is-conscious",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dao-de-jing-s-constant-dao",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fichte-s-self-positing-i",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/forrest-s-intelligent-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/goswami-s-self-aware-universe",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hegel-s-dialectical-consciousness-in-the-development-of-spirit",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/heymans-s-psychic-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hoffman-s-conscious-realism-the-case-against-reality",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/how-consciousness-becomes-the-physical-universe",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/idealism-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/idealisms-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/indian-cosmic-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kak-s-universal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kant-s-transcendental-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kashmir-shaivism-s-dynamic-non-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kastrup-s-analytic-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mcgilchrist-s-relational-creative-process-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/meijer-s-universal-knowledge-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/n-g-rjuna-s-empty-consciousness-experience-without-essence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nader-s-all-there-is",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/philosophical-history-of-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pulido-moyano-s-consciousness-endomitosis-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/richheimer-s-ground-substance-of-creation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/samarawickrama-s-consciousness-as-fundamental-a-frequency-bearing-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sarkar-s-infinite-supreme-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schelling-s-nature-spirit-and-the-identity-of-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schopenhauer-s-the-world-as-will",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shen-s-generative-principle-of-physical-reality",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/spira-s-non-duality",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sprigge-s-absolute-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sri-aurobindo-s-evolving-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sri-ramana-s-self-as-pure-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/theise-s-and-kafatos-fundamental-awareness-and-complexity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/visan-s-self-reference",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ward-s-personal-idealism-souls-as-embodied-agents-created-by-god",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/yetter-chappell-s-non-theistic-idealism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/yog-c-ras-mind-only-how-store-consciousness-makes-experience-cohere-without-external-objects",
+      "path": "category"
+    }
+  ],
+  "information": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/boyd-s-emergent-information-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chalmers-double-aspect-theory-of-information",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/critiques-of-integrated-information-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/davies-hidden-web-of-information",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/doyle-s-experience-recorder-and-reproducer",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hoel-s-causal-emergence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/information-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/koch-compares-integrated-information-theory-with-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/langan-s-cognitive-theoretic-model-of-the-universe",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/levin-s-ingressing-minds-from-platonic-space",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/moll-s-multitrack-consciousness-conjecture",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/resch-s-platonic-functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/safron-s-integrated-world-modeling-theory",
+      "path": "category"
+    }
+  ],
+  "materialism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+      "path": "parent"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+      "path": "parent"
+    }
+  ],
+  "materialism.computational-functionalism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/agueera-y-arcas-s-computational-functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/awret-s-holographic-correspondence-theory-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bitar-s-architectural-theory-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/blums-conscious-turing-machine",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bostrom-s-computational-functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/complex-adaptive-systems-models",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/computational-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/critical-brain-hypothesis",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dennett-s-multiple-drafts-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/grossberg-s-adaptive-resonance-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jackendoff-s-intermediate-level-cognitive-representations",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/li-s-conscious-machine-qualia-as-recalled-signal-groups",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/malinkovic-and-aru-s-biological-computationalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/markwell-s-process-identity-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mathematical-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mikkilineni-and-michaels-emergent-optimization-process",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/minsky-s-society-of-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/oreilly-shahs-state-space-theory-and-computational-dynamic-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pribram-s-holonomic-brain-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/putnam-s-machine-functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sejnowski-s-computational-two-tiers-and-traveling-waves",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/turing-s-imitation-machine-thought-and-the-hidden-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wang-s-layered-architecture-and-cognitive-informatics",
+      "path": "category"
+    }
+  ],
+  "materialism.electromagnetic-field": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ambron-s-local-field-potentials-and-electromagnetic-waves",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/becker-s-analog-body-electric",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/electromagnetic-field-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ephaptic-coupling",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fingelkurts-and-fingelkurts-s-operational-architectonics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hunt-and-schooler-s-general-resonance-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jones-s-electromagnetic-fields",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lewis-and-macgregor-s-phase-of-energy-resonator-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/llinas-s-mindness-state-of-oscillations",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mcfadden-s-conscious-electromagnetic-information-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/miller-s-brain-waves-analog-organization-of-cortex",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pockett-s-conscious-and-non-conscious-patterns",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/singer-and-melloni-s-large-scale-synchrony",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/zhang-s-long-distance-light-speed-telecommunications",
+      "path": "category"
+    }
+  ],
+  "materialism.eliminative-illusionism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/blackmore-s-it-s-all-models",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/churchland-s-eliminative-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dennett-s-illusionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/feyerabends-revisable-disposable-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/frankish-s-illusionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/graziano-s-attention-schema-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/humphrey-s-magical-compelling-user-illusion",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/irvine-s-scientific-eliminativism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kammerer-s-introspective-illusionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mandik-s-qualia-quietism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ostendorf-s-predictive-pattern-driven-interface",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ryle-s-category-dissolution-of-inner-theater-consciousness",
+      "path": "category"
+    }
+  ],
+  "materialism.embodied-enactive": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/enactivism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/frank-gleiser-thompson-s-the-blind-spot",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/froese-s-irruption-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gefter-s-enactive-qbist-engagement",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gibson-s-ecological-psychology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hurley-s-sensorimotor-loops-and-embodied-interaction",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lakoff-and-johnson-s-embodied-realism-and-embodied-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/noe-s-out-of-our-heads-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pretel-wilson-s-human-systems-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shanahan-s-embodied-insights-from-disembodied-minds",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/thompson-s-mind-in-life",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/vucolova-s-collapse-into-translation",
+      "path": "category"
+    }
+  ],
+  "materialism.first-order": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/carruthers-first-order-representationalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dretske-s-information-and-representationalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/first-order-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hills-representationalism-qualia-s-appearance-and-reality",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jackson-s-representationalism-and-the-knowledge-argument",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/neurorepresentationalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/t-w-clark-s-content-hypothesis",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/transparency-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tye-s-panic-representationalism",
+      "path": "category"
+    }
+  ],
+  "materialism.higher-order": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/armstrong-s-higher-order-perception-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/deacon-s-symbolic-communication-human-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-representation-of-a-representation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-state-space",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/huang-s-dynamic-self-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/humphrey-s-mental-representations-and-brain-attractors",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ismaels-reflexive-representation-and-situated-self",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kriegel-s-cross-order-self-representation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ledoux-s-higher-order-theory-of-emotional-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lycan-s-homuncular-functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/metzinger-s-no-self-representational-theory-of-subjectivity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/rosenthal-s-higher-order-thought",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/self-organizing-metacognitive-account",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/thagard-s-neural-representation-binding-coherence-competition",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/zaidel-s-metacognitive-dual-consciousness-two-hemispheres-two-minds",
+      "path": "category"
+    }
+  ],
+  "materialism.homeostatic-affective": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/active-inference",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/budsons-consciousness-as-a-memory-system",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/buzsaki-s-neural-syntax-and-self-caused-rhythms",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/carhart-harris-s-entropic-brain-hypothesis",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/damasio-s-homeostatic-feelings-and-emergence-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/deacon-s-self-organized-constraint-and-emergence-of-self",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/entropic-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/freuds-surface-consciousness-and-irreducible-affect",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/giannakopoulos-s-entropy-resisting-amplifier-of-persistence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/homeostatic-and-affective-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/laukkonen-friston-and-chandaria-s-beautiful-loop-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mansell-s-perceptual-control-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/marchetti-s-attention-based-theory-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/panksepp-s-primal-affective-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pepperell-s-organization-of-energy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pereira-s-sentience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-theories-top-down",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/projective-consciousness-model",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sebastian-s-predictive-machine",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/seth-s-beast-machine-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/solms-s-affect-as-the-hidden-spring-of-consciousness",
+      "path": "category"
+    }
+  ],
+  "materialism.language-relationships": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/brand-deisler-s-linguistically-attributed-biographical-self-and-conscious-action",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chomsky-s-language-and-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dewart-s-assertive-speech-and-self-presence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/drabkin-s-language-as-fundamental-expression",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fedotovs-communication-hypothesis-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hickey-s-language-and-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jaynes-s-breakdown-of-the-bicameral-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/koch-s-consciousness-does-not-depend-on-language",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/language-relationships-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/parrington-s-language-and-tool-driven-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/quines-linguistic-demotion-of-phenomenal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/searle-s-language-and-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/skopelitou-s-logos-language-before-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/smith-s-language-as-classifier-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/toomela-s-language-mediated-structural-systemic-theory",
+      "path": "category"
+    }
+  ],
+  "materialism.mind-brain-identity": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/armstrong-s-causal-role-central-state-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/feigls-double-knowledge-of-raw-feels",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kripke-s-modal-argument-against-mind-brain-identity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/levine-s-explanatory-gap",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lewis-s-analytic-functionalism-and-causal-role-identity-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mclaughlins-neurobiologicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mind-brain-identity-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/papineau-s-mind-brain-identity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/place-s-empirical-identity-and-the-phenomenological-fallacy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/quine-s-naturalized-mind-and-the-demoted-phenomenal",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sellars-s-sensa-beyond-the-given",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/smart-s-topic-neutral-identity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tye-s-contingentism",
+      "path": "category"
+    }
+  ],
+  "materialism.neurobiological": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/baars-s-global-workspace-dynamics-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bach-s-cortical-conductor-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bieberichs-recurrent-integration-fractal-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/block-s-biological-reductionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/brain-circuits-and-cycles-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bunge-s-emergent-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/calvin-s-darwinian-mechanism-in-neocortex",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/crick-and-koch-s-neural-correlates-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/d-freemans-primitive-felt-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dalla-barbas-temporal-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dendritic-integration-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/devor-and-barons-brainstem-adjudicator-of-sentience-and-theory-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/edelman-s-neural-darwinism-and-reentrant-neural-circuitry",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gray-s-brain-built-world-model-qualia-comparators-late-error-detection",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hawkins-s-thousand-brain-remembered-modeling",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/he-s-joint-determinant-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hirstein-s-mindmelding",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/libets-mind-time-readiness-potential-unconscious-initiation-delayed-awareness-antedating-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mccomas-hippocampal-memory-stream-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/merker-s-midbrain-centered-reality-space",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mitchell-s-free-agents",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/morsella-s-passive-frame-for-action-conflict-resolution",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/neurobiological-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/northoff-s-temporo-spatial-sentience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/prinz-s-neurofunctionalism-attention-engenders-experience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sapolsky-s-hard-incompatibilism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schiff-s-anterior-forebrain-mesocircuit-of-conscious-recovery",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/searle-s-biological-naturalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sergent-s-global-playground",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tsao-s-compositional-world-model-of-symbol-building-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/w-freemans-intentional-neurodynamics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wards-thalamic-dynamic-core-and-mins-thalamic-reticular-gate",
+      "path": "category"
+    }
+  ],
+  "materialism.philosophical": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bayne-s-unified-multidimensional-consciousness-structure-before-mechanism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/emergence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/epiphenomenalism-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/flanagan-s-constructive-naturalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/functionalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/goldstein-s-mind-body-problem",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hardcastle-s-argument-against-materialism-skeptics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hobbes-s-mechanical-phantasms-and-the-material-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hume-s-bundle-theory-of-perceptions",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kim-s-supervenience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/locke-s-reflexive-consciousness-and-the-making-of-the-person",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/materialism-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/melnyk-s-realization-physicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mitchell-s-15-questions",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ney-s-physicalism-not-scientism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/philosophical-history-of-materialism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schwarz-s-imaginary-foundations",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shoemaker-s-functionalist-realism-about-qualia",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/stoljar-s-epistemic-view-and-non-standard-physicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/weisberg-s-explanatory-optimism-via-automated-compression-theory",
+      "path": "category"
+    }
+  ],
+  "materialism.phylogenetic-evolutionary": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/andrews-consciousness-without-complex-brains",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/birch-s-comparative-sentience-consciousness-profiles-across-diverse-minds",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cabral-calderin-hechavarria-and-melloni-s-neuroethological-approach",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cleeremans-and-tallon-baudry-s-functional-value",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dennett-s-evolution-of-minds",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/feinberg-and-mallatt-s-ancient-origins-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ginsburg-and-jablonka-s-associative-learning-during-evolution",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/godfrey-smith-s-naturalist-gradualist-diversified-evolution-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/halligan-and-oakley-s-species-enhancing-epiphenomenalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/holmgren-s-grainy-atomic-feels",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ledoux-s-deep-roots-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mcginn-s-living-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nichols-s-primal-eye",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/no-hard-problem-in-william-james-s-psychology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/phylogenetic-evolutionary-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/phylogenetic-evolutionary-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pivovarov-s-evolving-self-representations",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/reber-s-cellular-basis-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sreedharan-s-affective-survival-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/stewart-s-subject-object-emergence-theory",
+      "path": "category"
+    }
+  ],
+  "materialism.relational": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/a-clark-s-extended-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/campbell-s-attention-empowered-relationalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cooke-s-nondual-naturalism-living-mirror-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/direct-perception-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fish-s-naive-realism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/harman-s-object-oriented-ontology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hofstadter-s-strange-loops",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/jaworski-s-hylomorphism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kojdi-s-interface-ontology-of-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/lahav-s-relativistic-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/loorits-s-structural-realism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/manzotti-s-mind-object-identity-spread-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mcginn-s-brain-perception",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mitchell-and-jenning-s-consciousness-needs-a-subject",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tsuchiya-s-relational-approach-to-consciousness",
+      "path": "category"
+    }
+  ],
+  "neutral-monism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/atmanspacher-s-dual-aspect-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/davidson-s-anomalous-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/james-s-radical-empiricism-of-monistic-pure-experience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/leibnizs-monads",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/leslie-s-consciousness-inside-an-infinite-mind",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/neutral-monism-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/neutral-monism-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pauli-s-one-world-two-aspects-psychophysical-complementarity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pereira-s-three-aspect-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pluralist-and-relational-metaphysics-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/polkinghorne-s-dual-aspect-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qri-s-state-space-qualia-formalism-valence-realism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ramachandran-s-new-physics-and-neuroscience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/russellian-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/spinoza-s-one-reality-embodied-mind-and-graded-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tegmark-s-state-of-matter",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/teilhard-de-chardin-s-evolving-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/velmans-s-reflexive-monism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/whiteheads-experience-is-fundamental-consciousness-is-not",
+      "path": "category"
+    }
+  ],
+  "non-reductive-physicalism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/azarian-s-self-modeling-strange-loop-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cai-and-cai-s-canxian",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/elgat-s-metaphysical-subjectivism-being-a-brain",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ellis-s-strong-emergence-and-top-down-causation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gazzaniga-s-modular-consciousness-instinct",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/heraths-state-space-selection-the-sentience-factor-and-the-untriggered-state",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/maxwell-s-unique-matching-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/montero-s-incomplete-post-physicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/murphy-s-non-reductive-physicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nagasawa-s-nontheoretical-physicalism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/non-reductive-physicalism-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/northoff-s-non-reductive-neurophilosophy",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pattee-s-epistemic-cut-and-symbol-matter-complementarity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/poznanski-s-processual-relational-geometry-self-intending-transscale-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sanfey-s-abstract-realism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sperry-s-mentalist-paradigm",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tyler-s-emergent-aspect-dualism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/van-inwagen-s-christian-materialism-and-the-resurrection-of-the-dead",
+      "path": "category"
+    }
+  ],
+  "panpsychisms": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/a-harris-s-panpsychism-as-fundamental-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chalmers-s-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/coleman-s-panqualityism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/cosmopsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/goff-s-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/micropsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/monadic-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/morch-s-phenomenal-causal-powers-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/panprotopsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/panpsychism-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/panpsychisms-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qualia-force",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qualia-space",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schneider-and-bailey-s-entangled-superpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sheldrake-s-self-organizing-systems-at-all-levels-of-complexity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/starrett-s-radical-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/strawsons-realistic-monism-and-real-materialism-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tye-s-irreducible-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wallace-s-panpsychism-inside-physics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/whitehead-s-process-theory",
+      "path": "category"
+    }
+  ],
+  "phenomenology": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bitbol-s-radical-neurophenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/brentano-s-intentionality-and-self-awareness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/crane-s-intentionalism-phenomenal-character-as-mode-and-content",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/d-w-smith-s-three-facet-ontological-phenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/dennett-s-heterophenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/derrida-s-deconstruction-of-self-presence",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gallagher-s-embodied-self-and-interactive-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gurwitsch-s-structured-field-of-experience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/heidegger-s-dasein-being-in-the-world-without-qualia",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/henry-s-auto-affective-self-revelation-of-life",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/husserl-s-transcendental-phenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/james-s-stream-of-thought-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/krishnamurtis-consciousness-is-its-content",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/meinongs-self-presenting-experience",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/merleau-pontys-embodied-perception-and-the-lived-body",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/peirce-s-phaneroscopic-semiotics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/petitmengin-s-micro-phenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/phenomenology-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/prashant-s-ego-before-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/sartre-s-pre-reflective-consciousness-as-for-itself",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shanons-cartography-and-structured-spectrum",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/thompsons-phenomenology-waking-dreaming-sleeping-pure-awareness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/varela-s-neurophenomenology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/winkelmans-integrative-mode-of-neurognostic-structures",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/zahavi-s-pre-reflective-for-me-ness",
+      "path": "category"
+    }
+  ],
+  "quantum-dimensions": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/beck-eccles-s-quantum-processes-in-the-synapse",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/bohm-s-implicate-explicate-order",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/carr-s-quantum-theory-psi-mental-space",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/caveliers-entangled-spins-at-the-nmda-receptor",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chalmers-and-mcqueen-s-quantum-collapse",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/faggin-s-quantum-information-based-panpsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/fisher-s-quantum-cognition",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/gambini-and-pullin-s-quantum-panprotopsychism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/globus-s-quantum-thermofield-brain-dynamics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hameroff-s-consciousness-came-before-life",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/kauffman-s-mind-mediating-possibles-to-actuals",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/keppler-s-zero-point-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/king-s-symbiotic-existential-cosmology",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/morrison-s-position-selecting-interactionism",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/nevens-quantum-superposition-formation",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pacheco-s-science-of-unity",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/penrose-hameroff-s-orchestrated-objective-reduction",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/poznanski-s-dynamic-organicity-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/pylkkaenen-s-quantum-potential-energy-and-active-information",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qbism-s-primitive-participatory-experience-quantum-agency-and-the-first-person-world",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/quantum-and-dimensions-overview",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/quantum-dimensional-additional-theories",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/rourk-s-catecholaminergic-neuron-electron-transport-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/rovelli-s-relational-physics",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shiah-s-cryptochrome-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/smolin-s-causal-theory-of-views",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/stapp-s-collapsing-the-wave-function-via-asking-questions",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/str-mme-s-universal-consciousness-as-foundational-field",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/torday-s-cellular-and-cosmic-consciousness",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tozzi-s-multidimensional-brain",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/van-dusen-s-hyperspatial-dimension-theory",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wigner-von-neumann-s-consciousness-collapse-experience-at-the-quantum-cut",
+      "path": "category"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/wolfram-s-consciousness-in-the-ruliad",
+      "path": "category"
+    }
+  ]
+}

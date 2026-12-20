@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Twelfth‐grade biology pupils' opinions on interventions of man in nature: Agreement, indifference and ambivalence",
+  "year": 1991,
+  "venue": "Journal of Research in Science Teaching",
+  "doi": "10.1002/tea.3660280108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amos Dreyfus"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

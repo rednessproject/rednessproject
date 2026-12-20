@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anarchy, State, and Utopia",
+  "year": 2018,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.2307/j.ctv19fvzzk.69",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 1274,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pedestrian detection using wavelet templates",
+  "year": 2002,
+  "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+  "doi": "10.1109/cvpr.1997.609319",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Oren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Papageorgiou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. Osuna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomaso Poggio"
+    }
+  ],
+  "citedByCount": 692,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

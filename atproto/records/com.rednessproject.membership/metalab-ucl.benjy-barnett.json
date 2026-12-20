@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/benjy-barnett",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/metalab-ucl",
+  "position": 2,
+  "role": "postdoc",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

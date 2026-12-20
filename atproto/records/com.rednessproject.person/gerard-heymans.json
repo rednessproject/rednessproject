@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gerard Heymans",
+  "identifiers": {
+    "wikidata": "Q2424863",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gerard_Heymans"
+  },
+  "external": {
+    "description": "Dutch philosopher (1857–1930)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiell6jtns6mvsw5dt5c3n3dz42wmkg66liszqsicr7fimixlk65he"
+      },
+      "mimeType": "image/jpeg",
+      "size": 40406
+    },
+    "author": "Photographer unknown. Original uploader was nl:User:Mdd at nl.wikipedia",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gerard_Heymans.JPG"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

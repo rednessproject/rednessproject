@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transformations of consciousness : conventional and contemplative perspectives on development",
+  "year": 1986,
+  "venue": "Shambhala eBooks",
+  "openalex": "W1577825681",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ken-wilber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jack Engler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel P. Brown"
+    }
+  ],
+  "citedByCount": 224,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

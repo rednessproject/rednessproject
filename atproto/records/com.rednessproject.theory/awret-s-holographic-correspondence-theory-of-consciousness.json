@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Holographic Correspondence Theory of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Uziel Awret draws on the holographic principle from quantum gravity, arguing that we need physics in which apparently different things are in some sense identical. As spacetime emerges in AdS/CFT, consciousness might arise from boundary-level patterns of quantum entanglement in the brain, so mental states correspond to entangled physical states and metaphysical puzzles are recast as questions of unusual physics.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/uziel-awret"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uziel-awret"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/awret-s-holographic-correspondence-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

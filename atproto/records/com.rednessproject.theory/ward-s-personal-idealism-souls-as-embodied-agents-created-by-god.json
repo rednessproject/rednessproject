@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Personal Idealism: Souls as Embodied Agents Created by God",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Ward combines philosophical arguments about mind and soul with Eastern idealism and Christian belief. Consciousness is irreducible, and the soul is an embodied subject created by God. Mind and body relate as subject and object, inseparable but not reducible to physical facts, and embodiment is necessary for mental life, while the world is built from perceptions and thoughts.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/keith-ward"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-ward"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2022-personal-idealism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ward-s-personal-idealism-souls-as-embodied-agents-created-by-god"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

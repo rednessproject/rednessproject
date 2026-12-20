@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Single-trial decoding of auditory novelty responses facilitates the detection of residual consciousness",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.07.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Rémi King"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frédéric Faugeras"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandre Gramfort"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Imen El Karoui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Diego Sitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

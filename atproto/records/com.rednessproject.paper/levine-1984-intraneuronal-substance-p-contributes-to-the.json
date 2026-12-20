@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intraneuronal Substance P Contributes to the Severity of Experimental Arthritis",
+  "year": 1984,
+  "venue": "Science",
+  "doi": "10.1126/science.6208609",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon D. Levine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R Andrew Clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clyde A. Helms"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Moskowitz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allan I. Basbaum"
+    }
+  ],
+  "citedByCount": 546,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

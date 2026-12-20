@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hypnosis and Suggestion",
+  "year": 2026,
+  "venue": "Consciousness: A Comprehensive Reference, 2nd Edition",
+  "url": "https://www.arc-ethos.org/s/Sheldrake-Dienes-Hypnosis-and-suggestion.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Sheldrake"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dienes"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

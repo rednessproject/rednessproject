@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "De Re Updates",
+  "year": 2021,
+  "venue": "Electronic Proceedings in Theoretical Computer Science",
+  "doi": "10.4204/eptcs.335.9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wen Tang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yanjing Wang"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

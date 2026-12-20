@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Is Lost During Dreamless Sleep: The Relationship Between Neural Connectivity Patterns and Consciousness",
+  "year": 2014,
+  "venue": "Journal of European Psychology Students",
+  "doi": "10.5334/jeps.cj",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Bundle Theory of Perceptions",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "David Hume's empiricist view holds that the mind is nothing over and above a stream of passing perceptions, divided into vivid impressions and weaker ideas. These are tied together by association, memory, custom, imagination and feeling, and experience reveals no underlying self, soul, mental substance or necessary connection beyond them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-hume"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-hume"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hume-s-bundle-theory-of-perceptions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

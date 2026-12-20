@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Predictive Processing Model of Episodic Memory and Time Perception",
+  "year": 2022,
+  "venue": "Neural Computation",
+  "doi": "10.1162/neco_a_01514",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zafeirios Fountas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anastasia Sylaidi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyriacos Nikiforou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    }
+  ],
+  "citedByCount": 73,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

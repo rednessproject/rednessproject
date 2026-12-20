@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Creativity and the Quantum: A Unified Theory of Creativity",
+  "year": 1996,
+  "venue": "Creativity Research Journal",
+  "doi": "10.1207/s15326934crj0901_5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

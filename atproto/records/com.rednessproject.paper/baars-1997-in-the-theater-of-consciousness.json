@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "In the Theater of Consciousness",
+  "year": 1997,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780195102659.001.1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "citedByCount": 1052,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

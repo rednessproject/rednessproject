@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamos in asymptotic-giant-branch stars as the origin of magnetic fields shaping planetary nebulae",
+  "year": 2001,
+  "venue": "Nature",
+  "doi": "10.1038/35054008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric G. Blackman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Andrew Markiel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Hunter Thomas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugh M. Van Horn"
+    }
+  ],
+  "citedByCount": 192,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

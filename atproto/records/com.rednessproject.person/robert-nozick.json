@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Nozick",
+  "lifespan": "1938–2002",
+  "title": "Professor of Philosophy",
+  "institution": "Harvard University",
+  "bio": {
+    "text": "Introduced the experience machine.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 11,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-experience-machine"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q205927",
+    "openalex": "A5010490282",
+    "wikipedia": "https://en.wikipedia.org/wiki/Robert_Nozick"
+  },
+  "external": {
+    "description": "American political philosopher (1938–2002)",
+    "institution": "Harvard University"
+  },
+  "metrics": {
+    "works": 77,
+    "citations": 5540,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidmjc52jjvzhi57k4x45k2izbmqfphgalxmw5dm4jqarkz3ii3f5u"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37266
+    },
+    "author": "Libertarian Review",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Robert_Nozick_1977_Libertarian_Review_cover.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1974-anarchy-state-and-utopia"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-2018-anarchy-state-and-utopia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1993-nature-of-rationality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1969-newcombs-problem-and-two-principles-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1989-examined-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-2001-invariances-the-structure-of-the-objective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1975-libertarianism-without-foundations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nozick-1977-on-austrian-methodology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnson-1975-anarchy-state-and-utopia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

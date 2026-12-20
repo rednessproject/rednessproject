@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The BB detector: Upgrades, operation and performance",
+  "year": 2013,
+  "venue": "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment",
+  "doi": "10.1016/j.nima.2013.05.107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Aubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Barate"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Boutigny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Couderc"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. del Amo Sanchez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-M. Gaillard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 233,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

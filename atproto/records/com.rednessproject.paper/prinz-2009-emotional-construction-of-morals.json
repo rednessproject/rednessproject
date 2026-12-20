@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Emotional Construction of Morals",
+  "year": 2009,
+  "doi": "10.1093/acprof:oso/9780199571543.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jesse-j-prinz"
+    }
+  ],
+  "citedByCount": 427,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

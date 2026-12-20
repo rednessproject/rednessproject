@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The cross-modal double flash illusion depends on featural similarity between cross-modal inducers",
+  "year": 2013,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/srep03437",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Takahiro Kawabe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shin’ya Nishida"
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

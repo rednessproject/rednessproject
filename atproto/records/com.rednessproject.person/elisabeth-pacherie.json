@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Elisabeth Pacherie",
+  "institution": "Institut Jean Nicod",
+  "identifiers": {
+    "orcid": "0000-0003-2337-581X",
+    "wikidata": "Q110968833",
+    "openalex": "A5048413631",
+    "googleScholar": "zfqPbngAAAAJ",
+    "googleScholarSource": "web search (high confidence): Philosopher, Institut Jean-Nicod; phenomenology of action, consciousness of action"
+  },
+  "external": {
+    "description": "French philosopher & academic",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 214,
+    "citations": 6479,
+    "hIndex": 42,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacherie-2007-phenomenology-of-action-a-conceptual-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/daprati-1997-looking-for-the-agent-an-investigation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacherie-2007-sense-of-control-and-the-sense",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jeannerod-2004-agency-simulation-and-self-identification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2005-in-defence-of-the-doxastic-conception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacherie-2006-toward-a-dynamic-theory-of-intentions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacherie-2012-phenomenology-of-joint-action-self-agency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mylopoulos-2016-intentions-and-motor-representations-the-interface"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

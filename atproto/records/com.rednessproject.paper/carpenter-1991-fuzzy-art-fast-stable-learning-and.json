@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fuzzy ART: Fast stable learning and categorization of analog patterns by an adaptive resonance system",
+  "year": 1991,
+  "venue": "Neural Networks",
+  "doi": "10.1016/0893-6080(91)90056-b",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gail A. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David B. Rosen"
+    }
+  ],
+  "citedByCount": 1840,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,56 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“HOROR” Higher-Order Representationalism",
+  "kind": "theory",
+  "abbreviation": "HOROR",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Richard Brown and Hakwan Lau's HOROR theory, short for higher-order representation of a representation, holds that a state is conscious when the subject represents that a representation is occurring, not when a higher-order state represents the first-order content directly. This higher-order state is cognitive and targets the representational status of the first-order state.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brown-2015-horor-theory-of-phenomenal-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brown-2019-understanding-the-higher-order-approach-to"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/brown-s-horor-higher-order-representationalism",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/first-order-higher-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A stone's throw and its launch window: Timing precision and its implications for language and hominid brains",
+  "year": 1983,
+  "venue": "Journal of Theoretical Biology",
+  "doi": "10.1016/0022-5193(83)90405-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    }
+  ],
+  "citedByCount": 344,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

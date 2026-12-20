@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness, Attention and Meaning",
+  "year": 2011,
+  "openalex": "W74843140",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giorgio-marchetti"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

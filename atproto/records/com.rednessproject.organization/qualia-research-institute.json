@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Qualia Research Institute (QRI)",
+  "kind": "organization",
+  "url": "https://qri.org/",
+  "description": {
+    "text": "The Qualia Research Institute is a 501(c)(3) nonprofit founded in 2018. Its stated goals are to develop a precise mathematical language for describing subjective experience, to understand emotional valence (happiness and suffering), to map the space of possible conscious experiences, and to build technologies that improve the lives of sentient beings."
+  },
+  "founded": "2018",
+  "timeline": [
+    {
+      "date": "2018",
+      "description": {
+        "text": "Qualia Research Institute founded as a 501(c)(3) nonprofit."
+      },
+      "source": "https://qri.org/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

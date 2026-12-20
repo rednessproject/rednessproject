@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Glucocorticoid-sensitive hippocampal neurons are involved in terminating the adrenocortical stress response.",
+  "year": 1984,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.81.19.6174",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lewis C. Krey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. S. McEwen"
+    }
+  ],
+  "citedByCount": 878,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

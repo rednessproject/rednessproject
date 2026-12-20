@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "TRACKING REPRESENTATIONALISM AND THE PAINFULNESS OF PAIN",
+  "year": 2011,
+  "venue": "Philosophical Issues",
+  "doi": "10.1111/j.1533-6077.2011.00199.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian Cutter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "citedByCount": 270,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

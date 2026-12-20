@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Bohm",
+  "identifiers": {
+    "wikidata": "Q310765",
+    "openalex": "A5112529523",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Bohm"
+  },
+  "external": {
+    "description": "American theoretical physicist (1917-1992)",
+    "institution": "Universidad Nacional Autónoma de México"
+  },
+  "metrics": {
+    "works": 242,
+    "citations": 36685,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid3mq66quohztbifrzawo4546sxvhrptz2l2ishkrpyuatseej7qm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 17462
+    },
+    "author": "Unknown photographer",
+    "license": "Attribution",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:David_Bohm.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aharonov-1959-significance-of-electromagnetic-potentials-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1952-suggested-interpretation-of-the-quantum-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1952-suggested-interpretation-of-the-quantum-theory-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1953-collective-description-of-electron-interactions-iii",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pines-1952-collective-description-of-electron-interactions-ii",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1951-collective-description-of-electron-interactions-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1957-discussion-of-experimental-proof-for-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1949-theory-of-plasma-oscillations-a-origin"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

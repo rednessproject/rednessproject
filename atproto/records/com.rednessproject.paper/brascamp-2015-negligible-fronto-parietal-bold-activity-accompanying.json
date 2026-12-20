@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Negligible fronto-parietal BOLD activity accompanying unreportable switches in bistable perception",
+  "year": 2015,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4130",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Randolph Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomas H. J. Knapen"
+    }
+  ],
+  "citedByCount": 172,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bonobos Prefer Individuals that Hinder Others over Those that Help",
+  "year": 2018,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2017.11.061",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian A. Hare"
+    }
+  ],
+  "citedByCount": 104,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

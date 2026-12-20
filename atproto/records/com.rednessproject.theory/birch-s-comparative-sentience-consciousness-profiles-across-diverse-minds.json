@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Comparative Sentience: Consciousness Profiles Across Diverse Minds",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Jonathan Birch offers a methodological, theory-light framework for studying consciousness in nonhuman animals and AI without first settling what consciousness is. He defines sentience as the capacity for experience, especially valenced states like pain, and proposes that conscious perception enables flexible cognitive abilities. Instead of one scale, minds get profiles across perceptual and evaluative richness, unity, temporal integration and self-consciousness, with proportionate precaution where evidence is unclear.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/birch-s-comparative-sentience-consciousness-profiles-across-diverse-minds"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

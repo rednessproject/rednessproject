@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Detection of the Baryon Acoustic Peak in the Large‐Scale Correlation Function of SDSS Luminous Red Galaxies",
+  "year": 2005,
+  "venue": "The Astrophysical Journal",
+  "doi": "10.1086/466512",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Eisenstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idit Zehavi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David W. Hogg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Román Scoccimarro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Rogers Blanton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert C. Nichol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 6386,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

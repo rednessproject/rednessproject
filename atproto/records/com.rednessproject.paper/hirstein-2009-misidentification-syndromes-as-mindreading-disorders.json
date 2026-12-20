@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The misidentification syndromes as mindreading disorders",
+  "year": 2009,
+  "venue": "Cognitive Neuropsychiatry",
+  "doi": "10.1080/13546800903414891",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

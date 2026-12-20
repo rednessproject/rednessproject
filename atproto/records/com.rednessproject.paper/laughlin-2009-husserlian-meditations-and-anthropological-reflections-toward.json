@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Husserlian Meditations and Anthropological Reflections: Toward a Cultural Neurophenomenology of Experience and Reality",
+  "year": 2009,
+  "venue": "Anthropology of Consciousness",
+  "doi": "10.1111/j.1556-3537.2009.01015.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Jason Throop"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

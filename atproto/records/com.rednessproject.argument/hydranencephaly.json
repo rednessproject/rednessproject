@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Hydranencephaly",
+  "kind": "experiment",
+  "origin": {
+    "text": "Bjorn Merker, 2007"
+  },
+  "investigates": {
+    "text": "Whether children born with almost no cerebral cortex can be conscious."
+  },
+  "scenario": {
+    "text": "In hydranencephaly the cerebral hemispheres fail to develop or are destroyed before birth and are replaced by fluid, leaving the brainstem and some other subcortical structures. Bjorn Merker described his own observations of such children, who smile and laugh, show preferences for particular people and music, and orient to events around them."
+  },
+  "conclusion": {
+    "text": "Bjorn Merker argued that this behaviour indicates consciousness, and that the upper brainstem, not the cortex, provides a basic form of conscious awareness that the cortex elaborates."
+  },
+  "responses": [
+    {
+      "text": "D. Alan Shewmon, Gregory Holmes and Paul Byrne (1999) had earlier described children with congenital absence of the cortex who showed signs of awareness, and argued that the cortex is not required for all consciousness."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "Children without a cerebral cortex show emotional responses and orienting that suggest some consciousness, implicating subcortical structures."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/bjorn-merker"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merker-2007-consciousness-without-a-cerebral-cortex-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

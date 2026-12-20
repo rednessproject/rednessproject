@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ich ist nicht Gehirn : Philosophie des Geistes für das 21. Jahrhundert",
+  "year": 2015,
+  "openalex": "W2299429962",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/markus-gabriel"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

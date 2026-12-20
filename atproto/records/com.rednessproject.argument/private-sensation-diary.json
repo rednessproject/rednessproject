@@ -1,0 +1,114 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Private Sensation Diary",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Wittgenstein, 1953, PI §258",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Can someone establish a meaningful sign for a private sensation without independent criteria for correct use?"
+  },
+  "scenario": {
+    "text": "Ludwig Wittgenstein (Philosophical Investigations §258, 1953) imagines someone who wants to keep a diary of a recurring sensation. Each time it occurs, he writes 'S' in a calendar, defining the sign only by concentrating on the sensation. He has no outward criterion for when 'S' is used correctly.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Whatever seems right to him will be right, so there is no difference between using 'S' correctly and only seeming to; such a sign has no meaning. A language whose words refer only to private sensations is impossible."
+  },
+  "responses": [
+    {
+      "text": "Robinson Crusoe objection (A. J. Ayer, 'Can There Be a Private Language?', 1954): even public words depend in the end on the speaker recognising things, so a solitary person could use a sign consistently for a sensation; a reply in the same symposium came from Rush Rhees (1954)."
+    },
+    {
+      "text": "Defence of Wittgenstein (Norman Malcolm 1954): Malcolm's influential review reconstructed §258 as showing that the private diarist has no criterion of correctness, so the idea of a private rule is empty.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 11,
+            "byteEnd": 23
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Rule-following reading (Saul Kripke, Wittgenstein on Rules and Private Language, 1982): §258 is an instance of a general sceptical paradox about following rules, resolved only by agreement in a community of speakers.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 24,
+            "byteEnd": 35
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 37,
+            "byteEnd": 49
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "argues",
+      "claim": "No: without public criteria for correct use, a sign for a private sensation has no meaning."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/referential-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/1953-philosophical-investigations-258"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "5000 Years of Science: From Ancient Wisdom to AI & A Bold New Theory of Consciousness",
+  "year": 2025,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaji-sreedharan"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

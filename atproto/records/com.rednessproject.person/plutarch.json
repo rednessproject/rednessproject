@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Plutarch",
+  "lifespan": "c. 46–after 119",
+  "title": "Greek historian and philosopher",
+  "bio": {
+    "text": "Recorded the paradox of the ship of Theseus in his Life of Theseus.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/ship-of-theseus"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

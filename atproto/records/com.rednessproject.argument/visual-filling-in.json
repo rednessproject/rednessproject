@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Visual Filling-In",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Construction of experienced content where sensory information is absent."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "The brain fills in the blind spot and scotomas, so experienced content is partly constructed."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

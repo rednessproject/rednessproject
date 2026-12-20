@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamic Connectivity System Across Psychiatric Disorders: Current Status and Clinical Implications",
+  "year": 2021,
+  "venue": "Biological Psychiatry Global Open Science",
+  "doi": "10.1016/j.bpsgos.2021.09.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wu Jeong Hwang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoo Bin Kwak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kang Ik K. Cho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tae Young Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harin-oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minji Ha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 82,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

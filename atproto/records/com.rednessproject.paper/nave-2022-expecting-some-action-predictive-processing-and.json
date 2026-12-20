@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Expecting some action: Predictive Processing and the construction of conscious experience",
+  "year": 2022,
+  "venue": "Review of Philosophy and Psychology",
+  "doi": "10.1007/s13164-022-00644-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathryn Nave"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-deane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    }
+  ],
+  "citedByCount": 65,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

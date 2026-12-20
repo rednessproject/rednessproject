@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Roman Poznanski",
+  "identifiers": {
+    "openalex": "A5053404607"
+  },
+  "external": {
+    "institution": "Rockefeller University"
+  },
+  "metrics": {
+    "works": 101,
+    "citations": 948,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sahu-2020-epileptic-seizure-detection-a-comparative-study",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poznanski-1992-modelling-the-electrotonic-structure-of-starburst",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-1993-extracellular-current-flow-and-potential-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poznanski-2017-solitonic-conduction-of-electrotonic-signals-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cacha-2014-genomic-instantiation-of-consciousness-in-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poznanski-2002-towards-an-integrative-theory-of-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poznanski-2019-theorizing-how-the-brain-encodes-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cacha-2019-psychophysiology-of-chronic-stress-an-example"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Understanding the Link Between Noncognitive Attributes and College Retention",
+  "year": 2018,
+  "venue": "Research in Higher Education",
+  "doi": "10.1007/s11162-018-9508-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas A. Bowman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annette Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sherry A. Woosley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "MaryJo Kolze"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

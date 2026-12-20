@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Samuel Pontes Quero",
+  "institution": "Columbia University",
+  "identifiers": {
+    "openalex": "A5000121849",
+    "googleScholar": "bccbGAIAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Profile name Samuel Pontes, Columbia University; neuroscience, developmental and synthetic biology; papers authored as S Pontes-Quero"
+  },
+  "external": {
+    "institution": "Columbia University"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 21,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-protocol-for-synthesizing-implanting-and-using"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

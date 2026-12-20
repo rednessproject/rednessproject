@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Falsification and Consciousness",
+  "year": 2021,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niab001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    }
+  ],
+  "citedByCount": 95,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

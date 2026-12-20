@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Supervenience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Jaegwon Kim uses supervenience to fit mental causation into a physicalist picture: mental properties depend on physical ones, so there can be no mental difference without a physical difference. The same brain state always goes with the same mental state, a relation he uses to address reduction and the causal closure of the physical world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2005-physicalism-or-something-near-enough",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2010-philosophy-of-mind-3rd-edition"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kim-s-supervenience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A saliency-based search mechanism for overt and covert shifts of visual attention",
+  "year": 2000,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(99)00163-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 3689,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

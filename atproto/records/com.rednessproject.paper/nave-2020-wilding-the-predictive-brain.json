@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wilding the predictive brain",
+  "year": 2020,
+  "venue": "Wiley Interdisciplinary Reviews Cognitive Science",
+  "doi": "10.1002/wcs.1542",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathryn Nave"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-deane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    }
+  ],
+  "citedByCount": 110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

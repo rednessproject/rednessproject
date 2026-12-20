@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jerry Alan Fodor",
+  "identifiers": {
+    "wikidata": "Q319186",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jerry_Fodor"
+  },
+  "external": {
+    "description": "American philosopher (1935–2017)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibe6tvrdvhziqouyd4dmrb3ljrgidphgqrrmygokxcxxo3fiotz6m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37705
+    },
+    "author": "en:User:Pealco",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerry_Fodor.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

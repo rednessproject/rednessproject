@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variability in the analysis of a single neuroimaging dataset by many teams",
+  "year": 2020,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-020-2314-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rotem Botvinik‐Nezer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Holzmeister"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin F. Camerer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Dreber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jürgen Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Magnus Johannesson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1322,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

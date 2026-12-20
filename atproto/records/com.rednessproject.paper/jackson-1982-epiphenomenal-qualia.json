@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epiphenomenal qualia",
+  "year": 1982,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.2307/2960077",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

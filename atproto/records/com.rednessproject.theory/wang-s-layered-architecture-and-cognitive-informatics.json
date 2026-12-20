@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Layered Architecture and Cognitive Informatics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Yingxu Wang's Layered Reference Model of the Brain places consciousness at the top of a formal architecture of natural intelligence. It integrates information about the body and emotions, the environment and the relations between them, and rests on lower layers handling sensation, memory, perception, action, homeostasis, and unconscious and subconscious processing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wang-s-layered-architecture-and-cognitive-informatics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

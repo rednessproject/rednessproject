@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Puzzle of Imaginative Desire",
+  "year": 2010,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048402.2010.503763",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

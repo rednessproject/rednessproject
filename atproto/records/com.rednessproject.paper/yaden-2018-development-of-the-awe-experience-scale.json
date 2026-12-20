@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The development of the Awe Experience Scale (AWE-S): A multifactorial measure for a complex emotion",
+  "year": 2018,
+  "venue": "The Journal of Positive Psychology",
+  "doi": "10.1080/17439760.2018.1484940",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Barry Kaufman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Hyde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alice Chirico"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Gaggioli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jia Wei Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 480,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

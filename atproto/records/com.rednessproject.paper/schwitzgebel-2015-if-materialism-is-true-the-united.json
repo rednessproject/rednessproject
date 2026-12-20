@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "If Materialism Is True, the United States Is Probably Conscious",
+  "year": 2015,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-014-0387-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

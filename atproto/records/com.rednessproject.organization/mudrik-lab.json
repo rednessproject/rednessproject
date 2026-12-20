@@ -1,0 +1,80 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Mudrik Lab",
+  "kind": "lab",
+  "institution": "Tel Aviv University (Sagol School of Neuroscience; School of Psychological Sciences)",
+  "institutionRor": [
+    "04mhzgx49"
+  ],
+  "location": "Tel Aviv, Israel",
+  "url": "https://mudriklab.sites.tau.ac.il/",
+  "description": {
+    "text": "Co-lead lab; handled behavioural and eye-tracking analysis and cross-site data quality."
+  },
+  "timeline": [
+    {
+      "date": "2015",
+      "description": {
+        "text": "Liad Mudrik joins the TAU School of Psychological Sciences as faculty (lab founding year not stated; the old lab site footer reads (c) 2015).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 11
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://en-social-sciences.tau.ac.il/profile/mudrikli"
+    },
+    {
+      "date": "2022-02",
+      "description": {
+        "text": "ConTraSt database published in Nature Human Behaviour.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 8
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1038/s41562-021-01284-5"
+    },
+    {
+      "date": "2025-01",
+      "description": {
+        "text": "UnconTrust database published in Scientific Data.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 10
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1038/s41597-025-04465-3"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

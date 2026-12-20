@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is Alexithymia the Emotional Equivalent of Blindsight?",
+  "year": 1997,
+  "venue": "Biological Psychiatry",
+  "doi": "10.1016/s0006-3223(97)00050-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard David Lane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geoffrey L. Ahern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary E.R. Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    }
+  ],
+  "citedByCount": 551,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

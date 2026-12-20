@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Embodied Mind: Cognitive Science and Human Experience",
+  "year": 2017,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/9780262529365.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eleanor H. Rosch"
+    }
+  ],
+  "citedByCount": 3379,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Research and Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "The Division of Perceptual Studies at the University of Virginia has contributed research and theory to nonphysical views of consciousness. These views treat mind as irreducible and grounded in a highest consciousness that underlies all of reality, with the brain acting as a filter or transmitter that shapes consciousness rather than producing it."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-kelly"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kelly-2009-explanatory-models-for-near-death-experiences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/greyson-2007-irreducible-mind-toward-a-psychology-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-2015-beyond-physicalism-toward-reconciliation-of-science"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dops-s-consciousness-research-and-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

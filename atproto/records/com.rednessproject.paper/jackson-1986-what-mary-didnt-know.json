@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Mary Didn't Know",
+  "year": 1986,
+  "venue": "The Journal of Philosophy",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

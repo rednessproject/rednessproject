@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fuzzy ARTMAP: A neural network architecture for incremental supervised learning of analog multidimensional maps",
+  "year": 1992,
+  "venue": "IEEE Transactions on Neural Networks",
+  "doi": "10.1109/72.159059",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gail A. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Natalya Markuzon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.H. Reynolds"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David B. Rosen"
+    }
+  ],
+  "citedByCount": 2194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

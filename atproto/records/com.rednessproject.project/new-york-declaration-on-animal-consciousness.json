@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "New York Declaration on Animal Consciousness",
+  "fullName": "The New York Declaration on Animal Consciousness",
+  "url": "https://sites.google.com/nyu.edu/nydeclaration",
+  "description": {
+    "text": "A short public declaration announced on 19 April 2024 at The Emerging Science of Animal Consciousness conference at New York University. It states that there is strong scientific support for attributing conscious experience to other mammals and to birds, and that the evidence indicates at least a realistic possibility of conscious experience in all vertebrates and many invertebrates, including cephalopod mollusks, decapod crustaceans and insects. It adds that where there is a realistic possibility of conscious experience in an animal, it is irresponsible to ignore that possibility in decisions affecting it. The declaration's lead authors are Kristin Andrews, Jonathan Birch and Jeff Sebo; signatories sign in a personal capacity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 650,
+          "byteEnd": 665
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 667,
+          "byteEnd": 681
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 686,
+          "byteEnd": 695
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2024-04-19",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/birch-s-comparative-sentience-consciousness-profiles-across-diverse-minds"
+  ],
+  "timeline": [
+    {
+      "date": "2024-04-19",
+      "description": {
+        "text": "Declaration announced at The Emerging Science of Animal Consciousness conference at NYU, co-hosted by the NYU Mind, Ethics, and Policy Program and the NYU Wild Animal Welfare Program."
+      },
+      "source": "https://sites.google.com/nyu.edu/nydeclaration/launch-event"
+    },
+    {
+      "date": "2026-12",
+      "description": {
+        "text": "Declaration page lists 619 signatories."
+      },
+      "source": "https://sites.google.com/nyu.edu/nydeclaration/declaration"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

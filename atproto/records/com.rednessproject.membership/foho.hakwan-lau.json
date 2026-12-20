@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 9,
+  "role": "Theory Leader (Perceptual Reality Monitoring)",
+  "section": "Theory leaders",
+  "institution": "RIKEN Center for Brain Science",
+  "source": "https://www.acceleratingresearch.org/first-order-higher-order/team-he",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

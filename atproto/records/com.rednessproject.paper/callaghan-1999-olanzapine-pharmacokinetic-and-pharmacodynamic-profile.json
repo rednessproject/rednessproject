@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Olanzapine: Pharmacokinetic and Pharmacodynamic Profile",
+  "year": 1999,
+  "venue": "Clinical Pharmacokinetics",
+  "doi": "10.2165/00003088-199937030-00001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Thomas Callaghan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard F. Bergstrom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis R. Ptak"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    }
+  ],
+  "citedByCount": 643,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

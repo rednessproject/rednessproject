@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human Brain Organoids and the Mereological Fallacy",
+  "year": 2025,
+  "venue": "Neuroethics",
+  "doi": "10.1007/s12152-024-09577-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Darren Hight"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony G. Hudetz"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

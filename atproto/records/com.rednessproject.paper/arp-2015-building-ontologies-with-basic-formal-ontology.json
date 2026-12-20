@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Building Ontologies with Basic Formal Ontology",
+  "year": 2015,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/9780262527811.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Arp"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew D. Spear"
+    }
+  ],
+  "citedByCount": 1487,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

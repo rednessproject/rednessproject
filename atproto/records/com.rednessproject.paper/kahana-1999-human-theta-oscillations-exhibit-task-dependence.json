@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human theta oscillations exhibit task dependence during virtual maze navigation",
+  "year": 1999,
+  "venue": "Nature",
+  "doi": "10.1038/21645",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Sekuler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy B. Caplan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew P. Kirschen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph R. Madsen"
+    }
+  ],
+  "citedByCount": 763,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

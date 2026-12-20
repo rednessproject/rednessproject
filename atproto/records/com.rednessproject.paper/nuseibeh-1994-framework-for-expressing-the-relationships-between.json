@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A framework for expressing the relationships between multiple views in requirements specification",
+  "year": 1994,
+  "venue": "IEEE Transactions on Software Engineering",
+  "doi": "10.1109/32.328995",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bashar Nuseibeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeff Kramer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    }
+  ],
+  "citedByCount": 595,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

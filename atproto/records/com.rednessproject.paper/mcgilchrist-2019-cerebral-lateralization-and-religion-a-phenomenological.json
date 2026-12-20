@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cerebral lateralization and religion: a phenomenological approach",
+  "year": 2019,
+  "venue": "Religion Brain & Behavior",
+  "doi": "10.1080/2153599x.2019.1604411",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

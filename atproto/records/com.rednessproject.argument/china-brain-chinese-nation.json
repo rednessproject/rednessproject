@@ -1,0 +1,217 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "China Brain / Chinese Nation",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Ned Block, 1978",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a population of people communicating like neurons could collectively instantiate a consciousness."
+  },
+  "scenario": {
+    "text": "Ned Block (1978) asks us to imagine the population of China, about a billion people, each given a two-way radio and instructions to play the role of one functional unit in a human brain. Signals sent between them via satellites and a giant display control an artificial body. The system as a whole has the same functional organisation as a person's mind for an hour.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "It seems absurd that the nation as a whole would feel pain or see colours, so functional organisation is not sufficient for experience and functionalism faces the problem of absent qualia.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 174,
+          "byteEnd": 187
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Absent qualia are impossible (Sydney Shoemaker, 'Functionalism and Qualia', 1975): if qualia could be absent from a functional duplicate, nothing in its beliefs or behaviour could detect this, which makes qualia unknowable even to ourselves, so functionalism should hold that they cannot be absent.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 13
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The intuition is unreliable (William Lycan, 'Form, Function, and Feel', 1981): the sense that the nation could not be conscious comes from its scale and the visible homunculi, and would apply as strongly to a brain viewed at the level of neurons.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 29,
+            "byteEnd": 42
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 45,
+            "byteEnd": 69
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-1981-form-function-and-feel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Fading qualia and dancing qualia (David Chalmers 1995): replacing a brain's parts gradually with functional duplicates should leave experience unchanged, which supports organisational invariance and so the conclusion that the nation would be conscious.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 13
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 18,
+            "byteEnd": 32
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 34,
+            "byteEnd": 48
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Biting the bullet (Eric Schwitzgebel, 'If Materialism Is True, the United States Is Probably Conscious', 2015): by the standards materialists apply to animals, actual nations already have the organisation that would make them conscious.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 19,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 39,
+            "byteEnd": 102
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2015-if-materialism-is-true-the-united"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: a nation organised like a brain does not seem conscious, so functional organisation alone may be insufficient."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1978-troubles-with-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

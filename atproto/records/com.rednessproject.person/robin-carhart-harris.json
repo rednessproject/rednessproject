@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robin Carhart-Harris",
+  "social": {
+    "x": "rcarhartharris"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6062-7150",
+    "wikidata": "Q49986629",
+    "googleScholar": "7_MD_w0AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Robin_Carhart-Harris"
+  },
+  "external": {
+    "description": "British researcher, psychiatry, University of Oxford: Oxford",
+    "website": "https://www.carhartharrislab.com"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibvh57hefj6qesgesge7xuzzsvyskyd6bt5m4ggm34dscsvipsb6m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 11884
+    },
+    "author": "Thomas Angus, Imperial College London",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:190723_Robin_Carhart-Harris,_Centre_for_Psychedelic_Research_meeting.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

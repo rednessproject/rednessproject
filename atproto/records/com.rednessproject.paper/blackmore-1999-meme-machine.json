@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The meme machine",
+  "year": 1999,
+  "venue": "Choice Reviews Online",
+  "doi": "10.5860/choice.37-0272",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    }
+  ],
+  "citedByCount": 619,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

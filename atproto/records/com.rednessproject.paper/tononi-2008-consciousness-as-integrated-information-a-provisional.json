@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness as Integrated Information: a Provisional Manifesto",
+  "year": 2008,
+  "venue": "The Biological Bulletin",
+  "doi": "10.2307/25470707",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 2106,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

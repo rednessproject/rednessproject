@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Walter J. Freeman III",
+  "identifiers": {
+    "wikidata": "Q7965246",
+    "wikipedia": "https://en.wikipedia.org/wiki/Walter_Jackson_Freeman_III"
+  },
+  "external": {
+    "description": "American neuroscientist (1927–2016)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihk33wp6svakkcn4pydf4mukfajfoqwrg4lelts4hhmwcrarvwtia"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29013
+    },
+    "author": "Eugene M. Izhikevich",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Walter_Jackson_Freeman_III.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

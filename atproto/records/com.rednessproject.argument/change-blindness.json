@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Change Blindness",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Ronald Rensink, J. Kevin O'Regan & James Clark, 1997",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether our experience of a scene is as detailed as we think."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "People miss large changes to scenes, so experience is either less detailed than it seems or detailed but poorly accessed."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-1997-to-see-or-not-to-see"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

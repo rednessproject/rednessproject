@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Universalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Zuboff's universalism holds that there is exactly one subject of experience, present wherever and whenever awareness occurs. Any experience with first-person immediacy is mine, whatever body or brain it occurs in, so personal identity rests on this shared mineness rather than on separate individuals. It is mainly a theory of personal identity, but if true it would affect all theories of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1990-one-self-the-logic-of-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-2008-thoughts-about-a-solution-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-2025-finding-myself-beyond-the-false-boundaries"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/zuboff-s-universalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rethinking Consciousness: A Scientific Theory of Subjective Experience",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

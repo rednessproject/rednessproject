@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Matériaux philosophiques et scientifiques pour un matérialisme contemporain. Volume 1",
+  "year": 2013,
+  "venue": "Sciences & philosophie",
+  "doi": "10.3917/edmat.silber.2013.01.0419",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

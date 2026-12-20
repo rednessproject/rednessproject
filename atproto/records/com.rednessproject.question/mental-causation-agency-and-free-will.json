@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Mental causation, agency and free will",
+  "question": {
+    "text": "Does consciousness actually cause anything to happen in the physical world?"
+  },
+  "position": 10,
+  "notes": [
+    {
+      "text": "These cases expose tensions between conscious causation, physical causal closure and the explanatory role of experience."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

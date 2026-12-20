@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electrophysiological Correlates of Visual Adaptation to Faces and Body Parts in Humans",
+  "year": 2005,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhj020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Márta Zimmer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Éva M. Bankó"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irén Harza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Antal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zoltán Vidnyánszky"
+    }
+  ],
+  "citedByCount": 235,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

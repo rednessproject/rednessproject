@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Leaving Out What It's Like",
+  "year": 1993,
+  "openalex": "W1536103588",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "citedByCount": 79,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

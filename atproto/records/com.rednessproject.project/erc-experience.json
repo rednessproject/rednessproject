@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "EXPERIENCE",
+  "fullName": "Are you experienced? An exploration into the functions and value of consciousness",
+  "url": "https://ulb.be/en/erc-projects/erc-research-project-experience-axel-cleeremans",
+  "description": {
+    "text": "EXPERIENCE is an ERC Advanced Grant led by Axel Cleeremans at the Université libre de Bruxelles that tries to attribute a function to phenomenal consciousness. Its central proposal is that experience enables subject-level valuation: what it feels like carries intrinsic value, which motivates action and lets agents compare very different states of affairs. The project tests three hypotheses: that all subjective perception is valenced, that valence cannot be processed outside consciousness, and that motivation depends on how we consciously feel. It combines philosophy of mind with computational cognitive neuroscience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 58
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "European Research Council (grant 101055060; EU contribution EUR 2,303,531)"
+  },
+  "program": {
+    "text": "ERC Advanced Grant (ERC-2021-ADG)"
+  },
+  "start": "2023-01-01",
+  "end": "2027-12-31",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2022-05-05",
+      "description": {
+        "text": "ULB announces the ERC Advanced Grant for EXPERIENCE."
+      },
+      "source": "https://ulb.be/en/erc-projects/erc-research-project-experience-axel-cleeremans"
+    },
+    {
+      "date": "2023-01-01",
+      "description": {
+        "text": "Grant starts (runs to 31 December 2027)."
+      },
+      "source": "https://cordis.europa.eu/project/id/101055060"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/m-2024-construct-first-approach-to-consciousness-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/a-2025-value-of-consciousness-experiences-worth-having"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

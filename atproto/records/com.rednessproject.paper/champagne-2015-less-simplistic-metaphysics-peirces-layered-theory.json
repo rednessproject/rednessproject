@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A less simplistic metaphysics: Peirce’s layered theory of meaning as a layered theory of being",
+  "year": 2015,
+  "venue": "Sign Systems Studies",
+  "doi": "10.12697/sss.2015.43.4.10",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

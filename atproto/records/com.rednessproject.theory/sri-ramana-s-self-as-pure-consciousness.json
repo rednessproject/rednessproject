@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self as Pure Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Sri Ramana, as presented by Michael James, separates transitive awareness of objects from intransitive awareness that knows only itself. Only the latter, pure contentless awareness of being as 'I am', is real consciousness. Awareness of objects is a passing appearance that borrows its existence and light from it, so knowing consciousness means turning attention inward to one's own being.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-james"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-james"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-2012-happiness-and-the-art-of-being",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2024-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sri-ramana-s-self-as-pure-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

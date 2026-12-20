@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Total Quality Management In Academia",
+  "year": 2023,
+  "doi": "10.52843/cassyni.m1vj9p",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fiona Booth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark J. Kelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/reny-baykova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel H. Baker"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Safety and Tolerability Assessment of Intrastriatal Neural Allografts in Five Patients with Huntington's Disease",
+  "year": 2000,
+  "venue": "Experimental Neurology",
+  "doi": "10.1006/exnr.1999.7239",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne‐Catherine Bachoud‐Lévi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Bourdet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Brugières"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Paul Nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thierry Grandmougin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bassam Haddad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 173,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

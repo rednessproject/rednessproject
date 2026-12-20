@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ColourSpot, a novel gamified tablet-based test for accurate diagnosis of color vision deficiency in young children",
+  "year": 2021,
+  "venue": "Behavior Research Methods",
+  "doi": "10.3758/s13428-021-01622-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Teresa Tang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leticia Álvaro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Maule"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alice E. Skelton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is Infant-Directed Speech Prosody a Result of the Vocal Expression of Emotion?",
+  "year": 2000,
+  "venue": "Psychological Science",
+  "doi": "10.1111/1467-9280.00240",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caren M. Austin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renée N. Desjardins"
+    }
+  ],
+  "citedByCount": 468,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Left Unilateral Neglect as a Disconnection Syndrome",
+  "year": 2007,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhl181",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Thiebaut de Schotten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabrizio Doricchi"
+    }
+  ],
+  "citedByCount": 478,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

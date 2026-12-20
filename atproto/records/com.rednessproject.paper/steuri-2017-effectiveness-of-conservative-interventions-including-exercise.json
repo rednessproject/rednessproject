@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effectiveness of conservative interventions including exercise, manual therapy and medical management in adults with shoulder impingement: a systematic review and meta-analysis of RCTs",
+  "year": 2017,
+  "venue": "British Journal of Sports Medicine",
+  "doi": "10.1136/bjsports-2016-096515",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruedi Steuri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Sattelmayer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Elsig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chloé Kolly"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amir-tal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Taeymans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 386,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

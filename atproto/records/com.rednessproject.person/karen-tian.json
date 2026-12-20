@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Karen Tian",
+  "institution": "Boston University",
+  "social": {
+    "x": "kan_tian",
+    "evidence": {
+      "note": "https://x.com/kan_tian (bio: vision science and visual arts; no BU mention)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5399-2010",
+    "openalex": "A5029701262",
+    "googleScholar": "sPWp2NcAAAAJ",
+    "googleScholarSource": "web search (high confidence): Boston University; vision, attention, awareness, temporal attention"
+  },
+  "external": {
+    "institution": "Boston University",
+    "website": "http://karentian.com"
+  },
+  "metrics": {
+    "works": 22,
+    "citations": 39,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2024-anticipatory-and-evoked-visual-cortical-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhu-2024-temporal-attention-amplifies-stimulus-information-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhu-2026-dynamic-cortical-routing-mediates-temporal-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2026-temporal-attention-improves-perception-without-enhancement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2026-attention-decouples-performance-and-visibility-via",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nestor-2026-time-resolved-decoding-of-uncertainty-about"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

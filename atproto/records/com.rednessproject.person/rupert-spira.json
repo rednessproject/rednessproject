@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rupert Spira",
+  "social": {
+    "x": "RupertSpira",
+    "evidence": {
+      "note": "https://x.com/RupertSpira (bio: non-dual teacher; posts his videos and webinars)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q7380364",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rupert_Spira"
+  },
+  "external": {
+    "description": "artist and spiritual teacher (born 1960)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihan3zc6obkp7udqgxyfhqug7hru7zse6m2vxn5tc3dtek5sostsu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 97297
+    },
+    "author": "Awareness",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rupert_Spira.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

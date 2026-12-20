@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Integrated information and predictive processing theories of consciousness: An adversarial collaborative review",
+  "year": 2025,
+  "venue": "arXiv (preprint)",
+  "doi": "10.48550/arxiv.2509.00555",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-haun"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/reinder-dorman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "TWCF: INTREPID Consortium"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

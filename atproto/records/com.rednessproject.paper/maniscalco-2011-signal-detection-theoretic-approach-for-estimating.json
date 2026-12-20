@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A signal detection theoretic approach for estimating metacognitive sensitivity from confidence ratings",
+  "year": 2011,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2011.09.021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 1056,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

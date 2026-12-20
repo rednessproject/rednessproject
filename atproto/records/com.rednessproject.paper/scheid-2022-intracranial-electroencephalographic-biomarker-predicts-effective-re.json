@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intracranial electroencephalographic biomarker predicts effective responsive neurostimulation for epilepsy prior to treatment",
+  "year": 2022,
+  "venue": "Epilepsia",
+  "doi": "10.1111/epi.17163",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brittany H. Scheid"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John M. Bernabei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ankit N. Khambhati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sofia Mouchtaris"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-jeschke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danielle S. Bassett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 68,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

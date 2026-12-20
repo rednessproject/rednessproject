@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jean-Paul Sartre",
+  "identifiers": {
+    "wikidata": "Q9364",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+  },
+  "external": {
+    "description": "French existentialist philosopher (1905–1980)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifgeu6bzazkhnmwcsmnahj3t3vrgu52y2ckwepm3rhmwxgasqsqva"
+      },
+      "mimeType": "image/jpeg",
+      "size": 42433
+    },
+    "author": "Moshe Milner",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Jean_Paul_Sartre_and_Simone_De_Beauvoir_welcomed_by_Avraham_Shlonsky_and_Leah_Goldberg_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

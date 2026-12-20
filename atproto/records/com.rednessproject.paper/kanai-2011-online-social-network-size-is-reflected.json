@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Online social network size is reflected in human brain structure",
+  "year": 2011,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rspb.2011.1959",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ryota-kanai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bahador Bahrami"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca R. Roylance"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geraint E. Rees"
+    }
+  ],
+  "citedByCount": 475,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

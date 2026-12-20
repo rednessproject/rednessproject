@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Color preferences are not universal.",
+  "year": 2013,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/a0030273",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Taylor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra Grandison"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    }
+  ],
+  "citedByCount": 217,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

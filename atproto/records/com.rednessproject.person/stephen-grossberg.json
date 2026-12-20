@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephen Grossberg",
+  "account": "did:plc:mv77e7ktr2gpertne67t7v4i",
+  "social": {
+    "bluesky": "mindandbrain.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2839-7914",
+    "wikidata": "Q2344753",
+    "openalex": "A5080971897",
+    "googleScholar": "3BIV70wAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Grossberg"
+  },
+  "external": {
+    "description": "American scientist",
+    "institution": "Boston University"
+  },
+  "metrics": {
+    "works": 883,
+    "citations": 59898,
+    "hIndex": 114,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreib3byuyaes2b57wpzztybng6c5vckya42eco5ydyuw4tsvnplw2x4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 30651
+    },
+    "author": "Stephen Grossberg",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stephen_Grossberg_in_July,_2016.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-1987-massively-parallel-architecture-for-a-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-1983-absolute-stability-of-global-pattern-formation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-1992-fuzzy-artmap-a-neural-network-architecture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-1976-adaptive-pattern-classification-and-universal-recoding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-1988-nonlinear-neural-networks-principles-mechanisms-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-1987-art-2-self-organization-of-stable",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-1991-fuzzy-art-fast-stable-learning-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-1987-competitive-learning-from-interactive-activation-to"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

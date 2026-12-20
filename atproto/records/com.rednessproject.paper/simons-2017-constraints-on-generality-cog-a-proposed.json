@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Constraints on Generality (COG): A Proposed Addition to All Empirical Papers",
+  "year": 2017,
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/1745691617708630",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuichi Shoda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Stephen Lindsay"
+    }
+  ],
+  "citedByCount": 1131,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

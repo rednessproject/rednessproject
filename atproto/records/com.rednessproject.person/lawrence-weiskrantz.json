@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lawrence Weiskrantz",
+  "lifespan": "1926–2018",
+  "title": "Professor of Psychology",
+  "institution": "University of Oxford",
+  "bio": {
+    "text": "Named and characterised blindsight.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 24,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/blindsight"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q1455407",
+    "openalex": "A5110145599",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Weiskrantz"
+  },
+  "external": {
+    "description": "British psychologist (1926–2018)",
+    "institution": "University of Oxford"
+  },
+  "metrics": {
+    "works": 325,
+    "citations": 20649,
+    "hIndex": 68,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weiskrantz-1986-blindsight-a-case-study-and-implications"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weiskrantz-1974-visual-capacity-in-the-hemianopic-field",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weiskrantz-1998-blindsight-a-case-study-and-implications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weiskrantz-1956-behavioral-changes-associated-with-ablation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/warrington-1970-amnesic-syndrome-consolidation-or-retrieval",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/warrington-1968-new-method-of-testing-long-term",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morris-2001-differential-extrageniculostriate-and-amygdala-responses-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/warrington-1974-effect-of-prior-learning-on-subsequent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gelder-1999-non-conscious-recognition-of-affect-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

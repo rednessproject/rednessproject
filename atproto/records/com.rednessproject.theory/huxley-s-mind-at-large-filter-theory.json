@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-At-Large Filter Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Huxley proposed that ordinary consciousness is a narrowed fragment of a wider Mind at Large, restricted by the brain, nervous system, language, ego and the needs of survival. Psychedelics, contemplative practice, hypnosis, aesthetic absorption and spontaneous visions may loosen this restriction, bringing heightened perception, weaker ego boundaries, altered time and sometimes a sense of unity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aldous-huxley"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aldous-huxley"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/huxley-s-mind-at-large-filter-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

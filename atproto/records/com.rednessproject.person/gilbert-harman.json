@@ -1,0 +1,81 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gilbert Harman",
+  "aliases": [
+    "Graham Harman"
+  ],
+  "lifespan": "1938–2021",
+  "title": "Professor of Philosophy",
+  "institution": "Princeton University",
+  "bio": {
+    "text": "Gave an early brain-in-a-vat formulation and defended the transparency of experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-in-a-vat"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 58,
+          "byteEnd": 84
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-transparent-experience"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q962148",
+    "openalex": "A5112489736",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gilbert_Harman"
+  },
+  "external": {
+    "description": "American philosopher (1938–2021)",
+    "institution": "Princeton University"
+  },
+  "metrics": {
+    "works": 325,
+    "citations": 14793,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicrdqpvc2oig6dvkawbf3zferltwtg4m7v2qzo4osg4kykd5yqqba"
+      },
+      "mimeType": "image/jpeg",
+      "size": 21946
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gilbert_Harman_1960_yearbook_photo_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1973-thought"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1965-inference-to-the-best-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1990-intrinsic-quality-of-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1999-xiv-moral-philosophy-meets-social-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1975-moral-relativism-defended",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1972-semantics-of-natural-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-2000-nonexistence-of-character-traits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1999-reasoning-meaning-and-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1982-conceptual-role-semantics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

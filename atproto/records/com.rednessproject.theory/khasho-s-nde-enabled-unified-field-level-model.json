@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "NDE-Enabled Field-Substrate Translation Model",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Khasho's translation model links a unified field-level state with the biological brain. Consciousness is an organized mode of awareness belonging to the field, which the brain renders or filters into localized experience. Named 'I Think Therefore, I AM', the model treats the irreducibility of a single thought and the features of near-death experiences as signs of participation in a deeper field, and rests on the claim that such experiences are veridical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-khasho"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-khasho"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/khasho-s-nde-enabled-unified-field-level-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

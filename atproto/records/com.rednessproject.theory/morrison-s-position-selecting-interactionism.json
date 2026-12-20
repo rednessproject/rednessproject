@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Position Selecting Interactionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Colin Morrison holds that the direct physical correlate of experience is the wavefunction of one rare, probably compound particle confined to a small region of the brain, likely a single neuron, which he calls the cavity. Position measurements of the particle, shaped by sensory input, memory and emotion, steer shifts of attention. Subjective images arise as sensory systems modulate the wavefunction's amplitude in different ways for different qualia.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/colin-morrison"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-morrison"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morrison-2016-blind-mindmaker-explaining-consciousness-without-magic"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/morrison-s-position-selecting-interactionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Integrated World Modeling Theory",
+  "kind": "theory",
+  "abbreviation": "IWMT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Adam Safron's IWMT merges Integrated Information Theory, Global Neuronal Workspace and predictive processing into one model spanning computational, algorithmic and implementation levels. Phenomenal consciousness is what it is like for an embodied agent's probabilistic generative model of its affectively biased senses to operate coherently in space, time and cause, yielding perception when tied to sense data and imagination when not. Brain subnetworks act as shared latent workspaces where Bayesian model selection produces fast estimates that inform action.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 26,
+          "byteEnd": 55
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/safron-2025-how-do-inner-screens-enable-imaginative",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/safron-2023-as-without-so-within-how-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/safron-2020-integrated-world-modeling-theory-iwmt-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/safron-s-integrated-world-modeling-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

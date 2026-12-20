@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Balanced feedforward inhibition and dominant recurrent inhibition in olfactory cortex",
+  "year": 2016,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1519295113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam M. Large"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha L. Mielo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne-Marie M. Oswald"
+    }
+  ],
+  "citedByCount": 59,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

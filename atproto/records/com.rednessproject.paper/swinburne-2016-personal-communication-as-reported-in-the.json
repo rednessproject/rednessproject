@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Personal communication, as reported in the Landscape of Consciousness entry “Emergent Dualism.”Google Scholar",
+  "year": 2016,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

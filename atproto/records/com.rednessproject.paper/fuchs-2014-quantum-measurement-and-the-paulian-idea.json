@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Measurement and the Paulian Idea",
+  "year": 2014,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1412.4209",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruediger-schack"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

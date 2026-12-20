@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The visible and the invisible : followed by working notes",
+  "year": 1968,
+  "venue": "Northwestern University Press eBooks",
+  "openalex": "W1514172731",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claude Lefort"
+    }
+  ],
+  "citedByCount": 3436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panqualityism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Sam Coleman's panqualityism is a panprotopsychist version of Russellian monism. The physical world's basis is intrinsically qualitative but not conscious. Phenomenal consciousness arises only when organised qualities are made subjectively available by an awareness-conferring structure such as higher-order representation, which allows qualia without positing micro-subjects everywhere.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/coleman-s-panqualityism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

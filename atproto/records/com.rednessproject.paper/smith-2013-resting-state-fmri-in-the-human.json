@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Resting-state fMRI in the Human Connectome Project",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.05.039",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen M. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian F. Beckmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jesper Andersson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward J. Auerbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janine Diane Bijsterbosch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gwenaëlle Douaud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1650,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Pulvinar Regulates Information Transmission Between Cortical Areas Based on Attention Demands",
+  "year": 2012,
+  "venue": "Science",
+  "doi": "10.1126/science.1223082",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark A. Pinsk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liang Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xin Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sabine Kästner"
+    }
+  ],
+  "citedByCount": 1148,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

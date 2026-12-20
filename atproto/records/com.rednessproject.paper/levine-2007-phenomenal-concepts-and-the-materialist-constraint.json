@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenal Concepts and the Materialist Constraint",
+  "year": 2007,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780195171655.003.0008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

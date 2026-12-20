@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cellular Basis of Consciousness",
+  "kind": "theory",
+  "abbreviation": "CBC",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Arthur Reber's Cellular Basis of Consciousness holds that sentience appeared together with life itself. Even single-celled organisms have primitive minds, because basic sentience comes from cellular structures that sense their surroundings, respond to them and adapt.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-2016-caterpillars-consciousness-and-the-origins-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-2018-first-minds-caterpillars-karyotes-and-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/reber-s-cellular-basis-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

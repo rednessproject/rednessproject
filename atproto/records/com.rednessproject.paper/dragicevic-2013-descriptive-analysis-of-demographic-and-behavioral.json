@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Descriptive Analysis of Demographic and Behavioral Data from Internet Gamblers and Those Who Self-exclude from Online Gambling Platforms",
+  "year": 2013,
+  "venue": "Journal of Gambling Studies",
+  "doi": "10.1007/s10899-013-9418-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simo Dragičević"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aleksandar Kudic"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Parke"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

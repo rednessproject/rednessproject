@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ADA: A decoding algorithm for temporally-variable brain responses",
+  "year": 2025,
+  "venue": "Computational and Structural Biotechnology Journal",
+  "doi": "10.1016/j.csbj.2025.10.044",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Radoslaw Martin Cichy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego Vidaurre"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

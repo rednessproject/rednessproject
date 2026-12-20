@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Decombination Problem",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "If the universe is fundamentally conscious, how do separate individual consciousnesses arise?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/division"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

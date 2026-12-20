@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dean Radin",
+  "social": {
+    "x": "deanradin",
+    "evidence": {
+      "note": "https://www.deanradin.com",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0041-322X",
+    "wikidata": "Q3020658",
+    "openalex": "A5091679861",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dean_Radin"
+  },
+  "external": {
+    "description": "American parapsychology researcher",
+    "institution": "California Institute of Integral Studies",
+    "website": "https://www.deanradin.com/"
+  },
+  "metrics": {
+    "works": 188,
+    "citations": 3906,
+    "hIndex": 32,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-1997-conscious-universe-the-scientific-truth-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2006-entangled-minds-extrasensory-experiences-in-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-1989-evidence-for-consciousness-related-anomalies-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2012-consciousness-and-the-double-slit-interference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vieten-2018-future-directions-in-meditation-research-recommendations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goetz-1983-reading-in-perspective-what-real-cops",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2004-electrodermal-presentiments-of-future-emotions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bierman-1997-anomalous-anticipatory-response-on-randomized-future"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

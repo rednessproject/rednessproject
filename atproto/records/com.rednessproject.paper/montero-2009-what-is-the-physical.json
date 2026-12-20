@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is the Physical?",
+  "year": 2009,
+  "doi": "10.1093/oxfordhb/9780199262618.003.0010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barbara-montero"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

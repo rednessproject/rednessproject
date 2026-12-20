@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Logical Positivism",
+  "year": 1931,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2015437",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Albert E. Blumberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "citedByCount": 227,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

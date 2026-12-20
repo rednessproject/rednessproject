@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neural Representation, Binding, Coherence, Competition",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Paul Thagard asks why people have perceptions, sensations, emotions and abstract thoughts, why these matter so much in human life, and whether animals, plants or robots share them. He answers that consciousness results from four interacting brain mechanisms: representation, binding, coherence and competition. He uses these empirically grounded functions to explain complex experiences such as awe, humour and dreams.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-thagard"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-thagard"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stewart-2014-two-theories-of-consciousness-semantic-pointer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-2021-bots-and-beasts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-2025-dreams-jokes-and-songs-how-brains"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/thagard-s-neural-representation-binding-coherence-competition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

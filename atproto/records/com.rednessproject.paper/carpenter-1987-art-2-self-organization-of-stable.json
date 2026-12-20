@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ART 2: self-organization of stable category recognition codes for analog input patterns",
+  "year": 1987,
+  "venue": "Applied Optics",
+  "doi": "10.1364/ao.26.004919",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gail A. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 1848,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

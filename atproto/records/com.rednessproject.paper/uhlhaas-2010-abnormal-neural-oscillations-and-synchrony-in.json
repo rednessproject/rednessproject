@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Abnormal neural oscillations and synchrony in schizophrenia",
+  "year": 2010,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn2774",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter J. Uhlhaas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 2432,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

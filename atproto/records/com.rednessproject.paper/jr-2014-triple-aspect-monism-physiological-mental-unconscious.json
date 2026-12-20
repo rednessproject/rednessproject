@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Triple-aspect monism: physiological, mental unconscious and conscious aspects of brain activity",
+  "year": 2014,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25012710/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfredo-pereira-jr"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reason & religious belief : an introduction to the philosophy of religion",
+  "year": 2013,
+  "venue": "Oxford University Press eBooks",
+  "openalex": "W1603063355",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael L. Peterson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce R. Reichenbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Basinger"
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

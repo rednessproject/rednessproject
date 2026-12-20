@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evolution of neuronal mechanisms for echolocation: Specializations for target-range computation in bats of the genus Pteronotus",
+  "year": 2013,
+  "venue": "The Journal of the Acoustical Society of America",
+  "doi": "10.1121/1.4768794",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvio Macías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marianne Vater"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emanuel C. Mora"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred Kössl"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

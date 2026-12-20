@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Adaptive Exponential Integrate-and-Fire Model as an Effective Description of Neuronal Activity",
+  "year": 2005,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00686.2005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Romain Brette"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    }
+  ],
+  "citedByCount": 1582,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

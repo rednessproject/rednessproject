@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Practice with Sleep Makes Perfect: sleep-dependent motor skill learning",
+  "year": 2002,
+  "venue": "Neuron",
+  "doi": "10.1016/s0896-6273(02)00746-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew P. Walker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiffany Brakefield"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra Morgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Stickgold"
+    }
+  ],
+  "citedByCount": 1602,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

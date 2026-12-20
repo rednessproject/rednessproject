@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The restless mind.",
+  "year": 2006,
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.132.6.946",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Smallwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 2615,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

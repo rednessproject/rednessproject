@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inside Out",
+  "year": 2003,
+  "openalex": "W3139752542",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adela Ramirez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg Fisher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin L. George"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Em Sanning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Forouzani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jude Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 140,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

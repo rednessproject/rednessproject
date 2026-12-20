@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional analysis of human MT and related visual cortical areas using magnetic resonance imaging",
+  "year": 1995,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.15-04-03215.1995",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger B. H. Tootell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John B. Reppas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth K. Kwong"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard T. Born"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas J. Brady"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1553,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

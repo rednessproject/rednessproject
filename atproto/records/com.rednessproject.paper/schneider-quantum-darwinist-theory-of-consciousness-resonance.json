@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Quantum Darwinist Theory of Consciousness: Resonance, Spacetime Emergence, and a Metric for What Makes Something Conscious",
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W7128137361",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-bailey"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

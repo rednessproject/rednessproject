@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep Spindles Promote the Restructuring of Memory Representations in Ventromedial Prefrontal Cortex through Enhanced Hippocampal–Cortical Functional Connectivity",
+  "year": 2020,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1946-19.2020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily T. Cowan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anli A. Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-henin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanjeev V. Kothare"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Orrin Devinsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lila Davachi"
+    }
+  ],
+  "citedByCount": 117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

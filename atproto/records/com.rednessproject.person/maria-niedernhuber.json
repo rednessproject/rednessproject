@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maria Niedernhuber",
+  "identifiers": {
+    "orcid": "0000-0002-4459-6796",
+    "openalex": "A5046255427"
+  },
+  "external": {
+    "institution": "Queen Mary University of London"
+  },
+  "metrics": {
+    "works": 37,
+    "citations": 161,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niedernhuber-2018-prostheses-as-extensions-of-the-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blume-2022-melatonin-suppression-does-not-automatically-alter",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niedernhuber-2024-attention-and-interoception-alter-perceptual-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niedernhuber-2022-sensory-target-detection-at-local-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niedernhuber-2024-interhemispheric-frontoparietal-network-supports-hypnotic-stat",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blume-2026-delayed-reduced-and-redundant-information-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/defina-2021-attentional-modulation-of-neural-dynamics-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niedernhuber-2021-disabled-scientists-networks-call-for-more"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

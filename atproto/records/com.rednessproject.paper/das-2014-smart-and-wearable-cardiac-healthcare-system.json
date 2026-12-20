@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Smart and Wearable Cardiac Healthcare System with Monitoring of Sudden Fall for Elderly and Post-Operative Patients",
+  "year": 2014,
+  "venue": "IOSR Journal of Computer Engineering",
+  "doi": "10.9790/0661-1628126133",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/diptyajit-das"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnab Pal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Souvik Tewary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shreyosi Chakraborty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sauvik Das Gupta"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

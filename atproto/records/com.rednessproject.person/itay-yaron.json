@@ -1,0 +1,59 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Itay Yaron",
+  "title": "Former PhD student, Mudrik Lab; ConTraSt website manager",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "bio": {
+    "text": "Created the ConTraSt database as a doctoral student in the Mudrik lab, analysing 412 experiments testing four theories of consciousness, and remains its website manager and a steering committee member.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "ItayYaron",
+    "evidence": {
+      "note": "https://x.com/Liad_Mudrik/status/1495806048506109966 (Mudrik tags @ItayYaron as ConTraSt lead author)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6299-765X",
+    "openalex": "A5088249606",
+    "googleScholar": "K0Hm6_wAAAAJ",
+    "googleScholarSource": "web search (high confidence): Sagol School of Neuroscience, Tel Aviv University; consciousness and attention; ConTraSt database paper (Nature Human Behaviour 2022)"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 19,
+    "citations": 347,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2025-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2023-progressing-not-regressing-a-possible-solution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2024-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2021-spatial-cueing-effects-are-not-what",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirschhorn-2024-using-virtual-reality-to-induce-multi",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2021-how-are-theories-of-consciousness-empirically",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2025-individual-differences-do-not-mask-effects"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tom McClelland",
+  "identifiers": {
+    "orcid": "0000-0001-5956-1425",
+    "wikidata": "Q42533120",
+    "openalex": "A5004938253"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Cambridge",
+    "website": "http://www2.warwick.ac.uk/fac/soc/philosophy/people/mcclelland"
+  },
+  "metrics": {
+    "works": 55,
+    "citations": 716,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2019-mental-affordance-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2013-neo-russellian-ignorance-hypothesis-a-hybrid",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2022-gendered-affordance-perception-and-unequal-domestic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-2017-editorial-consciousness-and-inner-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2016-gappiness-and-the-case-for-liberalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2018-ensemble-representation-and-the-contents-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2022-perceptual-motivation-for-action",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclelland-2014-affording-introspection-an-alternative-model-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

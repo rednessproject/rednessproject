@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Strange Loops",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Douglas Hofstadter grounds consciousness, along with the self and free will, in strange loops: abstract, self-referential feedback loops in the brain's symbol system. The symbol for 'I' is the most central and complex of these. Through such recursive self-representation, people are described as self-perceiving, self-inventing patterns.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lieberson-1980-godel-escher-bach-an-eternal-golden",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-2008-i-am-a-strange-loop"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hofstadter-s-strange-loops"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

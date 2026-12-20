@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Duplication",
+  "position": 3,
+  "manipulates": {
+    "text": "Produce another instance of the same organization."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

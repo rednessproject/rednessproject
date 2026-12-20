@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Las meninas and the search for self-representation",
+  "year": 2008,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W3169271286",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uziel-awret"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Three-dimensional reach trajectories as a probe of real-time decision-making between multiple competing targets",
+  "year": 2014,
+  "venue": "Frontiers in Neuroscience",
+  "doi": "10.3389/fnins.2014.00215",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason P. Gallivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    }
+  ],
+  "citedByCount": 525,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

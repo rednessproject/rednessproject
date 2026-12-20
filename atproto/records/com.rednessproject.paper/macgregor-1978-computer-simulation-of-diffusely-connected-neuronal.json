@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computer simulation of diffusely-connected neuronal populations",
+  "year": 1978,
+  "venue": "Biological Cybernetics",
+  "doi": "10.1007/bf00337133",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Teresa A. McMullen"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

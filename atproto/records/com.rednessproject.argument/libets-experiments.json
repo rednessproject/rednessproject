@@ -1,0 +1,144 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Libet's Experiments",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Benjamin Libet et al., 1983",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "The relationship between neural preparation and the experienced intention to act."
+  },
+  "scenario": {
+    "text": "Participants flex a wrist whenever they feel like it while watching a fast clock, and afterwards report where the clock's dot was when they first felt the urge to move. EEG recordings show a readiness potential, a slow negative build-up first described by Hans Kornhuber and Lüder Deecke in 1965, beginning about 550 ms before the movement. Benjamin Libet and colleagues (1983) found that the reported urge came only about 200 ms before the movement, several hundred milliseconds after the readiness potential began.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 342,
+          "byteEnd": 356
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Libet concluded that the brain initiates voluntary actions before the person is aware of intending them, though consciousness might still veto an action in the final 200 ms.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Conscious veto (Benjamin Libet 1985): free will could operate as the power to stop an already initiated action, rather than to start it.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 30
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Stochastic accumulator (Aaron Schurger, Jacobo Sitt and Stanislas Dehaene 2012): the readiness potential can arise from averaging random neural fluctuations that happened to cross a threshold, so it need not reflect a decision made before awareness.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 24,
+            "byteEnd": 38
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 40,
+            "byteEnd": 51
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jacobo-sitt"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 56,
+            "byteEnd": 73
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Lateralised readiness potential (Patrick Haggard and Martin Eimer 1999): the reported time of the urge covaried with the lateralised readiness potential, specific to the hand used, rather than with the general readiness potential."
+    },
+    {
+      "text": "Longer-range prediction (Chun Siong Soon, Marcel Brass, Hans-Jochen Heinze and John-Dylan Haynes 2008): fMRI patterns predicted which of two buttons a person would press up to about 7-10 seconds before the reported decision, though only around 60% accurately."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "tests",
+      "claim": "Brain activity preparing a movement begins before the reported awareness of intending it, though whether this shows conscious will is idle is disputed."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1983-time-of-conscious-intention-to-act-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

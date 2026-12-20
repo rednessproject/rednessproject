@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dissociations of conscious and unconscious perception in TMS-induced blindsight",
+  "year": 2018,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2018.03.028",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Ro"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

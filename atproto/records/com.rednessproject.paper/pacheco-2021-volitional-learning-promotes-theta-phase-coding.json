@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Volitional learning promotes theta phase coding in the human hippocampus",
+  "year": 2021,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2021238118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Pacheco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Riccardo Zucca"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xerxes-d-arsiwalla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandro Príncipe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hui Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rodrigo Rocamora"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

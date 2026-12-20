@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Tactile Television",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Paul Bach-y-Rita, 1960s",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-bach-y-rita"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether visual-like experience can arise from information delivered through touch."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/paul-bach-y-rita"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rita-1969-vision-substitution-by-tactile-image-projection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

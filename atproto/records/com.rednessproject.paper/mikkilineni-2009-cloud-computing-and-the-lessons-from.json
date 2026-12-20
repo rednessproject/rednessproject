@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cloud Computing and the Lessons from the Past",
+  "year": 2009,
+  "venue": "IEEE International Conference on Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE)",
+  "doi": "10.1109/wetice.2009.14",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vijay M. Sarathy"
+    }
+  ],
+  "citedByCount": 91,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

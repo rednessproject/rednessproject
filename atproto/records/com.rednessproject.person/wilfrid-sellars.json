@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wilfrid Sellars",
+  "lifespan": "1912–1989",
+  "title": "Philosopher",
+  "institution": "University of Pittsburgh",
+  "bio": {
+    "text": "Raised the grain problem for identifying sensations with neural states.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 11,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-grain-problem"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q712462",
+    "openalex": "A5022825057",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wilfrid_Sellars"
+  },
+  "external": {
+    "description": "American philosopher (1912-1989)",
+    "institution": "University of Pittsburgh"
+  },
+  "metrics": {
+    "works": 140,
+    "citations": 7580,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihokhwk6isn3uh2wmmsmmtever577hhon7q3vhidxbqksikoofwhi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26247
+    },
+    "author": "S. Edgerton",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wilfrid_Sellars_Faculty_Photo.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1962-philosophy-and-the-scientific-image-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1956-empiricism-and-the-philosophy-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1963-philosophy-and-the-scientific-image-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1953-iii-inference-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1954-some-reflections-on-language-games",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1974-meaning-as-functional-classification-a-perspective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1969-language-as-thought-and-as-communication",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-2007-in-the-space-of-reasons-selected",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1981-i-the-lever-of-archimedes"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modulation of alpha oscillations by attention is predicted by hemispheric asymmetry of subcortical regions",
+  "year": 2024,
+  "venue": "eLife",
+  "doi": "10.7554/elife.91650.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tara-ghafari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cecilia Mazzetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly Garner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tjerk P. Gutteling"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ole-jensen"
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

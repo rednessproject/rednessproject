@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Harder Problem of Consciousness",
+  "year": 2002,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/3655621",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

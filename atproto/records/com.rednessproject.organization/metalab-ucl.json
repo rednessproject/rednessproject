@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "MetaLab",
+  "kind": "lab",
+  "institution": "University College London",
+  "institutionRor": [
+    "02jx3x895"
+  ],
+  "location": "London, United Kingdom",
+  "url": "http://metacoglab.org/",
+  "description": {
+    "text": "Stephen Fleming's metacognition lab; hosts ETHOS project leadership and management.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 48
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

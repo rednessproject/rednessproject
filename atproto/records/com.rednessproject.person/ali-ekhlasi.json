@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ali Ekhlasi",
+  "institution": "University of California, Irvine",
+  "identifiers": {
+    "openalex": "A5115980007",
+    "googleScholar": "8BVLADcAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of California Irvine, Cognitive Sciences; computational neuroscience (other same-name profiles are a dermatologist and an environmental engineer)"
+  },
+  "external": {
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 26,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shuster-2025-rem-refines-and-rescues-memory-representations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morehouse-2026-menstrual-cycle-dynamics-shape-sleep-spindle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/adekoya-2025-sleep-dependent-working-memory-across-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morehouse-2025-how-does-the-menstrual-cycle-affect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekhlasi-2025-sex-hormones-shape-spindle-activity-across",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chen-2025-rem-eeg-events-are-modulated-by"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

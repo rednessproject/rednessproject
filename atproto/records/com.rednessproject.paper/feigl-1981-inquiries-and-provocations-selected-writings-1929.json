@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inquiries and Provocations: Selected Writings 1929–1974",
+  "year": 1981,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-010-9426-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "citedByCount": 118,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

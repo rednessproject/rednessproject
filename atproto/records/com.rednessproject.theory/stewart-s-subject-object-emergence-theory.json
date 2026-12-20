@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Subject-Object Emergence Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "John E. Stewart proposes that consciousness evolved because a subsystem in which a Subject continuously inspects depictive images of body and environment, the Object, can guide new movements by real-time feedback instead of slow trial and error. Inspection makes the images light up, and selection tunes them for usefulness. Recursively, one Subject's processes become Object for a higher Subject, giving abstract thought in humans. He suggests tests using robots and self-observation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-e-stewart"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-e-stewart"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/stewart-s-subject-object-emergence-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Phenomenal Judgment Paradox",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "David Chalmers, 1996",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If zombies make the same judgments about consciousness as humans, why trust our own phenomenal judgments?",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 3,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/causal-decoupling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

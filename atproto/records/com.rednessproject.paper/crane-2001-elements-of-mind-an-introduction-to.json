@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Elements of Mind: An Introduction to the Philosophy of Mind",
+  "year": 2001,
+  "venue": "UCL Discovery (University College London)",
+  "openalex": "W367224456",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-crane"
+    }
+  ],
+  "citedByCount": 320,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

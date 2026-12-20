@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Long-term dynamics of CA1 hippocampal place codes",
+  "year": 2013,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.3329",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurie D. Burns"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric D. Cocker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Otto Hamel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kunal K Ghosh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lacey J. Kitch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1276,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

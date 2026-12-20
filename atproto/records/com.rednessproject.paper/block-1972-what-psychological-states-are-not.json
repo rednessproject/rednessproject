@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Psychological States are Not",
+  "year": 1972,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2183991",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerry A. Fodor"
+    }
+  ],
+  "citedByCount": 617,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

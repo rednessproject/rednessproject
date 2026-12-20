@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kwangjun Lee",
+  "institution": "University of Amsterdam",
+  "identifiers": {
+    "orcid": "0009-0006-6198-5992",
+    "openalex": "A5071085498",
+    "googleScholar": "MDg5IpcAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Amsterdam; computational neuroscience, predictive coding, consciousness"
+  },
+  "external": {
+    "institution": "Netherlands Institute for Neuroscience"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 53,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2024-predictive-coding-with-spiking-neurons-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2025-cortical-networks-with-multiple-interneuron-types",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brucklacher-2024-predictive-processing-in-neuroscience-computational-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2025-predictive-processing-neurorepresentationalism-and-the-trouble-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2026-computational-architecture-incorporating-shallow-brain-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2026-toward-biologically-plausible-predictive-coding-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2022-spiking-neural-networks-for-predictive-coding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

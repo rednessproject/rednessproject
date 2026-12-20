@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yingxu Wang",
+  "identifiers": {
+    "orcid": "0000-0003-0445-3632",
+    "openalex": "A5012322217"
+  },
+  "external": {
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence"
+  },
+  "metrics": {
+    "works": 603,
+    "citations": 12912,
+    "hIndex": 57,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2007-cognitive-process-of-decision-making",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2008-on-the-cognitive-process-of-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2007-theoretical-framework-of-cognitive-informatics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2006-layered-reference-model-of-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fang-2025-comprehensive-survey-of-self-evolving-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2003-on-cognitive-informatics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2002-real-time-process-algebra-rtpa",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2006-cognitive-informatics-models-of-the-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Room for Thinking—The Spatial Dimension of Waldorf Education",
+  "year": 2014,
+  "venue": "NVA (Nasjonalt vitenarkiv)",
+  "openalex": "W2172138516",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margunn Bjørnholt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Natural Behavior Debate: Two Conceptions of Animal Welfare",
+  "year": 2019,
+  "venue": "Journal of Applied Animal Welfare Science",
+  "doi": "10.1080/10888705.2019.1672552",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+    }
+  ],
+  "citedByCount": 137,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

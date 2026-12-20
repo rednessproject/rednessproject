@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Morphic Fields",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Sheldrake proposes that every self-organizing system, from cells to ant colonies, flocks and societies, has its own morphic field that shapes its form and behavior. These fields organize activity, carry collective memory and habits through morphic resonance, and keep group members connected non-locally. He suggests telepathy and other psi effects arise naturally from mental fields that extend beyond the brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-sheldrake"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rupert-sheldrake"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-resonance-and-morphic-fields-an-introductionhttps",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-2011-presence-of-the-past-morphic-resonance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-2013-sense-of-being-stared-at-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sheldrake-s-morphic-fields"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

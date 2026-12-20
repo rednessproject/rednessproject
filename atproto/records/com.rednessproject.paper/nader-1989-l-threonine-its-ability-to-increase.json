@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "L-threonine : its ability to increase glycine mediated neurotransmission and suppress spasticity",
+  "year": 1989,
+  "venue": "DSpace@MIT (Massachusetts Institute of Technology)",
+  "openalex": "W2242921296",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

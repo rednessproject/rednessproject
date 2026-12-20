@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Treatise of Human Nature",
+  "year": 1739,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-hume"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

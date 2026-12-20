@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Wallace",
+  "identifiers": {
+    "orcid": "0000-0003-2385-5979",
+    "wikidata": "Q112476267",
+    "openalex": "A5031761422"
+  },
+  "external": {
+    "description": "philosopher of physics (1976–)",
+    "institution": "University of Pittsburgh",
+    "website": "https://sites.pitt.edu/~dmw121/"
+  },
+  "metrics": {
+    "works": 94,
+    "citations": 5545,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2012-emergent-multiverse-quantum-theory-according-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/greaves-2006-justifying-conditionalization-conditionalization-maximizes-expected",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2010-quantum-mechanics-on-spacetime-i-spacetime",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2003-everett-and-structure",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2003-everettian-rationality-defending-deutschs-approach-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2007-quantum-probability-from-subjective-likelihood-improving",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saunders-2008-branching-and-uncertainty",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-2011-taking-particle-physics-seriously-a-critique"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

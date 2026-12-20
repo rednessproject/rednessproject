@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ajahn Brahm’s Insightful “Fruit Salad Simile” and the Essence of “Non-self”",
+  "year": 2021,
+  "venue": "Academia Letters",
+  "doi": "10.20935/al3603",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wenge-huang"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

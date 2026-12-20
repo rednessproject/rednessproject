@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shaun Gallagher",
+  "identifiers": {
+    "orcid": "0000-0002-3147-9929",
+    "wikidata": "Q7490851",
+    "openalex": "A5029669651",
+    "googleScholar": "B1gMcHkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Shaun_Gallagher"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Roma Tre University"
+  },
+  "metrics": {
+    "works": 606,
+    "citations": 36478,
+    "hIndex": 78,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih7di4lddhem4mexsco5j2ixxoekpx52y7mg3fpdoc6j376sqrjuq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31529
+    },
+    "author": "Micahg",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ShaunGallagher.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2005-how-the-body-shapes-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2000-philosophical-conceptions-of-the-self-implications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/newen-2018-oxford-handbook-of-4e-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2017-enactivist-interventions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2007-phenomenological-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaegher-2010-can-social-interaction-constitute-social-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2008-direct-perception-in-the-intersubjective-context",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-1992-hermeneutics-and-education"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

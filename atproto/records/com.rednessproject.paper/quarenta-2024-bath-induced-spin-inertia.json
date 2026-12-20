@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bath-Induced Spin Inertia",
+  "year": 2024,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.133.136701",
+  "openalex": "W4402762986",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Gaspar Quarenta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mithuss Tharmalingam"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-ludwig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Y. Yuan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lukasz Karwacki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin C. Verstraten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. A. Duine"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Magnetoencephalography for brain electrophysiology and imaging",
+  "year": 2017,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4504",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sylvain-baillet"
+    }
+  ],
+  "citedByCount": 1200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

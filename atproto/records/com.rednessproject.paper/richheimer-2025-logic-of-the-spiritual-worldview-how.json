@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Logic of the Spiritual Worldview: How the Idea that Consciousness is the Ground Substance of Creation Explains just about Everything",
+  "year": 2025,
+  "url": "https://www.amazon.com/LOGIC-SPIRITUAL-WORLDVIEW-CONSCIOUSNESS-EVERYTHING-ebook/dp/B0F88Q37MZ",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-richheimer"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

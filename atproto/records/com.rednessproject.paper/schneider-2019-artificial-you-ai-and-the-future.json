@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Artificial You: AI and the Future of Your Mind",
+  "year": 2019,
+  "venue": "Princeton University Press",
+  "doi": "10.1515/9780691197777",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

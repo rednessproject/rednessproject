@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Scaling",
+  "position": 6,
+  "manipulates": {
+    "text": "Change size, complexity or number of components."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

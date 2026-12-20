@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 5,
+  "role": "founding board member; classified papers added after the 2022 paper",
+  "section": "Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "joined": "2022",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

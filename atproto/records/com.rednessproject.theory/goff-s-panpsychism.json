@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Philip Goff starts from the premise that science could never show that consciousness does not exist and argues that consciousness is a fundamental and ubiquitous feature of the physical world. He wants science to reintegrate consciousness into its foundations rather than limit itself to quantitative description. His version is a hybrid in which experiences emerge weakly but subjects emerge strongly, leaning toward cosmopsychism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2024-how-exactly-does-panpsychism-explain-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2019-did-the-universe-design-itself",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2019-galileos-error-foundations-for-a-new"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/goff-s-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

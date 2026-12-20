@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention and Interoception Alter Perceptual and Neural Pain Signatures-A Case Study",
+  "year": 2024,
+  "venue": "Journal of Pain Research",
+  "doi": "10.2147/jpr.s449173",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-niedernhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joaquim Streicher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bigna Lenggenhager"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effects of Pulsed-Wave Chromotherapy and Guided Relaxation on the Theta-Alpha Oscillation During Arrest Reaction",
+  "year": 2022,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2022.792872",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathieu Petieau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cédric Simar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Zarka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana-Maria Cebolla"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

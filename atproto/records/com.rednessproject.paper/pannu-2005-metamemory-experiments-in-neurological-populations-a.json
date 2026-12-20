@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Metamemory Experiments in Neurological Populations: A Review",
+  "year": 2005,
+  "venue": "Neuropsychology Review",
+  "doi": "10.1007/s11065-005-7091-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jasmeet Kaur Pannu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    }
+  ],
+  "citedByCount": 292,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

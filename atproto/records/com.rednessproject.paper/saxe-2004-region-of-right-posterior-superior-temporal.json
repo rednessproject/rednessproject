@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A region of right posterior superior temporal sulcus responds to observed intentional actions",
+  "year": 2004,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2004.04.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca R. Saxe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. K. Xiao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Ian Perrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nancy Kanwisher"
+    }
+  ],
+  "citedByCount": 497,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural engagement with online educational videos predicts learning performance for individual students",
+  "year": 2018,
+  "venue": "Neurobiology of Learning and Memory",
+  "doi": "10.1016/j.nlm.2018.06.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Syd Cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jens Madsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gad Touchan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denise A. Robles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stella F. A. Lima"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-henin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 132,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

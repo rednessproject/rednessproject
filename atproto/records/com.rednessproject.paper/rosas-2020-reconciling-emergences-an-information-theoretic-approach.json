@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reconciling emergences: An information-theoretic approach to identify causal emergence in multivariate data",
+  "year": 2020,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1008289",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro A. M. Mediano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henrik Jeldtoft Jensen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-barrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin Lester Carhart-Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 234,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

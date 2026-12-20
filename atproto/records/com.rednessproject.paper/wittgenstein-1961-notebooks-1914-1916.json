@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Notebooks, 1914-1916",
+  "year": 1961,
+  "openalex": "W1539906741",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+    }
+  ],
+  "citedByCount": 440,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

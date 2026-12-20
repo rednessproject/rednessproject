@@ -1,0 +1,94 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Explanatory Gap",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Joseph Levine, 1983",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether any physical or functional account of a mental state can explain why that state feels the way it does."
+  },
+  "scenario": {
+    "text": "Compare two identifications. Heat is the motion of molecules: once you know what molecular motion does, it is clear why it plays the role of heat, and there is nothing left to explain. Pain is the firing of C-fibres: even with a complete account of what C-fibres do, it remains intelligible to ask why that firing feels like this, or feels like anything."
+  },
+  "conclusion": {
+    "text": "Joseph Levine concluded that psychophysical identities, even if true, leave an explanatory gap that physical-to-physical identities do not. He treated the gap as an epistemic problem about our understanding, not as proof that the mind is non-physical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "David Chalmers (1996) turned the gap into a metaphysical argument: if the physical facts do not entail the phenomenal facts, zombies are conceivable and physicalism is false.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 125,
+            "byteEnd": 132
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Defenders of the phenomenal concept strategy, such as Brian Loar (1990), argue that the gap comes from the special concepts we use to think about our own experiences, not from any extra fact in the world."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: even if pain is C-fibre firing, nothing in the physical story explains why it feels painful rather than some other way or no way at all."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1983-materialism-and-qualia-the-explanatory-gap"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

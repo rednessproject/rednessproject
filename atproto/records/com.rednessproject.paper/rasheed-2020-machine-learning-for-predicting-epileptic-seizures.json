@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Machine Learning for Predicting Epileptic Seizures Using EEG Signals: A Review",
+  "year": 2020,
+  "venue": "IEEE Reviews in Biomedical Engineering",
+  "doi": "10.1109/rbme.2020.3008792",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Khansa Rasheed"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adnan Qayyum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Junaid Qadir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shobi Sivathamboo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Kwan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Levin Kuhlmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 515,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

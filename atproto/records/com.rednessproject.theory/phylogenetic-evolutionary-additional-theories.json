@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phylogenetic/Evolutionary Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "This section collects further theories from several authors that explain consciousness in terms of evolution across species. The entry gives no detail beyond grouping them under the phylogenetic and evolutionary heading."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/phylogenetic-evolutionary-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

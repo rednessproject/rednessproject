@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Disjunctivism: Perception, Action, Knowledge",
+  "year": 2008,
+  "doi": "10.1093/acprof:oso/9780199231546.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haddock, Adrian"
+    }
+  ],
+  "citedByCount": 342,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

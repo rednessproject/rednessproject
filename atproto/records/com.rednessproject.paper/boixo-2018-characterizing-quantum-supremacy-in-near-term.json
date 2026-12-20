@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Characterizing quantum supremacy in near-term devices",
+  "year": 2018,
+  "venue": "Nature Physics",
+  "doi": "10.1038/s41567-018-0124-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Boixo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergei V. Isakov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vadim Smelyanskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan Babbush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nan Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiang Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1714,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

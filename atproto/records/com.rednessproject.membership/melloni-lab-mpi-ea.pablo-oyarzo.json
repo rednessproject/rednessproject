@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/melloni-lab-mpi-ea",
+  "position": 4,
+  "role": "member",
+  "joined": "2024",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

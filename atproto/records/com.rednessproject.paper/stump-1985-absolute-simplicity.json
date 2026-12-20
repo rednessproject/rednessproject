@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Absolute Simplicity",
+  "year": 1985,
+  "venue": "Faith and Philosophy",
+  "doi": "10.5840/faithphil19852449",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Norman Kretzmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "The Society of Christian Philosophers"
+    }
+  ],
+  "citedByCount": 197,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

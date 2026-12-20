@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Information and Entropy",
+  "year": 2007,
+  "venue": "International Journal of Theoretical Physics",
+  "doi": "10.1007/s10773-006-9245-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "citedByCount": 120,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

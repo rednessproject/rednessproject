@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Humans incorporate attention-dependent uncertainty into perceptual decisions and confidence",
+  "year": 2018,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1717720115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William T. Adler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Ji Ma"
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variational Dropout and the Local Reparameterization Trick.",
+  "year": 2015,
+  "venue": "neural information processing systems",
+  "openalex": "W2573360526",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nika Haghtalab"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ariel D. Procaccia"
+    }
+  ],
+  "citedByCount": 638,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

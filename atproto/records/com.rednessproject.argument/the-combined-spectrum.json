@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Combined Spectrum",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Derek Parfit, 1984",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether identity has a determinate boundary when physical and psychological properties are gradually altered together."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Identity may have no sharp boundary: in some cases whether it is still the same person is an empty question."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-physical-spectrum",
+      "relation": "variant-of"
+    },
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-psychological-spectrum",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The ‘laws’ of binocular rivalry: 50 years of Levelt’s propositions",
+  "year": 2015,
+  "venue": "Vision Research",
+  "doi": "10.1016/j.visres.2015.02.019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Christiaan Klink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Willem J. M. Levelt"
+    }
+  ],
+  "citedByCount": 212,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

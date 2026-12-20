@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Not with a \"zap\" but with a \"beep\": Measuring the origins of perinatal experience",
+  "year": 2023,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2023.120057",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frohlich J, Bayne T, Crone JS, DallaVecchia A, Kirkeby-Hinrup A, Mediano PAM, Moser J, Talar K, Gharabaghi A, Preissl H"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Behavioral Priming: It's All in the Mind, but Whose Mind?",
+  "year": 2012,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0029081",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stéphane Doyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivier Klein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cora-Lise Pichon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    }
+  ],
+  "citedByCount": 856,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

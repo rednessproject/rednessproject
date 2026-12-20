@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimal universal and state-dependent quantum cloning",
+  "year": 1998,
+  "venue": "Physical Review A",
+  "doi": "10.1103/physreva.57.2368",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dagmar Bruß"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Peter Divincenzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Artur K. Ekert"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chiara Macchiavello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John A. Smolin"
+    }
+  ],
+  "citedByCount": 596,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

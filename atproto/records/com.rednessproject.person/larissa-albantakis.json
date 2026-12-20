@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Larissa Albantakis",
+  "identifiers": {
+    "orcid": "0000-0003-1000-9917",
+    "wikidata": "Q41047765",
+    "openalex": "A5088756569"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 68,
+    "citations": 4794,
+    "hIndex": 27,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2014-from-the-phenomenology-to-the-mechanisms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2023-integrated-information-theory-iit-40-formulating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2013-quantifying-causal-emergence-shows-that-macro",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deco-2012-brain-mechanisms-for-perceptual-and-reward",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2016-can-the-macro-beat-the-micro",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mayner-2018-pyphi-a-toolbox-for-integrated-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2014-evolution-of-integrated-causal-structures-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2019-what-caused-what-a-quantitative-account"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

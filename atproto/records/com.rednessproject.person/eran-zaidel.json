@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eran Zaidel",
+  "identifiers": {
+    "openalex": "A5028350912"
+  },
+  "external": {
+    "institution": "University of California, Los Angeles"
+  },
+  "metrics": {
+    "works": 174,
+    "citations": 11498,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aboitiz-1992-fiber-composition-of-the-human-corpus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uddin-2005-self-face-recognition-activates-a-frontoparietal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zaidel-1976-auditory-vocabulary-of-the-right-hemisphere",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clarke-1994-anatomical-behavioral-relationships-corpus-callosum-morphometry",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zadeh-2006-lateralization-of-the-human-mirror-neuron",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1979-self-recognition-and-social-awareness-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uddin-2006-rtms-to-the-right-inferior-parietal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zadeh-2002-lateralization-in-motor-facilitation-during-action"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

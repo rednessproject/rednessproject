@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Long-range dichoptic interactions in the human visual cortex in the region corresponding to the blind spot",
+  "year": 1994,
+  "venue": "Vision Research",
+  "doi": "10.1016/0042-6989(94)90295-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis Michael Levi"
+    }
+  ],
+  "citedByCount": 74,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

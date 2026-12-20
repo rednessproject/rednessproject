@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of app-based mindfulness on extinction recall – a 7T-fMRI study",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-026-45569-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes Björkstrand"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emil-olsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "O. Clancy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan Möller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isabella M Björkman-Burtscher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nishika Raheja"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

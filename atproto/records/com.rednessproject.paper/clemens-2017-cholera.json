@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cholera",
+  "year": 2017,
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(17)30559-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John David Clemens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gopinath Balakrish Nair"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tahmeed Ahmed"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Firdausi Qadri"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    }
+  ],
+  "citedByCount": 473,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "TRANSCRANIAL MAGNETIC STIMULATION (TMS) FOR MAJOR DEPRESSION: A MULTISITE, NATURALISTIC, OBSERVATIONAL STUDY OF ACUTE TREATMENT OUTCOMES IN CLINICAL PRACTICE",
+  "year": 2012,
+  "venue": "Depression and Anxiety",
+  "doi": "10.1002/da.21969",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linda L. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip G. Janicak"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terrence A. Boyadjis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David G. Brock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian A. Cook"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 433,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

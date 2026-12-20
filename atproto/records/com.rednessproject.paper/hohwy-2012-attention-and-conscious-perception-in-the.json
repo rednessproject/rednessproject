@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention and Conscious Perception in the Hypothesis Testing Brain",
+  "year": 2012,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2012.00096",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "citedByCount": 463,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

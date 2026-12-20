@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious Model of Particle Physics: The Grand Theory Unifying Local and Non-Local Realities",
+  "year": 2024,
+  "venue": "Journal of Physics Conference Series",
+  "doi": "10.1088/1742-6596/2701/1/012110",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

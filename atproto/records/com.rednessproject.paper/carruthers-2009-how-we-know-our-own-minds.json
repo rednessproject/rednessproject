@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How we know our own minds: The relationship between mindreading and metacognition",
+  "year": 2009,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x09000545",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    }
+  ],
+  "citedByCount": 737,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

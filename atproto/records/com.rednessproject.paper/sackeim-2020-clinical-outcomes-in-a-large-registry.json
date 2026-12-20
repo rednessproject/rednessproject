@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clinical outcomes in a large registry of patients with major depressive disorder treated with Transcranial Magnetic Stimulation",
+  "year": 2020,
+  "venue": "Journal of Affective Disorders",
+  "doi": "10.1016/j.jad.2020.08.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harold A. Sackeïm"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linda L. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd M. Hutton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Miriam Mina"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth P. Pages"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

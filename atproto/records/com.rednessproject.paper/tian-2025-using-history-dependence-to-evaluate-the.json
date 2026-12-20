@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Using history dependence to evaluate the richness of representations supporting awareness (Experiment 1 preregistration)",
+  "year": 2025,
+  "venue": "OSF preregistration",
+  "url": "https://www.arc-ethos.org/s/ETHOS-Preregistration-Exp-1.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karen-tian"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/angela-shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

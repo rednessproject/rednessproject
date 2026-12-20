@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Online data storage using implicit security",
+  "year": 2009,
+  "venue": "Information Sciences",
+  "doi": "10.1016/j.ins.2009.05.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abhishek Parakh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "citedByCount": 129,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

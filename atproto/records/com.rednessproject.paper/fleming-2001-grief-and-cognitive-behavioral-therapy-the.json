@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Grief and cognitive–behavioral therapy: The reconstruction of meaning.",
+  "year": 2001,
+  "venue": "American Psychological Association eBooks",
+  "doi": "10.1037/10436-027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Robinson"
+    }
+  ],
+  "citedByCount": 62,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

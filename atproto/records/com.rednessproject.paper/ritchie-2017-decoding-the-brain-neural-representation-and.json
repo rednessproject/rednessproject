@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decoding the Brain: Neural Representation and the Limits of Multivariate Pattern Analysis in Cognitive Neuroscience",
+  "year": 2017,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1093/bjps/axx023",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Brendan Ritchie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Michael Kaplan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+    }
+  ],
+  "citedByCount": 186,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

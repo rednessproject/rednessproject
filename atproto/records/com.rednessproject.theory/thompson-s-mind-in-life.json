@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind in Life",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Evan Thompson argues that mind and life are deeply continuous: wherever there is life there is mind, and developed forms of mind belong to living beings. Both share formal and organizational properties, with mind showing an enriched version of those found in life. Consciousness is said to come from the same self-organizing, embodied processes that make organisms autonomous.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thompson-2007-mind-in-life-biology-phenomenology-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/thompson-s-mind-in-life"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

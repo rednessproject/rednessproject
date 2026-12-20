@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why are small and large numbers enumerated differently? A limited-capacity preattentive stage in vision.",
+  "year": 1994,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.101.1.80",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lana Mae Trick"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 1143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

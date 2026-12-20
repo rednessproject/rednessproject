@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Working Memory Has Better Fidelity Than Long-Term Memory: The Fidelity Constraint Is Not a General Property of Memory After All",
+  "year": 2018,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797618813538",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roy Luria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrei R. Teodorescu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ron Hajaj"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonatan Goshen‐Gottstein"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

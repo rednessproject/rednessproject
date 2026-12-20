@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Aperiodic brain activity and response to anesthesia vary in disorders of consciousness",
+  "year": 2023,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2023.120154",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlotte Maschke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Mark Owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karim Jerbi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefanie Blain‐Moraes"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

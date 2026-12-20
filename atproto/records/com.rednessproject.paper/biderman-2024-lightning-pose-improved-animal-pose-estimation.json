@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools",
+  "year": 2024,
+  "venue": "Nature Methods",
+  "doi": "10.1038/s41592-024-02319-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew R Whiteway"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cole Hurwitz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Greenspan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert S. Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ankit Vishnubhotla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 122,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

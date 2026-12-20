@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical depth profiles in primary visual cortex for illusory and imaginary experiences",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-024-45065-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johanna Bergmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucy-petro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clement-abbatecola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Min S. Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Morgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

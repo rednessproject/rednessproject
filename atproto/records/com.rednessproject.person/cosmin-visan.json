@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Cosmin Vișan",
+  "identifiers": {
+    "openalex": "A5076367881"
+  },
+  "external": {
+    "institution": "European Organization for Nuclear Research"
+  },
+  "metrics": {
+    "works": 18,
+    "citations": 20,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2017-self-referential-aspect-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2020-telepathy-a-real-world-experiment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2020-on-the-phenomenon-of-unification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2019-quale-of-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2017-emergent-structure-of-consciousness-part-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2014-is-qualia-meaning-or-understanding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2024-funny-stuff",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2023-how-self-reference-builds-the-world-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

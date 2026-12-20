@@ -1,0 +1,21 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Lugten",
+  "identifiers": {
+    "orcid": "0009-0007-6744-8618",
+    "openalex": "A5094243923"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 5,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lugten-2024-how-entropy-explains-the-emergence-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lugten-2026-disinhibition-a-conceptual-hypothesis-to-explain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lugten-2026-consideration-of-hegels-philosophy-according-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lugten-2025-inner-speech-self-regulation-and-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

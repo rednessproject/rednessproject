@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reduced sleep in Drosophila Shaker mutants",
+  "year": 2005,
+  "venue": "Nature",
+  "doi": "10.1038/nature03486",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Bushey"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sean-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reto Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Kreber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barry Ganetzky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 506,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

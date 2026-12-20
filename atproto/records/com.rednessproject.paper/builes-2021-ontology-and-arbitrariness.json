@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ontology and Arbitrariness",
+  "year": 2021,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048402.2021.1931377",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-builes"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

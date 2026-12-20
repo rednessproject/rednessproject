@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Blurry topography for precise target-distance computations in the auditory cortex of echolocating bats",
+  "year": 2013,
+  "venue": "Nature Communications",
+  "doi": "10.1038/ncomms3587",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvio Macías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marianne Vater"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cornelia Voss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emanuel C. Mora"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred Kössl"
+    }
+  ],
+  "citedByCount": 52,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Accuracy and interpretability trade-offs in machine learning applied to safer gambling",
+  "year": 2016,
+  "venue": "CEUR Workshop Proceedings",
+  "openalex": "W2577904858",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanjoy Sarkar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tillman Weyde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Artur d’Avila Garcez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg Slabaugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simo Dragičević"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

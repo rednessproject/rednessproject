@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jeff Sebo",
+  "institution": "New York University",
+  "account": "did:plc:sgvavy4v2zw7dpff5vvhucp3",
+  "social": {
+    "bluesky": "jeffsebo.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8997-3217",
+    "openalex": "A5092795500"
+  },
+  "external": {
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 662,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sebo-2023-moral-consideration-for-ai-systems-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2025-is-there-a-tension-between-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ghose-2024-case-for-animal-friendly-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2026-emotional-alignment-design-policy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sebo-2026-moral-circle-explosion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sebo-2026-ant-you-can-save",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/caviola-2026-ml-community-must-prepare-for-ai"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

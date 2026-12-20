@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Unreliability of Naive Introspection",
+  "year": 2008,
+  "venue": "The Philosophical Review",
+  "doi": "10.1215/00318108-2007-037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    }
+  ],
+  "citedByCount": 817,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

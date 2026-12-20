@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Divergence‐free Upwind Code for Multidimensional Magnetohydrodynamic Flows",
+  "year": 1998,
+  "venue": "The Astrophysical Journal",
+  "doi": "10.1086/306481",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dongsu Ryu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Miniati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. W. Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    }
+  ],
+  "citedByCount": 264,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

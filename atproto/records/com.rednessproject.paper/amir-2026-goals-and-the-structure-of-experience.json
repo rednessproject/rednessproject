@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Goals and the structure of experience",
+  "year": 2026,
+  "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+  "doi": "10.1098/rsta.2025.0004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stas Tiomkin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angela Langdon"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

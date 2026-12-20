@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher Noël",
+  "account": "did:plc:5t54eweoltrkzc4yukmrlvvm",
+  "social": {
+    "bluesky": "sasquatchtime.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/sasquatchtime.bsky.social (bio: writer on psychic/spiritual phenomena, UAPs, Sasquatch; no posts)",
+      "confidence": "medium"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

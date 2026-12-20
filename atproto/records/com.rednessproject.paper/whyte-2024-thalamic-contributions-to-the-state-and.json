@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamic contributions to the state and contents of consciousness",
+  "year": 2024,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2024.04.019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelle J. Redinbaugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M. Shine"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann"
+    }
+  ],
+  "citedByCount": 131,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evolution experiments with an artificial ecosystem",
+  "year": 1970,
+  "venue": "Journal of Theoretical Biology",
+  "doi": "10.1016/0022-5193(70)90077-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Conrad"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 107,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

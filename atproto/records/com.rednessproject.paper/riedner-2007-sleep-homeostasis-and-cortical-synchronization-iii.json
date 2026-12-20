@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep Homeostasis and Cortical Synchronization: III. A High-Density EEG Study of Sleep Slow Waves in Humans",
+  "year": 2007,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/30.12.1643",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladyslav V. Vyazovskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reto Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve K. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 490,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

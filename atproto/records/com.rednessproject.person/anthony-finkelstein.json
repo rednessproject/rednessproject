@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Anthony Finkelstein",
+  "account": "did:plc:ajvtfx3xya45edywejtgnqye",
+  "social": {
+    "bluesky": "profserious.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2167-9844",
+    "wikidata": "Q4772511",
+    "openalex": "A5043269024",
+    "googleScholar": "n8xuCVkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Finkelstein"
+  },
+  "external": {
+    "description": "British software engineer (born 1959)",
+    "institution": "The Alan Turing Institute",
+    "website": "https://finkelstein.uk/"
+  },
+  "metrics": {
+    "works": 386,
+    "citations": 11700,
+    "hIndex": 53,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifi34yd33s6rgers47rz53ysox474ah7yhkhzgjbckx2imetskggq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 17554
+    },
+    "author": "Voice of America",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E4%BC%A6%E6%95%A6%E5%A4%A7%E5%AD%A6%E5%9F%8E%E5%B8%82%E5%AD%A6%E9%99%A2%E9%99%A2%E9%95%BF%E8%8A%AC%E5%85%8B%E6%96%AF%E5%9D%A6.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheng-2009-software-engineering-for-self-adaptive-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finkelstein-1992-viewpoints-a-framework-for-integrating-multiple",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nuseibeh-1994-framework-for-expressing-the-relationships-between",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finkelstein-1994-inconsistency-handling-in-multiperspective-specifications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jansen-2009-sense-of-community-a-research-agenda",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharp-1999-stakeholder-identification-in-the-requirements-engineering",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nentwich-2002-xlinkit-a-consistency-checking-and-smart",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hinch-2021-openabm-covid19-an-agent-based-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

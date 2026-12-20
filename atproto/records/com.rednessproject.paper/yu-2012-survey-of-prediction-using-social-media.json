@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Survey of Prediction Using Social Media",
+  "year": 2012,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1203.1647",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sheng Yu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "citedByCount": 148,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

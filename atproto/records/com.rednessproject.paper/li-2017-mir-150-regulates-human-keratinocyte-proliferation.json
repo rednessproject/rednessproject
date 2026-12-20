@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "MiR-150 regulates human keratinocyte proliferation in hypoxic conditions through targeting HIF-1α and VEGFA: Implications for psoriasis treatment",
+  "year": 2017,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0175459",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yongjian Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan Su"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiang Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guiying Zhang"
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

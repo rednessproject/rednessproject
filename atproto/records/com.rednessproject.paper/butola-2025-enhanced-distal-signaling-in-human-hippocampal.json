@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Enhanced Distal Signaling in Human Hippocampal Neurons despite Lower Intrinsic Excitability",
+  "year": 2025,
+  "venue": "Research Square",
+  "doi": "10.21203/rs.3.rs-7820914/v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tanvi Butola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Robert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Buyong Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Werner Doyle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabliha Hussain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cheng Gong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

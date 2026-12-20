@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is Sleep Essential?",
+  "year": 2008,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.0060216",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 850,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Presenting Experience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Meinong turned Brentano's idea of intentionality into a systematic theory of how experience can be directed at anything at all, whether existing, possible, fictional, incomplete or impossible. Consciousness consists of distinct acts and psychological contents that reveal objects without bringing them into being or needing them to exist.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alexius-meinong"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alexius-meinong"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/meinongs-self-presenting-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

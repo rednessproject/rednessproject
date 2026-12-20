@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neurogenesis in the Neocortex of Adult Primates",
+  "year": 1999,
+  "venue": "Science",
+  "doi": "10.1126/science.286.5439.548",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Gould"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alison J. Reeves"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles G. Gross"
+    }
+  ],
+  "citedByCount": 1493,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

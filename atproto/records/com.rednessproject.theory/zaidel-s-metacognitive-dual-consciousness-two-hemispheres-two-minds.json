@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Metacognitive Dual Consciousness: Two Hemispheres, Two Minds",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Eran Zaidel joins a metacognitive account of consciousness with the claim that each cerebral hemisphere can host its own conscious system, with separate perception, memory, language and personality, and that everyone is intermittently a split brain. Evidence from the speechless right hemisphere challenges linking consciousness to speech. Subjective experience involves representing one's own cognitive processing, comes in degrees and could exist in suitably programmed computers, though inferring distinct subjects from hemispheric differences needs further support.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/zaidel-s-metacognitive-dual-consciousness-two-hemispheres-two-minds"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

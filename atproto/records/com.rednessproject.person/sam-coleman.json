@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sam Coleman",
+  "identifiers": {
+    "orcid": "0000-0003-0691-8261",
+    "openalex": "A5055325997"
+  },
+  "external": {
+    "institution": "University of Hertfordshire"
+  },
+  "metrics": {
+    "works": 41,
+    "citations": 1208,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2013-real-combination-problem-panpsychism-micro-subjects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2016-panpsychism-contemporary-perspectives",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2012-mental-chemistry-combination-for-panpsychists",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2016-panpsychism-and-neutral-monism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2015-neuro-cosmology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2006-being-realistic-why-physicalism-may-entail",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alter-2019-russellian-monism-and-mental-causation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coleman-2015-quotational-higher-order-thought-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

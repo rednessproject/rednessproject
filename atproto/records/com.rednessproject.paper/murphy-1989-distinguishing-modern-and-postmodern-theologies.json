@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "DISTINGUISHING MODERN AND POSTMODERN THEOLOGIES",
+  "year": 1989,
+  "venue": "Modern Theology",
+  "doi": "10.1111/j.1468-0025.1989.tb00191.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nancey-murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Wm. McClendon"
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

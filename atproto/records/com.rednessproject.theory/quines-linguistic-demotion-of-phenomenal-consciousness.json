@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Linguistic Demotion of Phenomenal Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "W.V.O. Quine did not propose a theory of phenomenal consciousness, but his philosophy of language provides tools for lowering its status. He does not deny qualia; he treats them as second-grade, acceptable in everyday speech but excluded from the extensional, public language that he believes must describe the true structure of reality.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/quines-linguistic-demotion-of-phenomenal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

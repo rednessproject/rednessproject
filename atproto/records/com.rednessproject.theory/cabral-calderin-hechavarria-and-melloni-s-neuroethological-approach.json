@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neuroethological Approach",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "This neuroethological framework widens consciousness research beyond human-focused studies that rely on verbal report. It takes a comparative, cross-species and developmental approach that considers the ecological, evolutionary, developmental and neural variety of conscious phenomena."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuranny-cabral-calderin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2025-towards-a-neuroethological-approach-to-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cabral-calderin-hechavarria-and-melloni-s-neuroethological-approach"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

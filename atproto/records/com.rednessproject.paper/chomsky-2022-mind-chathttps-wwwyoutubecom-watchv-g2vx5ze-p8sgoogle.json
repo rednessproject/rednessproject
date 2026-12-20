@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind Chathttps://www.youtube.com/watch?v=g2Vx5Ze_p8sGoogle Scholar",
+  "year": 2022,
+  "url": "https://edwardfeser.blogspot.com/2010/06/chomsky-on-mind-body-problem.html",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/noam-chomsky"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

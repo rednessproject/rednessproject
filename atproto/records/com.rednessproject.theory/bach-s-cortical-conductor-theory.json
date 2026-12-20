@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cortical Conductor Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Joscha Bach's cortical conductor theory gives consciousness a functional explanation: cortical structures are shaped by reward-driven learning, and a prefrontal \"conductor\" coordinates cortical activity and keeps a record for reflection. Consciousness is the memory of what this conductor last attended to and integrated, so experience is a recall of recent states rather than something lived in real time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2019-cortical-conductor-theory-towards-addressing-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bach-s-cortical-conductor-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "エモーショナル・ブレイン : 情動の脳科学",
+  "year": 2003,
+  "venue": "東京大学出版会 eBooks",
+  "openalex": "W403069672",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "元 松本"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "光毅 川村"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "邦彦 小幡"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "典生 石塚"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "茂樹 湯浅"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

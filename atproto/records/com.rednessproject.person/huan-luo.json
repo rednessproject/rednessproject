@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Huan Luo",
+  "institution": "Peking University",
+  "bio": {
+    "text": "Cognitive neuroscientist; MEG site PI at Peking University."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8349-9796",
+    "openalex": "A5100653089"
+  },
+  "external": {
+    "institution": "Peking University",
+    "website": "https://mgv.pku.edu.cn/english/people/lbd/sopacs/220154.htm"
+  },
+  "metrics": {
+    "works": 154,
+    "citations": 3792,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/luo-2007-phase-patterns-of-neuronal-responses-reliably",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/luo-2010-auditory-cortex-tracks-both-auditory-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/song-2014-behavioral-oscillations-in-attention-rhythmic-pulses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/luo-2012-cortical-oscillations-in-auditory-perception-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhou-2010-topological-change-disturbs-object-continuity-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

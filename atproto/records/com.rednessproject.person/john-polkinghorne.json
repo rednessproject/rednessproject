@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Polkinghorne",
+  "identifiers": {
+    "wikidata": "Q726724",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Polkinghorne"
+  },
+  "external": {
+    "description": "physicist, theologian and anglican priest (1930–2021)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigmk6lst7fsmbwjonefzkqkuex5iagpnwyafbp7eq5wvvjrnsmx2a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 27085
+    },
+    "author": "Jack1956",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Johnpolkinghorne.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

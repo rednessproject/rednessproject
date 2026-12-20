@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Eight Arguments for First‐Person Realism",
+  "year": 2023,
+  "venue": "Philosophy Compass",
+  "doi": "10.1111/phc3.12959",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-builes"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

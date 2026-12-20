@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Role of Inhibitory Neurons in Deviance Sound Detection in Regular and Random Statistical Contexts",
+  "year": 2026,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0827-25.2026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaomao Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mélanie Tobin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linda Garami"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandria M.H. Lesicko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katherine C. Wood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

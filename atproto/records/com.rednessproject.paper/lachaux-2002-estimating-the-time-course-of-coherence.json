@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Estimating the time-course of coherence between single-trial brain signals: an introduction to wavelet coherence",
+  "year": 2002,
+  "venue": "Neurophysiologie Clinique",
+  "doi": "10.1016/s0987-7053(02)00301-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-P. Lachaux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Lutz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego J. Cosmelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Le Van Quyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques M. Martinerie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 413,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Removing electroencephalographic artifacts by blind source separation",
+  "year": 2000,
+  "venue": "Psychophysiology",
+  "doi": "10.1111/1469-8986.3720163",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tzyy‐Ping Jung"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Makeig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Humphries"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Te-Won Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin J. McKeown"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vicente J. Iragui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3764,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Sensa Beyond the Given",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Wilfrid Sellars treated conceptual thought and sensory consciousness separately, giving each its own kind of identity theory. Thoughts are inner episodes classified by function and modelled on public speech, while sensations are nonconceptual, qualitative states (\"sensa\") posited to explain phenomenal qualities. He expected a finished scientific picture, extending beyond current physics, to fit these qualitative processes into a fully physical world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sellars-s-sensa-beyond-the-given"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

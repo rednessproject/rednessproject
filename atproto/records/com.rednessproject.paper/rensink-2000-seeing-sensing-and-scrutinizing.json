@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Seeing, sensing, and scrutinizing",
+  "year": 2000,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(00)00003-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+    }
+  ],
+  "citedByCount": 607,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

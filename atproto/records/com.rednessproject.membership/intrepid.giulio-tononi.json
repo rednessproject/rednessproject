@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 4,
+  "role": "theory leader (Integrated Information Theory)",
+  "section": "Theory leads",
+  "institution": "University of Wisconsin-Madison",
+  "source": "https://arc-intrepid.com/team/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

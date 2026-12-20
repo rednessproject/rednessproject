@@ -1,0 +1,77 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jakob Hohwy",
+  "title": "Professor of Philosophy; Experiment 3 lead",
+  "institution": "Monash University",
+  "bio": {
+    "text": "Philosopher at Monash University's Centre for Consciousness and Contemplative Studies whose lab runs INTREPID's active inference experiment using motion-induced blindness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 101,
+          "byteEnd": 109
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 146,
+          "byteEnd": 170
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/motion-induced-blindness"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:t2rqu4gyhvgz5ipvb5apju3z",
+  "social": {
+    "bluesky": "hohwy.bsky.social",
+    "x": "hohwy",
+    "evidence": {
+      "note": "https://research.monash.edu/en/persons/jakob-hohwy/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3906-3060",
+    "wikidata": "Q42560411",
+    "openalex": "A5083789193",
+    "googleScholar": "OQhxcBIAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "philosophy researcher",
+    "institution": "University of Tasmania",
+    "website": "https://research.monash.edu/en/persons/270ec152-c93e-443f-ad21-8d73ef5fa0a3"
+  },
+  "metrics": {
+    "works": 311,
+    "citations": 11887,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2025-role-of-active-inference-in-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2023-accelerating-scientific-progress-through-bayesian-adversarial"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2013-predictive-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2014-self-evidencing-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2008-predictive-coding-explains-binocular-rivalry-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2016-are-there-levels-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2012-attention-and-conscious-perception-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/palmer-2017-bayesian-approaches-to-autism-towards-volatility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2020-new-directions-in-predictive-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hohwy-2020-predictive-processing-as-a-systematic-basis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

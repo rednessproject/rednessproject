@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a Mathematical Theory of Cortical Micro-circuits",
+  "year": 2009,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1000532",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dileep George"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    }
+  ],
+  "citedByCount": 479,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

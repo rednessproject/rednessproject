@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rates, Polarizations, and Asymmetries in Charmless Vector-Vector B Meson Decays",
+  "year": 2003,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.91.171802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Aubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Barate"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Boutigny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-M. Gaillard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adlène Hicheur"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Y. Karyotakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 229,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

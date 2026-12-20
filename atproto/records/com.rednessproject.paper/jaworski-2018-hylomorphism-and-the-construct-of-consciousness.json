@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hylomorphism and the Construct of Consciousness",
+  "year": 2018,
+  "venue": "Topoi",
+  "doi": "10.1007/s11245-018-9610-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-jaworski"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

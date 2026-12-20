@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Substance Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Descartes holds that thought, which includes consciousness, is the essence of an immaterial mental substance wholly distinct from the extended, mechanical body. Consciousness is a self-present mode of thinking in that mind. Much of the sensory and emotional character of experience, though, arises only from the union of mind and body.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/descartes-s-substance-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

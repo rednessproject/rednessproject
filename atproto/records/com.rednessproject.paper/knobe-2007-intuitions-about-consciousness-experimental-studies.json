@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intuitions about consciousness: Experimental studies",
+  "year": 2007,
+  "venue": "Phenomenology and the Cognitive Sciences",
+  "doi": "10.1007/s11097-007-9066-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua Knobe"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jesse-j-prinz"
+    }
+  ],
+  "citedByCount": 280,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

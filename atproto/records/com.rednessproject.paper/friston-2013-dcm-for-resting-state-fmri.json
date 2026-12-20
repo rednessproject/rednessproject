@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A DCM for resting state fMRI",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.12.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua Kahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bharat B. Biswal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adeel-razi"
+    }
+  ],
+  "citedByCount": 602,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

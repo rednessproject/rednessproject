@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Benjamin Baird",
+  "identifiers": {
+    "orcid": "0000-0001-8541-0508",
+    "wikidata": "Q59683993",
+    "openalex": "A5074841796"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "The University of Texas at Austin"
+  },
+  "metrics": {
+    "works": 51,
+    "citations": 7200,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mrazek-2013-mindfulness-training-improves-working-memory-capacity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2012-inspired-by-distraction-mind-wandering-facilitates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/siclari-2017-neural-correlates-of-dreaming",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2011-back-to-the-future-autobiographical-planning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2013-medial-and-lateral-networks-in-anterior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mrazek-2012-role-of-mind-wandering-in-measurements",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2019-cognitive-neuroscience-of-lucid-dreaming",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2014-decoupled-mind-mind-wandering-disrupts-cortical"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

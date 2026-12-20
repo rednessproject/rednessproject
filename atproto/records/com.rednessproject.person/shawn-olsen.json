@@ -1,0 +1,67 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shawn Olsen",
+  "title": "Experiment Lead (PI)",
+  "institution": "Allen Institute",
+  "bio": {
+    "text": "Neuroscientist at the Allen Institute whose team runs the mouse Neuropixels arm. Experiment lead in Primates & Mice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 37
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 100,
+          "byteEnd": 115
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:w3njxx6p7owbvoy4kfbru6di",
+  "social": {
+    "bluesky": "neuroshawn.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9568-7057",
+    "wikidata": "Q89891253",
+    "openalex": "A5051496969",
+    "googleScholar": "huDkgmYAAAAJ",
+    "googleScholarSource": "web search (high confidence): Allen Institute; systems neuroscience, neural circuits, mouse visual system"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Allen Institute"
+  },
+  "metrics": {
+    "works": 81,
+    "citations": 7667,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/siegle-2021-survey-of-spiking-in-the-mouse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olsen-2012-gain-control-by-layer-six-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olsen-2008-lateral-presynaptic-inhibition-mediates-gain-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olsen-2010-divisive-normalization-in-olfactory-population-codes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vries-2019-large-scale-standardized-physiological-survey-reveals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bhandawat-2007-sensory-processing-in-the-drosophila-antennal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davis-2005-rapid-single-nucleotide-polymorphism-mapping-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/billeh-2020-systematic-integration-of-structural-and-functional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

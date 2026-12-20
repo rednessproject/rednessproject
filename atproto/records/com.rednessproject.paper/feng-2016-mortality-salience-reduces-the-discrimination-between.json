@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mortality salience reduces the discrimination between in‐group and out‐group interactions: A functional MRI investigation using multi‐voxel pattern analysis",
+  "year": 2016,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.23454",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chunliang Feng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yina Ma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xue Feng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lili Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuejia Luo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

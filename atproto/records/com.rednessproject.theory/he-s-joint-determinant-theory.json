@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Joint Determinant Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Biyu Jade He's Joint Determinant Theory holds that consciousness results from several interacting brain systems rather than one mechanism or region. Different kinds of awareness, such as perception, memory and emotion, draw on distinct but overlapping circuits, so the theory rejects a single universal neural correlate in favour of a pluralistic, context-dependent view.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2023-towards-a-pluralistic-neurobiological-understanding-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/he-s-joint-determinant-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coming to grips with the implications of quantum mechanics",
+  "year": 2018,
+  "url": "https://blogs.scientificamerican.com/observations/coming-to-grips-with-the-implications-of-quantum-mechanics/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernardo Kastrup, Henry Stapp, Menas Kafatos"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

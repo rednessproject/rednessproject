@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Machine Consciousness Redefined: Real-Time Self-Informational Awareness (RTSIA)",
+  "year": 2026,
+  "doi": "10.17605/osf.io/hse4z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roy-rohitha-herath"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

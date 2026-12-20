@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Phenomenal World",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Thomas Metzinger, 2003",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether our experienced world is an internally generated model rather than direct access to reality."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/2003-being-no-one"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

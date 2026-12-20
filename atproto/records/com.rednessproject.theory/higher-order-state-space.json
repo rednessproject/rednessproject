@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher-Order State Space",
+  "kind": "theory",
+  "abbreviation": "HOSS",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "A sparse higher-order theory in which awareness is a simple, abstract variable ranging from unaware to aware, layered over detailed but unconscious first-order perceptual states. The higher-order level tags first-order content with a degree of reliability, and imagery is distinguished from perception by awareness thresholds rather than by explicit coding. It uses predictive processing models and rules out strong misrepresentation."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    }
+  ],
+  "sources": [
+    "https://www.acceleratingresearch.org/theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

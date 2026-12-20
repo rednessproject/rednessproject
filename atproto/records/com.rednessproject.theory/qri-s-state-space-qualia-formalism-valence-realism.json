@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "State-Space, Qualia Formalism, Valence Realism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "The Qualia Research Institute, associated with Michael Johnson and Andrés Gómez-Emilsson, holds that the structure of subjective experience can be described precisely in mathematics and that valence, how good or bad an experience feels, is a real property of conscious states. Each experience corresponds to a point in a large state-space whose geometry encodes similarity and valence. Symmetry in that space is linked to pleasantness and asymmetry to unpleasantness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/qualia-research-institute"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 67,
+          "byteEnd": 90
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2024-towards-computational-simulations-of-cessation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnson-2023-qualia-formalism-and-a-symmetry-theory"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/qri-s-state-space-qualia-formalism-valence-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

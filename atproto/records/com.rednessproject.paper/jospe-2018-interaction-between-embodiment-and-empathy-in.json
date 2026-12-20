@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The interaction between embodiment and empathy in facial expression recognition",
+  "year": 2018,
+  "venue": "Social Cognitive and Affective Neuroscience",
+  "doi": "10.1093/scan/nsy005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Agnes Flöel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Lavidor"
+    }
+  ],
+  "citedByCount": 42,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

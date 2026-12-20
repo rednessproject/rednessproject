@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Demystifying cognitive flexibility: Implications for clinical and developmental neuroscience",
+  "year": 2015,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/j.tins.2015.07.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dina R. Dajani"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    }
+  ],
+  "citedByCount": 1356,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

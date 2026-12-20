@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Panprotopsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Rodolfo Gambini and Jorge Pullin read quantum mechanics as an ontology of states and events that carry inner phenomenal aspects, a version of panprotopsychism. Consciousness is explained as arising from such quantum events. They address the combination problem of how small subjects add up by appealing to quantum indeterminacy and to consciousness having causal effects.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pullin-2024-quantum-panprotopsychism-and-the-combination-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jor-2025-quantum-panprotopsychism-and-the-structure-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gambini-and-pullin-s-quantum-panprotopsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sydney Shoemaker",
+  "lifespan": "1931–2022",
+  "title": "Professor of Philosophy",
+  "institution": "Cornell University",
+  "bio": {
+    "text": "Philosopher of mind known for work on personal identity, self-knowledge and functionalist treatments of qualia."
+  },
+  "identifiers": {
+    "wikidata": "Q3480224",
+    "openalex": "A5039537860",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sydney_Shoemaker"
+  },
+  "external": {
+    "description": "American philosopher (1931–2022)",
+    "institution": "Cornell University"
+  },
+  "metrics": {
+    "works": 158,
+    "citations": 10223,
+    "hIndex": 42,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1963-self-knowledge-and-self-identity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1982-inverted-spectrum"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1980-causality-and-properties",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1996-first-person-perspective-and-other-essays",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1968-self-reference-and-self-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1982-inverted-spectrum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1975-functionalism-and-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1998-causal-and-metaphysical-necessity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-2007-physical-realization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1964-self-knowledge-and-self-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

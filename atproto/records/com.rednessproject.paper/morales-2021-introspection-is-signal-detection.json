@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Introspection Is Signal Detection",
+  "year": 2021,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1086/715184",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

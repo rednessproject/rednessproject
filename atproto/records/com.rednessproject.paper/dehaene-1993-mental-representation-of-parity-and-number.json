@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The mental representation of parity and number magnitude.",
+  "year": 1993,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/0096-3445.122.3.371",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Serge Bossini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Giraux"
+    }
+  ],
+  "citedByCount": 3072,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transgenerational Epigenetic Inheritance: Prevalence, Mechanisms, and Implications for the Study of Heredity and Evolution",
+  "year": 2009,
+  "venue": "The Quarterly Review of Biology",
+  "doi": "10.1086/598822",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gal Raz"
+    }
+  ],
+  "citedByCount": 1885,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

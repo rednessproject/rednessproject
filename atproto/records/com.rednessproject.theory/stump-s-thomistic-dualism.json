@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Thomistic Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Eleonore Stump reads Aquinas as holding a non-Cartesian view in which the soul is immaterial or configurational yet realised in material parts. The soul is the form that organises matter for life and intellect, making a body a living human. It is not a separate substance and naturally exists only within the body-soul composite, though it can subsist apart in an unnatural state.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1995-non-cartesian-substance-dualism-and-materialism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/stump-s-thomistic-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

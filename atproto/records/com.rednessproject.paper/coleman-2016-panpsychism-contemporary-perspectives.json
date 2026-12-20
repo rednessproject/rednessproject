@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Panpsychism: Contemporary Perspectives",
+  "year": 2016,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199359943.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+    }
+  ],
+  "citedByCount": 133,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

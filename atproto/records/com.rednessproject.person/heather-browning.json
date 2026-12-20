@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Heather Browning",
+  "institution": "London School of Economics and Political Science",
+  "social": {
+    "x": "zoophilosophy"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1554-7052",
+    "wikidata": "Q90324226",
+    "openalex": "A5041092309",
+    "googleScholar": "Bw2f0psAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "Australian philosopher and animal welfare researcher",
+    "institution": "University of Southampton",
+    "website": "https://www.heatherbrowning.net/"
+  },
+  "metrics": {
+    "works": 124,
+    "citations": 2809,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih3tr7tsx26tdqtey3e735j5vx3dtc5i734krwtrev4252fkzjfay"
+      },
+      "mimeType": "image/jpeg",
+      "size": 182598
+    },
+    "author": "ANU TV",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Heather_Browning_at_ANU_3MT_2018.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2021-review-of-the-evidence-of-sentience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crump-2022-sentience-in-decapod-crustaceans-a-general",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/browning-2022-animal-sentience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/browning-2019-natural-behavior-debate-two-conceptions-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/browning-2022-assessing-measures-of-animal-welfare",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/browning-2020-measurement-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-neural-organoids-and-the-precautionary-principle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/browning-2021-freedom-and-animal-welfare"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

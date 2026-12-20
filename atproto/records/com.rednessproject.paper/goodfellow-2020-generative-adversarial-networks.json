@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Generative adversarial networks",
+  "year": 2020,
+  "venue": "Communications of the ACM",
+  "doi": "10.1145/3422622",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Goodfellow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean Pouget-Abadie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mehdi Mirza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bing Xu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Warde-Farley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sherjil Ozair"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 22990,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

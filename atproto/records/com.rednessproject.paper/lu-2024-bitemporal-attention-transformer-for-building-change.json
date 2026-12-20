@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bitemporal Attention Transformer for Building Change Detection and Building Damage Assessment",
+  "year": 2024,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "doi": "10.1109/jstars.2024.3354310",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wen Sheng Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deciding Advantageously Before Knowing the Advantageous Strategy",
+  "year": 1997,
+  "venue": "Science",
+  "doi": "10.1126/science.275.5304.1293",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Bechara"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damásio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Tranel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    }
+  ],
+  "citedByCount": 4194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

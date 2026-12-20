@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of consciousness in cognitive control and decision making",
+  "year": 2012,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2012.00121",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    }
+  ],
+  "citedByCount": 227,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

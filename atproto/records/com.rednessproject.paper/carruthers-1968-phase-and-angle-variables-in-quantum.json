@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phase and Angle Variables in Quantum Mechanics",
+  "year": 1968,
+  "venue": "Reviews of Modern Physics",
+  "doi": "10.1103/revmodphys.40.411",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Martin Nieto"
+    }
+  ],
+  "citedByCount": 1254,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

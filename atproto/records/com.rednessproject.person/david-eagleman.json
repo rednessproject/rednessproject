@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Eagleman",
+  "account": "did:plc:ppkngceu6ra47lv3dz3dxntm",
+  "social": {
+    "bluesky": "davideagleman.bsky.social",
+    "x": "davideagleman"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3120-7974",
+    "wikidata": "Q999577",
+    "openalex": "A5049741249",
+    "googleScholar": "wCMlrLAAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Eagleman"
+  },
+  "external": {
+    "description": "American neuroscientist and author",
+    "institution": "Stanford Medicine",
+    "website": "https://www.eagleman.com/"
+  },
+  "metrics": {
+    "works": 174,
+    "citations": 8611,
+    "hIndex": 45,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifplij3xudzwau6j2mqx4dfs4ccvtg3jfgdrfkfmpykcxuhz6yuay"
+      },
+      "mimeType": "image/jpeg",
+      "size": 41373
+    },
+    "author": "PopTech",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:David_Eagleman_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eagleman-2000-motion-integration-and-postdiction-in-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eagleman-2008-human-time-perception-and-its-illusions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cui-2007-vividness-of-mental-imagery-individual-variability",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eagleman-2006-standardized-test-battery-for-the-study",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eagleman-2001-visual-illusions-and-neurobiology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stetson-2006-motor-sensory-recalibration-leads-to-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pariyadath-2007-effect-of-predictability-on-subjective-duration",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eagleman-2009-is-subjective-duration-a-signature-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

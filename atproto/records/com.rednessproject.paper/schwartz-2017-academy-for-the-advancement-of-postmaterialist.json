@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Academy for the Advancement of Postmaterialist Sciences: Integrating Consciousness into Mainstream Science",
+  "year": 2017,
+  "venue": "EXPLORE",
+  "doi": "10.1016/j.explore.2017.12.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary E.R. Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marjorie Hines Woollacott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephan A. Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/imants-baruss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Beauregard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Larry Dossey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Loop Quantization of the Schwarzschild Black Hole",
+  "year": 2013,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.110.211301",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 263,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory memory for ambiguous vision",
+  "year": 2008,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2008.05.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joel Pearson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    }
+  ],
+  "citedByCount": 232,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

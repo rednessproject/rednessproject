@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The link between gender inequality and the distribution of brain regions’ relative sizes across the lifespan and the world",
+  "year": 2025,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.1101/2025.09.21.677563",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego Vidaurre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Morell-Ortega"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Butler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marina Charquero‐Ballester"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marién Gadea"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

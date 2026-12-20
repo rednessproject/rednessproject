@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Soul in the New Testament and Christian Philosophy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Most Christian denominations teach an immortal soul and assume the New Testament supports it, but this entry presents an opposing reading, including Peter van Inwagen's Christian materialism. On that reading, psyche in the New Testament usually means a living person, not a separable immortal essence. Life is bound up with breath, and death is an unconscious sleep until bodily resurrection restores the whole person.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 149,
+          "byteEnd": 166
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1995-dualism-and-materialism-athens-and-jerusalem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/soul-in-the-new-testament-and-christian-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

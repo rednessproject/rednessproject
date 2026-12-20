@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cellular and Network Mechanisms of Spike‐Wave Seizures",
+  "year": 2005,
+  "venue": "Epilepsia",
+  "doi": "10.1111/j.1528-1167.2005.00311.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    }
+  ],
+  "citedByCount": 504,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cosmopsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Cosmopsychism inverts the usual order of explanation, holding that facts about small things are grounded in facts about large ones. The universe as a whole is conscious, and micro-level realities derive from this cosmic mind. Starting from one unified conscious cosmos is meant to sidestep panpsychism's combination problem."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2019-did-the-universe-design-itself",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2019-galileos-error-foundations-for-a-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hermanson-2022-panpsychism-the-stanford-encyclopedia-of-philosophy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cosmopsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

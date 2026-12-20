@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The unique role of the visual word form area in reading",
+  "year": 2011,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.04.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    }
+  ],
+  "citedByCount": 1683,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

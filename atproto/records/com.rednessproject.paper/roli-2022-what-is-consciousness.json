@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is Consciousness?",
+  "year": 2022,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stuart Kauffman, Andrea Roli"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

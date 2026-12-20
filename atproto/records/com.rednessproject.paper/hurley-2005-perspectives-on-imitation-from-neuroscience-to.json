@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perspectives on imitation : from neuroscience to social science",
+  "year": 2005,
+  "openalex": "W1530006198",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nick Chater"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

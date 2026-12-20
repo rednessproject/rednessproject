@@ -1,0 +1,67 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.paper",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A paper, book or other publication. One record per work, shared by every person, theory, project and argument that cites it. Record key is <first author surname>-<year>-<title words>.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["title", "createdAt"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "year": {
+            "type": "integer"
+          },
+          "venue": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "doi": {
+            "type": "string",
+            "maxLength": 300,
+            "description": "DOI in lower case, without the https://doi.org/ prefix."
+          },
+          "openalex": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "OpenAlex work ID, e.g. W2995204887."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Where to read it, when there is no DOI."
+          },
+          "authors": {
+            "type": "array",
+            "description": "Authors in byline order, as far as the sources list them.",
+            "items": {
+              "type": "union",
+              "refs": [
+                "com.rednessproject.defs#personRef",
+                "com.rednessproject.defs#namedAgent"
+              ]
+            }
+          },
+          "citedByCount": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Citation count from OpenAlex at the time of the last enrichment."
+          },
+          "note": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

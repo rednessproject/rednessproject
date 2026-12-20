@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CONFABULATION, EXECUTIVE FUNCTIONS, AND SOURCE MEMORY IN ALZHEIMER'S DISEASE",
+  "year": 1999,
+  "venue": "Cognitive Neuropsychology",
+  "doi": "10.1080/026432999380843",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zahia Nedjam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruno Dubois"
+    }
+  ],
+  "citedByCount": 187,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

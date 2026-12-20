@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Antonio Damasio",
+  "social": {
+    "x": "damasiousc",
+    "evidence": {
+      "note": "https://www.butterfliesandwheels.org/?p=103694",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3067-0393",
+    "wikidata": "Q380207",
+    "openalex": "A5070506273",
+    "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Damasio"
+  },
+  "external": {
+    "description": "neuroscientist and professor at the University of Southern California (born 1944)",
+    "institution": "University of Southern California"
+  },
+  "metrics": {
+    "works": 376,
+    "citations": 103929,
+    "hIndex": 127,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibmcgcmkvt6uzc24y4lfgribmjrwxkcueyyyjsqjvh3mshy6jpwsi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 252253
+    },
+    "author": "Fronteiras do Pensamento",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Dam%C3%A1sio_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_cropped.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bechara-1994-insensitivity-to-future-consequences-following-damage",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bechara-1997-deciding-advantageously-before-knowing-the-advantageous",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-1994-descartes-error-emotion-reason-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-1996-somatic-marker-hypothesis-and-the-possible",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/adolphs-1994-impaired-recognition-of-emotion-in-facial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2007-we-feel-therefore-we-learn-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bechara-2004-somatic-marker-hypothesis-a-neural-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-2000-subcortical-and-cortical-brain-activity-during"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

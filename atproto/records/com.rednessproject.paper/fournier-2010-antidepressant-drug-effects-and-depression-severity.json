@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Antidepressant Drug Effects and Depression Severity: A Patient-Level Meta-analysis",
+  "year": 2010,
+  "venue": "JAMA",
+  "doi": "10.1001/jama.2009.1943",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay C.J. Fournier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert J. DeRubeis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven D. Hollon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sona-dimidjian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay D. Amsterdam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Charles Shelton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2326,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A puzzle about rates of change",
+  "year": 2019,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-019-01364-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-builes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trevor Teitel"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

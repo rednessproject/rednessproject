@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The overview effect: Awe and self-transcendent experience in space flight.",
+  "year": 2016,
+  "venue": "Psychology of Consciousness Theory Research and Practice",
+  "doi": "10.1037/cns0000086",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Iwry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelley J. Slack"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "johannes Christopher Eichstaedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yukun Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George E. Vaillant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 350,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

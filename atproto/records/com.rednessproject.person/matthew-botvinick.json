@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthew Botvinick",
+  "title": "Neuroscientist",
+  "bio": {
+    "text": "Co-discovered the rubber hand illusion.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/rubber-hand-illusion"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7758-6896",
+    "wikidata": "Q67256247",
+    "openalex": "A5083771180",
+    "googleScholar": "eM916YMAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "cognitive scientist, AI researcher",
+    "institution": "Yale University"
+  },
+  "metrics": {
+    "works": 283,
+    "citations": 92083,
+    "hIndex": 109,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/botvinick-1998-rubber-hands-feel-touch-that-eyes"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/botvinick-2001-conflict-monitoring-and-cognitive-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/higgins-2017-beta-vae-learning-basic-visual-concepts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/botvinick-1998-rubber-hands-feel-touch-that-eyes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/battaglia-2018-relational-inductive-biases-deep-learning-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/botvinick-2004-conflict-monitoring-and-anterior-cingulate-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carter-1998-anterior-cingulate-cortex-error-detection-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shenhav-2013-expected-value-of-control-an-integrative",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/santoro-2016-meta-learning-with-memory-augmented-neural"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

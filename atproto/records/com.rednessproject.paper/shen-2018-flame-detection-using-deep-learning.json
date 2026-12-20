@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Flame detection using deep learning",
+  "year": 2018,
+  "venue": "International Conference on Control, Automation and Robotics (ICCAR)",
+  "doi": "10.1109/iccar.2018.8384711",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dongqing Shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xin Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Qi Yan"
+    }
+  ],
+  "citedByCount": 181,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

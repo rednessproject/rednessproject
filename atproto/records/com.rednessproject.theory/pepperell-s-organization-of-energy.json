@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Organization of Energy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Robert Pepperell accepts that energetic activity underlies every physical process and drives biological behaviour. He proposes that consciousness is not energy as such but a particular result of how energetic activity is organized within the brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2018-consciousness-as-a-physical-process-caused"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pepperell-s-organization-of-energy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

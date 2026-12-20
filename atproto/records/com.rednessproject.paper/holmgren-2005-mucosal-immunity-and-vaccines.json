@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mucosal immunity and vaccines",
+  "year": 2005,
+  "venue": "Nature Medicine",
+  "doi": "10.1038/nm1213",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cecil C. Czerkinsky"
+    }
+  ],
+  "citedByCount": 1775,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

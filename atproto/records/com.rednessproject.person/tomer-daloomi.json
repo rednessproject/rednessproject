@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tomer Daloomi",
+  "title": "MSc student, Mudrik Lab",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "bio": {
+    "text": "Former algorithm and software engineer interested in awareness in AI."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

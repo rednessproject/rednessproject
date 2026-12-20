@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christian List",
+  "lifespan": "b. 1973",
+  "title": "Professor of Philosophy and Decision Theory",
+  "institution": "LMU Munich",
+  "website": "https://christianlist.net",
+  "bio": {
+    "text": "Philosopher and political scientist known for work on social choice, group agency and free will. His many-worlds theory of consciousness gives each conscious subject its own first-personally centred world, and his quadrilemma argues that no theory of consciousness can keep first-person realism, non-solipsism, non-fragmentation and one world together.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 101,
+          "byteEnd": 136
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/list-s-many-worlds-theory-of-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1627-800X",
+    "wikidata": "Q20712127",
+    "openalex": "A5070694496",
+    "googleScholar": "b6mn5-gAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christian_List"
+  },
+  "external": {
+    "description": "political scientist",
+    "institution": "Ludwig-Maximilians-Universität München",
+    "website": "http://christianlist.net"
+  },
+  "metrics": {
+    "works": 189,
+    "citations": 12258,
+    "hIndex": 53,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2022-the-many-worlds-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2024-a-quadrilemma-for-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2009-nonreductive-physicalism-and-the-limits-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2011-group-agency"
+  ],
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

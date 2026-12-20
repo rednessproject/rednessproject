@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ERP evidence for successful voluntary avoidance of conscious recollection",
+  "year": 2007,
+  "venue": "Brain Research",
+  "doi": "10.1016/j.brainres.2007.03.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zara M. Bergström"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan W. de Fockert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alan Richardson‐Klavehn"
+    }
+  ],
+  "citedByCount": 116,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

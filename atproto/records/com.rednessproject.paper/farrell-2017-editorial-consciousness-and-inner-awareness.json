@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Editorial: Consciousness and Inner Awareness",
+  "year": 2017,
+  "venue": "Review of Philosophy and Psychology",
+  "doi": "10.1007/s13164-017-0331-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Farrell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-mcclelland"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

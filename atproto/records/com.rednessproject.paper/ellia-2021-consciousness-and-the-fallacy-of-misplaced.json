@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and the fallacy of misplaced objectivity",
+  "year": 2021,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niab032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Ellia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremiah Hendren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Grasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Csaba Adam Kozma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Garrett Mindt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan P. Lang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

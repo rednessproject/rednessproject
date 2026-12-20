@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Baryon acoustic oscillations in the Sloan Digital Sky Survey Data Release 7 galaxy sample",
+  "year": 2009,
+  "venue": "Monthly Notices of the Royal Astronomical Society",
+  "doi": "10.1111/j.1365-2966.2009.15812.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Will J. Percival"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beth Reid"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Eisenstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neta A. Bahcall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamás Budavári"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua A. Frieman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2074,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

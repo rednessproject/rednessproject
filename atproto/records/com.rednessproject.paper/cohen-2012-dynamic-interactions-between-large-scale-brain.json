@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic Interactions between Large-Scale Brain Networks Predict Behavioral Adaptation after Perceptual Errors",
+  "year": 2012,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhs069",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    }
+  ],
+  "citedByCount": 190,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

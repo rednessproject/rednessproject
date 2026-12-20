@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Neurophysiology of Movement Laboratory (NeuroMove)",
+  "kind": "lab",
+  "institution": "Université Libre de Bruxelles",
+  "institutionRor": [
+    "01r9htc13"
+  ],
+  "location": "Brussels, Belgium",
+  "description": {
+    "text": "ULB neurophysiology lab that runs the EEG arm of ETHOS Experiment 3.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 49,
+          "byteEnd": 54
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

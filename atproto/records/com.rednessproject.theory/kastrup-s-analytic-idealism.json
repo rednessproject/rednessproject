@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Analytic Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Kastrup defends an ontology in which only consciousness exists and all phenomena are patterns within one cosmic mind. He rests the case on philosophical argument rather than religious or spiritual tradition, claiming that this view accounts for consciousness more economically than physicalism or panpsychism and avoids their central difficulties.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2016-on-why-idealism-is-superior-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2017-ontological-solution-to-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kafatos-2018-coming-to-grips-with-the-implications"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kastrup-s-analytic-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

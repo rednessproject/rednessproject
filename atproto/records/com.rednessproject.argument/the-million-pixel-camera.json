@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Million-Pixel Camera",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Giulio Tononi, 2008",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Why would a camera containing independent detectors lack a unified visual experience?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "argues",
+      "claim": "Many independent detectors do not make one unified experience; integration is needed."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2008-consciousness-as-integrated-information-a-provisional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

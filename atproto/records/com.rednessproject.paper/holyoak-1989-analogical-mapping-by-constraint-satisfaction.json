@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Analogical Mapping by Constraint Satisfaction",
+  "year": 1989,
+  "venue": "Cognitive Science",
+  "doi": "10.1207/s15516709cog1303_1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith J. Holyoak"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-thagard"
+    }
+  ],
+  "citedByCount": 1523,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

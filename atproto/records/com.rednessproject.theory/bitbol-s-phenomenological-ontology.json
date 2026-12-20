@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phenomenological Ontology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Bitbol argues that a radical form of neurophenomenology widens the ways altered states, from out-of-body and near-death experiences to meditation and psychedelics, can be interpreted, and may point to a new ontological category. He identifies two objectivist-realist interpretations and one more modest phenomenological one, and suggests altered states can reveal a hidden, self-manifesting mode of being.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-2015-review-of-waking-dreaming-being-self"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bitbol-s-phenomenological-ontology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

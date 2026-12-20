@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Prediction-error signals to violated expectations about person identity and head orientation are doubly-dissociated across dorsal and ventral visual stream regions",
+  "year": 2019,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2019.116325",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Will Woods"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sumie Leung"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordy Kaufman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J Breakspear"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W. Young"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

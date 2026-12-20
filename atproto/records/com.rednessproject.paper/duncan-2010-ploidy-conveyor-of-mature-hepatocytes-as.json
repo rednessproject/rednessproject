@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The ploidy conveyor of mature hepatocytes as a source of genetic variation",
+  "year": 2010,
+  "venue": "Nature",
+  "doi": "10.1038/nature09414",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W. Duncan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew Hiram Taylor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-hickey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy E. Hanlon Newell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelle L. Lenzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan B. Olson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 565,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

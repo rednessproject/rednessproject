@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Prentner",
+  "identifiers": {
+    "orcid": "0000-0003-1890-0827",
+    "wikidata": "Q87916169",
+    "openalex": "A5008805003",
+    "googleScholar": "ZYcFVxoAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "ShanghaiTech University"
+  },
+  "metrics": {
+    "works": 61,
+    "citations": 665,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/signorelli-2021-explanatory-profiles-of-models-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prakash-2020-fact-fiction-and-fitness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prentner-2019-consciousness-and-topologically-structured-phenomenal-spaces",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albert-2012-tunneling-and-tunneling-switching-dynamics-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2023-fusions-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prentner-2015-wavepacket-dynamics-of-the-axially-chiral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fields-2017-eigenforms-interfaces-and-holographic-encoding-toward",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2023-computing-the-integrated-information-of-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

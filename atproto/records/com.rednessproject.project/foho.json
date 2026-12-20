@@ -1,0 +1,317 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "FOHO",
+  "fullName": "An Adversarial Collaboration Testing First Order versus Higher Order Theories of Consciousness",
+  "url": "https://www.arc-foho.org/",
+  "description": {
+    "text": "FOHO is a structured adversarial collaboration that pits first-order theories of visual consciousness, which locate it in visual cortex, against higher-order theories, which locate it in prefrontal cortex. Proponents of two higher-order views (Higher-Order Representation of a Representation, HOROR, and Perceptual Reality Monitoring, PRM) and one first-order view (Recurrent / Local Recurrency Processing Theory) jointly designed two experiments meant to falsify each other's predictions. The FOHO-HO branch (NYU and Michigan State) uses slow change blindness and fMRI to ask whether prefrontal higher-order representations carry the content of experience. The FOHO-LO branch (UC Irvine and Boston University) uses attention manipulations, psychophysics and fMRI to ask whether local recurrent signals in early visual cortex suffice to explain subjective visibility. The grant (TWCF0567) is directed by Biyu Jade He with David Chalmers and Ned Block.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 293,
+          "byteEnd": 298
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-representation-of-a-representation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 335,
+          "byteEnd": 338
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 544,
+          "byteEnd": 560
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/change-blindness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 904,
+          "byteEnd": 916
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 922,
+          "byteEnd": 936
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 941,
+          "byteEnd": 950
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2020-12",
+  "end": "2023",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-representation-of-a-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring"
+  ],
+  "timeline": [
+    {
+      "date": "2019-10",
+      "description": {
+        "text": "STAC workshop at New York University hosted by David Chalmers and Ned Block on first-order vs higher-order theories (recurrent processing vs higher-order thought)",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 47,
+              "byteEnd": 61
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 66,
+              "byteEnd": 75
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2020-11",
+      "description": {
+        "text": "Proposal funded by TWCF (grant TWCF0567, $3,230,000)",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 19,
+              "byteEnd": 23
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2020-12-23",
+      "description": {
+        "text": "Official grant period begins (listed as 23 Dec 2020 to 22 Dec 2023; work continued past this date)"
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/0567"
+    },
+    {
+      "date": "2024",
+      "description": {
+        "text": "FOHO-HO methods paper on generating slow change blindness stimuli published in Neuroscience of Consciousness",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 41,
+              "byteEnd": 57
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/change-blindness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.arc-foho.org/foho-ho"
+    },
+    {
+      "date": "2024-09",
+      "description": {
+        "text": "FOHO-HO behavioural paper 'Memory representations during slow change blindness' published in Journal of Vision",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 27,
+              "byteEnd": 78
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-memory-representations-during-slow-change-blindness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1167/jov.24.9.8"
+    },
+    {
+      "date": "2024",
+      "description": {
+        "text": "FOHO-LO results presented at VSS 2024 and ASSC 2024 (attention dissociates performance from subjective visibility)",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 42,
+              "byteEnd": 46
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.arc-foho.org/foho-lo"
+    },
+    {
+      "date": "2025-02-24",
+      "description": {
+        "text": "TWCF blog profiles FOHO; Biyu He says imaging is ongoing and hopes both experiments finish in 2025",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/testing-predictions-of-first-order-and-higher-order-theories-of-consciousness"
+    },
+    {
+      "date": "2025",
+      "description": {
+        "text": "Updated preregistration for FOHO-LO Experiment 1 fMRI (Spring 2025) posted on OSF"
+      },
+      "source": "https://osf.io/4awfh/files/pv5h2"
+    },
+    {
+      "date": "2025-07-04",
+      "description": {
+        "text": "Phase 1 preprint (FOHO-LO) posted on bioRxiv"
+      },
+      "source": "https://doi.org/10.1101/2025.07.03.661972"
+    },
+    {
+      "date": "2026-05-15",
+      "description": {
+        "text": "FOHO-LO talk 'Characterizing figure-ground response modulation in human visual cortex' at VSS 2026; further abstracts accepted at ASSC 2026",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 130,
+              "byteEnd": 134
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.arc-foho.org/foho-lo"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-novel-semi-automatic-procedure-for-generating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-memory-representations-during-slow-change-blindness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2025-relative-psychometric-function-a-general-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/epstein-2025-adversarial-collaboration-to-test-predictions-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness evolved for the greater good, not just the self",
+  "year": 2015,
+  "url": "https://www.newscientist.com/article/mg22730340-200-consciousness-evolved-for-the-greater-good-not-just-the-self/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Halligan, David Oakley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

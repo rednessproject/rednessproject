@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "We Feel, Therefore We Learn: The Relevance of Affective and Social Neuroscience to Education",
+  "year": 2007,
+  "venue": "Mind Brain and Education",
+  "doi": "10.1111/j.1751-228x.2007.00004.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mary Helen Immordino‐Yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    }
+  ],
+  "citedByCount": 2706,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

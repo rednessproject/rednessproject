@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How are theories of consciousness empirically tested? The Consciousness Theories Studies (ConTraSt) database",
+  "year": 2021,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.21.9.2195",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

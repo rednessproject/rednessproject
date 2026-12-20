@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A new cellular mechanism for coupling inputs arriving at different cortical layers",
+  "year": 1999,
+  "venue": "Nature",
+  "doi": "10.1038/18686",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jie Zhu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bert J. Sakmann"
+    }
+  ],
+  "citedByCount": 1312,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

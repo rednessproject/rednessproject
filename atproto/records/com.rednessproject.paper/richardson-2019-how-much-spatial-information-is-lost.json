@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How Much Spatial Information Is Lost in the Sensory Substitution Process? Comparing Visual, Tactile, and Auditory Approaches",
+  "year": 2019,
+  "venue": "Perception",
+  "doi": "10.1177/0301006619873194",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Richardson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Thar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Borchers"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giles Hamilton-Fletcher"
+    }
+  ],
+  "citedByCount": 29,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/said-iraj-hashemi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/neuromove-ulb",
+  "position": 3,
+  "role": "PhD student",
+  "joined": "2020",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

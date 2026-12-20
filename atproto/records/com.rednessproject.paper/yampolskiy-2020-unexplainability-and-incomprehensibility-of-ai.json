@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unexplainability and Incomprehensibility of AI",
+  "year": 2020,
+  "venue": "Journal of Artificial Intelligence and Consciousness",
+  "doi": "10.1142/s2705078520500150",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-v-yampolskiy"
+    }
+  ],
+  "citedByCount": 112,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

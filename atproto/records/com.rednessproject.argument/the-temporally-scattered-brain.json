@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Temporally Scattered Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Greg Egan, 1994",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/greg-egan"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a computation whose individual steps are separated by arbitrarily long intervals instantiates experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/temporal-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/greg-egan"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/egan-1994-permutation-city"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

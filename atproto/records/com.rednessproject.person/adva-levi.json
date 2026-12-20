@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adva Levi",
+  "account": "did:plc:cboalxq7kqf2unoqgg66gcaz",
+  "social": {
+    "bluesky": "advalevi.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/advalevi.bsky.social (bio: Postdoctoral researcher at Tel Aviv University)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0009-0009-0795-3924",
+    "openalex": "A5004594277",
+    "googleScholar": "W6lX1WoAAAAJ",
+    "googleScholarSource": "web search (high confidence): Tel Aviv University; attention and recognition memory papers (cognitive psychology)"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 15,
+    "citations": 47,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamy-2018-testing-the-attentional-dwelling-hypothesis-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2024-drawing-improves-memory-in-patients-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2021-new-hypothesis-of-everyday-amnesia-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2026-reject-common-measures-like-d-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gottstein-2021-signal-detection-theory-separates-the-chaff",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2026-from-simulation-to-reality-empirical-validation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2026-beyond-validity-empirical-investigations-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2026-supplemental-material-for-from-simulation-to"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

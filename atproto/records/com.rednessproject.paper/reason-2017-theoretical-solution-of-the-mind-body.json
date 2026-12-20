@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Theoretical Solution of the Mind-Body Problem: An Operationalized Proof that no Purely Physical System Can Exhibit all the Properties of Human Consciousness",
+  "year": 2017,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1706.04192",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-m-reason"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

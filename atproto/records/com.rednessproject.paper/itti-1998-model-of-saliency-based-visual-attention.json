@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A model of saliency-based visual attention for rapid scene analysis",
+  "year": 1998,
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "doi": "10.1109/34.730558",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ernst Niebur"
+    }
+  ],
+  "citedByCount": 12355,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

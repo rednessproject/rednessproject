@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/maor-schreiber",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust",
+  "position": 1,
+  "role": "first author",
+  "section": "Mudrik Lab",
+  "institution": "School of Psychological Sciences, Tel Aviv University",
+  "source": "https://europepmc.org/article/PMC/PMC11772575",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

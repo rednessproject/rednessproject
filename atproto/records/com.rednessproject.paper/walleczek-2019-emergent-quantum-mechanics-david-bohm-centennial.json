@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Emergent Quantum Mechanics: David Bohm Centennial Perspectives",
+  "year": 2019,
+  "venue": "Entropy",
+  "doi": "10.3390/e21020113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Walleczek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gerhard Grössing"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Basil J. Hiley"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

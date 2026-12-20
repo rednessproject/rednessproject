@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Charles Sanders Peirce",
+  "identifiers": {
+    "wikidata": "Q187520",
+    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Sanders_Peirce"
+  },
+  "external": {
+    "description": "American philosopher, logician, mathematician, and scientist (1839-1914)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigus7l74ml2655gwgleenub4cz426ghatbfjoxsqy7lpevcsajhz4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33602
+    },
+    "author": "Napoleon Sarony",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

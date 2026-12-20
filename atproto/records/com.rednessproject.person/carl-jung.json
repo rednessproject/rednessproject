@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Carl Jung",
+  "identifiers": {
+    "wikidata": "Q41532",
+    "googleScholar": "BYgh5kkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung"
+  },
+  "external": {
+    "description": "Swiss psychiatrist and psychotherapist (1875–1961)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigtxkawqrvjbttjbrgajv42o3ccmqmjj653kdgbkiml5ykaxux46a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26103
+    },
+    "author": "Unbekannt",
+    "license": "PDM-owner",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

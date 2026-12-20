@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bertrand Russell",
+  "identifiers": {
+    "wikidata": "Q33760",
+    "googleScholar": "k7YH-i4AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell"
+  },
+  "external": {
+    "description": "British philosopher and logician (1872–1970)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieia4slm5rs3ajjgzhjhfezmmlvbsexvoxbqgihhjat6guapptyvu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 20715
+    },
+    "author": "Bassano Ltd",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_photo.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

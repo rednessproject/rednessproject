@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Conrado Bosman",
+  "institution": "University of Amsterdam",
+  "identifiers": {
+    "orcid": "0000-0003-2433-6126",
+    "wikidata": "Q42976414",
+    "openalex": "A5033414200",
+    "googleScholar": "QIRdPNIAAAAJ",
+    "googleScholarSource": "web search (high confidence): Cognitive & Systems Neuroscience Group, Swammerdam Institute (University of Amsterdam); neurophysiology, oscillations"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 84,
+    "citations": 5579,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bastos-2014-visual-areas-exert-feedforward-and-feedback",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bosman-2012-attentional-stimulus-selection-through-selective-synchronization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rubehn-2009-mems-based-flexible-multichannel-ecog-electrode",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bosman-2014-functions-of-gamma-band-synchronization-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bosman-2009-microsaccadic-rhythm-modulates-gamma-band-synchronization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2017-top-down-beta-enhances-bottom-up",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spyropoulos-2018-theta-rhythm-in-macaque-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bastos-2015-dcm-study-of-spectral-asymmetries-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

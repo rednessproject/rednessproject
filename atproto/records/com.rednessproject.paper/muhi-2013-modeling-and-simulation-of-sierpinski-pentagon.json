@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modeling and Simulation of Sierpinski Pentagon Fractal Antennas",
+  "year": 2013,
+  "venue": "Journal of Al-Nahrain University-Science",
+  "doi": "10.22401/jnus.16.4.12",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Malek A. H. Muhi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

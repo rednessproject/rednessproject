@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Understanding the Higher-Order Approach to Consciousness",
+  "year": 2019,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2019.06.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "citedByCount": 718,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

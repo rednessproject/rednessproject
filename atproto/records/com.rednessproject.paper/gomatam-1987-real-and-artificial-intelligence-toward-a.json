@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Real and Artificial Intelligence: toward a Hierarchical Model of Consciousness, Intelligence, Mind and the Body",
+  "year": 1987,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Gomatam"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

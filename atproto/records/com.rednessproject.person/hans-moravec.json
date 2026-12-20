@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hans Moravec",
+  "lifespan": "b. 1948",
+  "title": "Roboticist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Hans_Moravec"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

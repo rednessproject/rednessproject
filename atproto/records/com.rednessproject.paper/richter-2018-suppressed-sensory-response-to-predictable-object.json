@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Suppressed Sensory Response to Predictable Object Stimuli throughout the Ventral Visual Stream",
+  "year": 2018,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.3421-17.2018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-richter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 175,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

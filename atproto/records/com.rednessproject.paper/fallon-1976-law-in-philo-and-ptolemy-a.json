@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Law in Philo and Ptolemy: A Note on the Letter to Flora",
+  "year": 1976,
+  "venue": "Vigiliae Christianae",
+  "doi": "10.1163/157007276x00032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-fallon"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

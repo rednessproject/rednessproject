@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Interactive Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry addresses dualism's central difficulty: how a nonphysical mind could act on a physical body if the physical world is causally closed. Interactive dualists reject epiphenomenalism and hold that mind and body do influence each other. They look to quantum effects, extra dimensions or non-classical physics as possible routes and question whether physics is truly a closed system."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/interactive-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

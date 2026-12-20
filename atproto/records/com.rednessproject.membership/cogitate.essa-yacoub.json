@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 20,
+  "role": "advisor (Scientific Steering Committee)",
+  "section": "Scientific Steering Committee and Advisors",
+  "institution": "University of Minnesota Medical School",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

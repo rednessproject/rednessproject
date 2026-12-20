@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Constructing the World",
+  "year": 2012,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W1546785751",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "citedByCount": 672,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

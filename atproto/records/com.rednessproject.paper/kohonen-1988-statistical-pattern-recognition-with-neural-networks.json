@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Statistical pattern recognition with neural networks: benchmarking studies",
+  "year": 1988,
+  "venue": "IEEE International Conference on Neural Networks/IEEE ... International Conference on Neural Networks",
+  "doi": "10.1109/icnn.1988.23829",
+  "openalex": "W3147404844",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kohonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barna"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ron-chrisley"
+    }
+  ],
+  "citedByCount": 399,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

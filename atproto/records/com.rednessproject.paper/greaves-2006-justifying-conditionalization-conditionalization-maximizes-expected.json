@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Justifying Conditionalization: Conditionalization Maximizes Expected Epistemic Utility",
+  "year": 2006,
+  "venue": "Mind",
+  "doi": "10.1093/mind/fzl607",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilary Greaves"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wallace"
+    }
+  ],
+  "citedByCount": 442,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

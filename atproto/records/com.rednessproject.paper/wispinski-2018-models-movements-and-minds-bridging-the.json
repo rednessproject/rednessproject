@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Models, movements, and minds: bridging the gap between decision making and action",
+  "year": 2018,
+  "venue": "Annals of the New York Academy of Sciences",
+  "doi": "10.1111/nyas.13973",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathan J. Wispinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason P. Gallivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    }
+  ],
+  "citedByCount": 118,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

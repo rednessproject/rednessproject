@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Readiness-potentials preceding unrestricted ‘spontaneous’ vs. pre-planned voluntary acts",
+  "year": 1982,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(82)90181-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. W. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Curtis A. Gleason"
+    }
+  ],
+  "citedByCount": 474,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

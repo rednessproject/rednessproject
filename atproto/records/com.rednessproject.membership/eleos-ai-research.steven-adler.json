@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/steven-adler",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/eleos-ai-research",
+  "position": 10,
+  "role": "board member",
+  "source": "https://eleosai.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

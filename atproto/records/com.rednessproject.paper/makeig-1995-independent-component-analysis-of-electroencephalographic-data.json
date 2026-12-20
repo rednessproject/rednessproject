@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Independent Component Analysis of Electroencephalographic Data",
+  "year": 1995,
+  "venue": "neural information processing systems",
+  "openalex": "W2157765880",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Makeig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony J. Bell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tzyy‐Ping Jung"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 2384,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

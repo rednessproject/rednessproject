@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gendered affordance perception and unequal domestic labour",
+  "year": 2022,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.1111/phpr.12929",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-mcclelland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paulina Sliwa"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

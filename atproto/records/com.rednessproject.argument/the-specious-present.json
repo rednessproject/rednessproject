@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Specious Present",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "E. R. Clay, 1882; William James, 1890",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/e-r-clay"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the experienced present has temporal duration."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/e-r-clay",
+    "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clay-1882-alternative-a-study-in-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-1890-principles-of-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

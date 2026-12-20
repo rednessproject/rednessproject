@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Analog Body Electric",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Robert Becker proposed that experience arises not only from discrete synaptic signals but from slow, continuous direct-current fields produced by a perineural network of glial and Schwann cells, a system he also linked to healing. Shifts in these potentials tracked waking, sleep, anaesthesia, hypnosis and pain. He held that these continuous voltage gradients provide the unified physical basis that binds separate sensory inputs into one experience."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-o-becker"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/becker-s-analog-body-electric"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

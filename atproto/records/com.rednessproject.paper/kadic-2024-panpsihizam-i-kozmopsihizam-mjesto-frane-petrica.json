@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Panpsihizam i kozmopsihizam: mjesto Frane Petrića u suvremenim raspravama",
+  "year": 2024,
+  "venue": "Prilozi za istraživanje hrvatske filozofske baštine",
+  "doi": "10.52685/pihfb.50.1(99).2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

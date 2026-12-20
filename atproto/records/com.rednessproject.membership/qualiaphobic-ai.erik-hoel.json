@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/qualiaphobic-ai",
+  "position": 1,
+  "role": "author",
+  "section": "Bicameral Labs",
+  "institution": "Bicameral Labs",
+  "joined": "2026",
+  "source": "https://arxiv.org/abs/2611.12809",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

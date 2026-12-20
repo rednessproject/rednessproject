@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Objective Morphological Classification of Neocortical Pyramidal Cells",
+  "year": 2019,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhy339",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lida Kanari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Srikanth Ramaswamy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ying Shi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sebastien Morand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julie Meystre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rodrigo Perin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

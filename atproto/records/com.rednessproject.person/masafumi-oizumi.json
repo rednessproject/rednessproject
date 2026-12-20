@@ -1,0 +1,56 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Masafumi Oizumi",
+  "title": "Associate Professor",
+  "institution": "The University of Tokyo",
+  "bio": {
+    "text": "Co-author of integrated information theory 3.0 who now studies the structure of qualia, comparing similarity structures across people with unsupervised alignment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 42
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "website": "https://oizumi-lab-website.vercel.app/",
+  "identifiers": {
+    "orcid": "0000-0001-8802-2607",
+    "wikidata": "Q59675669",
+    "openalex": "A5053543093",
+    "googleScholar": "bmtF6zsAAAAJ",
+    "googleScholarSource": "user-supplied"
+  },
+  "external": {
+    "institution": "The University of Tokyo"
+  },
+  "metrics": {
+    "works": 100,
+    "citations": 2995,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibe3va55ghscn5rqjg6ypeqqggql5epemdojb55pnixag5rlgsrxe"
+      },
+      "mimeType": "image/png",
+      "size": 26761
+    }
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2014-from-the-phenomenology-to-the-mechanisms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2025-is-my-red-your-red-evaluating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2026-principal-bundle-geometry-of-qualia-understanding"
+  ],
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

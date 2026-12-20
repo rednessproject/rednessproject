@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reinforced practical Byzantine fault tolerance consensus protocol for cyber physical systems",
+  "year": 2023,
+  "venue": "Computer Communications",
+  "doi": "10.1016/j.comcom.2023.03.016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yun Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liangshun Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

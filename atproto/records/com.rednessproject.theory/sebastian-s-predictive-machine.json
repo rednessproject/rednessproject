@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Predictive Machine",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "This model treats the brain as a layered control system that predicts the future and builds a world model by reducing a quantity called qualia potential, which the author likens to the gunas of Sāṅkhya philosophy. Top-down expectations are repeatedly checked against incoming sensory signals through a delayed loop that integrates errors over time, with brain rhythms handling these hierarchical corrections."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jinesh-kallunkathariyil-sebastian"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sebastian-s-predictive-machine"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

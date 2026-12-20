@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How the Brain Translates Money into Force: A Neuroimaging Study of Subliminal Motivation",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1140459",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathias Pessiglione"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liane Schmidt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bogdan Draganski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raffaël Kalisch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raymond J. Dolan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 752,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

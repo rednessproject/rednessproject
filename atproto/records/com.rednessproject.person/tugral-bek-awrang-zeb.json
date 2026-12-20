@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tugral Bek Awrang Zeb",
+  "institution": "University of California, Irvine",
+  "identifiers": {
+    "orcid": "0000-0003-1532-5062",
+    "openalex": "A5027088465"
+  },
+  "external": {
+    "institution": "Wellesley College"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 15,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/willis-2022-wnba-and-athletic-performance-based-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saraf-2021-misery-implicitly-loves-company-implicit-homophily",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kerns-2022-does-the-classic-flanker-task-miss",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilmer-2025-visualized-averages-produce-polarized-sentiment"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

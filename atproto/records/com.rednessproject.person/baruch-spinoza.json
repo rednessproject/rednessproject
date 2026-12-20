@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Baruch Spinoza",
+  "identifiers": {
+    "openalex": "A5109446086"
+  },
+  "metrics": {
+    "works": 180,
+    "citations": 415,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-1991-tractatus-theologico-politicus-gebhardt-edition-1925",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-2001-tractatus-theologico-politicus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-2015-ethik-in-geometrischer-ordnung-dargestellt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-1909-spinozas-short-treatise-on-god-man",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-1989-baruch-spinoza-tractatus-theologico-politicus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-1883-chief-works-of-benedict-de-spinoza",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-1987-collected-works-of-spinoza",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spinoza-1963-earlier-philosophical-writings-the-cartesian-principles"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robin Lorenz",
+  "identifiers": {
+    "orcid": "0000-0003-0569-6732",
+    "openalex": "A5084300433"
+  },
+  "external": {
+    "institution": "Quantinuum (United Kingdom)"
+  },
+  "metrics": {
+    "works": 15,
+    "citations": 854,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lorenz-2023-qnlp-in-practice-running-compositional-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2018-quantum-causal-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kartsaklis-2021-lambeq-an-efficient-high-level-python",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2021-cyclic-quantum-causal-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lorenz-2021-causal-and-compositional-structure-of-unitary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tull-2024-towards-compositional-interpretability-for-xai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lorenz-2023-causal-models-in-string-diagrams",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lorenz-2022-quantum-causal-models-the-merits-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

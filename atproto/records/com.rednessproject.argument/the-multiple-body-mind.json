@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Multiple-Body Mind",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether one brain controlling multiple bodies experiences a single or multiple embodied perspectives."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

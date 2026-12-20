@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Role of Eyebrows in Face Recognition",
+  "year": 2003,
+  "venue": "Perception",
+  "doi": "10.1068/p5027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Javid Sadr"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Izzat N. Jarudi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    }
+  ],
+  "citedByCount": 421,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

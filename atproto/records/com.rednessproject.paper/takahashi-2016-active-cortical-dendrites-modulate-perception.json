@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Active cortical dendrites modulate perception",
+  "year": 2016,
+  "venue": "Science",
+  "doi": "10.1126/science.aah6066",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naoya Takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas G. Oertner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Hegemann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    }
+  ],
+  "citedByCount": 432,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

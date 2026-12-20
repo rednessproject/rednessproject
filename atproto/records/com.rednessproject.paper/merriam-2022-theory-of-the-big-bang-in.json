@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Theory of the Big Bang in McTaggart’s Time",
+  "year": 2022,
+  "venue": "Axiomathes",
+  "doi": "10.1007/s10516-022-09623-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-merriam"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

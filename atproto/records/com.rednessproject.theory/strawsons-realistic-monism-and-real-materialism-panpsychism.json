@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Realistic Monism and Real Materialism (Panpsychism)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Galen Strawson argues that experience is wholly physical and, since radical emergence is impossible, a consistent physicalist must accept panpsychism. He now calls this psychist physicalism: everything has a physics description, but physics is silent on the intrinsic nature of matter, which is experience, identified with Heisenberg's energy. Drawing on the Rig Veda, he also suggests that desire or affect is primordial in all experience and that all experience involves cognition.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/galen-strawson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/galen-strawson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2019-galileos-error-by-philip-goff-review"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/strawsons-realistic-monism-and-real-materialism-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Association for the Scientific Study of Consciousness (ASSC)",
+  "kind": "organization",
+  "url": "https://theassc.org/",
+  "description": {
+    "text": "The ASSC is an academic society, founded in 1994, that promotes rigorous research on the nature, function and mechanisms of consciousness, with members from cognitive science, medicine, neuroscience and philosophy. It has held an annual conference every year since the first meeting in Claremont, California, in 1997, now rotating between Europe, the Americas and Asia."
+  },
+  "founded": "1994",
+  "timeline": [
+    {
+      "date": "1994",
+      "description": {
+        "text": "ASSC founded."
+      },
+      "source": "https://theassc.org/about/"
+    },
+    {
+      "date": "1997",
+      "description": {
+        "text": "First ASSC conference held in Claremont, California."
+      },
+      "source": "https://theassc.org/about/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

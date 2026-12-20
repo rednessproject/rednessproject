@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Prospects for a Naive Theory of Classes",
+  "year": 2017,
+  "venue": "Notre Dame Journal of Formal Logic",
+  "doi": "10.1215/00294527-2017-0010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hartry H. Field"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harvey-lederman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tore Fjetland Øgaard"
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

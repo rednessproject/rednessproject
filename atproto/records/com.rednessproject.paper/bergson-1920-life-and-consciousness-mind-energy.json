@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Life and Consciousness. Mind-Energy",
+  "year": 1920,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henri Bergson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

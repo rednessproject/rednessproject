@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "I.—FREE-WILL, PRAISE AND BLAME",
+  "year": 1961,
+  "venue": "Mind",
+  "doi": "10.1093/mind/lxx.279.291",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-j-c-smart"
+    }
+  ],
+  "citedByCount": 358,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

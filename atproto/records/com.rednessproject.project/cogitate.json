@@ -1,0 +1,360 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "COGITATE",
+  "fullName": "Collaboration on GNW and IIT: Testing Alternative Theories of Experience",
+  "url": "https://www.arc-cogitate.com/",
+  "description": {
+    "text": "COGITATE is a preregistered, open-science adversarial collaboration that pits Integrated Information Theory against Global Neuronal Workspace Theory. Proponents of both theories agreed in advance on the predictions each theory makes and on what results would count against it, while theory-neutral labs ran the experiments. Experiment 1 showed participants clearly visible stimuli for varying durations and recorded fMRI, M-EEG and intracranial EEG at multiple sites, and Experiment 2 used a video game to make stimuli go unseen without degrading them. The Experiment 1 results, published in Nature in 2025, challenged key predictions of both theories, and the datasets are being released openly.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 78,
+          "byteEnd": 107
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 116,
+          "byteEnd": 148
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "grants": [
+    {
+      "id": "TWCF0389",
+      "doi": "10.54224/20389",
+      "amountUsd": 6028087,
+      "start": "2019-09-01",
+      "end": "2024-08-31"
+    }
+  ],
+  "start": "2019-09",
+  "status": "active",
+  "statusNote": {
+    "text": "Grant period ended 2024-08-31, but Experiment 2 publication and data release v2.0 were still listed as forthcoming on the project site"
+  },
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+  ],
+  "timeline": [
+    {
+      "date": "2018-03",
+      "description": {
+        "text": "Two-day TWCF meeting at the Allen Institute, Seattle, where the adversarial collaboration between GNWT and IIT proponents was worked out",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 8,
+              "byteEnd": 12
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 28,
+              "byteEnd": 43
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 98,
+              "byteEnd": 102
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 107,
+              "byteEnd": 110
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://europepmc.org/article/PMC/PMC12137136"
+    },
+    {
+      "date": "2019-01-16",
+      "description": {
+        "text": "Preregistration v1 posted on OSF"
+      },
+      "source": "https://osf.io/mbcfy/"
+    },
+    {
+      "date": "2019-09-01",
+      "description": {
+        "text": "TWCF grant 0389 (USD 6,028,087, lead investigator Lucia Melloni, Max Planck Society) starts; first site staff join",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 50,
+              "byteEnd": 63
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/projects-database/accelerating-research-consciousness-adversarial-collaboration-test-contradictory"
+    },
+    {
+      "date": "2020-05-08",
+      "description": {
+        "text": "Preregistration v2 posted"
+      },
+      "source": "https://osf.io/mbcfy/"
+    },
+    {
+      "date": "2020-09-01",
+      "description": {
+        "text": "Companion TWCF grant 0486 (electronic lab notebook/data platform, lead Daniel Marcus) starts",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 10,
+              "byteEnd": 14
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 71,
+              "byteEnd": 84
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-marcus"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.54224/20486"
+    },
+    {
+      "date": "2021-05-26",
+      "description": {
+        "text": "Preregistration v3 posted, with Experiment 2 video-game demo and piloting results"
+      },
+      "source": "https://osf.io/mbcfy/"
+    },
+    {
+      "date": "2023-02-10",
+      "description": {
+        "text": "Adversarial collaboration protocol published in PLOS ONE"
+      },
+      "source": "https://doi.org/10.1371/journal.pone.0268577"
+    },
+    {
+      "date": "2023-06",
+      "description": {
+        "text": "Experiment 1 results presented at the 26th ASSC meeting in New York",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 43,
+              "byteEnd": 47
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.quantamagazine.org/what-a-contest-of-consciousness-theories-really-proved-20230824/"
+    },
+    {
+      "date": "2023-06-26",
+      "description": {
+        "text": "Experiment 1 preprint posted on bioRxiv (submitted to Nature 2023-06-23)"
+      },
+      "source": "https://doi.org/10.1101/2023.06.23.546249"
+    },
+    {
+      "date": "2024-03-25",
+      "description": {
+        "text": "Data release v1.0 (Experiment 1 MEG batch 1)"
+      },
+      "source": "https://www.arc-cogitate.com/data-release"
+    },
+    {
+      "date": "2024-06-15",
+      "description": {
+        "text": "Data release v1.1 (Experiment 1 MEG batch 2)"
+      },
+      "source": "https://www.arc-cogitate.com/data-release"
+    },
+    {
+      "date": "2024-06-26",
+      "description": {
+        "text": "Data release v1.2 (Experiment 1 iEEG and fMRI)"
+      },
+      "source": "https://www.arc-cogitate.com/data-release"
+    },
+    {
+      "date": "2024-07-09",
+      "description": {
+        "text": "Preregistration v5.1 posted"
+      },
+      "source": "https://osf.io/mbcfy/"
+    },
+    {
+      "date": "2024-08-31",
+      "description": {
+        "text": "Funded period of TWCF grant 0389 ends",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 17,
+              "byteEnd": 21
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/projects-database/accelerating-research-consciousness-adversarial-collaboration-test-contradictory"
+    },
+    {
+      "date": "2025-03-11",
+      "description": {
+        "text": "Nature paper accepted"
+      },
+      "source": "https://europepmc.org/article/PMC/PMC12137136"
+    },
+    {
+      "date": "2025-04-30",
+      "description": {
+        "text": "Experiment 1 results published in Nature"
+      },
+      "source": "https://doi.org/10.1038/s41586-025-08888-1"
+    },
+    {
+      "date": "2025",
+      "description": {
+        "text": "Experiment 2 results presented as posters at ASSC 2025; Experiment 2 paper and data release v2.0 still listed as forthcoming",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 45,
+              "byteEnd": 49
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.reed.edu/psychology/scalp/assets/conference%20files/Hirschhorn_ASSC_poster_2025.pdf"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/naccache-2025-gnw-theoretical-framework-and-the-adversarial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

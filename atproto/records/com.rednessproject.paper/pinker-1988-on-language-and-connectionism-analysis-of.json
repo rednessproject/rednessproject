@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On language and connectionism: Analysis of a parallel distributed processing model of language acquisition",
+  "year": 1988,
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(88)90032-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alan Prince"
+    }
+  ],
+  "citedByCount": 1905,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The contemporary theory of metaphor",
+  "year": 1993,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9781139173865.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+    }
+  ],
+  "citedByCount": 7146,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

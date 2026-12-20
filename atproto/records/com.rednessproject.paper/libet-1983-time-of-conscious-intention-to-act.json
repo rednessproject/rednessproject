@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time of Conscious Intention to Act in Relation to Onset of Cerebral Activity (Readiness-Potential)",
+  "year": 1983,
+  "venue": "Brain",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

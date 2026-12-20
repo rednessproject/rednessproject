@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Libertarianism without Foundations",
+  "year": 1975,
+  "venue": "The Yale Law Journal",
+  "doi": "10.2307/795521",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

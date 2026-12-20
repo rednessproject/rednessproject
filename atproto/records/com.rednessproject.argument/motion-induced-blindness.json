@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Motion-Induced Blindness",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Yoram Bonneh, Alexander Cooperman & Dov Sagi, 2001"
+  },
+  "investigates": {
+    "text": "Disappearance of physically present stimuli from experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Physically present, unchanging stimuli can vanish from experience, so experience is not a direct readout of input."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bonneh-2001-motion-induced-blindness-in-normal-observers"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

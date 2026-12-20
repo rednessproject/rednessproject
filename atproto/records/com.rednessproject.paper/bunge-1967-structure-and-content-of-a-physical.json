@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Structure and Content of a Physical Theory",
+  "year": 1967,
+  "venue": "Studies in the foundations methodology and philosophy of science",
+  "doi": "10.1007/978-3-642-86102-4_2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

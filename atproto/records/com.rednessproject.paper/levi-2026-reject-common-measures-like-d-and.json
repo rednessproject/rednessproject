@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reject common measures like d′ and Corrected Recognition, embrace da: Simulation explorations of single- and multi-point recognition measures of sensitivity",
+  "year": 2026,
+  "venue": "Behavior Research Methods",
+  "doi": "10.3758/s13428-026-03130-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raz Danino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caren M. Rotello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonatan Goshen‐Gottstein"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

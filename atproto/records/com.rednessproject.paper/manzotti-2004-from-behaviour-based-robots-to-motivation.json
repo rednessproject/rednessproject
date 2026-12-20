@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From behaviour-based robots to motivation-based robots",
+  "year": 2004,
+  "venue": "Robotics and Autonomous Systems",
+  "doi": "10.1016/j.robot.2004.10.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincenzo Tagliasco"
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

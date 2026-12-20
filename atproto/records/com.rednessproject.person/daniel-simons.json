@@ -1,0 +1,64 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Daniel Simons",
+  "title": "Professor of Psychology",
+  "institution": "University of Illinois Urbana-Champaign",
+  "bio": {
+    "text": "Co-author of the invisible gorilla study.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 17,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inattentional-blindness-invisible-gorilla"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:yuagevizig6znxw6aw4prjnl",
+  "social": {
+    "bluesky": "profsimons.bsky.social",
+    "x": "profsimons",
+    "evidence": {
+      "note": "http://www.dansimons.com/ links bsky.app/profile/profsimons.bsky.social; Illinois CV https://psychology.illinois.edu/sites/default/files/cv/Simons_CV_240909.pdf lists social media handle @profsimons (X not named explicitly)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7545-1621",
+    "wikidata": "Q5218770",
+    "openalex": "A5006468035",
+    "googleScholar": "LWomwUUAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Simons"
+  },
+  "external": {
+    "description": "American cognitive psychologist",
+    "institution": "University of Illinois Urbana-Champaign"
+  },
+  "metrics": {
+    "works": 421,
+    "citations": 38336,
+    "hIndex": 91,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-1999-gorillas-in-our-midst-sustained-inattentional"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-1999-gorillas-in-our-midst-sustained-inattentional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-2016-do-brain-training-programs-work",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-1997-change-blindness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-2004-change-blindness-past-present-and-future",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boot-2008-effects-of-video-game-playing-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-2017-constraints-on-generality-cog-a-proposed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-1998-failure-to-detect-changes-to-people",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carvell-1990-biometric-analyses-of-vibrissal-tactile-discrimination"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

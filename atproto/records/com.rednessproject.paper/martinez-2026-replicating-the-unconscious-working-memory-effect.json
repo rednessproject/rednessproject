@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Replicating the unconscious working memory effect: a multisite Registered Report",
+  "year": 2026,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niaf046",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alicia Franco-Martínez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo Rey-Sáez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jesús Adrián‐Ventura"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Amerio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Baciero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amine Bennis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

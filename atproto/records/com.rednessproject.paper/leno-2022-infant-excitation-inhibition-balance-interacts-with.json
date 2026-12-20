@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Infant excitation/inhibition balance interacts with executive attention to predict autistic traits in childhood",
+  "year": 2022,
+  "venue": "Molecular Autism",
+  "doi": "10.1186/s13229-022-00526-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Virginia Carter Leno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jannath Begum Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy Goodwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luke Mason"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg Pasco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew R. Pickles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

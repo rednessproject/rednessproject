@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dawid Potgieter",
+  "title": "Former Director of Programs in Discovery Science, TWCF; Research Philanthropy Advisors",
+  "institution": "Research Philanthropy Advisors",
+  "bio": {
+    "text": "Oxford-trained neuroscientist who designed and launched TWCF's ARC initiative and the Structured Adversarial Collaboration process. Now manages the Accelerating Research platform through Research Philanthropy Advisors.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 56,
+          "byteEnd": 60
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 63,
+          "byteEnd": 66
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 187,
+          "byteEnd": 217
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/research-philanthropy-advisors"
+          }
+        ]
+      }
+    ]
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/potgieter-2024-accelerating-research-on-consciousness-the-structured"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

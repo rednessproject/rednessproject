@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Correlates of Sleep and Waking in Drosophila melanogaster",
+  "year": 2000,
+  "venue": "Science",
+  "doi": "10.1126/science.287.5459.1834",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Shaw"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph J. Greenspan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 1420,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

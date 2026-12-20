@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+  "position": 1,
+  "role": "Director",
+  "institution": "University of Amsterdam",
+  "joined": "2022",
+  "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30261",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

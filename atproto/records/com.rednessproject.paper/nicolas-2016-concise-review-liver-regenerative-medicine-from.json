@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Concise Review: Liver Regenerative Medicine: From Hepatocyte Transplantation to Bioartificial Livers and Bioengineered Grafts",
+  "year": 2016,
+  "venue": "Stem Cells",
+  "doi": "10.1002/stem.2500",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clara T. Nicolas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-hickey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harvey S. Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shennen A. Mao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuela Lopera Higuita"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yujia Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 132,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

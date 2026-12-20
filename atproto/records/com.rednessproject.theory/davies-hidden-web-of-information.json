@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hidden Web of Information",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Physicist Paul Davies speculates that information may be more basic than matter or energy and may underlie life, mind and reality. He suggests current physics could be incomplete unless it brings in both information and consciousness in a new way. Consciousness might arise from, or interact with, deep informational structures beneath physical law, a theme that recurs across his work on cosmology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davies-1999-fifth-miracle-the-search-for-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davies-2019-demon-in-the-machine-how-hidden"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/davies-hidden-web-of-information"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

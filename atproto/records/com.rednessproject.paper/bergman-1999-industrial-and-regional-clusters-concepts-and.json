@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Industrial and Regional Clusters: Concepts and Comparative Applications",
+  "year": 1999,
+  "venue": "Research Explorer (The University of Manchester)",
+  "openalex": "W169590298",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward M. Bergman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    }
+  ],
+  "citedByCount": 437,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

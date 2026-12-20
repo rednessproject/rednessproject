@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Extended Conscious Mind",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether external components can constitute experience itself, rather than merely support cognition."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/ottos-notebook",
+      "relation": "variant-of"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

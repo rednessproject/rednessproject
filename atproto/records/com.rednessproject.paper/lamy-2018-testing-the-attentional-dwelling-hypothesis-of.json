@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Testing the Attentional Dwelling Hypothesis of Attentional Capture",
+  "year": 2018,
+  "venue": "Journal of Cognition",
+  "doi": "10.5334/joc.48",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dominique Lamy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maya Darnell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carmel Bublil"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

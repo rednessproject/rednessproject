@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nāgārjuna",
+  "identifiers": {
+    "wikidata": "Q171195",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagarjuna"
+  },
+  "external": {
+    "description": "3rd-century Indian Buddhist philosopher"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiagjo2he4o5lesiawnsuv3fepjy5kkgsokajkfaa62drm32obdi2m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 61145
+    },
+    "license": "Copyrighted free use",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nagarjuna_at_Samye_Ling_Monastery.JPG"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

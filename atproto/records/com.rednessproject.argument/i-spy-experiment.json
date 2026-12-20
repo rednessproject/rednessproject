@@ -1,0 +1,92 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The I Spy Experiment",
+  "kind": "experiment",
+  "origin": {
+    "text": "Daniel Wegner and Thalia Wheatley, 1999",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-wegner"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the feeling of having willed an action can arise when one did not cause it."
+  },
+  "scenario": {
+    "text": "A participant and a confederate together move a computer mouse that controls a cursor over pictures from an I Spy book, stopping every so often. The participant hears words through headphones. On some trials the confederate, on instruction, forces a stop on a pictured object whose name the participant heard shortly beforehand. Participants then rate how much they intended each stop."
+  },
+  "conclusion": {
+    "text": "Daniel Wegner and Thalia Wheatley found that participants rated forced stops as more intended when they had heard the object's name one to five seconds earlier. They argued that the feeling of will is an inference from the timing of thought and action, not a direct perception of the thought causing the action.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-wegner"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Daniel Wegner extended the argument in The Illusion of Conscious Will (2002).",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 13
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-wegner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Alfred Mele, in Effective Intentions (2009), argued that showing the feeling of will can be mistaken does not show that conscious intentions never cause actions."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "tests",
+      "claim": "The experience of willing an action can be produced by a well-timed thought about it, even when someone else made the action."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Introspection of one's own agency can be systematically wrong."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-epiphenomenal-consciousness",
+      "relation": "tests"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-wegner"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wegner-1999-apparent-mental-causation-sources-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

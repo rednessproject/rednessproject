@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How to Think about the Problem of Free Will",
+  "year": 2008,
+  "venue": "The Journal of Ethics",
+  "doi": "10.1007/s10892-008-9038-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "citedByCount": 268,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans",
+  "year": 2021,
+  "venue": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+  "openalex": "W3216673693",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlotte C. Burn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alexandra-schnell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-crump"
+    }
+  ],
+  "citedByCount": 389,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

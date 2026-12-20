@@ -1,0 +1,79 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Binocular Rivalry",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Charles Wheatstone, 1838",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/charles-wheatstone"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Changing conscious perception while keeping sensory stimulation largely constant."
+  },
+  "scenario": {
+    "text": "Each eye is shown a different image, for example a face to the left eye and a house to the right. Instead of a stable blend, the observer sees the face for a few seconds, then the house, then the face again, alternating unpredictably. The input to the eyes stays constant while the conscious percept changes, so researchers can look for brain activity that follows the percept rather than the stimulus. The effect was first described systematically by Charles Wheatstone in 1838.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 452,
+          "byteEnd": 470
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/charles-wheatstone"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Rivalry is used to separate the neural correlates of conscious content from those of sensory stimulation."
+  },
+  "responses": [
+    {
+      "text": "Percept-tracking increases up the visual hierarchy (Nikos Logothetis and colleagues, 1989-1997): in monkeys, a minority of neurons in early visual areas follow the reported percept, while about 90% of neurons in inferior temporal cortex do (David Sheinberg and Logothetis 1997)."
+    },
+    {
+      "text": "Eye competition versus pattern competition (Randolph Blake 1989; Logothetis, David Leopold and Sheinberg 1996): Blake modelled rivalry as competition between monocular channels, but swapping the images between the eyes several times a second leaves the percept stable, which shows that whole patterns, not eyes, compete."
+    },
+    {
+      "text": "Human fMRI (Frank Tong, Ken Nakayama, J. Thomas Vaughan and Nancy Kanwisher 1998): activity in the fusiform face area and parahippocampal place area rises and falls with the reported face or house percept as strongly as when the images are physically alternated."
+    },
+    {
+      "text": "No-report critique (Stefan Frässle, Jens Sommer, Andreas Jansen, Marnix Naber and Wolfgang Einhäuser 2014): when perceptual switches are read from eye movements instead of button presses, much of the frontal activity seen in earlier studies disappears, which suggests it reflected reporting rather than experience."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Conscious perception alternates while the stimulus stays constant, so experience is not fixed by sensory input alone."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "tests",
+      "claim": "Changes in experience can be tracked against fixed stimulation, giving an experimental handle on what is consciously seen."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/charles-wheatstone"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wheatstone-1838-contributions-to-the-physiology-of-vision"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

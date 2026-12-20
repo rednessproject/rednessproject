@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nonstandard optics from quantum space-time",
+  "year": 1999,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.59.124021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 993,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

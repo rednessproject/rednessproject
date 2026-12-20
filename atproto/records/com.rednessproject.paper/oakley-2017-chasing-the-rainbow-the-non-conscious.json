@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Chasing the Rainbow: The Non-conscious Nature of Being",
+  "year": 2017,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Halligan, David Oakley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

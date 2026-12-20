@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The living mirror theory of consciousness",
+  "year": 2020,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. E. Cooke"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

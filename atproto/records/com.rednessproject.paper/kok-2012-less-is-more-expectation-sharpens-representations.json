@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Less Is More: Expectation Sharpens Representations in the Primary Visual Cortex",
+  "year": 2012,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2012.04.034",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janneke F. M. Jehee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 931,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

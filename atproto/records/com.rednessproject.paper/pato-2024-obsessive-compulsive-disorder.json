@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Obsessive-Compulsive Disorder",
+  "year": 2024,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-3-030-51366-5_23",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michele T. Pato"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Daniel Arnold"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph Zohar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shahaf-bitan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith P. Klein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jane L. Eisen"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

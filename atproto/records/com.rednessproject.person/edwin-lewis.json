@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Edwin Lewis",
+  "identifiers": {
+    "wikidata": "Q5346613",
+    "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Lewis"
+  },
+  "external": {
+    "description": "American theologian (1881–1959)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

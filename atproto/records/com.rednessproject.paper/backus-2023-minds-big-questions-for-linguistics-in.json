@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Minds: Big questions for linguistics in the age of AI",
+  "year": 2023,
+  "venue": "Linguistics in the Netherlands",
+  "doi": "10.1075/avt.00094.bac",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ad Backus"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil Cohn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Myrthe Faber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emiel Krahmer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Schuyler Laparle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Zero-Point Field",
+  "kind": "theory",
+  "abbreviation": "ZPF",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Joachim Keppler holds that consciousness is an intrinsic feature of the universe, rooted in the zero-point field of the quantum vacuum. The brain acts as a resonant interface that couples to particular field modes and amplifies them, giving access to specific conscious states. The field serves as a universal palette of qualia, with brain activity acting as a filter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2021-building-blocks-for-the-development-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2024-laying-the-foundations-for-a-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/keppler-2025-fundamental-principle-underlying-conscious-processes-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/keppler-s-zero-point-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

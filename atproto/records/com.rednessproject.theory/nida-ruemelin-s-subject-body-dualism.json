@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Subject-Body Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Martine Nida-Rümelin's position is stronger than property dualism and close to substance dualism, though she calls it subject-body dualism to avoid unwanted associations. A conscious subject has a body but is neither identical to nor made up of any material thing. Phenomenal properties are ontologically basic; they arise from physical substrates without being reducible to them and underpin self-aware experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/martine-nida-rumelin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martine-nida-rumelin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rumelin-2010-argument-from-transtemporal-identity-for-subject",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rumelin-2017-self-awareness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nida-ruemelin-s-subject-body-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

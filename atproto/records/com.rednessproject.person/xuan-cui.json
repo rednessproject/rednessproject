@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Xuan Cui",
+  "institution": "University of Birmingham",
+  "identifiers": {
+    "orcid": "0000-0001-8774-4800",
+    "wikidata": "Q91223494",
+    "openalex": "A5042710973"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0001-8774-4800)",
+    "institution": "South China Normal University"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 99,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cui-2019-different-influences-of-facial-attractiveness-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lin-2020-common-and-specific-neural-correlates-underlying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheng-2019-neural-correlates-of-moral-goodness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lin-2018-neural-correlates-of-creative-insight-amplitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lin-2018-regional-homogeneity-predicts-creative-insight-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lin-2019-interhemispheric-functional-connectivity-and-its-relationships",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhou-2022-separate-neural-subsystems-support-goal-directed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cui-2019-author-correction-different-influences-of-facial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

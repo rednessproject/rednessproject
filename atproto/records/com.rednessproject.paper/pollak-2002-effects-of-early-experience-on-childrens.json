@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effects of early experience on children's recognition of facial displays of emotion.",
+  "year": 2002,
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/0012-1649.38.5.784",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seth D. Pollak"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    }
+  ],
+  "citedByCount": 704,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

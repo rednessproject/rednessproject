@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Charles D. Laughlin",
+  "identifiers": {
+    "orcid": "0000-0002-9242-2635",
+    "wikidata": "Q5080100",
+    "openalex": "A5087331810",
+    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Laughlin"
+  },
+  "external": {
+    "description": "American anthropologist",
+    "institution": "Carleton University"
+  },
+  "metrics": {
+    "works": 102,
+    "citations": 1244,
+    "hIndex": 22,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-1975-lexicostatistics-and-the-mystery-of-so",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-2011-communing-with-the-gods-consciousness-culture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-2013-ethno-epistemology-of-transpersonal-experience-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-2008-continuity-causation-and-cyclicity-a-cultural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-1974-deprivation-and-reciprocity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-2009-husserlian-meditations-and-anthropological-reflections-toward",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-1996-properties-of-neurognosis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dayuili-1975-biopsychological-determinants-of-religious-ritual-behavior"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

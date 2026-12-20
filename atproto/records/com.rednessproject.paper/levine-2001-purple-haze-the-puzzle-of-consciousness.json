@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Purple Haze: The Puzzle of Consciousness",
+  "year": 2001,
+  "doi": "10.1093/0195132351.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "citedByCount": 692,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

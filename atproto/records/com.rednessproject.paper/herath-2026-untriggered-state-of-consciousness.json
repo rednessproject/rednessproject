@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Untriggered State of Consciousness",
+  "year": 2026,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "doi": "10.17605/osf.io/r2fkc",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roy-rohitha-herath"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

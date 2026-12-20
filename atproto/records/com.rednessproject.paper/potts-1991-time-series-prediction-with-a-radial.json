@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time series prediction with a radial basis function neural network",
+  "year": 1991,
+  "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+  "doi": "10.1117/12.49782",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-potts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David S. Broomhead"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

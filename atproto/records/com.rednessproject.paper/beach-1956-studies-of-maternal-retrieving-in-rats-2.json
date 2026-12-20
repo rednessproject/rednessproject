@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Studies of Maternal Retrieving in Rats I: Recognition of Young",
+  "year": 1956,
+  "venue": "Journal of Mammalogy",
+  "doi": "10.2307/1376675",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Ambrose Beach"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "citedByCount": 105,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

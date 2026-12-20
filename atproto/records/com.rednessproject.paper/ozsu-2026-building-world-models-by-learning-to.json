@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Building world models by learning to distinguish imagination from reality: why childhood imagination feels so real",
+  "year": 2026,
+  "venue": "PsyArXiv preprint",
+  "doi": "10.31234/osf.io/n3fbv_v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ataol-burak-ozsu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. Petrova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. Dekker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

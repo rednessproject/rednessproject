@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Representationalism: Qualia’s Appearance and Reality",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Christopher S. Hill holds that phenomenal consciousness, including introspective awareness of states like pain, is representational: being aware of something means being in a state that represents it. Awareness of qualia is usually nonconceptual, so experience can exceed language and concepts. Since representations can be accurate or not, Hill applies the appearance/reality distinction to qualia, which challenges claims that introspection reveals their intrinsic nature. The entry notes an open question about whether representation explains phenomenal character or only accompanies it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 341,
+          "byteEnd": 345
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hills-representationalism-qualia-s-appearance-and-reality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

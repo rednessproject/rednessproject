@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Emotivism and truth conditions",
+  "year": 1993,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/bf00989663",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+    }
+  ],
+  "citedByCount": 136,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

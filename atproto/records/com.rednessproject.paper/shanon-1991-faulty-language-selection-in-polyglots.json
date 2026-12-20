@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Faulty language selection in polyglots",
+  "year": 1991,
+  "venue": "Language and Cognitive Processes",
+  "doi": "10.1080/01690969108406947",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+    }
+  ],
+  "citedByCount": 65,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

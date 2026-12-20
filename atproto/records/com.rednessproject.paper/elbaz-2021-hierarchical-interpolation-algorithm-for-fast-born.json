@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hierarchical Interpolation Algorithm for Fast Born Approximation Analysis of Scattering by Electrically Large Objects",
+  "year": 2021,
+  "venue": "IEEE International Conference on Microwaves, Communications, Antennas and Electronic Systems (COMCAS)",
+  "doi": "10.1109/comcas52219.2021.9629036",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eden-elbaz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaniv Brick"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conditional probabilities with Dirac observables and the problem of time in quantum gravity",
+  "year": 2009,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.79.041501",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rafael A. Porto"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sebastián Torterolo"
+    }
+  ],
+  "citedByCount": 155,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

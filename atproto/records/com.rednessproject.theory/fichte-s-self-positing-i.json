@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Positing I",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Fichte treats experience as the outward expression of the finite self's own activity of positing itself, not as the mind passively taking in an independent world. That activity becomes concrete, self-aware experience as it is checked and limited, affected, given a body, and called into being by others in a social setting.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johann-gottlieb-fichte"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johann-gottlieb-fichte"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fichte-s-self-positing-i"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

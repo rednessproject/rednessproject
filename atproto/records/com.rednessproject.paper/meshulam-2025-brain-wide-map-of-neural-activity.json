@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A brain-wide map of neural activity during complex behaviour",
+  "year": 2025,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-025-09235-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leenoy Meshulam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dora E. Angelaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julius Benson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isaiah McRoberts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Paul Noel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jaime Arlandis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 295,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

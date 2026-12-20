@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adam Zeman",
+  "title": "Neurologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Adam_Zeman_(neurologist)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

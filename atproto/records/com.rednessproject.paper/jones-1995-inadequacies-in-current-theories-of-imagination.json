@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inadequacies in Current Theories of Imagination",
+  "year": 1995,
+  "venue": "The Southern Journal of Philosophy",
+  "doi": "10.1111/j.2041-6962.1995.tb00747.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

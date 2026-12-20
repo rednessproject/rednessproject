@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness depends on integration between parietal cortex, striatum, and thalamus",
+  "year": 2021,
+  "venue": "Cell Systems",
+  "doi": "10.1016/j.cels.2021.02.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohsen Afrasiabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelle J. Redinbaugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica M. Phillips"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niranjan A. Kambi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sounak Mohanta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aeyal Raz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 103,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

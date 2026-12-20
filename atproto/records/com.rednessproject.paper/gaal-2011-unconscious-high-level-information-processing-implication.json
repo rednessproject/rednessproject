@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconscious High-Level Information Processing: Implication for Neurobiological Theories of Consciousness",
+  "year": 2011,
+  "venue": "The Neuroscientist",
+  "doi": "10.1177/1073858411404079",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    }
+  ],
+  "citedByCount": 214,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Multidimensional Brain",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Arturo Tozzi offers a topological and computational framework in which brain activity, including perception, emotion and consciousness, takes place in high-dimensional phase spaces beyond three spatial dimensions plus time. Topological data analysis and manifold models are used to expose hidden geometries linking distant brain regions. He suggests these higher dimensions may be real anatomical or functional features, not only mathematical conveniences.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2016-towards-a-fourth-spatial-dimension-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tozzi-2019-multidimensional-brain"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tozzi-s-multidimensional-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

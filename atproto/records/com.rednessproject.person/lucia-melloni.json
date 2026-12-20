@@ -1,0 +1,68 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lucia Melloni",
+  "title": "Research group leader, Neural Circuits, Consciousness and Cognition",
+  "institution": "Max Planck Institute for Empirical Aesthetics; Ruhr University Bochum; NYU Grossman School of Medicine",
+  "website": "https://www.aesthetics.mpg.de/en/research/research-group-neural-circuits-consciousness-and-cognition.html",
+  "bio": {
+    "text": "Cognitive neuroscientist who leads COGITATE and was the lead investigator on its TWCF grant. Her 2025 Nature affiliations include the MPI for Empirical Aesthetics, NYU and Ruhr University Bochum.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 35,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 81,
+          "byteEnd": 85
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8743-5071",
+    "wikidata": "Q20528820",
+    "openalex": "A5019045358",
+    "googleScholar": "fZLdNigAAAAJ",
+    "googleScholarSource": "web search (high confidence): Ruhr University Bochum and NYU Grossman School of Medicine; perception and awareness; top papers match her OpenAlex record; only exact-name profile"
+  },
+  "external": {
+    "description": "German neuroscientist",
+    "institution": "Canadian Institute for Advanced Research"
+  },
+  "metrics": {
+    "works": 196,
+    "citations": 11214,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ding-2015-cortical-tracking-of-hierarchical-linguistic-structures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uhlhaas-2009-neural-synchrony-in-cortical-networks-history",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2007-synchronization-of-neural-activity-across-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldstein-2022-shared-computational-principles-for-language-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2011-distilling-the-neural-correlates-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2018-immediate-neurophysiological-effects-of-transcranial-electrical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mercier-2022-advances-in-human-intracranial-electroencephalography-research"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

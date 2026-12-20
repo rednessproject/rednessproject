@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yamil Vidal",
+  "institution": "Donders Centre for Cognitive Neuroimaging",
+  "account": "did:plc:gye7q6jwffaxjbcc3fk2wwl6",
+  "social": {
+    "bluesky": "yamilvidal.bsky.social",
+    "x": "YamilVidal_arg",
+    "evidence": {
+      "note": "https://bsky.app/profile/yamilvidal.bsky.social (bio: postdoc at Donders; posts on ARC-COGITATE); X https://x.com/YamilVidal_arg matched by name and neuroscience content",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8011-8030",
+    "wikidata": "Q57653470",
+    "openalex": "A5030945691",
+    "googleScholar": "Ul5VRrQAAAAJ",
+    "googleScholarSource": "web search (high confidence): Donders Institute, Radboud University; neuroscience, predictive processing, MEG/EEG/fMRI; Cogitate Nature 2025 paper"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0001-8011-8030",
+    "institution": "Radboud University Nijmegen"
+  },
+  "metrics": {
+    "works": 43,
+    "citations": 981,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ibanez-2012-motor-language-coupling-direct-evidence-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/couto-2013-man-who-feels-two-hearts-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marno-2015-can-you-see-what-i-am",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marno-2016-infants-selectively-pay-attention-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vidal-2021-general-purpose-mechanism-of-visual-feature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosa-2022-frequency-based-neural-discrimination-in-fast"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

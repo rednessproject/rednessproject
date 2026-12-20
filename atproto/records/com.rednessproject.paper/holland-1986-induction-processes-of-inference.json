@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Induction: Processes Of Inference",
+  "year": 1986,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/3729.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John H. Holland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith J. Holyoak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard E. Nisbett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-thagard"
+    }
+  ],
+  "citedByCount": 1666,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

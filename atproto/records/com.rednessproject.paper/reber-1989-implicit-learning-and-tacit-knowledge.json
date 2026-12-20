@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit learning and tacit knowledge.",
+  "year": 1989,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/0096-3445.118.3.219",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "citedByCount": 2358,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

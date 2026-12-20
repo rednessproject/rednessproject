@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes",
+  "year": 2025,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/kw5g-d732",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Abac"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. Abouelfettouh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F.Acernese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Adamcewicz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Adhicary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 355,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

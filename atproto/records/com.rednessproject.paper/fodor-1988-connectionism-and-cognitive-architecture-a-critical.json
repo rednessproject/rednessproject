@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Connectionism and cognitive architecture: A critical analysis",
+  "year": 1988,
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(88)90031-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerry A. Fodor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 5058,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Pre-reflective Consciousness as For-Itself",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Sartre holds that consciousness is not a thing, a container or a self standing behind experience. It is pure intentional activity that always reaches beyond itself toward some object, while at the same time being aware of itself implicitly, without making itself an object, in a pre-reflective way.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jean-paul-sartre"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jean-paul-sartre"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sartre-s-pre-reflective-consciousness-as-for-itself"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Advances in human intracranial electroencephalography research, guidelines and good practices",
+  "year": 2022,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2022.119438",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuel R. Mercier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne‐Sophie Dubarry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "François Tadel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Avanzini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikolai Axmacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dillan Cellier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 283,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

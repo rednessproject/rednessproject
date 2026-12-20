@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Facial Discrimination and Emotional Recognition in Schizophrenia and Affective Disorders",
+  "year": 1986,
+  "venue": "Archives of General Psychiatry",
+  "doi": "10.1001/archpsyc.1986.01800030094010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A Rifkin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C Schaffer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E Walker"
+    }
+  ],
+  "citedByCount": 423,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

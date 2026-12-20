@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Great apes use self-experience to anticipate an agent’s action in a false-belief test",
+  "year": 2019,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1910095116",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fumihiro Kano"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satoshi Hirata"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Masaki Tomonaga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josep Call"
+    }
+  ],
+  "citedByCount": 256,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

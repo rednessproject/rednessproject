@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Higher-Order Theories of Consciousness",
+  "year": 2008,
+  "doi": "10.21428/e2759450.417ea271",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/josh-weisberg"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Funny Stuff",
+  "year": 2024,
+  "venue": "Journal of Physics & Optics Sciences",
+  "doi": "10.47363/jpsos/2024(6)268",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cosmin-visan"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

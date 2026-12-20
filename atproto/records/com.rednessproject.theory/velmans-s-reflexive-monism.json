@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Reflexive Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Psychologist Max Velmans offers a dual-aspect theory in Spinoza's tradition: the universe's single basic stuff can show up both physically and as conscious experience. Conscious beings are the universe becoming aware of itself, with mind and brain as two perspectives on one process. He also holds that experiences are located roughly where they seem to be, placing consciousness partly in the external phenomenal world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 403,
+          "byteEnd": 419
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-phenomenal-world"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-2008-reflexive-monism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/velmans-s-reflexive-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

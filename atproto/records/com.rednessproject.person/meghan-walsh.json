@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Meghan Walsh",
+  "institution": "Boston University",
+  "identifiers": {
+    "openalex": "A5110346956"
+  },
+  "external": {
+    "institution": "Boston University"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 7,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2023-dissociating-subjective-and-objective-awareness-reports",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lu-2008-effect-of-c1-inhibitor-on-intestinal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/campbell-1997-t3-shows-synergism-with-isoprenaline-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

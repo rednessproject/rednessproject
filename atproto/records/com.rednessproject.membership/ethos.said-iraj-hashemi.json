@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/said-iraj-hashemi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+  "position": 23,
+  "role": "PhD student (Experiment 3); completed PhD during project",
+  "section": "Experiment 3",
+  "institution": "Université Libre de Bruxelles",
+  "joined": "2025",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

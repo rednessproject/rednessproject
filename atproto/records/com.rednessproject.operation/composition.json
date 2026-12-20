@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Composition",
+  "position": 5,
+  "manipulates": {
+    "text": "Combine multiple systems."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

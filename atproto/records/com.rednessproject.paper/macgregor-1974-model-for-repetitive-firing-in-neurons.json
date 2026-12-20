@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A model for repetitive firing in neurons",
+  "year": 1974,
+  "venue": "Kybernetik",
+  "doi": "10.1007/bf00270295",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. M. Oliver"
+    }
+  ],
+  "citedByCount": 69,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

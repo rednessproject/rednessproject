@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Daniel Dennett",
+  "lifespan": "1942–2024",
+  "title": "Austin B. Fletcher Professor of Philosophy",
+  "institution": "Tufts University",
+  "bio": {
+    "text": "Proponent of the multiple drafts model and a deflationary view of qualia."
+  },
+  "social": {
+    "x": "danieldennett"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1181-3093",
+    "wikidata": "Q215263",
+    "googleScholar": "3FWe5OQAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user; profile 'Daniel C. Dennett', Tufts University (verified tufts.edu), Center for Cognitive Studies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Dennett"
+  },
+  "external": {
+    "description": "American philosopher (1942–2024)",
+    "website": "https://sites.tufts.edu/cogstud/daniel-dennett/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidg2ynvxl5yricsknubokqro55ucrmrvbfp76ejkq22kpzjoranle"
+      },
+      "mimeType": "image/jpeg",
+      "size": 46113
+    },
+    "author": "Dmitry Rozhkov",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Daniel_Dennett_2.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1978-where-am-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1988-quining-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1991-consciousness-explained"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

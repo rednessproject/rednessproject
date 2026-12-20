@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/harvey-lederman",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-ethics-and-policy",
+  "position": 2,
+  "role": "research director",
+  "source": "https://nonhumanminds.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

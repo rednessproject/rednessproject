@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vagueness and the Evolution of Consciousness: through the Looking Glass",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

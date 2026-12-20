@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Subcortical and cortical brain activity during the feeling of self-generated emotions",
+  "year": 2000,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/79871",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas J. Grabowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Bechara"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damasio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura L. Boles Ponto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josef Parvizi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2577,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

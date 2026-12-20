@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Das letzte Wort",
+  "year": 1999,
+  "venue": "Reclam eBooks",
+  "openalex": "W610678941",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joachim Schulte"
+    }
+  ],
+  "citedByCount": 42,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

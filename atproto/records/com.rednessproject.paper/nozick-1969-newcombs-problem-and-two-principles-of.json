@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Newcomb’s Problem and Two Principles of Choice",
+  "year": 1969,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-017-1466-2_7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 572,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Analysis of multimodal physiological signals within and between individuals to predict psychological challenge vs. threat",
+  "year": 2019,
+  "venue": "Expert Systems with Applications",
+  "doi": "10.1016/j.eswa.2019.112890",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aya-khalaf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohsen Nabian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Miaolin Fan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yu Yin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jolie Baumann Wormwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erika Hansen Siegel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

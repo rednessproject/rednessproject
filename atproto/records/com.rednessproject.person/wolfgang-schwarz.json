@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wolfgang Schwarz",
+  "title": "Lecturer in Philosophy",
+  "institution": "University of Edinburgh",
+  "website": "https://www.umsu.de/",
+  "bio": {
+    "text": "Philosopher working on formal epistemology, metaphysics and the work of David Lewis. He argues that a Bayesian agent's model of the world can carry an extra, imaginary dimension for sensory experience, which would explain why experiences seem to have a non-physical phenomenal character in an entirely physical world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 83
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9965-1115"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwarz-2018-imaginary-foundations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwarz-2019-from-sensor-variables-to-phenomenal-facts"
+  ],
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

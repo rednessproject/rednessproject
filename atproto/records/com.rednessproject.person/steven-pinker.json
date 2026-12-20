@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Steven Pinker",
+  "social": {
+    "x": "sapinker"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2319-4085",
+    "wikidata": "Q212730",
+    "openalex": "A5000597416",
+    "googleScholar": "bUhVerAAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Steven_Pinker"
+  },
+  "external": {
+    "description": "Canadian-American cognitive psychologist, linguist, and author, an advocate of evolutionary psychology and the computational theory of the mind",
+    "institution": "Harvard University",
+    "website": "http://stevenpinker.com/"
+  },
+  "metrics": {
+    "works": 463,
+    "citations": 53967,
+    "hIndex": 88,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieiofhsqkhirs6ypbuqx74rk7jnxmxktpospvum2djuf7mibm3klq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 35975
+    },
+    "author": "Christopher Michel",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Steven_Pinker_in_2023_A_04_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-1994-on-the-language-instinct",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2010-quantitative-analysis-of-culture-using-millions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-1990-natural-language-and-natural-selection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-1997-how-the-mind-works",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-1988-on-language-and-connectionism-analysis-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-2018-enlightenment-now-the-case-for-reason",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-2005-faculty-of-language-whats-special-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-1991-rules-of-language"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

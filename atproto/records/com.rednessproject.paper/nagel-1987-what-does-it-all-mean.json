@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Does It All Mean",
+  "year": 1987,
+  "openalex": "W3162337411",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    }
+  ],
+  "citedByCount": 110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

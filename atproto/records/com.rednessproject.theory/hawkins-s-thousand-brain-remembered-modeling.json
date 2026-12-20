@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Thousand-Brain Remembered Modeling",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Jeff Hawkins's Thousand Brains Theory is mainly about intelligence in the neocortex. Its bearing on consciousness lies in explaining how many parallel cortical models, through voting, prediction and action, produce the single, stable world of objects we perceive, so that consciousness depends on this neocortical modelling.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hawkins-s-thousand-brain-remembered-modeling"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

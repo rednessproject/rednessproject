@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Early and Late Stimulus-Evoked Cortical Hemodynamic Responses Provide Insight into the Neurogenic Nature of Neurovascular Coupling",
+  "year": 2011,
+  "venue": "Journal of Cerebral Blood Flow & Metabolism",
+  "doi": "10.1038/jcbfm.2011.163",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aneurin J. Kennerley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Bruyns‐Haylett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luke W. Boorman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ying Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Myles Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 58,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

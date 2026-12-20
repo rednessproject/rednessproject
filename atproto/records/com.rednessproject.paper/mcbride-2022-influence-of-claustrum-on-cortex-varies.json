@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Influence of claustrum on cortex varies by area, layer, and cell type",
+  "year": 2022,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2022.10.026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ethan-mcbride"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saurabh R. Gandhi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Douglas R. Ollerenshaw"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anton S. Arkhipov"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

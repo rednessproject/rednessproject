@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards Compositional Interpretability for XAI",
+  "year": 2024,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2406.17583",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sean Tull"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robin-lorenz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen R. L. Clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilyas Khan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bob Coecke"
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

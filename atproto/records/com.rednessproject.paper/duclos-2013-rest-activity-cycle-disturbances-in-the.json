@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rest-Activity Cycle Disturbances in the Acute Phase of Moderate to Severe Traumatic Brain Injury",
+  "year": 2013,
+  "venue": "Neurorehabilitation and neural repair",
+  "doi": "10.1177/1545968313517756",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Dumont"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hélène Blais"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean Paquet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elyse Laflamme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis De Beaumont"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 109,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

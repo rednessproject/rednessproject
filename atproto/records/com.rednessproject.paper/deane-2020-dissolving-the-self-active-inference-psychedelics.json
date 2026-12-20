@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dissolving the self: Active inference, psychedelics, and ego-dissolution",
+  "year": 2020,
+  "venue": "Philosophy and the Mind Sciences",
+  "doi": "10.33735/phimisci.2020.i.39",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-deane"
+    }
+  ],
+  "citedByCount": 65,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

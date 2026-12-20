@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Preference‐Based Representations for Collective Agency",
+  "year": 2026,
+  "venue": "Topics in Cognitive Science",
+  "doi": "10.1111/tops.70055",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marieke K. van Vugt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maia Fraser"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ana-maria-cebolla-alvarez",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+  "position": 12,
+  "role": "PI (Experiment 3)",
+  "section": "Experiment 3",
+  "institution": "Université Libre de Bruxelles",
+  "source": "https://www.arc-ethos.org/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

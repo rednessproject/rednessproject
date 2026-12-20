@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Causal learning mechanisms in very young children: Two-, three-, and four-year-olds infer causal relations from patterns of variation and covariation.",
+  "year": 2001,
+  "venue": "Developmental Psychology",
+  "doi": "10.1037/0012-1649.37.5.620",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alison Gopnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Marc Sobel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Schulz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    }
+  ],
+  "citedByCount": 599,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

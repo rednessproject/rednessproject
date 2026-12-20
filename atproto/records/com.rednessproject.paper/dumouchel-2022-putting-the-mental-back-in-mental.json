@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Putting the “mental” back in “mental disorders”: a perspective from research on fear and anxiety",
+  "year": 2022,
+  "venue": "Molecular Psychiatry",
+  "doi": "10.1038/s41380-021-01395-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Taschereau‐Dumouchel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-michel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan G. Hofmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "citedByCount": 265,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

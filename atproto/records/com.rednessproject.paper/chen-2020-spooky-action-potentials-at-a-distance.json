@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spooky Action Potentials at a Distance: Ephaptic Coupling",
+  "year": 2020,
+  "url": "https://brain.harvard.edu/hbi_news/spooky-action-potentials-at-a-distance-ephaptic-coupling/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-chen"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

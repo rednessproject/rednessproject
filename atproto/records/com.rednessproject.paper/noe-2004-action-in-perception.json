@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Action in perception",
+  "year": 2004,
+  "openalex": "W1632686212",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 569,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

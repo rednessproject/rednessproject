@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Papineau",
+  "social": {
+    "x": "davidpapineau"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4345-4905",
+    "wikidata": "Q329264",
+    "openalex": "A5072201761",
+    "googleScholar": "H5rluJ8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Papineau"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "King's College London",
+    "website": "http://www.davidpapineau.co.uk"
+  },
+  "metrics": {
+    "works": 500,
+    "citations": 6933,
+    "hIndex": 43,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2002-thinking-about-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2001-rise-of-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-1984-representation-and-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spurrett-1999-note-on-the-completeness-of-physics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2009-causal-closure-of-the-physical-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2013-there-are-no-norms-of-belief",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-1979-theory-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2007-phenomenal-and-perceptual-concepts"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

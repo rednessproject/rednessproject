@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Wiggins",
+  "lifespan": "b. 1933",
+  "title": "Philosopher",
+  "institution": "University of Oxford",
+  "bio": {
+    "text": "Philosopher of identity and sortal concepts who discussed brain-bisection cases."
+  },
+  "identifiers": {
+    "wikidata": "Q5241057",
+    "openalex": "A5062115769",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Wiggins"
+  },
+  "external": {
+    "description": "English philosopher",
+    "institution": "MIT Lincoln Laboratory"
+  },
+  "metrics": {
+    "works": 20,
+    "citations": 640,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiggins-1967-identity-and-spatio-temporal-continuity"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramanathan-2005-ad-hoc-networking-with-directional-antennas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnan-2007-spindle-disruption-tolerant-networking-system",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramanathan-2004-ad-hoc-networking-with-directional-antennas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/troxel-2006-adaptive-dynamic-radio-open-source-intelligent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/troxel-2007-cognitive-adaptation-for-teams-in-adroit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheng-2019-dynamic-link-exchange-protocol-dlep-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiggins-2011-scalability-features-of-the-wnan-routing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheng-2026-dynamic-link-exchange-protocol-dlep-diffserv"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hamza Yusuf",
+  "social": {
+    "x": "hamzayusuf"
+  },
+  "identifiers": {
+    "wikidata": "Q723308",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hamza_Yusuf"
+  },
+  "external": {
+    "description": "American Islamic scholar (born 1958)",
+    "website": "https://sandala.org"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiavnaxtjnnvpkwuqpx7xzsviqsk34aih3rgcqpxysq5uajkitsm64"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31084
+    },
+    "author": "Omar Chatriwala from Doha, Qatar",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamza_Yusuf_2010_Doha.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

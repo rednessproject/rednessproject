@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Illusionism: as a theory of consciousness",
+  "year": 2017,
+  "openalex": "W3159367174",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "citedByCount": 469,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

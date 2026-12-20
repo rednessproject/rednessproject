@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in the Sensitivity of Frontal Cortical Neurones to Acetylcholine After Unilateral Lesion of the Nucleus Basalis with α-Amino-3-OH-4-Isoxozole Propionic Acid (AMPA): Effects of Basal Forebrain Transplants Into Neocortex",
+  "year": 1997,
+  "venue": "Brain Research Bulletin",
+  "doi": "10.1016/s0361-9230(96)00213-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fuad A Abdulla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariarita Calaminici"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-alan-gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John D. Sinden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John D. Stephenson"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

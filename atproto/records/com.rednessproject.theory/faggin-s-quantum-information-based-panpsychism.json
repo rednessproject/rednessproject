@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Information-Based Panpsychism",
+  "kind": "theory",
+  "abbreviation": "QIP",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Federico Faggin's Quantum Information-based Panpsychism holds that consciousness is an irreducible property of nature rather than a by-product of matter. He uses uncertainty, entanglement and superposition to argue that classical reductionism fails, and holds that pure quantum states match experience in being definite, private and integrated. Fundamental quantum-conscious agents he calls seities exist before spacetime and give rise to both physical laws and lived experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/federico-faggin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/federico-faggin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dariano-2022-hard-problem-and-free-will-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-2023-possibilities-are-quantum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-2024-irreducible-consciousness-life-computers-and-human"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/faggin-s-quantum-information-based-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

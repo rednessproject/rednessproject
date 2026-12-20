@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A sense of community: A research agenda for software ecosystems",
+  "year": 2009,
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "doi": "10.1109/icse-companion.2009.5070978",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Slinger Jansen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sjaak Brinkkemper"
+    }
+  ],
+  "citedByCount": 540,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

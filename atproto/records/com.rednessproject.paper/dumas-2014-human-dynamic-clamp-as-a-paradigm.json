@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The human dynamic clamp as a paradigm for social interaction",
+  "year": 2014,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1407486111",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillaume-dumas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gonzalo C. de Guzman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emmanuelle Tognoli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. A. Scott Kelso"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

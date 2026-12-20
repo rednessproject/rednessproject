@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Integral Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Integral Theory is a metatheory that tries to fit more than a hundred philosophical, scientific and spiritual systems into one coherent framework of human development. It draws together consciousness studies, meditative and religious traditions, psychology, transpersonal psychology, parapsychology and sociology to account for the human condition in broad terms."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ken-wilber"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1995-sex-ecology-spirituality-the-spirit-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1999-integral-psychology-consciousness-spirit-psychology-therapy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wilber-s-integral-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

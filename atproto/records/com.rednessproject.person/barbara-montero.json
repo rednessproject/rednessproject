@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Barbara Montero",
+  "identifiers": {
+    "wikidata": "Q125543363"
+  },
+  "external": {
+    "description": "American philosopher"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

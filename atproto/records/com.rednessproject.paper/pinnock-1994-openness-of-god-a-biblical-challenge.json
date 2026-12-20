@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Openness of God: A Biblical Challenge to the Traditional Understanding of God",
+  "year": 1994,
+  "openalex": "W18501836",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clark H. Pinnock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Rice"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Robert Sanders"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Basinger"
+    }
+  ],
+  "citedByCount": 194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

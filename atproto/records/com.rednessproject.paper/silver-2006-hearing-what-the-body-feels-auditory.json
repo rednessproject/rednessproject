@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hearing what the body feels: Auditory encoding of rhythmic movement",
+  "year": 2006,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2006.11.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica Phillips-Silver"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    }
+  ],
+  "citedByCount": 497,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

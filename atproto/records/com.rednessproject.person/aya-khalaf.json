@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aya Khalaf",
+  "institution": "Yale University",
+  "identifiers": {
+    "orcid": "0000-0002-3736-580X",
+    "openalex": "A5027821813"
+  },
+  "external": {
+    "institution": "Yale University"
+  },
+  "metrics": {
+    "works": 50,
+    "citations": 1374,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalaf-2015-novel-technique-for-cardiac-arrhythmia-classification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kronemer-2022-human-visual-consciousness-involves-large-scale",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccafferty-2023-decreased-but-diverse-activity-of-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalaf-2016-convolutional-neural-networks-for-deep-feature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalaf-2019-analysis-of-multimodal-physiological-signals-within"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

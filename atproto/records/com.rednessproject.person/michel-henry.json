@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michel Henry",
+  "identifiers": {
+    "wikidata": "Q610255",
+    "openalex": "A5108439485",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michel_Henry"
+  },
+  "external": {
+    "description": "French writer and philosopher (1922–2002)",
+    "institution": "UCLouvain"
+  },
+  "metrics": {
+    "works": 132,
+    "citations": 1983,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreif5ky2f362rb34klxuzvep5ldouv6mmnnvr32ottnxdau6ysy5wbm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 34551
+    },
+    "author": "Photographie prise au début des années 1990 par sa femme Anne Henry",
+    "license": "CC0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Photo_du_philosophe_Michel_Henry_(1990).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-2000-incarnation-une-philosophie-de-la-chair",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-1973-essence-of-manifestation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-1987-philosophie-et-phenomenologie-du-corps-essai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-1975-philosophy-and-phenomenology-of-the-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-2009-seeing-the-invisible-on-kandinsky",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-1993-genealogy-of-psychoanalysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-1988-voir-linvisible-sur-kandinsky",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/henry-2015-incarnation-a-philosophy-of-flesh"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

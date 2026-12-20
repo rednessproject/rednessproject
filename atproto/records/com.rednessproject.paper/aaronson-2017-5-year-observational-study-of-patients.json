@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A 5-Year Observational Study of Patients With Treatment-Resistant Depression Treated With Vagus Nerve Stimulation or Treatment as Usual: Comparison of Response, Remission, and Suicidality",
+  "year": 2017,
+  "venue": "American Journal of Psychiatry",
+  "doi": "10.1176/appi.ajp.2017.16010034",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Sears"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francis Ruvuna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark T. Bunker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles R. Conway"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Darin Dean Dougherty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 410,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

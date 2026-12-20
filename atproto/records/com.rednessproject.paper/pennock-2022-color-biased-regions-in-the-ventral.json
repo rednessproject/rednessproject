@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Color-biased regions in the ventral visual pathway are food selective",
+  "year": 2022,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2022.11.063",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Morgan Leo Pennock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Racey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yihan Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Naselaris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kendrick Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 79,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

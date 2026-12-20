@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Facts of the Matter",
+  "year": 1978,
+  "venue": "Southwestern Journal of Philosophy",
+  "doi": "10.5840/swjphil19789232",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Southwestern Philosophical Society"
+    }
+  ],
+  "citedByCount": 74,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

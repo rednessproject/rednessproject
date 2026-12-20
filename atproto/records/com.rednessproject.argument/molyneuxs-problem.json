@@ -1,0 +1,181 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Molyneux's Problem",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "William Molyneux, 1688; published in John Locke's Essay, 2nd ed., 1694",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-molyneux"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 37,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether someone born blind could visually recognize shapes previously known only through touch."
+  },
+  "scenario": {
+    "text": "William Molyneux, in a letter to John Locke in 1688, imagined a man born blind who has learned to tell a cube from a sphere by touch. Suppose he gains his sight, and a cube and sphere are placed on a table in front of him. Could he tell which is which by sight alone, before touching them?",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-molyneux"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 33,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Molyneux and Locke answered no: the connection between the look and the feel of a shape has to be learned from experience. The problem asks whether different senses share a common representation of space and shape.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-molyneux"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "No (John Locke, Essay, 2nd edition, 1694; George Berkeley, An Essay towards a New Theory of Vision, 1709): ideas of sight and touch have nothing in common, so the man would have to learn their correlation.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 4,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 42,
+            "byteEnd": 57
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-berkeley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Yes, with reasoning (Gottfried Wilhelm Leibniz, New Essays on Human Understanding, written 1704, published 1765): the man could work out which is the cube by reasoning from the geometric principles common to both senses, given time.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 21,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gottfried-wilhelm-leibniz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Early cataract case (William Cheselden 1728): a boy of about 13 whose cataracts were removed could not at first tell by sight which object was which, though the case was confounded by poor post-operative vision."
+    },
+    {
+      "text": "Project Prakash (Richard Held, Pawan Sinha and colleagues 2011): five children treated for congenital blindness in India could not match seen shapes to felt shapes immediately after surgery, but most learned to do so within days.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 31,
+            "byteEnd": 42
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/william-molyneux",
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/locke-1690-essay-concerning-human-understanding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

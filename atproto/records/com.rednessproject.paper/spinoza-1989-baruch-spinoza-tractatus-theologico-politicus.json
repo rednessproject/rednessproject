@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Baruch Spinoza Tractatus Theologico-Politicus",
+  "year": 1989,
+  "venue": "BRILL eBooks",
+  "doi": "10.1163/9789004451506_004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Shirley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brad S. Gregory"
+    }
+  ],
+  "citedByCount": 29,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

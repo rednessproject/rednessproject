@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Multitrack Consciousness Conjecture",
+  "kind": "theory",
+  "abbreviation": "MCC",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Jorge Moll's conjecture addresses the conflict between experiencing a privileged present and the physics of a block universe in which all times exist. Each conscious self is placed on its own track through time, experiencing a unique now. The tracks are isolated in spacetime with no access between them, so each feels present only in its own moment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2024-paradox-of-the-conscious-now-in"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/moll-s-multitrack-consciousness-conjecture"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

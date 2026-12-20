@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EEG synchrony during a perceptual-cognitive task: Widespread phase synchrony at all frequencies",
+  "year": 2009,
+  "venue": "Clinical Neurophysiology",
+  "doi": "10.1016/j.clinph.2008.12.044",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary E. J. Bold"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter Freeman"
+    }
+  ],
+  "citedByCount": 84,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

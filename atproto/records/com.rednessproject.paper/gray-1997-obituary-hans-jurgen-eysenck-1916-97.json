@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Obituary Hans Jurgen Eysenck (1916-97): Hans Jurgen Eysenck: Psychologist who created the modern scientific theory of personality",
+  "year": 1997,
+  "venue": "Nature",
+  "doi": "10.1038/39755",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-alan-gray"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

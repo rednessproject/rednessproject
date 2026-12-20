@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Derk Pereboom",
+  "title": "Susan Linn Sage Professor of Philosophy",
+  "institution": "Cornell University",
+  "bio": {
+    "text": "Defends hard incompatibilism using the four-case manipulation argument."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3891-3417",
+    "wikidata": "Q1200200",
+    "openalex": "A5067687820",
+    "wikipedia": "https://en.wikipedia.org/wiki/Derk_Pereboom"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Cornell University"
+  },
+  "metrics": {
+    "works": 189,
+    "citations": 6630,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2001-living-without-free-will"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2001-living-without-free-will",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2014-free-will-agency-and-meaning-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2011-consciousness-and-the-prospects-of-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2002-robust-nonreductive-materialism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-1995-determinism-al-dente",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mckenna-2016-free-will-a-contemporary-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-1991-metaphysics-of-irreducibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2021-wrongdoing-and-the-moral-emotions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

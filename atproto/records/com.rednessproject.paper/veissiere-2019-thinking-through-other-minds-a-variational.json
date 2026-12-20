@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thinking through other minds: A variational approach to cognition and culture",
+  "year": 2019,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x19001213",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel P. L. Veissière"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-constant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell J. D. Ramstead"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurence J. Kirmayer"
+    }
+  ],
+  "citedByCount": 445,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

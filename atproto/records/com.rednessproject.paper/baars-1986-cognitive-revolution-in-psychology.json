@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Cognitive Revolution in Psychology",
+  "year": 1986,
+  "openalex": "W595648667",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "citedByCount": 609,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

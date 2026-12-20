@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Roger Sperry",
+  "lifespan": "1913–1994",
+  "title": "Professor of Psychobiology",
+  "institution": "California Institute of Technology",
+  "bio": {
+    "text": "Nobel laureate (1981) for split-brain research."
+  },
+  "identifiers": {
+    "wikidata": "Q232305",
+    "openalex": "A5113693560",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "California Institute of Technology"
+  },
+  "metrics": {
+    "works": 173,
+    "citations": 21362,
+    "hIndex": 65,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihhch4lqzac5olidzg7o55j22ecqjwbhlrecofc3jaejyfkntpb3m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 36907
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Roger_Wolcott_Sperry.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1963-chemoaffinity-in-the-orderly-growth-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1950-neural-basis-of-the-spontaneous-optokinetic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1968-hemisphere-deconnection-and-unity-in-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1961-cerebral-organization-and-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levy-1972-perception-of-bilateral-chimeric-figures-following",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1967-language-after-section-of-the-cerebral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1969-interhemispheric-relationships-the-neocortical-commissures-syndromes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1969-modified-concept-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

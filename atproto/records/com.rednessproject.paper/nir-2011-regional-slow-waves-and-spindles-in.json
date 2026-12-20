@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Regional Slow Waves and Spindles in Human Sleep",
+  "year": 2011,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2011.02.043",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Nir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard J. Staba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Andrillon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladyslav V. Vyazovskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itzhak Fried"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1053,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

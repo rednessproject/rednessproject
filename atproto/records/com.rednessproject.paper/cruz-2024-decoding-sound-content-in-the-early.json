@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decoding sound content in the early visual cortex of aphantasic participants",
+  "year": 2024,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2024.09.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Belén María Montabes de la Cruz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clement-abbatecola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roberto S. Luciani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angus Paton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johanna Bergmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petra Vetter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

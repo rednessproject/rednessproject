@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Topological Representation of Branching Neuronal Morphologies",
+  "year": 2017,
+  "venue": "Neuroinformatics",
+  "doi": "10.1007/s12021-017-9341-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lida Kanari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paweł Dłotko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Scolamiero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ran Levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julian C. Shillcock"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 226,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

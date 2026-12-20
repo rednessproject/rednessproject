@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contribution of Color to Face Recognition",
+  "year": 2002,
+  "venue": "Perception",
+  "doi": "10.1068/p3376",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W Yip"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    }
+  ],
+  "citedByCount": 260,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

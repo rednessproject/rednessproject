@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The World in the Wave Function: A Metaphysics for Quantum Physics",
+  "year": 2021,
+  "doi": "10.1093/oso/9780190097714.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+    }
+  ],
+  "citedByCount": 160,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

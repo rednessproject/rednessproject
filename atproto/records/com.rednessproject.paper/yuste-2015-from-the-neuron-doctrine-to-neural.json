@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From the neuron doctrine to neural networks",
+  "year": 2015,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3962",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-yuste"
+    }
+  ],
+  "citedByCount": 912,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

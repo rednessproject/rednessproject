@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How Does the Menstrual Cycle Affect Overnight Emotional Memory Consolidation?",
+  "year": 2025,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/zsaf090.0102",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allison Brooke Morehouse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandra E. Shuster"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andres Pena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jing Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ali-ekhlasi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Negin S. Sattari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

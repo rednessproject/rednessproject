@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Collapsing the Wave Function via Asking “Questions”",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Henry Stapp relies on an interpretation of quantum mechanics in which wave functions collapse only through interaction with consciousness during measurement. An observer's choices act as questions posed to nature, triggering collapses in the brain that link mental events to physical outcomes. Because physics does not determine which questions are asked, consciousness has real causal power.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henry-stapp"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henry-stapp"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stapp-2006-quantum-approaches-to-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stapp-2007-is-consciousness-an-illusion-part-1",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stapp-2011-mindful-universe-quantum-mechanics-and-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/stapp-s-collapsing-the-wave-function-via-asking-questions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

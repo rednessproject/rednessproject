@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Capgras syndrome: a novel probe for understanding the neural representation of the identity and familiarity of persons",
+  "year": 1997,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rspb.1997.0062",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+    }
+  ],
+  "citedByCount": 436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

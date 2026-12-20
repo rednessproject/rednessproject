@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Very Idea of a Conceptual Scheme",
+  "year": 1973,
+  "venue": "Proceedings and Addresses of the American Philosophical Association",
+  "doi": "10.2307/3129898",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+    }
+  ],
+  "citedByCount": 1401,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

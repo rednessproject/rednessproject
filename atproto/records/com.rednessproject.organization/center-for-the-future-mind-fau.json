@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Center for the Future Mind",
+  "kind": "institute",
+  "institution": "Florida Atlantic University",
+  "institutionRor": [
+    "05p8w6387"
+  ],
+  "location": "Boca Raton, FL, USA",
+  "url": "https://www.fau.edu/future-mind/",
+  "description": {
+    "text": "The Center for the Future Mind is a multidisciplinary hub at Florida Atlantic University that examines questions about machine and human intelligence, the nature of mind and consciousness, and the strengths and limits of large language models. It is a collaboration between the Dorothy F. Schmidt College of Arts and Letters and the Stiles-Nicholson Brain Institute, founded and directed by Susan Schneider.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 391,
+          "byteEnd": 406
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

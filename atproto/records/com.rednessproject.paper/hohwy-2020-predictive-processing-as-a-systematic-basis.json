@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive processing as a systematic basis for identifying the neural correlates of consciousness",
+  "year": 2020,
+  "venue": "Philosophy and the Mind Sciences",
+  "doi": "10.33735/phimisci.2020.ii.64",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

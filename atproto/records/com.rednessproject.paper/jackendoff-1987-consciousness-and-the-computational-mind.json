@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and the Computational Mind",
+  "year": 1987,
+  "venue": "Works - Scholarship, Research, & Creative Expression (Swarthmore College)",
+  "openalex": "W2161504009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1448,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

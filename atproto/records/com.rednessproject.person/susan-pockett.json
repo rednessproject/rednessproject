@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Susan Pockett",
+  "identifiers": {
+    "openalex": "A5038097434"
+  },
+  "external": {
+    "institution": "University of Auckland"
+  },
+  "metrics": {
+    "works": 81,
+    "citations": 2622,
+    "hIndex": 32,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bindman-1988-postsynaptic-control-of-the-induction-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-1995-spinal-cord-synaptic-plasticity-and-chronic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-2000-nature-of-consciousness-a-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-1985-acceleration-of-peripheral-nerve-regeneration-after",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-2006-does-consciousness-cause-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-2002-on-subjective-back-referral-and-how",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bray-1976-membrane-potential-of-rat-diaphragm-muscle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pockett-2009-eeg-synchrony-during-a-perceptual-cognitive"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

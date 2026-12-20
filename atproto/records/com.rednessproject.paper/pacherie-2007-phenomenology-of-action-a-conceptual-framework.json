@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The phenomenology of action: A conceptual framework",
+  "year": 2007,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2007.09.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elisabeth-pacherie"
+    }
+  ],
+  "citedByCount": 782,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

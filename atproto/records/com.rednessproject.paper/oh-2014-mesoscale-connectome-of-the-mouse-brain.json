@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A mesoscale connectome of the mouse brain",
+  "year": 2014,
+  "venue": "Nature",
+  "doi": "10.1038/nature13186",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seung Wook Oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julie A. Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lydia Ng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brent D. Winslow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Cain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ştefan Mihalaş"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2764,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

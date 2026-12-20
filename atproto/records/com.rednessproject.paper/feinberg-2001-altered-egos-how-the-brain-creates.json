@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Altered Egos: How the Brain Creates the Self",
+  "year": 2001,
+  "openalex": "W1656019973",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    }
+  ],
+  "citedByCount": 222,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

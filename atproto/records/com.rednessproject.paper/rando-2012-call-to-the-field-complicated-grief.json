@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Call to the Field: Complicated Grief in the DSM-5",
+  "year": 2012,
+  "venue": "OMEGA - Journal of Death and Dying",
+  "doi": "10.2190/om.65.4.a",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Therese A. Rando"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth J. Doka"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria Helena Pereira Franco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Anne Lobb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Murray Parkes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

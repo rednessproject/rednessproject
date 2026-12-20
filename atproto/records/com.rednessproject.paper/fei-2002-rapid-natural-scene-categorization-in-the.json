@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rapid natural scene categorization in the near absence of attention",
+  "year": 2002,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.092277599",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Li Fei-Fei"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Perona"
+    }
+  ],
+  "citedByCount": 923,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

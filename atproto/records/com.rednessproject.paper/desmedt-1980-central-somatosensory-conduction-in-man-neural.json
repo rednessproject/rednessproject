@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Central somatosensory conduction in man: Neural generators and interpeak latencies of the far-field components recorded from neck and right or left scalp and earlobes",
+  "year": 1980,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(80)90006-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John E. Desmedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    }
+  ],
+  "citedByCount": 473,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

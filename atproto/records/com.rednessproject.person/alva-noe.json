@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alva Noë",
+  "account": "did:plc:blh44b5mn7riwxmjoop2rkb2",
+  "social": {
+    "bluesky": "alvanoe.bsky.social",
+    "x": "alvanoe",
+    "evidence": {
+      "note": "https://www.alvanoe.com (X link); Bluesky account has no bio, tagged in UC Berkeley NEH Summer Institute post",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3168-2708",
+    "wikidata": "Q258358",
+    "openalex": "A5016010192",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alva_No%C3%AB"
+  },
+  "external": {
+    "description": "philosopher",
+    "institution": "University of California, Berkeley"
+  },
+  "metrics": {
+    "works": 162,
+    "citations": 8881,
+    "hIndex": 31,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid2izct27oczeiqlbiip4attymzp6456vxsgh3bkbfehdhbhnkd3y"
+      },
+      "mimeType": "image/jpeg",
+      "size": 30900
+    },
+    "author": "jwalsh from Seattle",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alva_No%C3%AB_(3419836383).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oregan-2001-sensorimotor-account-of-vision-and-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2012-varieties-of-presence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2004-action-in-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pessoa-1998-finding-out-about-filling-in-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2003-neural-plasticity-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2005-against-intellectualism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oregan-2001-what-it-is-like-to-see",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2004-are-there-neural-correlates-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bayesian adaptive estimation of psychometric slope and threshold",
+  "year": 1999,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(98)00285-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonid L. Kontsevich"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    }
+  ],
+  "citedByCount": 752,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

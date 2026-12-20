@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theta and Gamma Oscillations during Encoding Predict Subsequent Recall",
+  "year": 2003,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.23-34-10809.2003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Per Benjamin Sederberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc W. Howard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth J Donner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph R. Madsen"
+    }
+  ],
+  "citedByCount": 868,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

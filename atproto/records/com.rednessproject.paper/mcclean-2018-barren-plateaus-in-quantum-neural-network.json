@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Barren plateaus in quantum neural network training landscapes",
+  "year": 2018,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-018-07090-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jarrod R. McClean"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Boixo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vadim Smelyanskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan Babbush"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hartmut-neven"
+    }
+  ],
+  "citedByCount": 4221,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

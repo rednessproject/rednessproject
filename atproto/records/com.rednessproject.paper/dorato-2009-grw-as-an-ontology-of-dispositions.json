@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GRW as an ontology of dispositions",
+  "year": 2009,
+  "venue": "Studies in History and Philosophy of Science Part B Studies in History and Philosophy of Modern Physics",
+  "doi": "10.1016/j.shpsb.2009.09.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mauro Dorato"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld"
+    }
+  ],
+  "citedByCount": 93,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

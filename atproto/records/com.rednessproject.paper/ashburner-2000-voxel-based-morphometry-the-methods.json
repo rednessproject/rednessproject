@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Voxel-Based Morphometry—The Methods",
+  "year": 2000,
+  "venue": "NeuroImage",
+  "doi": "10.1006/nimg.2000.0582",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    }
+  ],
+  "citedByCount": 9755,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

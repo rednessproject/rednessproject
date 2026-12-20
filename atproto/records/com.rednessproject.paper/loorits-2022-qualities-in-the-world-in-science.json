@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Qualities in the World, in Science, and in Consciousness",
+  "year": 2022,
+  "venue": "Journal of Consciousness Studies",
+  "doi": "10.53765/20512201.29.11.108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristjan-loorits"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

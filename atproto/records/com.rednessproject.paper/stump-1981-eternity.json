@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Eternity",
+  "year": 1981,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2026047",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Norman Kretzmann"
+    }
+  ],
+  "citedByCount": 455,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

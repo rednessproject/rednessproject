@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gain control by layer six in cortical circuits of vision",
+  "year": 2012,
+  "venue": "Nature",
+  "doi": "10.1038/nature10835",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dante S. Bortone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hillel Adesnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Massimo Scanziani"
+    }
+  ],
+  "citedByCount": 621,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

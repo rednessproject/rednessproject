@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Drug Tourism or Spiritual Healing? Ayahuasca Seekers in Amazonia",
+  "year": 2005,
+  "venue": "Journal of Psychoactive Drugs",
+  "doi": "10.1080/02791072.2005.10399803",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-j-winkelman"
+    }
+  ],
+  "citedByCount": 196,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

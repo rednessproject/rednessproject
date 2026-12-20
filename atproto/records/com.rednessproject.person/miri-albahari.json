@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Miri Albahari",
+  "identifiers": {
+    "orcid": "0000-0003-4608-5268",
+    "openalex": "A5057525629",
+    "googleScholar": "Oq1LVjYAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Western Australia, philosophy of mind and comparative philosophy"
+  },
+  "external": {
+    "institution": "The University of Western Australia",
+    "website": "https://research-repository.uwa.edu.au/en/persons/38f0f3cb-a338-4280-89a6-09d6bd1c97d6"
+  },
+  "metrics": {
+    "works": 33,
+    "citations": 527,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2006-analytical-buddhism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2019-perennial-idealism-a-mystical-solution-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2009-witness-consciousness-its-definition-appearance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2010-nirvana-and-ownerless-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2014-insight-knowledge-of-no-self-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2002-against-no-atman-theories-of-anatta",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2019-beyond-cosmopsychism-and-the-great-i-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2019-mystic-and-the-metaphysician-clarifying-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

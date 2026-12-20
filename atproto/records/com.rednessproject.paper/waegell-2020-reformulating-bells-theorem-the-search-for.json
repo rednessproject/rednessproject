@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reformulating Bell's theorem: The search for a truly local quantum theory",
+  "year": 2020,
+  "venue": "Studies in History and Philosophy of Science Part B Studies in History and Philosophy of Modern Physics",
+  "doi": "10.1016/j.shpsb.2020.02.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mordecai Waegell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autopoiesis and Cognition: The Realization of the Living",
+  "year": 1980,
+  "venue": "Boston studies in the philosophy of science",
+  "doi": "10.1007/978-94-009-8947-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Humberto R. Maturana"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    }
+  ],
+  "citedByCount": 8203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Soul and Spirit",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "In his claimed revelations, Christian mystic Jakob Lorber describes humans as a soul and a divine spirit briefly incarnated together in a material body. The soul is built from countless particles he calls 'specifica'. A spark of spirit given at birth guides the soul through conscience but is kept shielded so it does not overwhelm developing free will.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 45,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-lorber"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-lorber"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lorber-s-soul-and-spirit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic cooperation and competition between brain systems during cognitive control",
+  "year": 2013,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2013.08.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luca Cocchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Zalesky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Fornito"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-b-mattingley"
+    }
+  ],
+  "citedByCount": 476,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

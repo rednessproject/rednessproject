@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Regional Cerebellar Volumetrics in Obsessive-Compulsive Disorder: An ENIGMA-OCD Study",
+  "year": 2026,
+  "venue": "Biological Psychiatry Cognitive Neuroscience and Neuroimaging",
+  "doi": "10.1016/j.bpsc.2026.02.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Srinivas Balachander"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janardhanan C. Narayanaswamy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Venkataram Shivakumar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoshinari Abe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pino Alonso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lea L. Backhausen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

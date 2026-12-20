@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clinical and cost-effectiveness of a home-based health promotion intervention for older people with mild frailty in England: a multicentre, parallel-group, randomised controlled trial",
+  "year": 2025,
+  "venue": "The Lancet Healthy Longevity",
+  "doi": "10.1016/j.lanhl.2024.100670",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kate R Walters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachael Frost"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christina Avgerinou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kalwarowsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claire M. Goodman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Paul Clegg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

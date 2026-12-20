@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "8th Place Solution | PixelScale 🌿",
+  "year": 2026,
+  "venue": "Kaggle",
+  "doi": "10.34740/kaggle/w/65773",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paritosh Kumar Tripathi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Takumi Sakai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yusuke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/diptyajit-das"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

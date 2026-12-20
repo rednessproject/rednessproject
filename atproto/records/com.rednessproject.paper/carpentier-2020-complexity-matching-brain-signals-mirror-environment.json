@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Complexity Matching: Brain Signals Mirror Environment Information Patterns during Music Listening and Reward",
+  "year": 2020,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_01508",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah M. Carpentier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea R. McCulloch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tanya-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah E. M. Faber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petra Ritter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zheng Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

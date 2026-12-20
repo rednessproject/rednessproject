@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Diptyajit Das",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0000-0002-8904-6114",
+    "openalex": "A5022763046",
+    "googleScholar": "R1g1ogkAAAAJ",
+    "googleScholarSource": "web search (medium confidence): BESA GmbH / Universitat Heidelberg; neuroimaging, open multi-center intracranial EEG dataset (2025). Affiliation differs from Max Planck"
+  },
+  "external": {
+    "institution": "Heidelberg University"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 22,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/das-2023-role-for-retro-splenial-cortex-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/das-2014-smart-and-wearable-cardiac-healthcare-system",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hossain-2014-comparative-analysis-of-rectangular-waveguide-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/das-2026-human-brain-mapping-of-p3-neuronal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/das-2026-combined-meg-and-eeg-suggest-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tripathi-2026-8th-place-solution-pixelscale",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2026-open-multi-center-meg-eeg-dataset"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

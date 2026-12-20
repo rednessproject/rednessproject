@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Minnesota studies in the philosophy of science",
+  "year": 1956,
+  "openalex": "W63161240",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael S. Scriven"
+    }
+  ],
+  "citedByCount": 396,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

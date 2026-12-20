@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Genomic instantiation of consciousness in neurons through a biophoton field theory",
+  "year": 2014,
+  "venue": "Journal of Integrative Neuroscience",
+  "doi": "10.1142/s0219635214400081",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleuvelyn A. Cacha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

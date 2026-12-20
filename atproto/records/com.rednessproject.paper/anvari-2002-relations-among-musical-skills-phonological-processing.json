@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Relations among musical skills, phonological processing, and early reading ability in preschool children",
+  "year": 2002,
+  "venue": "Journal of Experimental Child Psychology",
+  "doi": "10.1016/s0022-0965(02)00124-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sima H Anvari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer Woodside"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Betty Ann Levy"
+    }
+  ],
+  "citedByCount": 1000,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

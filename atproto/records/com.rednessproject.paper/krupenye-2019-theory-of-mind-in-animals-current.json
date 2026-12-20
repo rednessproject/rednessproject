@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory of mind in animals: Current and future directions",
+  "year": 2019,
+  "venue": "Wiley Interdisciplinary Reviews Cognitive Science",
+  "doi": "10.1002/wcs.1503",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josep Call"
+    }
+  ],
+  "citedByCount": 265,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

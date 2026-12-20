@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inhibitory Plasticity Balances Excitation and Inhibition in Sensory Pathways and Memory Networks",
+  "year": 2011,
+  "venue": "Science",
+  "doi": "10.1126/science.1211095",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim P. Vogels"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henning Sprekeler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Friedemann Zenke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claudia Clopath"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    }
+  ],
+  "citedByCount": 889,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

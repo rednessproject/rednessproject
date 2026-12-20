@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The consciousness of embodied cognition, affordances, and the brain",
+  "year": 2020,
+  "doi": "10.1007/s11245-017-9503-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/valarie-gray-hardcastle"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

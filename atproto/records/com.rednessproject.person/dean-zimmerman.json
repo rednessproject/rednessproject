@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dean Zimmerman",
+  "identifiers": {
+    "orcid": "0000-0001-8209-2997",
+    "wikidata": "Q5246576",
+    "openalex": "A5016177926",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dean_Zimmerman_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher (1950-)",
+    "institution": "Rutgers, The State University of New Jersey"
+  },
+  "metrics": {
+    "works": 138,
+    "citations": 4423,
+    "hIndex": 32,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih4o27eihynaybrilrnfp3ke6s3ky76zw6v4txwaborxpj5ygwahq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24752
+    },
+    "author": "Matt1772",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dean_Zimmerman.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-1971-thermoluminescent-dating-using-fine-grains-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-1995-theories-of-masses-and-problems-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-2005-a-theory-of-time-the-b",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-1996-could-extended-objects-be-made-out",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sider-2008-contemporary-debates-in-metaphysics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cameron-1964-thermoluminescent-radiation-dosimetry-utilizing-lif",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-1999-compatibility-of-materialism-and-survival-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zimmerman-1966-thermal-annealing-effects-on-the-thermoluminescence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

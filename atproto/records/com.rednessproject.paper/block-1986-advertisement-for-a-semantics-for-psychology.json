@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Advertisement for a Semantics for Psychology",
+  "year": 1986,
+  "venue": "Midwest Studies in Philosophy",
+  "doi": "10.1111/j.1475-4975.1987.tb00558.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "citedByCount": 924,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

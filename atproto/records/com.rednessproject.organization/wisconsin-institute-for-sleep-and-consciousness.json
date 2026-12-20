@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Wisconsin Institute for Sleep and Consciousness (WISC)",
+  "kind": "institute",
+  "institution": "University of Wisconsin-Madison (Department of Psychiatry)",
+  "institutionRor": [
+    "01y2jtd41"
+  ],
+  "location": "Madison, WI, USA",
+  "url": "https://sleep-and-consciousness.wisc.edu/",
+  "description": {
+    "text": "WISC is an academic sleep center and center for consciousness research at UW-Madison, founded in 2017, that combines a multidisciplinary clinical sleep program with a research group. Its stated goals are to advance basic and clinical research on sleep and consciousness, develop new technology to study them and their disorders, and provide clinical sleep care. It is directed by Giulio Tononi and is broader than his own lab: its research faculty span psychiatry, neurology, anesthesiology, pharmacy and population health.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 380,
+          "byteEnd": 393
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2017",
+  "timeline": [
+    {
+      "date": "2017",
+      "description": {
+        "text": "Wisconsin Institute for Sleep and Consciousness founded."
+      },
+      "source": "https://sleep-and-consciousness.wisc.edu/overview/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

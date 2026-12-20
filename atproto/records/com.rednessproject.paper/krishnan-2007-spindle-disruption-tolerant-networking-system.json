@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The SPINDLE Disruption-Tolerant Networking System",
+  "year": 2007,
+  "venue": "IEEE Military Communications Conference (MILCOM)",
+  "doi": "10.1109/milcom.2007.4454942",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rajesh Krishnan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Prithwish Basu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joanne Mikkelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Small"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ram Ramanathan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel W. Brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

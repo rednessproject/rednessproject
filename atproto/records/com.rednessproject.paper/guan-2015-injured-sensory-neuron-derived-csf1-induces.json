@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Injured sensory neuron–derived CSF1 induces microglial proliferation and DAP12-dependent pain",
+  "year": 2015,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4189",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhonghui Guan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Kuhn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xidao Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bradley M. Colquitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlos Solórzano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Smitha Vaman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 599,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

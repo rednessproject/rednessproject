@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Self-knowledge and self-identity",
+  "year": 1964,
+  "openalex": "W2137788832",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "citedByCount": 394,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intralaminar and medial thalamic influence on cortical synchrony, information transmission and cognition",
+  "year": 2014,
+  "venue": "Frontiers in Systems Neuroscience",
+  "doi": "10.3389/fnsys.2014.00083",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann"
+    }
+  ],
+  "citedByCount": 379,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

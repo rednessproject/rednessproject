@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hierarchical substrates of prediction in visual cortical spiking",
+  "year": 2024,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.1101/2024.10.02.616378",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacob A. Westerberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yihan Sophy Xiong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eli Sennesh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hamed Nejat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Ricci"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mazyar Azmi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

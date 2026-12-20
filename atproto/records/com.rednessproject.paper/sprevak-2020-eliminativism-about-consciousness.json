@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Eliminativism about consciousness",
+  "year": 2020,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liz Irvine, Mark Sprevak"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

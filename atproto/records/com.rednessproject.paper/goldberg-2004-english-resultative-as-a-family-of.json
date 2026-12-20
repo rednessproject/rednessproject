@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The English Resultative as a Family of Constructions",
+  "year": 2004,
+  "venue": "Language",
+  "doi": "10.1353/lan.2004.0129",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adele Eva Goldberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1070,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

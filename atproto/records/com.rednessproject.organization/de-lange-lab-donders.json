@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "de Lange lab, Donders Institute",
+  "kind": "lab",
+  "institution": "Radboud University Nijmegen",
+  "institutionRor": [
+    "053sba816",
+    "016xsfp80"
+  ],
+  "location": "Nijmegen, Netherlands",
+  "description": {
+    "text": "fMRI data collection site."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

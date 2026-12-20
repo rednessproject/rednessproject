@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maurice Merleau-Ponty",
+  "lifespan": "1908–1961",
+  "title": "Philosopher",
+  "bio": {
+    "text": "Phenomenologist of embodiment and perception."
+  },
+  "identifiers": {
+    "wikidata": "Q212639",
+    "openalex": "A5112054779",
+    "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty"
+  },
+  "external": {
+    "description": "French phenomenological philosopher",
+    "institution": "Université de Lyon"
+  },
+  "metrics": {
+    "works": 381,
+    "citations": 29747,
+    "hIndex": 50,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihba6sf4a4sgkfr4f2lohgra5mj6i7j7c47spfilj6dlz5wvgx5mu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31205
+    },
+    "author": "http://www.philosophical-investigations.org/Users/PerigGouanvic",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Maurice_Merleau-Ponty.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1945-phenomenology-of-perception"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1982-phenomenology-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-2002-phenomenology-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1968-visible-and-the-invisible-followed-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1999-fenomenologia-da-percepcao",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-2013-phenomenology-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1966-phanomenologie-der-wahrnehmung",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1976-phenomenologie-de-la-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1964-loeil-et-lesprit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

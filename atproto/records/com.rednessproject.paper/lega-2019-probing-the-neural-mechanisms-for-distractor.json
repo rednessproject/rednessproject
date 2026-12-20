@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Probing the Neural Mechanisms for Distractor Filtering and Their History-Contingent Modulation by Means of TMS",
+  "year": 2019,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2740-18.2019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlotta Lega"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/oscar-ferrante"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Marini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisa Santandrea"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luigi Cattaneo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo Chelazzi"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

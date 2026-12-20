@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visualization of magnetic fields with cylindrical vector beams in a warm atomic vapor",
+  "year": 2021,
+  "venue": "Photonics Research",
+  "doi": "10.1364/prj.418522",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shuwei Qiu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinwen Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Castellucci"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mingtao Cao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shougang Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

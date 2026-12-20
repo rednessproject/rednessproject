@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Theories of Consciousness",
+  "year": 2018,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9781315676982-17",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

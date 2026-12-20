@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nancey Murphy",
+  "identifiers": {
+    "orcid": "0000-0002-6358-0941",
+    "wikidata": "Q5481071",
+    "openalex": "A5086879097",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nancey_Murphy"
+  },
+  "external": {
+    "description": "American philosopher and theologian",
+    "institution": "Fuller Theological Seminary",
+    "website": "https://www.fuller.edu/faculty/nancey-murphy/"
+  },
+  "metrics": {
+    "works": 137,
+    "citations": 1545,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2006-bodies-and-souls-or-spirited-bodies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2009-downward-causation-and-the-neurobiology-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2007-did-my-neurons-make-me-do",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-1996-beyond-liberalism-and-fundamentalism-how-modern",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brown-1998-whatever-happened-to-the-soul-scientific",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-1989-distinguishing-modern-and-postmodern-theologies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-1997-anglo-american-postmodernity-philosophical-perspectives-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/russell-2009-scientific-perspectives-on-divine-action-twenty"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

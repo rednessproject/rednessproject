@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yohay Zvi",
+  "identifiers": {
+    "orcid": "0009-0002-3562-369X",
+    "openalex": "A5117541299"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 17,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ohad-2025-default-mode-network-synchrony-reflects-shared",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boiman-2026-changes-in-political-attitudes-are-associated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zvi-2026-in-group-neural-alignment-serves-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zvi-2026-in-group-neural-alignment-serves-as-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gal-2025-neural-correlates-of-political-attitudes-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

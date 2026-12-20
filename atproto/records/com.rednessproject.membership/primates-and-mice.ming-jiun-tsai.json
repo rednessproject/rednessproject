@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ming-jiun-tsai",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+  "position": 17,
+  "role": "member (protocol co-author)",
+  "section": "UW-Madison",
+  "institution": "University of Wisconsin-Madison",
+  "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342770",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

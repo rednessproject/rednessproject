@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Awareness as inference in a higher-order state space",
+  "year": 2020,
+  "doi": "10.1093/nc/niz020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

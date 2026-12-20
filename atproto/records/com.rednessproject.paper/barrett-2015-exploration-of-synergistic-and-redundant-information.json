@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Exploration of synergistic and redundant information sharing in static and dynamical Gaussian systems",
+  "year": 2015,
+  "venue": "Physical Review E",
+  "doi": "10.1103/physreve.91.052802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-barrett"
+    }
+  ],
+  "citedByCount": 300,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

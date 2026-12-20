@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Saliency on a natural scene background: Effects of color and luminance contrast add linearly",
+  "year": 2009,
+  "venue": "Attention Perception & Psychophysics",
+  "doi": "10.3758/app.71.6.1337",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonja Engmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Sieren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Selim Onat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter König"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wolfgang Einhäuser"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

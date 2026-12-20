@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "State-Space Selection, the Sentience Factor, and the Untriggered State",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Roy Herath describes a conscious episode as one configuration settling within a structured state-space, with competing configurations falling into attractor basins subject to a dwell-time condition. Felt character arises only when an attach-or-aversion operation fires toward that configuration, joining it with a separate non-structural Sentience Factor. This operation can be trained into silence through realization rather than suppression, after which sensation and need-meeting action continue without the felt overlay.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roy-rohitha-herath"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roy-rohitha-herath"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/heraths-state-space-selection-the-sentience-factor-and-the-untriggered-state"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

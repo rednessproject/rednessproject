@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Role of Concepts in Fixing Language",
+  "year": 2020,
+  "venue": "Canadian Journal of Philosophy",
+  "doi": "10.1017/can.2020.5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

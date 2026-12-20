@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Herbert Feigl",
+  "identifiers": {
+    "wikidata": "Q93678",
+    "openalex": "A5008288743",
+    "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Feigl"
+  },
+  "external": {
+    "description": "Austrian philosopher (1902–1988)",
+    "institution": "University of Minnesota"
+  },
+  "metrics": {
+    "works": 135,
+    "citations": 3229,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-1956-minnesota-studies-in-the-philosophy-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumberg-1931-logical-positivism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hempel-1962-deductive-nomological-vs-statistical-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-1945-operationism-and-scientific-method",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-1950-existential-hypotheses-realistic-versus-phenomenalistic-interpretatio",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-1967-mental-and-the-physical-the-essay",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-1981-inquiries-and-provocations-selected-writings-1929",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigl-2007-principles-and-problems-of-theory-construction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

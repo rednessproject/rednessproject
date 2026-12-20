@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Beggs",
+  "identifiers": {
+    "orcid": "0000-0003-2368-1366",
+    "wikidata": "Q91820103",
+    "openalex": "A5053081324"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0003-2368-1366)",
+    "institution": "Indiana University Bloomington"
+  },
+  "metrics": {
+    "works": 108,
+    "citations": 9111,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beggs-2003-neuronal-avalanches-in-neocortical-circuits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beggs-2004-neuronal-avalanches-are-diverse-and-precise",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beggs-2007-criticality-hypothesis-how-local-cortical-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beggs-2012-being-critical-of-criticality-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friedman-2012-universal-critical-dynamics-in-high-resolution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haldeman-2005-critical-branching-captures-activity-in-living",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tang-2008-maximum-entropy-model-applied-to-spatial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/timme-2013-synergy-redundancy-and-multivariate-information-measures"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

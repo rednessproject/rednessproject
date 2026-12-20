@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Uriah Kriegel",
+  "identifiers": {
+    "openalex": "A5029773696"
+  },
+  "external": {
+    "institution": "Rice University"
+  },
+  "metrics": {
+    "works": 211,
+    "citations": 5294,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2009-subjective-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2011-sources-of-intentionality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2015-varieties-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2003-consciousness-as-intransitive-self-consciousness-two",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2013-phenomenal-intentionality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2006-self-representational-approaches-to-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/horgan-2007-phenomenal-epistemology-what-is-consciousness-that",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kriegel-2007-intentional-inexistence-and-phenomenal-intentionality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

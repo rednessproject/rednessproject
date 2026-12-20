@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamocortical Oscillations in the Sleeping and Aroused Brain",
+  "year": 1993,
+  "venue": "Science",
+  "doi": "10.1126/science.8235588",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mircea Steriade"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David A. McCormick"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 3951,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

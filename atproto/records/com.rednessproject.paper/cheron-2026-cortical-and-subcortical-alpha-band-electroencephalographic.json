@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical and Subcortical Alpha‐Band Electroencephalographic (EEG) Network Involved in the Interpersonal Space Sensitivity",
+  "year": 2026,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.70476",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathieu Petieau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cédric Simar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Zarka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Kriwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

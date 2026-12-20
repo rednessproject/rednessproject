@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep and Synaptic Renormalization: A Computational Study",
+  "year": 2010,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00593.2010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve K. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 129,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

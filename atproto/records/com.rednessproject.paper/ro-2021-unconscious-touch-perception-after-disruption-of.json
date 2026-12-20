@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconscious Touch Perception After Disruption of the Primary Somatosensory Cortex",
+  "year": 2021,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797620970551",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Ro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

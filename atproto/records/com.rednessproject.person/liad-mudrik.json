@@ -1,0 +1,75 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Liad Mudrik",
+  "title": "Professor, School of Psychological Sciences and Sagol School of Neuroscience",
+  "institution": "Tel Aviv University",
+  "website": "https://mudriklab.sites.tau.ac.il/",
+  "bio": {
+    "text": "Consciousness researcher at Tel Aviv University and COGITATE co-lead, responsible with Melloni and Pitts for the consortium design and funding.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 52,
+          "byteEnd": 60
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "LiadMudrik1"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3564-6445",
+    "wikidata": "Q6746811",
+    "openalex": "A5051873475",
+    "googleScholar": "Pe6diOgAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "Israeli scientist",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "http://www.mudriklab.tau.ac.il/"
+  },
+  "metrics": {
+    "works": 158,
+    "citations": 5645,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid37opvrfer62np44mkcmfi4v7uwhuvwa3kvtqo5yem3raiugt3k4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 18982
+    },
+    "author": "Shani Shalgi",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Liad_Mudrik.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2014-information-integration-without-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2014-information-integration-without-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2011-integration-without-awareness-expanding-the-limits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2024-tests-for-consciousness-in-humans-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

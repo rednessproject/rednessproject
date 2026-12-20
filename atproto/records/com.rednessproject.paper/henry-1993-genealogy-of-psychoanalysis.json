@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The genealogy of psychoanalysis",
+  "year": 1993,
+  "venue": "Stanford University Press eBooks",
+  "openalex": "W1576205887",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

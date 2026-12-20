@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cell-type-specific encoding of prediction and reward in cortical microcircuits during novelty detection",
+  "year": 2025,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.1101/2025.05.13.653877",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hannah Choi"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

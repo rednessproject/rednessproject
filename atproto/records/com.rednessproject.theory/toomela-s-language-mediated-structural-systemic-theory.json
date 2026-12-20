@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language-Mediated Structural-Systemic Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Aaro Toomela defines consciousness as a language-mediated process through which one experiences one's own psyche. It emerges with the acquisition of the linguistic sign rather than from the brain or sensation alone, because a word points both outward to the sensory world and inward to other signs in the mind. Consciousness is therefore socially formed, acquired in development and, as far as is known, specific to humans.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/toomela-s-language-mediated-structural-systemic-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lucina Q. Uddin",
+  "institution": "UCLA",
+  "identifiers": {
+    "orcid": "0000-0003-2278-8962",
+    "wikidata": "Q24988664",
+    "openalex": "A5088839359",
+    "googleScholar": "ZRJpD7wAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lucina_Uddin"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "University of Southern California",
+    "website": "https://people.miami.edu/profile/l.uddin@miami.edu"
+  },
+  "metrics": {
+    "works": 326,
+    "citations": 47475,
+    "hIndex": 86,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiejg23gmsmibmhtsfjnzr6pwxfwqdvj5np46ukd2mccn7rdanxdoe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22560
+    },
+    "author": "Bbb79",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Uddin_Prof1Crop_2024.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/menon-2010-saliency-switching-attention-and-control-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/martino-2013-autism-brain-imaging-data-exchange-towards",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uddin-2014-salience-processing-and-insular-cortical-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uddin-2017-structure-and-function-of-the-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kelly-2007-competition-between-functional-brain-networks-mediates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dajani-2015-demystifying-cognitive-flexibility-implications-for-clinical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uddin-2009-functional-connectivity-of-default-mode-network",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/martino-2008-functional-connectivity-of-human-striatum-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

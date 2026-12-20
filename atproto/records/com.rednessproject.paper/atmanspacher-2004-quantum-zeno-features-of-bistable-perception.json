@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Zeno features of bistable perception",
+  "year": 2004,
+  "venue": "Biological Cybernetics",
+  "doi": "10.1007/s00422-003-0436-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Filk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. R�mer"
+    }
+  ],
+  "citedByCount": 191,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

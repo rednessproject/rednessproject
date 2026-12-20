@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distribution of the Ratio of the Mean Square Successive Difference to the Variance",
+  "year": 1941,
+  "venue": "The Annals of Mathematical Statistics",
+  "doi": "10.1214/aoms/1177731677",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+    }
+  ],
+  "citedByCount": 1097,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

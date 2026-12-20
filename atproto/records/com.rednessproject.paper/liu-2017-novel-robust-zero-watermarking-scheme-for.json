@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Novel robust zero-watermarking scheme for digital rights management of 3D videos",
+  "year": 2017,
+  "venue": "Signal Processing Image Communication",
+  "doi": "10.1016/j.image.2017.03.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiyao Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rongchang Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shenghui Liao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yipeng Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beiji Zou"
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical evidence accumulation for visual perception occurs irrespective of reports",
+  "year": 2025,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-025-63255-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-stockart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ramla Msheik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexis Robin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lenka Jurkovičová"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorian Goueytes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Rouy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

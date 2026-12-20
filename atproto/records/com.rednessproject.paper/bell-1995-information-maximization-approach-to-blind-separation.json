@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Information-Maximization Approach to Blind Separation and Blind Deconvolution",
+  "year": 1995,
+  "venue": "Neural Computation",
+  "doi": "10.1162/neco.1995.7.6.1129",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony J. Bell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 10175,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

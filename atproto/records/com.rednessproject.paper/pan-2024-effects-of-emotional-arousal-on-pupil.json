@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effects of emotional arousal on pupil size depend on luminance",
+  "year": 2024,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-024-70895-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jasmine Pan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xuelin Sun"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edison Park"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marine Kaufmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph T. McGuire"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

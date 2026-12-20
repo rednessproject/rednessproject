@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Proxy selection in transitive proxy voting",
+  "year": 2021,
+  "venue": "Social Choice and Welfare",
+  "doi": "10.1007/s00355-021-01345-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqueline-harding"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

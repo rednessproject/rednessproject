@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Challenge to Materialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Radin takes an empirical approach, citing what he regards as strong evidence for psi phenomena to argue that intention affects the physical world. He concludes that consciousness is not confined to the brain, contrary to materialist views.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2020-quantum-aspects-of-the-brain-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2018-real-magic-ancient-wisdom-modern-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radin-2022-on-psychic-phenomenon-and-the-magical"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/radin-s-challenge-to-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

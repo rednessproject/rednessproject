@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Circumnavigating the causal pairing problem with hylomorphism and the integrated information theory of consciousness",
+  "year": 2019,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-019-02403-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

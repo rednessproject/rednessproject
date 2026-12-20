@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "There is an ‘unconscious,’ but it may well be conscious",
+  "year": 2017,
+  "venue": "Europe’s Journal of Psychology",
+  "doi": "10.5964/ejop.v13i3.1388",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

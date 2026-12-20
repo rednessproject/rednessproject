@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Psi-Informed Models",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Josephson approaches consciousness from both fundamental physics and psi research. He proposes understanding the brain through a set of models, each covering some aspect of brain and behavior, and explaining higher-level properties such as experience through chains of inference from lower-level ones. He also suggests that goal-directed processes influenced by observers could shape reality, against the standard view of a meaningless universe.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-2004-how-we-might-be-able-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-2015-how-observers-create-realityhttps-philpapersorg-archive"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/josephson-s-psi-informed-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

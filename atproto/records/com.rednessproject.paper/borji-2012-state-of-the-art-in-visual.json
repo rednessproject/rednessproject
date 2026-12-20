@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "State-of-the-Art in Visual Attention Modeling",
+  "year": 2012,
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "doi": "10.1109/tpami.2012.89",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ali Borji"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    }
+  ],
+  "citedByCount": 2052,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

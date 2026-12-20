@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Primer on the Dendritic Integration Theory of Consciousness",
+  "year": 2023,
+  "url": "https://osf.io/preprints/psyarxiv/vkdt2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Aru, et al"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

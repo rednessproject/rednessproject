@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Auditory Vocabulary of the Right Hemisphere Following Brain Bisection or Hemidecortication",
+  "year": 1976,
+  "venue": "Cortex",
+  "doi": "10.1016/s0010-9452(76)80001-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    }
+  ],
+  "citedByCount": 359,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

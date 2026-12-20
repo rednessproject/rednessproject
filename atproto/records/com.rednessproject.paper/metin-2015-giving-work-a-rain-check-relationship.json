@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Giving Work a Rain Check: Relationship Between Soldiering and Positive Work Outcomes Within the Job Demands-Resources Model",
+  "year": 2015,
+  "venue": "Journal of European Psychology Students",
+  "doi": "10.5334/jeps.da",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "U. Baran Metin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/reny-baykova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dariia Gaioshko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Monika Kolářová"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Max Korpinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josip Razum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

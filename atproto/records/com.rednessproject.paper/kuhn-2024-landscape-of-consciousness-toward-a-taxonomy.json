@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A landscape of consciousness: Toward a taxonomy of explanations and implications",
+  "year": 2024,
+  "venue": "Progress in Biophysics and Molecular Biology 190:28-169",
+  "doi": "10.1016/j.pbiomolbio.2023.12.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

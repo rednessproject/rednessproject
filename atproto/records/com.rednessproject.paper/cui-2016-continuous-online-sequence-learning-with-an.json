@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Continuous Online Sequence Learning with an Unsupervised Neural Network Model",
+  "year": 2016,
+  "venue": "Neural Computation",
+  "doi": "10.1162/neco_a_00893",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuwei Cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Subutai Ahmad"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    }
+  ],
+  "citedByCount": 287,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

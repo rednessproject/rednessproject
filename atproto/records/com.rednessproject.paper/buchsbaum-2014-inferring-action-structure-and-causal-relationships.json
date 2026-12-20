@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inferring action structure and causal relationships in continuous sequences of human action",
+  "year": 2014,
+  "venue": "Cognitive Psychology",
+  "doi": "10.1016/j.cogpsych.2014.10.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daphna Buchsbaum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas L. Griffiths"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alison Gopnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dare A. Baldwin"
+    }
+  ],
+  "citedByCount": 58,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Different Roles of Direct and Indirect Frontoparietal Pathways for Individual Working Memory Capacity",
+  "year": 2016,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1376-14.2016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian J. Fiebach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Corina Melzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Tittgemeyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Derrfuß"
+    }
+  ],
+  "citedByCount": 72,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

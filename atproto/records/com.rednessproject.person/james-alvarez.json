@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "James Alvarez",
+  "institution": "University of Sussex",
+  "identifiers": {
+    "orcid": "0000-0003-0741-8621",
+    "openalex": "A5054771870"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 20,
+    "citations": 245,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tang-2021-colourspot-a-novel-gamified-tablet-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fletcher-2021-soundsight-a-mobile-sensory-substitution-device",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2017-does-synaesthesia-age-changes-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richardson-2019-how-much-spatial-information-is-lost",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2012-infant-color-preference-for-red-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2010-hemispheric-asymmetries-in-categorical-perception-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dunn-2024-effectiveness-of-an-unguided-modular-online",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rinaldi-2020-do-the-colors-of-educational-number"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

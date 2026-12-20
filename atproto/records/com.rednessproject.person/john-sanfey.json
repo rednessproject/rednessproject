@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Sanfey",
+  "identifiers": {
+    "orcid": "0009-0003-5877-0358",
+    "openalex": "A5038021942"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 28,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanfey-2023-simultaneity-of-consciousness-with-physical-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanfey-2003-reality-and-those-who-perceive-it",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanfey-2024-conscious-causality-observer-observed-simultaneity-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanfey-2005-mind-in-physics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanfey-2026-conscious-simultaneity-with-continuous-motion-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

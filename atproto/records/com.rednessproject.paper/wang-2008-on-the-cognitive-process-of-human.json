@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the cognitive process of human problem solving",
+  "year": 2008,
+  "venue": "Cognitive Systems Research",
+  "doi": "10.1016/j.cogsys.2008.08.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Chiew"
+    }
+  ],
+  "citedByCount": 507,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

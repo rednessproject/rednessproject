@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Automated Measurement of Resolution Acuity in Infants Using Remote Eye-Tracking",
+  "year": 2014,
+  "venue": "Investigative Ophthalmology & Visual Science",
+  "doi": "10.1167/iovs.14-15108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pete R. Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kalwarowsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janette Atkinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oliver Braddick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marko Nardini"
+    }
+  ],
+  "citedByCount": 68,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

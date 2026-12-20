@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ephaptic Coupling",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "This entry, associated with Christopher Chen, rests on the fact that neurons generate electric fields which, if strong and well placed, can almost instantly change how excitable nearby neurons are. These non-synaptic field effects can modulate and synchronise activity across cells, and the theory suggests consciousness may partly depend on such local electrical interactions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 44
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-chen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-chen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chen-2020-spooky-action-potentials-at-a-distance"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ephaptic-coupling"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Next Paradigm",
+  "year": 2018,
+  "venue": "Future Human Image",
+  "doi": "10.29202/fhi/9/4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

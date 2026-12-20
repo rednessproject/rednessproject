@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Zhuangzi",
+  "lifespan": "c. 4th century BCE",
+  "title": "Daoist philosopher",
+  "bio": {
+    "text": "Author of the butterfly dream.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/butterfly-dream"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

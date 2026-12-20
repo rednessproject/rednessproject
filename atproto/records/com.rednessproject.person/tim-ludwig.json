@@ -1,0 +1,64 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tim Ludwig",
+  "title": "Physicist and philosopher",
+  "institution": "Karlsruhe Institute of Technology",
+  "bio": {
+    "text": "Condensed-matter physicist turned philosopher who, with Johannes Kleiner, asks what mathematical structure conscious experience has and argues for a no-go theorem for consciousness on a chip.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 56,
+          "byteEnd": 72
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+          }
+        ]
+      }
+    ]
+  },
+  "website": "https://timludwig.de/",
+  "identifiers": {
+    "orcid": "0000-0003-3678-0785",
+    "openalex": "A5082699312",
+    "googleScholar": "9QqZWSMAAAAJ",
+    "googleScholarSource": "user-supplied"
+  },
+  "external": {
+    "institution": "Karlsruhe Institute of Technology"
+  },
+  "metrics": {
+    "works": 19,
+    "citations": 199,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifbxtyyb2fw6vkvj2nsy36zphn7iv2odywouwvlbkdx5vrqq4fowa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29377
+    }
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2024-what-is-a-mathematical-structure-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2024-the-case-for-neurons-a-no"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quarenta-2024-bath-induced-spin-inertia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2024-what-is-a-mathematical-structure-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2024-the-case-for-neurons-a-no",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pongsangangan-2022-hydrodynamics-of-charged-two-dimensional-dirac",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pongsangangan-2022-hydrodynamics-of-charged-dirac-electrons-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ludwig-2017-strong-nonequilibrium-effects-in-spin-torque",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/verstraten-2023-fractional-landau-lifshitz-gilbert-equation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ludwig-2020-current-noise-geometrically-generated-by-a"
+  ],
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

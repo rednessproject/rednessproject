@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Concordant Effects Of Tsg101 Deficiency In Mouse And Human Microglia: Reduced Phagocytosis And Attenuated Neuroinflammatory Phenotype",
+  "year": 2026,
+  "venue": "Alzheimer s & Dementia",
+  "doi": "10.1002/alz71965_004316",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seiko Ikezu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhengrong Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yang You"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhi Ruan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shawn Herron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhewei Liang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Is a Mind?",
+  "year": 1994,
+  "venue": "Midwest Studies in Philosophy",
+  "doi": "10.1111/j.1475-4975.1994.tb00285.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

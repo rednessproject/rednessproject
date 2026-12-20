@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fitting Spline Functions to Noisy Data Using a Genetic Algorithm",
+  "year": 1993,
+  "venue": "international conference on Genetic algorithms",
+  "openalex": "W1528570192",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mauro Manela"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nina F. Thornhill"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

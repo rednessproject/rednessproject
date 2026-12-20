@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Temporal Dynamics of Neural Responses in Human Visual Cortex",
+  "year": 2022,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1812-21.2022",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iris I. A. Groen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanni Piantoni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-montenegro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adeen Flinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sasha-devore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Orrin Devinsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

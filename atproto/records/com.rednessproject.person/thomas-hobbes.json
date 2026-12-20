@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Thomas Hobbes",
+  "lifespan": "1588–1679",
+  "title": "Philosopher",
+  "bio": {
+    "text": "Added the reassembled-planks variant of the ship of Theseus.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 44,
+          "byteEnd": 59
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/ship-of-theseus"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q37621",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+  },
+  "external": {
+    "description": "English philosopher (1588–1679)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifjr66jer5bf56k4aqu34ertebrstcjqyhlvcenwvat4cx3gw27c4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22043
+    },
+    "author": "John Michael Wright",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobbes-1655-de-corpore"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The importance of mixed selectivity in complex cognitive tasks",
+  "year": 2013,
+  "venue": "Nature",
+  "doi": "10.1038/nature12160",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mattia Rigotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Omri Barak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melissa R. Warden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiao‐Jing Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathaniel D. Daw"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1914,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

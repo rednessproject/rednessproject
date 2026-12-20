@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Amir Tal",
+  "title": "Former postdoctoral researcher, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Former postdoc in the Mudrik lab."
+  },
+  "account": "did:plc:u7a6jotl3xk7u4sg6mjhylgm",
+  "social": {
+    "bluesky": "amirtal.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6099-8904",
+    "openalex": "A5032831451",
+    "googleScholar": "adoHflgAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Hebrew University of Jerusalem (not Tel Aviv); 2025 Behavioral and Brain Sciences article on unconscious processing"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 47,
+    "citations": 1095,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steuri-2017-effectiveness-of-conservative-interventions-including-exercise",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tal-2017-digital-mental-health-revolution-opportunities-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elyoseph-2024-ethical-perspective-on-the-democratization-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/asman-2025-responsible-design-integration-and-use-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tal-2023-artificial-third-utilizing-chatgpt-in-mental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/suica-2015-walking-with-a-four-wheeled-walker",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2025-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoval-2025-transforming-perceptions-exploring-the-multifaceted-potential"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

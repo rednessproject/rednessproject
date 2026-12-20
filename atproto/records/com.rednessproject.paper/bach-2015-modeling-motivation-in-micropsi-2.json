@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modeling Motivation in MicroPsi 2",
+  "year": 2015,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/978-3-319-21365-1_1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

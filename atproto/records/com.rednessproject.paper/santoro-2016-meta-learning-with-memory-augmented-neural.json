@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Meta-learning with memory-augmented neural networks",
+  "year": 2016,
+  "venue": "International Conference on Machine Learning",
+  "openalex": "W2472819217",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Santoro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergey Bartunov"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daan Wierstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy Lillicrap"
+    }
+  ],
+  "citedByCount": 2616,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

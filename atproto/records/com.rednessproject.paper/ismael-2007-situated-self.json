@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Situated Self",
+  "year": 2007,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780195174366.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    }
+  ],
+  "citedByCount": 174,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How we experience pain may unlock the mystery of consciousness",
+  "year": 2023,
+  "url": "https://researchoutreach.org/articles/how-experience-pain-may-unlock-mystery-consciousness/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-ambron"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

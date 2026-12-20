@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Downward Causation and the Neurobiology of Free Will",
+  "year": 2009,
+  "venue": "Understanding complex systems",
+  "doi": "10.1007/978-3-642-03205-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nancey-murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-f-r-ellis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy O'Connor"
+    }
+  ],
+  "citedByCount": 171,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On normalization of inconsistency indicators in pairwise comparisons",
+  "year": 2017,
+  "venue": "International Journal of Approximate Reasoning",
+  "doi": "10.1016/j.ijar.2017.04.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Waldemar W. Koczkodaj"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Pierre Magnot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiří Mazurek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Francis Peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hojjat Rakhshani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Soltys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychophysiology of Chronic Stress: An Example of Mind-body Interaction",
+  "year": 2019,
+  "venue": "NeuroQuantology",
+  "doi": "10.14704/nq.2019.17.7.2562",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleuvelyn A. Cacha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tengku Mohammad Ariff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ahmad Zubaidi A. Latif"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

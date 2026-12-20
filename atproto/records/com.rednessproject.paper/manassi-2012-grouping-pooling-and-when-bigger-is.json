@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Grouping, pooling, and when bigger is better in visual crowding",
+  "year": 2012,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/12.10.13",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mauro Manassi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bilge Sayim"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    }
+  ],
+  "citedByCount": 207,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

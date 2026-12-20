@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Trust based task offloading scheme in UAV-enhanced edge computing network",
+  "year": 2021,
+  "venue": "Peer-to-Peer Networking and Applications",
+  "doi": "10.1007/s12083-021-01137-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yan Ouyang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qiang Yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xingliang Mao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

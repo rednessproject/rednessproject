@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Operationalising Representation in Natural Language Processing",
+  "year": 2023,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1086/728685",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqueline-harding"
+    }
+  ],
+  "citedByCount": 61,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

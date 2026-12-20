@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Breaking Continuous Flash Suppression: A New Measure of Unconscious Processing during Interocular Suppression?",
+  "year": 2011,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2011.00167",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin N. Hebart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    }
+  ],
+  "citedByCount": 249,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

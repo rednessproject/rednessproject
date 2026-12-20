@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "9. Moralische Verpflichtung und rationales Selbstinteresse*",
+  "year": 2008,
+  "venue": "Akademie Verlag eBooks",
+  "doi": "10.1524/9783050050164.159",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

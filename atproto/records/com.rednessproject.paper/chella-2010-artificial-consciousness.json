@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Artificial Consciousness",
+  "year": 2010,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-1-4419-1452-1_20",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Chella"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    }
+  ],
+  "citedByCount": 62,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

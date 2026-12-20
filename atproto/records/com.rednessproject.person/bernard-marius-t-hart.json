@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bernard Marius 't Hart",
+  "institution": "York University, Glendon College",
+  "identifiers": {
+    "orcid": "0000-0002-0045-3769",
+    "wikidata": "Q46058673",
+    "openalex": "A5079544909",
+    "googleScholar": "1W8ODjAAAAAJ",
+    "googleScholarSource": "web search (high confidence): York University, Toronto; vision, movement, attention"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "York University"
+  },
+  "metrics": {
+    "works": 91,
+    "citations": 1164,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hart-2009-gaze-allocation-in-natural-stimuli-comparing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hart-2012-mind-the-step-complementary-effects-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/modchalingam-2019-effects-of-awareness-of-the-perturbation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruttle-2021-implicit-motor-learning-within-three-trials",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vachon-2020-effect-of-age-on-visuomotor-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruttle-2016-time-course-of-reach-adaptation-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/engmann-2009-saliency-on-a-natural-scene-background",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jong-2006-movement-related-eeg-indices-of-preparation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

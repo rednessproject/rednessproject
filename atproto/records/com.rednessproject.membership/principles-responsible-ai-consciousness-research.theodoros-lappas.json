@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/theodoros-lappas",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/principles-responsible-ai-consciousness-research",
+  "position": 2,
+  "role": "author",
+  "joined": "2025",
+  "source": "https://arxiv.org/abs/2501.07290",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

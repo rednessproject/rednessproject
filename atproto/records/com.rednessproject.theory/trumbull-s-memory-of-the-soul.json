@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Memory of the Soul",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Victoria Trumbull describes human consciousness as the lived duration of a personal soul that unites the persisting past, embodied perception and creative will. Drawing on Bergson's pure memory and Augustine's self-remembrance, she holds that the brain gives access to memory and expresses it in action without storing the personal past. Mind and matter are opposite tendencies of duration that meet in action rather than two substances, and the soul may open onto eternity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/victoria-trumbull"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victoria-trumbull"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/trumbull-s-memory-of-the-soul"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

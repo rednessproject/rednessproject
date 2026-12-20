@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Illusionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Keith Frankish coined \"illusionism\" for the view, building on Dennett, that conscious experiences exist but do not have the irreducibly subjective phenomenal properties they seem to have. What we call phenomenal consciousness is an impression produced by the brain through introspection, not an intrinsic metaphysical feature of mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2012-quining-diet-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2021-panpsychism-and-the-depsychologization-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sklutova-2022-illusionism-and-its-place-in-contemporary"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/frankish-s-illusionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

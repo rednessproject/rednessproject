@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Convolutional architectures are cortex-aligned de novo",
+  "year": 2025,
+  "venue": "Nature Machine Intelligence",
+  "doi": "10.1038/s42256-025-01142-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Atlas Kazemian"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-elmoznino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Bonner"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

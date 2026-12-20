@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Standing of Psychoanalysis.",
+  "year": 1984,
+  "venue": "Noûs",
+  "doi": "10.2307/2215229",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert S. Wallerstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

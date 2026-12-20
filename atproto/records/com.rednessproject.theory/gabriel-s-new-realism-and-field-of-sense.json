@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "New Realism and Field of Sense",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Gabriel argues that consciousness cannot be reduced to brain states, summed up in the claim that you are not your brain. Consciousness is not a substance but a field of sense, the context in which the world appears and becomes intelligible, and it is the precondition for meaning, freedom and understanding in human life.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/markus-gabriel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/markus-gabriel"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2015-why-the-world-does-not-exist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2017-i-am-not-a-brain-philosophy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gabriel-s-new-realism-and-field-of-sense"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

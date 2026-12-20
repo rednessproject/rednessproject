@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shamil Chandaria",
+  "social": {
+    "x": "shamilch",
+    "evidence": {
+      "note": "https://samharris.org/episode/SE637E8BD64",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5085626035"
+  },
+  "external": {
+    "institution": "University of London"
+  },
+  "metrics": {
+    "works": 23,
+    "citations": 393,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2022-canalization-and-plasticity-in-psychopathology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tucciarelli-2022-on-the-realness-of-people-who",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2025-beautiful-loop-an-active-inference-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2026-positive-alignment-artificial-intelligence-for-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosas-2020-causal-blankets-theory-and-algorithmic-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2024-beautiful-loop-an-active-inference-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2025-contemplative-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mago-2026-pure-awareness-entropy-and-the-foundation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

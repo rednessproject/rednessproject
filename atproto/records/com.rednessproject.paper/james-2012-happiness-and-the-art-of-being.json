@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Happiness and the Art of Being: An introduction to the philosophy and practice of the spiritual teachings of Bhagavan Sri Ramana (Second Edition)",
+  "year": 2012,
+  "url": "https://sriramanateachings.org/happiness_art_being.html",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-james"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conceptual Foundations of the Transdiagnostic Approach to CBT",
+  "year": 2009,
+  "venue": "Journal of Cognitive Psychotherapy",
+  "doi": "10.1891/0889-8391.23.1.6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allison G. Harvey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward R. Watkins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roz Shafran"
+    }
+  ],
+  "citedByCount": 465,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The sense of agency is action–effect causality perception based on cross-modal grouping",
+  "year": 2013,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rspb.2013.0991",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Takahiro Kawabe"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shin’ya Nishida"
+    }
+  ],
+  "citedByCount": 109,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

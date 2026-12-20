@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Invariant visual representation by single neurons in the human brain",
+  "year": 2005,
+  "venue": "Nature",
+  "doi": "10.1038/nature03687",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rodrigo Quian Quiroga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leila Reddy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-kreiman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itzhak Fried"
+    }
+  ],
+  "citedByCount": 2378,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

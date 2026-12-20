@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Absolute stability of global pattern formation and parallel memory storage by competitive neural networks",
+  "year": 1983,
+  "venue": "IEEE Transactions on Systems Man and Cybernetics",
+  "doi": "10.1109/tsmc.1983.6313075",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 2495,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

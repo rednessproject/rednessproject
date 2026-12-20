@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Experimental Induction of Out-of-Body Experiences",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1142175",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+    }
+  ],
+  "citedByCount": 1128,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

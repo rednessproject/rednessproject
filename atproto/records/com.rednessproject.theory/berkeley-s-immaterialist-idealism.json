@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Immaterialist Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Berkeley argues that only minds and the ideas they perceive exist, so the sensed world is made of perceptual contents rather than an underlying material substance. These ideas are passive and follow regular patterns, and they form a stable shared world because an infinite spirit, God, continually perceives and wills them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-berkeley"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-berkeley"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/berkeley-s-immaterialist-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

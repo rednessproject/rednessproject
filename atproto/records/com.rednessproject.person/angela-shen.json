@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Angela Shen",
+  "institution": "University of California, Irvine",
+  "account": "did:plc:23xtm2pbsbd4zcbqwihtbkqe",
+  "social": {
+    "bluesky": "angelashen.bsky.social",
+    "x": "angelaashen",
+    "evidence": {
+      "note": "https://bsky.app/profile/angelashen.bsky.social (bio: PhD candidate @ucicogsci, perception/attention/consciousness); https://x.com/angelaashen",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0009-0007-2318-389X",
+    "openalex": "A5086872704",
+    "googleScholar": "5OOr0LMAAAAJ",
+    "googleScholarSource": "web search (high confidence): UC Irvine (uci.edu verified); visual perception, metacognition; co-authored with M. A. K. Peters"
+  },
+  "external": {
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 63,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/donovan-2020-exogenous-attention-facilitates-perceptual-learning-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2025-what-makes-mental-images-vivid-sharpness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bradford-2024-aligning-consciousness-science-and-us-funding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/donovan-2019-does-exogenous-spatial-attention-facilitate-perceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shen-2026-stimulus-properties-and-visual-field-location",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shen-2025-quantifying-metacognition-relative-to-performance-capacity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

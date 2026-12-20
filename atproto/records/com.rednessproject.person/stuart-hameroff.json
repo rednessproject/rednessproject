@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stuart Hameroff",
+  "institution": "University of Arizona",
+  "social": {
+    "x": "StuartHameroff"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1988-5526",
+    "wikidata": "Q516774",
+    "openalex": "A5051102175",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stuart_Hameroff"
+  },
+  "external": {
+    "description": "American anesthesiologist",
+    "institution": "University of Arizona"
+  },
+  "metrics": {
+    "works": 242,
+    "citations": 11869,
+    "hIndex": 50,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiatpkmmcjaqnj2zii24bnodnuewkughyv4lds36kpzmbeoqibskqm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38884
+    },
+    "author": "Zereshk",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stuart_Hameroff_TASC2008.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2013-consciousness-in-the-universe-a-review",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-1996-orchestrated-reduction-of-quantum-coherence-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hagan-2002-quantum-computation-in-brain-microtubules-decoherence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-1998-quantum-computation-in-brain-microtubules-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-1996-conscious-events-as-orchestrated-space-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2022-consciousness-cognition-and-the-neuronal-cytoskeleton",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-1994-quantum-coherence-in-microtubules-a-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2012-transcranial-ultrasound-tus-effects-on-mental"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

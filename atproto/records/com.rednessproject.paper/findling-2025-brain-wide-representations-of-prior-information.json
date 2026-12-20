@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain-wide representations of prior information in mouse decision-making",
+  "year": 2025,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-025-09226-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles Findling"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Félix Hubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luigi Acerbi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brandon Benson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julius Benson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Birman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 171,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

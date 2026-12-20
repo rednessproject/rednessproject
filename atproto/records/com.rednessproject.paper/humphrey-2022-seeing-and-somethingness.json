@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Seeing and somethingness",
+  "year": 2022,
+  "url": "https://aeon.co/essays/how-blindsight-answers-the-hard-problem-of-consciousness",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

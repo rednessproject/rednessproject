@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthias Ekman",
+  "institution": "Radboud University Nijmegen / Donders Institute",
+  "identifiers": {
+    "orcid": "0000-0003-1254-1392",
+    "wikidata": "Q47102919",
+    "openalex": "A5071169102",
+    "googleScholar": "BTv-_UYAAAAJ",
+    "googleScholarSource": "web search (high confidence): Donders Institute, Radboud University Nijmegen; attention, visual perception"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Radboud University Nijmegen"
+  },
+  "metrics": {
+    "works": 33,
+    "citations": 1417,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2017-time-compressed-preplay-of-anticipated-events",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2018-suppressed-sensory-response-to-predictable-object",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2012-predicting-errors-from-reconfiguration-patterns-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hilger-2017-intelligence-is-associated-with-the-modular",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hilger-2016-efficient-hubs-in-the-intelligent-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/backus-2016-mnemonic-convergence-in-the-human-hippocampus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2016-different-roles-of-direct-and-indirect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2023-successor-like-representation-guides-the-prediction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

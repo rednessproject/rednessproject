@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stimulus Predictability Reduces Responses in Primary Visual Cortex",
+  "year": 2010,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.3730-10.2010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arjen Alink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caspar M. Schwiedrzik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Axel Kohler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    }
+  ],
+  "citedByCount": 524,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

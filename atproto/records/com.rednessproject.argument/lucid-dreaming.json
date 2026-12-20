@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Lucid Dreaming",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Stephen LaBerge et al., 1981",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-laberge"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Awareness of one's own experiential state while dreaming."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Dreamers can recognise that they are dreaming and signal it with eye movements, so dream experience can be reported as it happens."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Vivid, world-like experience can be generated without sensory input."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/stephen-laberge"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laberge-1981-lucid-dreaming-verified-by-volitional-communication"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

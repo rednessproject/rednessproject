@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 8,
+  "role": "founding board / steering committee",
+  "institution": "Université libre de Bruxelles",
+  "joined": "2022",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

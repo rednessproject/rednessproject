@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI Consciousness is Inevitable: A Theoretical Computer Science Perspectivehttps://arxiv.org/pdf/2403.17101",
+  "year": 2025,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. Blum, M. Blum"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phenomenology: Waking, Dreaming, Sleeping, Pure Awareness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Thompson's approach studies consciousness as lived, embodied, temporally structured experience that discloses a world. It combines first-person, second-person, contemplative and neurobiological methods, each constraining the others, and yields a naturalized neurophenomenological account of consciousness across states such as waking, dreaming, sleep and pure awareness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/thompsons-phenomenology-waking-dreaming-sleeping-pure-awareness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

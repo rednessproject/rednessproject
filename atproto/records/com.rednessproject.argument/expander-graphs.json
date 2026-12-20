@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Expander Graphs",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scott Aaronson, 2014",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether mathematical networks with high integrated information are plausible candidates for consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "Theories that fix consciousness by causal structure, such as Integrated Information Theory, can attribute high consciousness to simple mathematical networks, which critics count against them."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/2014-why-i-am-not-an-integrated"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

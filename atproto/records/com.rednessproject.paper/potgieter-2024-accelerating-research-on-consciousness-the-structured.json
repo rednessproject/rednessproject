@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Accelerating Research on Consciousness: The Structured Adversarial Collaboration Process",
+  "year": 2024,
+  "doi": "10.31234/osf.io/rdq52",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "T. H. Huxley",
+  "aliases": [
+    "Thomas Henry Huxley"
+  ],
+  "lifespan": "1825–1895",
+  "title": "Biologist",
+  "bio": {
+    "text": "Defended epiphenomenalism with the steam-whistle analogy.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 35,
+          "byteEnd": 48
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-epiphenomenal-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q184366",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Henry_Huxley"
+  },
+  "external": {
+    "description": "British biologist and comparative anatomist (1825–1895)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihdrfh7jetarb3jyl6srxtxp3f7hgz4uwcqnhyo53vjfwhlm46k5y"
+      },
+      "mimeType": "image/jpeg",
+      "size": 21730
+    },
+    "author": "Lock &amp; Whitfield",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:T.H.Huxley(Woodburytype).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huxley-1874-on-the-hypothesis-that-animals-are"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

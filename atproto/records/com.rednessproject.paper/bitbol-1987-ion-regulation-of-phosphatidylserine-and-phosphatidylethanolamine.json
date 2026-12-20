@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ion regulation of phosphatidylserine and phosphatidylethanolamine outside-inside translocation in human erythrocytes",
+  "year": 1987,
+  "venue": "Biochimica et Biophysica Acta (BBA) - Biomembranes",
+  "doi": "10.1016/0005-2736(87)90376-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Fellmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alain Zachowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe F. Devaux"
+    }
+  ],
+  "citedByCount": 205,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

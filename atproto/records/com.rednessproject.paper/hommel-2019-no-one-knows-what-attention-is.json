@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "No one knows what attention is",
+  "year": 2019,
+  "venue": "Attention Perception & Psychophysics",
+  "doi": "10.3758/s13414-019-01846-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernhard Hommel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Cisek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heather F. Neyedli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joo‐Hyun Song"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy N. Welsh"
+    }
+  ],
+  "citedByCount": 928,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

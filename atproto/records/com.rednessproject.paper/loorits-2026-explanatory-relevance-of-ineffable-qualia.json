@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Explanatory Relevance of Ineffable Qualia",
+  "year": 2026,
+  "venue": "Acta Analytica",
+  "doi": "10.1007/s12136-026-00682-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristjan-loorits"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

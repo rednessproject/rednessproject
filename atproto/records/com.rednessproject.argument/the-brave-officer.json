@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Brave Officer",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Thomas Reid, 1785",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-reid"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether continuity of memory is sufficient for identity despite memories being progressively forgotten."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Not direct memory: memory continuity is not transitive, so it cannot by itself be the criterion of identity."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-reid"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reid-1785-essays-on-the-intellectual-powers-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

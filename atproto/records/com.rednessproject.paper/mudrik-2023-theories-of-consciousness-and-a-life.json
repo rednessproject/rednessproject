@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theories of consciousness and a life worth living",
+  "year": 2023,
+  "venue": "Current Opinion in Behavioral Sciences",
+  "doi": "10.1016/j.cobeha.2023.101299",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Myrto I. Mylopoulos"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-negro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

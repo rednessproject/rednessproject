@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness in humans and non-human animals: recent advances and future directions",
+  "year": 2013,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2013.00625",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melanie Wilke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul T. Ingmundson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Laureys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 366,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

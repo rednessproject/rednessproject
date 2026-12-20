@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Gradual vs. Destructive Uploading",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Hans Moravec, 1988",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hans-moravec"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether continuous replacement preserves identity in a way that instantaneous copying does not."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Continuity of the process may matter: gradual replacement seems to preserve the subject where instantaneous copying does not."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/mind-uploading",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/hans-moravec"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moravec-1988-mind-children-future-of-robot"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

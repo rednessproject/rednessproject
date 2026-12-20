@@ -1,0 +1,127 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Loss of consciousness in sleep, intracranial (TWCF 30258)",
+  "fullName": "Identifying the neural mechanisms of loss of consciousness during sleep using intracranial recordings in humans",
+  "url": "https://www.templetonworldcharity.org/projects-resources/project-database/30258",
+  "description": {
+    "text": "A TWCF Accelerating Research on Consciousness grant at the University of Wisconsin that uses intracranial recordings in epilepsy patients, with serial awakenings over 6 to 10 nights, to find which brain regions change most when consciousness is lost in NREM and REM sleep. The plan is to collect reports after 250 awakenings from 20 patients and compare slow-wave activity between dreaming and loss of consciousness. TWCF frames it as bearing on theories that emphasise anterior versus posterior cortex.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 2,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 7,
+          "byteEnd": 45
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 417,
+          "byteEnd": 421
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF 30258; USD 230,000)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2023-01-01",
+  "end": "2025-12-31",
+  "status": "completed",
+  "timeline": [
+    {
+      "date": "2022-07-27",
+      "description": {
+        "text": "Listed among recently awarded ARC grants.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 30,
+              "byteEnd": 33
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/templeton-world-charity-foundation-announces-recently-awarded-accelerating-research"
+    },
+    {
+      "date": "2023-01-01",
+      "description": {
+        "text": "Grant period starts (to 31 December 2025)."
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30258"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

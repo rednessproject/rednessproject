@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Timothy L. S. Sprigge",
+  "identifiers": {
+    "wikidata": "Q975893",
+    "wikipedia": "https://en.wikipedia.org/wiki/Timothy_Sprigge"
+  },
+  "external": {
+    "description": "British philosopher (1932-2007)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

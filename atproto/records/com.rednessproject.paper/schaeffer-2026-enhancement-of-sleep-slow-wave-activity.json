@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Enhancement of sleep slow wave activity using transcranial electrical stimulation with temporal interference: an interim analysis of the STRENGTHEN study",
+  "year": 2026,
+  "venue": "Communications Medicine",
+  "doi": "10.1038/s43856-026-01744-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin L. Schaeffer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ido Haber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhiwei Fan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beril Mat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tariq Alauddin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

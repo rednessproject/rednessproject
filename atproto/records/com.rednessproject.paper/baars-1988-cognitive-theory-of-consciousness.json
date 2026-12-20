@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A cognitive theory of consciousness",
+  "year": 1988,
+  "openalex": "W1511715654",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "citedByCount": 4204,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

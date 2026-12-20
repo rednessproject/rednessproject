@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Patrick Cavanagh",
+  "title": "Replication lead, Experiment 2a",
+  "institution": "York University, Glendon College",
+  "bio": {
+    "text": "Vision scientist leading the replication of INTREPID's blind spot experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 44,
+          "byteEnd": 52
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3164-2340",
+    "wikidata": "Q57950782",
+    "openalex": "A5003564833",
+    "googleScholar": "F7JpbeQAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "psychologist",
+    "institution": "Dartmouth College"
+  },
+  "metrics": {
+    "works": 571,
+    "citations": 24345,
+    "hIndex": 77,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abbatecola-2026-protocol-for-investigating-the-warping-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alvarez-2004-capacity-of-visual-short-term-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-1996-attentional-resolution-and-the-locus-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/intriligator-2001-spatial-resolution-of-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cavanagh-2005-tracking-multiple-targets-with-multifocal-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mather-1989-motion-the-long-and-short-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tse-2004-attention-and-the-subjective-expansion-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hadjikhani-1998-retinotopy-and-color-sensitivity-in-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/culham-1998-cortical-fmri-activation-produced-by-attentive"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

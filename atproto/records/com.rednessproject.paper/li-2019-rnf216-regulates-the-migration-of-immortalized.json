@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "RNF216 Regulates the Migration of Immortalized GnRH Neurons by Suppressing Beclin1-Mediated Autophagy",
+  "year": 2019,
+  "venue": "Frontiers in Endocrinology",
+  "doi": "10.3389/fendo.2019.00012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dengfeng Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Huadie Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beibei Cao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fang Jiang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danna Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 44,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

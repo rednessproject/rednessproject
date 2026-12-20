@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for consciousness-related anomalies in random physical systems",
+  "year": 1989,
+  "venue": "Foundations of Physics",
+  "doi": "10.1007/bf00732509",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger D. Nelson"
+    }
+  ],
+  "citedByCount": 237,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

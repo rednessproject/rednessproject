@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness from a first-person perspective",
+  "year": 1991,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00072150",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+    }
+  ],
+  "citedByCount": 163,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

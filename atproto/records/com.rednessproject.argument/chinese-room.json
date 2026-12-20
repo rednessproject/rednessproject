@@ -1,0 +1,197 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Chinese Room",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "John Searle, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether manipulating symbols according to rules constitutes genuine understanding."
+  },
+  "scenario": {
+    "text": "John Searle, who understands no Chinese, is locked in a room with a rulebook written in English. Chinese questions are passed in through a slot, and by matching symbols to rules he passes back Chinese answers that native speakers cannot tell from a fluent speaker's. Searle does what a computer running the program would do, yet understands nothing of the conversation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 267,
+          "byteEnd": 273
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Running the right program is not sufficient for understanding, because syntax alone does not give meaning. Searle (1980) took this to refute 'strong AI', the claim that an appropriately programmed computer literally has a mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 107,
+          "byteEnd": 113
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Systems reply (attributed by Searle to Berkeley, 1980): Searle is only one component; understanding belongs to the whole system of person, rulebook and records.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 13
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-systems-reply"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 29,
+            "byteEnd": 35
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 56,
+            "byteEnd": 62
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Robot reply (attributed by Searle to Yale, 1980; developed by Stevan Harnad's symbol grounding problem, 1990): symbols gain meaning when connected to sensors and actions in the world, which the isolated room lacks.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 11
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-robot-reply"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 27,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Virtual mind reply (David Cole 1991): running the program may create a distinct virtual person who understands Chinese, just as one implementation can support a mind different from that of the implementer."
+    },
+    {
+      "text": "Luminous room (Paul Churchland and Patricia Churchland 1990): Searle's intuition is like concluding that light is not electromagnetic because waving a magnet in a dark room produces no visible glow; the scale and speed of the process are what the intuition misses.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 35,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/patricia-churchland"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 62,
+            "byteEnd": 68
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: running the right program does not suffice for understanding."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1980-minds-brains-and-programs"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

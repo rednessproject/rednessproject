@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 3,
+  "role": "Project director / Experiment Lead (PI)",
+  "section": "Leadership",
+  "institution": "New York University",
+  "joined": "2020",
+  "source": "https://www.arc-foho.org/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

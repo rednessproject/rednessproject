@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "White matter (dis)connections and gray matter (dys)functions in visual neglect: Gaining insights into the brain networks of spatial awareness",
+  "year": 2008,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2008.03.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabrizio Doricchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Thiebaut de Schotten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Tomaiuolo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+    }
+  ],
+  "citedByCount": 379,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

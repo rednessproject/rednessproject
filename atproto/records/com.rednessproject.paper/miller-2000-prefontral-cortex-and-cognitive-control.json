@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The prefontral cortex and cognitive control",
+  "year": 2000,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/35036228",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    }
+  ],
+  "citedByCount": 2433,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

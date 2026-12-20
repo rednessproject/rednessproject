@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Explanatory Optimism about the Hard Problem of Consciousness",
+  "year": 2023,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9781003411581",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/josh-weisberg"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

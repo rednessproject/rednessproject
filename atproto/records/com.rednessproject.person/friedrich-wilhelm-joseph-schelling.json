@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Friedrich Wilhelm Joseph Schelling",
+  "identifiers": {
+    "wikidata": "Q60070",
+    "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling"
+  },
+  "external": {
+    "description": "German philosopher (1775–1854)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiedotb4zng2ixn3gbe4vrn6ltzycuc4lyb7mimjg77pbvlx52uiru"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33019
+    },
+    "author": "Hermann Biow (1804–1850), Berlin",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Joseph_Schelling,_1848_daguerreotype_-_cropped.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

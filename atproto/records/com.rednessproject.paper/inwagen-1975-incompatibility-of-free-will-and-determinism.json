@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The incompatibility of free will and determinism",
+  "year": 1975,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/bf01624156",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "citedByCount": 512,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

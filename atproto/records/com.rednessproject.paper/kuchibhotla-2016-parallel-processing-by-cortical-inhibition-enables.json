@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Parallel processing by cortical inhibition enables context-dependent behavior",
+  "year": 2016,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4436",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kishore V. Kuchibhotla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan V. Gill"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/grace-lindsay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eleni S. Papadoyannis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel E. Field"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Hindmarsh Sten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 375,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

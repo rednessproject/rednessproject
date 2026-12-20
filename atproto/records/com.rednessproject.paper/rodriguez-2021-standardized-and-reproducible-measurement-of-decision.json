@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Standardized and reproducible measurement of decision-making in mice",
+  "year": 2021,
+  "venue": "eLife",
+  "doi": "10.7554/elife.63711",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valeria Aguillon-Rodriguez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dora E. Angelaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hannah M. Bayer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-bonacchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Carandini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fanny Cazettes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 259,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

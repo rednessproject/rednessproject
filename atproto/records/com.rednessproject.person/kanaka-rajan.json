@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kanaka Rajan",
+  "institution": "Harvard University",
+  "account": "did:plc:nemx43ymm6toi4fqil4gqbev",
+  "social": {
+    "bluesky": "kanakarajanphd.bsky.social",
+    "x": "rajankdr"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2749-2917",
+    "wikidata": "Q94235178",
+    "openalex": "A5070167718",
+    "googleScholar": "IC6n33kAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kanaka_Rajan"
+  },
+  "external": {
+    "description": "Indian neuroscientist",
+    "institution": "Harvard University",
+    "website": "https://neuro.hms.harvard.edu/faculty-staff/kanaka-rajan"
+  },
+  "metrics": {
+    "works": 83,
+    "citations": 3540,
+    "hIndex": 22,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidg7qu7qib5nvmse7pnh5dpq7f4zou5r2chur3hh5z7k5bv2yaxgu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33405
+    },
+    "author": "Interstellate",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:K.Rajan_Profile_Picture.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vogels-2005-neural-network-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rajan-2006-eigenvalue-spectra-of-random-matrices-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rajan-2016-recurrent-network-models-of-sequence-generation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rajan-2010-stimulus-dependent-suppression-of-chaos-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinto-2019-task-dependent-changes-in-the-large",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andalman-2019-neuronal-dynamics-regulating-brain-and-behavioral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/depasquale-2018-full-force-a-target-based-method",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/perich-2020-rethinking-brain-wide-interactions-through-multi"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

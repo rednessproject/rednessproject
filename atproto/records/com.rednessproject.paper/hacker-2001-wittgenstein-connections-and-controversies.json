@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wittgenstein: Connections and Controversies",
+  "year": 2001,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/019924569x.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    }
+  ],
+  "citedByCount": 200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

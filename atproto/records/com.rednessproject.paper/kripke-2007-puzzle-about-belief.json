@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Puzzle about Belief",
+  "year": 2007,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-1-4020-4104-4_20",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+    }
+  ],
+  "citedByCount": 617,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

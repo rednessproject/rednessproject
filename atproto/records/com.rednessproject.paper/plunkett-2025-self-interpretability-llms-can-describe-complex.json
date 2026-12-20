@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions",
+  "year": 2025,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2505.17120",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Morris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keerthi Reddy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dual‐Process and Dual‐System Theories of Reasoning",
+  "year": 2010,
+  "venue": "Philosophy Compass",
+  "doi": "10.1111/j.1747-9991.2010.00330.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "citedByCount": 529,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

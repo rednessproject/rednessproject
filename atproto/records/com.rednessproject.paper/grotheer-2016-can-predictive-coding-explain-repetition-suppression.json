@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can predictive coding explain repetition suppression?",
+  "year": 2016,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2015.11.027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mareike Grotheer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    }
+  ],
+  "citedByCount": 129,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

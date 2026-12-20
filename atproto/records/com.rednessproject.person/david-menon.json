@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Menon",
+  "institution": "University of Cambridge",
+  "identifiers": {
+    "orcid": "0000-0002-3228-9692",
+    "wikidata": "Q86746867",
+    "openalex": "A5072715622"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Cambridge"
+  },
+  "metrics": {
+    "works": 19,
+    "citations": 1290,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gill-1990-proton-mr-spectroscopy-of-intracranial-tumours",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frontera-2020-prospective-study-of-neurologic-disorders-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bodien-2024-cognitive-motor-dissociation-in-disorders-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/luppi-2024-systematic-evaluation-of-fmri-data-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peden-1990-proton-mr-spectroscopy-of-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/menon-1990-proton-mr-spectroscopy-and-imaging-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/trender-2024-changes-in-memory-and-cognition-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wagner-2025-feasibility-of-federated-learning-from-client"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

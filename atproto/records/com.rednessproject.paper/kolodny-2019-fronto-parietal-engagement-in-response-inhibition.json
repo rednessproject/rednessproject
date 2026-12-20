@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fronto-parietal engagement in response inhibition is inversely scaled with attention-deficit/hyperactivity disorder symptom severity",
+  "year": 2019,
+  "venue": "NeuroImage Clinical",
+  "doi": "10.1016/j.nicl.2019.102119",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Kolodny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carmel Mevorach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pnina Stern"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maya Ankaoua"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shlomit Tsafrir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

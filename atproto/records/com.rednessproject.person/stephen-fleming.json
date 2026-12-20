@@ -1,0 +1,103 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephen Fleming",
+  "aliases": [
+    "Stephen M. Fleming",
+    "Steve Fleming"
+  ],
+  "title": "Professor of Cognitive Neuroscience",
+  "institution": "University College London",
+  "website": "http://metacoglab.org/",
+  "bio": {
+    "text": "Cognitive neuroscientist who leads the MetaLab and proposed the higher-order state space (HOSS) theory. Director of ETHOS (TWCF 22032).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 39,
+          "byteEnd": 46
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/metalab-ucl"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 90,
+          "byteEnd": 94
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-state-space"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 116,
+          "byteEnd": 121
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 123,
+          "byteEnd": 127
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "smfleming",
+    "evidence": {
+      "note": "http://metacoglab.org/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0233-4891",
+    "wikidata": "Q64664786",
+    "openalex": "A5082377107",
+    "googleScholar": "1D1xy4QAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Profile name 'Steve Fleming', UCL; metacognition, subjective experience, cognitive neuroscience. Clearly him, marked medium only because the name differs (Stephen J. Fleming at the Broad Institute is another person)"
+  },
+  "external": {
+    "description": "British professor of cognitive neuroscience",
+    "institution": "University College London"
+  },
+  "metrics": {
+    "works": 316,
+    "citations": 20849,
+    "hIndex": 73,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2020-awareness-as-inference-in-a-higher",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2025-computational-higher-order-theories-of-consciousness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitton-2019-stress-anxiety-depression-and-resilience-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccutcheon-2002-grief-resulting-from-euthanasia-and-natural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tolstikova-2005-grief-complicated-grief-and-trauma-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lonetto-1979-structure-of-death-anxiety-a-factor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2001-grief-and-cognitive-behavioral-therapy-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rando-2012-call-to-the-field-complicated-grief",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitton-2019-farmer-burnout-in-canada",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lonetto-1980-death-anxiety-among-university-students-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

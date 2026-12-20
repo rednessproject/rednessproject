@@ -1,0 +1,40 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.question",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "An open question about consciousness that arguments bear on. Arguments link to questions, not the other way round. Record key is the question's slug.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["title", "question", "position", "createdAt"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 300,
+            "description": "Short name of the problem area, e.g. Qualia and the explanatory gap."
+          },
+          "question": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "The question itself."
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Order in the catalogue."
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "ref",
+              "ref": "com.rednessproject.defs#richText"
+            }
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    }
+  }
+}

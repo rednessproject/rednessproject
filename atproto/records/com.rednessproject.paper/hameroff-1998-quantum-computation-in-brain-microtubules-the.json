@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum computation in brain microtubules? The Penrose–Hameroff ‘Orch OR‘ model of consciousness",
+  "year": 1998,
+  "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+  "doi": "10.1098/rsta.1998.0254",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    }
+  ],
+  "citedByCount": 454,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

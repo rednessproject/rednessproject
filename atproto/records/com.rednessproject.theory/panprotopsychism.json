@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panprotopsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Panprotopsychism differs from panpsychism in holding that the most basic properties are protophenomenal rather than conscious. Those properties must combine before any consciousness results. Consciousness emerges when qualities that are not themselves experienced become experienced ones."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hermanson-2022-panpsychism-the-stanford-encyclopedia-of-philosophy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/panprotopsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

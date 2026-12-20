@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nadav Amir",
+  "title": "Former postdoctoral researcher, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Former postdoc in the Mudrik lab."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-7207-1559",
+    "wikidata": "Q104285937",
+    "openalex": "A5068403517",
+    "googleScholar": "3bb5KKYAAAAJ",
+    "googleScholarSource": "web search (high confidence): Fields Institute; computational cognitive science, Buddhist philosophy, consciousness"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 15,
+    "citations": 59,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2020-value-complexity-tradeoff-explains-mouse-navigational",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2015-past-future-information-bottleneck-for-linear",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2023-states-as-goal-directed-concepts-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2022-simple-model-of-the-attentional-blink",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2017-uniqueness-of-optimal-strategies-in-captain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2025-dharmakirtian-model-of-relevance-realization-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2026-goals-and-the-structure-of-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amir-2026-preference-based-representations-for-collective-agency"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

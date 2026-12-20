@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/brain-and-consciousness-lscp",
+  "position": 1,
+  "role": "faculty (senior research scientist, CNRS)",
+  "source": "https://lscp.dec.ens.fr/en/research/teams-lscp/brain-and-consciousness",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

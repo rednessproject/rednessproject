@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Complexity of Multi-Dimensional Spontaneous EEG Decreases during Propofol Induced General Anaesthesia",
+  "year": 2015,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0133532",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael M. Schartner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Quentin Noirhomme"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Aurélie Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Laureys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 343,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

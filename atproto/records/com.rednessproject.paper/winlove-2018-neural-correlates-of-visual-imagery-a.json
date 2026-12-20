@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural correlates of visual imagery: A co-ordinate-based meta-analysis",
+  "year": 2018,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2017.12.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Crawford Winlove"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fraser Milton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jake Ranson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Fulford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew MacKisack"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 174,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jenann Ismael",
+  "identifiers": {
+    "orcid": "0000-0002-3854-2898",
+    "wikidata": "Q16980298",
+    "openalex": "A5085365602",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jenann_Ismael"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Johns Hopkins University"
+  },
+  "metrics": {
+    "works": 83,
+    "citations": 2117,
+    "hIndex": 24,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2023-neuroconnectionist-research-programme",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2016-how-physics-makes-us-free",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2007-situated-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2016-quantum-holism-nonseparability-as-common-ground",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2003-symmetry-as-a-guide-to-superfluous",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2015-how-do-causes-depend-on-us",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2009-probability-in-deterministic-physics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ismael-2008-raid-dissolving-the-big-bad-bug1"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

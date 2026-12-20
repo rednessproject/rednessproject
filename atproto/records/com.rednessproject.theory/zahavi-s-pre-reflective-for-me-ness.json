@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Pre-Reflective For-Me-Ness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Zahavi holds that experience is first-personal by nature and is aware of itself pre-reflectively. An experience does not start as a neutral event that later becomes mine; its appearing already includes for-me-ness. This minimal self is not an object of introspection, a soul or a social construct, but the subjective character without which there would be no experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dan-zahavi"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dan-zahavi"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/zahavi-s-pre-reflective-for-me-ness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

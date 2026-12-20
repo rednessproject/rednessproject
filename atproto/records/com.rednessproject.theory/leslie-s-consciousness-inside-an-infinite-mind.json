@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Inside an Infinite Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Philosopher John Leslie proposes that ethical requirements, unless overridden by stronger ones, can bring things into existence. What they produce is a collection of infinitely many minds, each eternally aware of everything worth contemplating. Our universe is a structure within one such mind and is real simply by being contemplated, and beings inside it may not know they exist within a larger consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 23
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-leslie"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-leslie"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-2001-infinite-minds"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/leslie-s-consciousness-inside-an-infinite-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

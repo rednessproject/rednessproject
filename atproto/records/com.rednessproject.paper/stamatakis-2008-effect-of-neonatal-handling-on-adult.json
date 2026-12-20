@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of neonatal handling on adult rat spatial learning and memory following acute stress",
+  "year": 2008,
+  "venue": "Stress",
+  "doi": "10.1080/10253890701653039",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonios Stamatakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Stamatakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stavroula Pondiki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Stamatakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stavroula Pondiki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Efthimia Kitraki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

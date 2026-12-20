@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From cacophony to hierarchy: a principled framework for assessing AI consciousness",
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2609.35618",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shamil-chandaria"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arvo-munoz-moran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Shevlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcus Hütter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

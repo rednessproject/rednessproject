@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mindful Universe: Quantum Mechanics and the Participating Observer",
+  "year": 2011,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henry-stapp"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

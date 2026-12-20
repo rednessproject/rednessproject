@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Higher cortical functions in man",
+  "year": 1966,
+  "venue": "Basic Books",
+  "openalex": "W2894865365",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. R. Lurii︠a︡"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans‐Lukas Teuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Basil Haigh"
+    }
+  ],
+  "citedByCount": 3223,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

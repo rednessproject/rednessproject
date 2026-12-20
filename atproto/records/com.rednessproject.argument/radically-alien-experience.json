@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Radically Alien Experience",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Thomas Nagel, 1974",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could an alien possess experiences for which humans lack not only words but the necessary conceptual or experiential capacities?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/what-is-it-like-to-be-a-bat",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1974-what-is-it-like-to-be"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

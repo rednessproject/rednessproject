@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contemplation in Education",
+  "year": 2016,
+  "venue": "Mindfulness in behavioral health",
+  "doi": "10.1007/978-1-4939-3506-2_2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc"
+    }
+  ],
+  "citedByCount": 70,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

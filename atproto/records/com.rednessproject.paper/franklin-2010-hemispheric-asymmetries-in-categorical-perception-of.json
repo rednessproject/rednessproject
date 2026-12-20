@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hemispheric asymmetries in categorical perception of orientation in infants and adults",
+  "year": 2010,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2010.05.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Di Catherwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emma L. Axelsson"
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A hierarchy of linguistic predictions during natural language comprehension",
+  "year": 2022,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2201968119",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Micha Heilbron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristijan Armeni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan‐Mathijs Schoffelen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Hagoort"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 465,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

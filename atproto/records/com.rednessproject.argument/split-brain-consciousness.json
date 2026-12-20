@@ -1,0 +1,197 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Split-Brain Consciousness",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Roger Sperry & Michael Gazzaniga, 1962; Thomas Nagel, 1971",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 15,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 40,
+          "byteEnd": 52
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether separating the hemispheres creates two subjects of experience."
+  },
+  "scenario": {
+    "text": "Starting from the split-brain experiments of Roger Sperry and Michael Gazzaniga, philosophers ask how many subjects of experience exist in a patient whose hemispheres no longer communicate. In everyday life the patient behaves as a single person, but in the laboratory each hemisphere can act on information the other lacks, sometimes at cross purposes. The thought experiment pushes the case: if the hemispheres were fully separated, or one later reconnected, what would happen to the subject?",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-experiments"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 45,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 62,
+          "byteEnd": 79
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "The case is used to test whether consciousness must be unified and whether the number of conscious subjects is always determinate."
+  },
+  "responses": [
+    {
+      "text": "Indeterminacy (Thomas Nagel 1971): no whole number of minds fits the evidence, which questions whether there is always a determinate number of subjects.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 15,
+            "byteEnd": 27
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Partial unity (Michael Lockwood 1989; Susan Hurley, Consciousness in Action, 1998): experiences in the two hemispheres might each be unified with a common third experience without being unified with each other.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 15,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-lockwood"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 38,
+            "byteEnd": 50
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 52,
+            "byteEnd": 75
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-1998-consciousness-in-action"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Switch model (Tim Bayne 2008): there is one stream of consciousness that switches between hemispheres depending on which is engaged by the task, so consciousness is never simultaneously split.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 14,
+            "byteEnd": 23
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Two-subject view (Roland Puccetti 1981): each hemisphere is a separate subject, before and after surgery, and the appearance of a single person is a product of shared input and behaviour."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/division"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry",
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga",
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1962-some-functional-effects-of-sectioning-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1971-brain-bisection-and-the-unity-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

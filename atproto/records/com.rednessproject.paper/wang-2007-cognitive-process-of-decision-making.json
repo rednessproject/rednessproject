@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Cognitive Process of Decision Making",
+  "year": 2007,
+  "venue": "International Journal of Cognitive Informatics and Natural Intelligence",
+  "doi": "10.4018/jcini.2007040105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guenther Ruhe"
+    }
+  ],
+  "citedByCount": 520,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

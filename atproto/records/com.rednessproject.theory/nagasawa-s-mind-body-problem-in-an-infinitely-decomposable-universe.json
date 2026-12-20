@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Body Problem in an Infinitely Decomposable Universe",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Nagasawa asks what happens to the mind-body problem if the universe has no deepest level because it can be divided without end. He argues this would undermine every standard position, including physicalism, dualism, idealism and neutral monism, since none could locate a fundamental bottom level, leaving them unstable and unfalsifiable.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagasawa-2012-infinite-decomposability-and-the-mind-body"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nagasawa-s-mind-body-problem-in-an-infinitely-decomposable-universe"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

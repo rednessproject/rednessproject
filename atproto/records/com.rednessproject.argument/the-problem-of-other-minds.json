@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Problem of Other Minds",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "How can a subject establish that other beings possess experiences at all?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Object-Oriented Ontology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Graham Harman holds that objects exist and interact independently of human awareness. Objects relate to one another only partially and indirectly, and human consciousness is just one such relation among many, so it deserves no special or foundational status in ontology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-2002-tool-being-heidegger-and-the-metaphysics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-2009-prince-of-networks-bruno-latour-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-2011-quadruple-object"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/harman-s-object-oriented-ontology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

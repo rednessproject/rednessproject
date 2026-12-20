@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A variational approach to niche construction",
+  "year": 2018,
+  "venue": "Journal of The Royal Society Interface",
+  "doi": "10.1098/rsif.2017.0685",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-constant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell J. D. Ramstead"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel P. L. Veissière"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 236,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

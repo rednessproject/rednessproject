@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Information and Representationalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Fred Dretske offers a naturalistic, materialist account in which conscious experiences are, or consist in, first-order mental representations of the external world. Intentionality is explained in terms of information. A brain state becomes conscious when it carries information and is ready to guide reasoning or behaviour.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1981-knowledge-and-the-flow-of-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1988-explaining-behavior-reasons-in-a-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1995-naturalizing-the-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dretske-s-information-and-representationalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

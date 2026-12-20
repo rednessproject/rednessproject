@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Logical Problem and the Theoretician's Dilemma",
+  "year": 2016,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.1111/phpr.12331",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

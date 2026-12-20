@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Differential inhibition of pyramidal cells and inhibitory interneurons along the rostrocaudal axis of anterior piriform cortex",
+  "year": 2018,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1802428115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam M. Large"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martha Canto-Bustos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Kathryn Friason"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Schick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne-Marie M. Oswald"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

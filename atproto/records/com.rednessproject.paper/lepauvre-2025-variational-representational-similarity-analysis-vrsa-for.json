@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variational Representational Similarity Analysis (vRSA) for M/EEG",
+  "year": 2025,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2511.01784",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-lepauvre"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Zeidman"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

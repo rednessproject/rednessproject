@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Karl Popper",
+  "identifiers": {
+    "openalex": "A5066708798"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 9,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/popper-1983-is-determinism-self-refuting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/popper-1987-correction-needed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/costa-1987-do-simples-e-verosimil-em-quimica"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

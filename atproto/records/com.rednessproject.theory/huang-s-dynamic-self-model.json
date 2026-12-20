@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dynamic Self-Model",
+  "kind": "theory",
+  "abbreviation": "DSM",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Drawing on observations from Theravada vipassana meditation, Wenge Huang's Dynamic Self-Model proposes that the sense of a persisting minimal self comes from rapid alternation between varied first-order awareness and a constant second-order awareness-of-awareness that follows each instance. By specifying timing and functional constraints, it turns minimal selfhood into a testable question: which neural operation, if disrupted, would weaken the sense of a lasting knower while leaving first-order awareness intact.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 61,
+          "byteEnd": 72
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wenge-huang"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wenge-huang"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/huang-s-dynamic-self-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

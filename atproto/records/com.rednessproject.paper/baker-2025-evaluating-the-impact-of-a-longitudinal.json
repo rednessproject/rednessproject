@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evaluating the impact of a longitudinal, integrated climate change, health, and environment curriculum in undergraduate medical training at Harvard Medical School",
+  "year": 2025,
+  "venue": "PLOS Climate",
+  "doi": "10.1371/journal.pclm.0000727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Natalie Baker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugh Shirley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Madeleine C. Kline"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia R. Malits"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Akhil Mandalapu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-r-mazumder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

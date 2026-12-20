@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jason B. Mattingley",
+  "institution": "University of Queensland",
+  "identifiers": {
+    "orcid": "0000-0003-0929-9216",
+    "wikidata": "Q48116726",
+    "openalex": "A5005195196"
+  },
+  "external": {
+    "description": "Australian neuroscientist",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "http://qbi.uq.edu.au/group-leader-mattingley"
+  },
+  "metrics": {
+    "works": 593,
+    "citations": 25682,
+    "hIndex": 86,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/molenberghs-2011-brain-regions-with-mirror-properties-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chambers-2006-executive-brake-failure-following-deactivation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robertson-1998-phasic-alerting-of-neglect-patients-overcomes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/molenberghs-2016-understanding-the-minds-of-others-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/filmer-2014-applications-of-transcranial-direct-current-stimulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/driver-1998-parietal-neglect-and-visual-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baumann-2014-consensus-paper-the-role-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cocchi-2013-dynamic-cooperation-and-competition-between-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

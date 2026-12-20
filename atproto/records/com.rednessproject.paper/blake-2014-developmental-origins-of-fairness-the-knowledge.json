@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The developmental origins of fairness: the knowledge–behavior gap",
+  "year": 2014,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2014.08.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter R. Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Warneken"
+    }
+  ],
+  "citedByCount": 251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes",
+  "year": 2012,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3241",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Costas A. Anastassiou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 5223,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Temporal and spatial localization of prediction-error signals in the visual brain",
+  "year": 2017,
+  "venue": "Biological Psychology",
+  "doi": "10.1016/j.biopsycho.2017.02.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Johnston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Athanasios Vasileios Kokkinakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Ridgeway"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael I.G. Simpson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam R. Johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 50,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

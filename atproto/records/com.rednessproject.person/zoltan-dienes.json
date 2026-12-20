@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Zoltan Dienes",
+  "title": "Professor; Fellow of the British Academy",
+  "institution": "University of Sussex",
+  "website": "http://www.lifesci.sussex.ac.uk/home/Zoltan_Dienes/",
+  "bio": {
+    "text": "Psychologist working on hypnosis, implicit learning and Bayesian/registered-report methodology. Leads ETHOS Experiment 3 on hypnotic suggestion.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 102,
+          "byteEnd": 107
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "googleScholar": "1n48dTUAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Sussex; unconscious processes, Bayes factors"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dienes-2026-what-to-pre-register-to-severely"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

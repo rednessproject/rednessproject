@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimal control of excitable systems near criticality",
+  "year": 2020,
+  "venue": "Physical Review Research",
+  "doi": "10.1103/physrevresearch.2.033450",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kathleen-finlinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Woodrow L. Shew"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel B. Larremore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan G. Restrepo"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

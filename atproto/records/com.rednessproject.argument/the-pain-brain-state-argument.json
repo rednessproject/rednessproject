@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Pain–Brain State Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Saul Kripke, 1972",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether pain and its proposed neural correlate can genuinely be identical if one seems conceivable without the other."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: if pain seems possible without the brain state, the two cannot be necessarily identical."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1980-naming-and-necessity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

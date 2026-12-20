@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eric Olson",
+  "aliases": [
+    "Eric T. Olson"
+  ],
+  "title": "Professor of Philosophy",
+  "institution": "University of Sheffield",
+  "bio": {
+    "text": "Defends animalism, the view that we are biological organisms."
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olson-1997-human-animal-personal-identity-without-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

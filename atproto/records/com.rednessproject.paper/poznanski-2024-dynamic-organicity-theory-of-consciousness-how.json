@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The dynamic organicity theory of consciousness: how consciousness arises from the functionality of multiscale complexity in the material brain",
+  "year": 2024,
+  "doi": "10.56280/1609121701",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

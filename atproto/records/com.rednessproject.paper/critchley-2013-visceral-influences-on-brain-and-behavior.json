@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visceral Influences on Brain and Behavior",
+  "year": 2013,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2013.02.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil Andrew Harrison"
+    }
+  ],
+  "citedByCount": 1493,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

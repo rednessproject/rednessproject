@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Nontheoretical Physicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Yujin Nagasawa links debates about phenomenal consciousness with debates about God's existence to defend nontheoretical physicalism. The world is entirely physical, but some physical facts cannot be captured even by complete physical theories. He makes physicalism a claim about what entities exist rather than about theories, drawing on parallels between knowledge-limit arguments in both fields.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagasawa-2008-god-and-phenomenal-consciousness-a-novel"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nagasawa-s-nontheoretical-physicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

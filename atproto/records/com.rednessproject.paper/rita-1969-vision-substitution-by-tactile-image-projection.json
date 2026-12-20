@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vision Substitution by Tactile Image Projection",
+  "year": 1969,
+  "venue": "Nature",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-bach-y-rita"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

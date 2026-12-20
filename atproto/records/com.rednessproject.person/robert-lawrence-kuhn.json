@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Lawrence Kuhn",
+  "title": "Creator and host of Closer To Truth",
+  "institution": "The Kuhn Foundation",
+  "website": "http://www.rlkuhn.com/",
+  "bio": {
+    "text": "Creator and host of the Closer To Truth TV and web series, and author of 'A Landscape of Consciousness' (2024), a taxonomy of theories of consciousness and their implications. He also writes on China's leadership and reform, including a biography of Jiang Zemin.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 76,
+          "byteEnd": 102
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/landscape-of-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "googleScholar": "45kyPwkAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

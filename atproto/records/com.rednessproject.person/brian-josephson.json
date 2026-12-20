@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Brian Josephson",
+  "identifiers": {
+    "orcid": "0000-0001-9104-4700",
+    "wikidata": "Q181363",
+    "openalex": "A5101426062",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brian_Josephson"
+  },
+  "external": {
+    "description": "Welsh physicist",
+    "institution": "University of South Carolina",
+    "website": "http://www.tcm.phy.cam.ac.uk/~bdj10/"
+  },
+  "metrics": {
+    "works": 123,
+    "citations": 10156,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiacltkmifdygdvlxhqfs4a5jfbp46t42b2kvoms6ipdowbixlifna"
+      },
+      "mimeType": "image/jpeg",
+      "size": 48285
+    },
+    "author": "Brian Josephson",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Brian_Josephson,_March_2004.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1962-possible-new-effects-in-superconductive-tunnelling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1965-supercurrents-through-barriers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1964-coupled-superconductors",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1974-discovery-of-tunnelling-supercurrents",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1966-relation-between-the-superfluid-density-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1960-temperature-dependent-shift-of-rays-emitted",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1965-potential-differences-in-the-mixed-state",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/josephson-1969-mobility-of-an-impurity-in-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

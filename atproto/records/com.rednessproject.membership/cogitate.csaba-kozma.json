@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/csaba-kozma",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 50,
+  "role": "research specialist",
+  "section": "Alumni (iEEG, Wisconsin)",
+  "institution": "University of Wisconsin-Madison",
+  "joined": "2019",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Sept 2019 - July 2022"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

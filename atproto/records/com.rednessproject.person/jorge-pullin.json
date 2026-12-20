@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jorge Pullin",
+  "identifiers": {
+    "orcid": "0000-0001-8248-603X",
+    "wikidata": "Q1703906",
+    "openalex": "A5029608196",
+    "googleScholar": "wlEcZjkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jorge_Pullin"
+  },
+  "external": {
+    "description": "Argentine physicist",
+    "institution": "Louisiana State University",
+    "website": "https://www.phys.lsu.edu/faculty/pullin/"
+  },
+  "metrics": {
+    "works": 380,
+    "citations": 14271,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-1999-nonstandard-optics-from-quantum-space-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gundlach-1994-late-time-behavior-of-stellar-collapse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abac-2026-gwtc-40-updating-the-gravitational-wave",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abbott-2023-open-data-from-the-third-observing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abac-2024-observation-of-gravitational-waves-from-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abac-2025-gw231123-a-binary-black-hole-merger",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abac-2026-gwtc-40-population-properties-of-merging",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abac-2025-gw250114-testing-hawkings-area-law-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

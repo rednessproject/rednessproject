@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Activity patterns in the category‐selective occipitotemporal cortex predict upcoming motor actions",
+  "year": 2013,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.12215",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason P. Gallivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Adam McLean"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Randall Flanagan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jody C. Culham"
+    }
+  ],
+  "citedByCount": 76,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

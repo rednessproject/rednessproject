@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic attentional mechanisms of creative cognition",
+  "year": 2023,
+  "venue": "Philosophy and the Mind Sciences",
+  "doi": "10.33735/phimisci.2023.10020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shadab Tabatabaeian"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carolyn-dicey-jennings"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

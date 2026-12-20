@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Adaptation for Teams in ADROIT",
+  "year": 2007,
+  "venue": "Globecom",
+  "doi": "10.1109/glocom.2007.923",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gregory D. Troxel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Armando L. Caro Jr."
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isidro Castiñeyra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nick Goffee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen Zita Haigh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Talib S. Hussain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

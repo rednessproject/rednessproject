@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time-resolved decoding of uncertainty about stimulus features from human EEG",
+  "year": 2026,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.64898/2026.09.08.750188",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey Nestor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karen-tian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angus F. Chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

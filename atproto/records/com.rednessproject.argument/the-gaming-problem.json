@@ -1,0 +1,108 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Gaming Problem",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Kristin Andrews and Jonathan Birch, 2023",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether behavioural markers of sentience can be trusted in AI systems trained on human-generated data."
+  },
+  "scenario": {
+    "text": "Researchers studying animal sentience use behavioural markers, such as wound-tending or trading off pain against reward. A large language model is trained on vast amounts of human writing, which includes descriptions of exactly these behaviours and of what feelings are like. Asked about its feelings, or tested against the markers, it produces what a sentient being would produce."
+  },
+  "conclusion": {
+    "text": "Kristin Andrews and Jonathan Birch argued that because such systems are built to mimic human behaviour, behavioural evidence that works for animals is 'gamed' and loses its value. Jonathan Birch, in The Edge of Sentience (2024), proposed looking instead for deep computational markers of sentience inside the system.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 180,
+          "byteEnd": 194
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "argues",
+      "claim": "No: a system trained on human data can reproduce the behavioural markers of sentience without having the states they normally indicate."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "Tests for AI consciousness must look at internal computational markers, not behaviour."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-turing-test",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews",
+    "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2023-what-has-feelings",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2024-large-language-models-and-the-gaming"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

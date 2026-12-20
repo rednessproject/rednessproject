@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Ontology of Bohmian Mechanics",
+  "year": 2013,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1093/bjps/axt019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Hubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dustin Lazarovici"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Detlef Dürr"
+    }
+  ],
+  "citedByCount": 182,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

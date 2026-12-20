@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A deep learning approach to secure vehicle to road side unit communications in intelligent transportation system",
+  "year": 2022,
+  "venue": "Computers & Electrical Engineering",
+  "doi": "10.1016/j.compeleceng.2022.108542",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yun Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liangshun Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

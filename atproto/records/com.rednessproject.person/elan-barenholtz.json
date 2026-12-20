@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Elan Barenholtz",
+  "identifiers": {
+    "orcid": "0000-0002-6136-0670",
+    "openalex": "A5055719182"
+  },
+  "external": {
+    "institution": "Florida Atlantic University"
+  },
+  "metrics": {
+    "works": 89,
+    "citations": 948,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barenholtz-2003-detection-of-change-in-shape-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barenholtz-2015-language-familiarity-modulates-relative-attention-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barenholtz-2020-machine-learning-approaches-to-substance-abuse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barenholtz-2003-visual-comparisons-within-and-between-object",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mavica-2013-matching-voice-and-face-identity-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottler-2020-introducing-nidas-new-national-drug-early",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barenholtz-2021-online-surveillance-of-novel-psychoactive-substances",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marques-2010-context-modeling-in-computer-vision-techniques"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

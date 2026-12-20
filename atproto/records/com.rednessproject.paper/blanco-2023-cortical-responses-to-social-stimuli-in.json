@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical responses to social stimuli in infants at elevated likelihood of ASD and/or ADHD: A prospective cross-condition fNIRS study",
+  "year": 2023,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2023.07.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Borja Blanco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Lloyd‐Fox"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jannath Begum Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Pirazzoli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy Goodwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luke Mason"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

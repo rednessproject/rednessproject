@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Three Roads to Quantum Gravity",
+  "year": 2001,
+  "openalex": "W3124883963",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "citedByCount": 566,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

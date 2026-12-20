@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Implicate-Explicate Order",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "David Bohm proposed that reality has two interwoven orders to account for the conflicting quantum and classical pictures of the world. The hidden implicate order enfolds everything, and the explicate order unfolds it into ordinary experience. Mind and matter both arise from a shared higher-dimensional ground rather than existing independently.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bohm-1980-wholeness-and-the-implicate-order"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bohm-s-implicate-explicate-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

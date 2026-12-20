@@ -1,0 +1,160 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Branch-Line Case",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Derek Parfit, 1984",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "What happens to personal identity if teleportation creates a copy without destroying the original?"
+  },
+  "scenario": {
+    "text": "In a variant of the teletransportation case, Derek Parfit (1984) supposes that a new scanner records your body without destroying it, and a replica is built on Mars. You step out of the booth on Earth and are told that the scanner has damaged your heart and you will die within days. Meanwhile your replica on Mars carries on your life.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 45,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Here it seems clear that you are the person on Earth and that you will die, even though psychological continuity with your replica is the same as in the ordinary case. Parfit used the case to argue that whether your future is good for you should not depend on whether a copy also exists, so identity is not what matters.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 168,
+          "byteEnd": 174
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Relation R is what matters (Derek Parfit, Reasons and Persons, 1984): the person on Earth should regard being replicated as nearly as good as ordinary survival, since the relation that matters holds with the replica.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 28,
+            "byteEnd": 40
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 42,
+            "byteEnd": 61
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Closest continuer theory (Robert Nozick, Philosophical Explanations, 1981): the original on Earth is the closest continuer, so the replica is not you, and you die; identity depends on whether a better candidate exists.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 26,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Multiple occupancy (David Lewis, 'Survival and Identity', 1976): two people shared the body before the branch, one of whom continues on Mars and one of whom dies on Earth, so survival and identity still coincide.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Because the original survives alongside the copy, identity may not be what matters in survival."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

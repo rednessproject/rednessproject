@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Explanatory models for near-death experiences",
+  "year": 2009,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Greyson, E.W. Kelly, E.F. Kelly"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

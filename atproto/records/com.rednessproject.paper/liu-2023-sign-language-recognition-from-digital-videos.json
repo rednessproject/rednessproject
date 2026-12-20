@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sign language recognition from digital videos using feature pyramid network with detection transformer",
+  "year": 2023,
+  "venue": "Multimedia Tools and Applications",
+  "doi": "10.1007/s11042-023-14646-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yu Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Parma Nand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Md Akbar Hossain"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Qi Yan"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

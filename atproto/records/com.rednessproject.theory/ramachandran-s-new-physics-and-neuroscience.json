@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "New Physics and Neuroscience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Neuroscientist V. S. Ramachandran regards consciousness as real but beyond explanation by physics alone, and notes that most neuroscientists and physicists rarely address it. He calls for a new hybrid of physics and neuroscience that brings first-person experience together with physical law. He also points to the ancient Vedic texts of India as having taken up the problem of qualia.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 15,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ramachandran-s-new-physics-and-neuroscience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

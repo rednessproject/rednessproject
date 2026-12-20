@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Integrating the global neuronal workspace into the framework of predictive processing: Towards a working hypothesis",
+  "year": 2019,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2019.102763",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

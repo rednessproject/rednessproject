@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Probabilistic Approach to Functional Organization Based on Extraoperative Electrocortical Stimulation Mapping",
+  "year": 2026,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.0000000000218215",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew J. Michalak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leyao Yu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amirhossein Khalilian-Gourtani"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alia-seedat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cassandra Kazl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Morrison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

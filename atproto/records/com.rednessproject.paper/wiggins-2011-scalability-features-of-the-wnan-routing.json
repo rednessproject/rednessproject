@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scalability features of the WNaN routing protocol",
+  "year": 2011,
+  "venue": "IEEE Military Communications Conference (MILCOM)",
+  "doi": "10.1109/milcom.2011.6127786",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

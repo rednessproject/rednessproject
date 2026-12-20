@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Koch Compares Integrated Information Theory with Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Christof Koch notes the overlap between Integrated Information Theory and panpsychism. Both, he says, treat consciousness as an intrinsic and fundamental feature of reality that comes in degrees and can be present in small amounts in simple physical systems.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 40,
+          "byteEnd": 69
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2021-reflections-of-a-natural-scientist-on"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/koch-compares-integrated-information-theory-with-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

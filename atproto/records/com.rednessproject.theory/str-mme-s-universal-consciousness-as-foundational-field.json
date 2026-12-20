@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Universal Consciousness as Foundational Field",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Maria Strømme treats consciousness as a basic field of reality rather than something neural activity produces. Space-time, matter and individual minds are said to arise from this field, so the mind-brain problem is recast as a question about how consciousness, physics and individuality relate at the deepest level. Individual subjects are understood as local differentiations of one non-dual field, not as separate centres of consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-stromme"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/str-mme-s-universal-consciousness-as-foundational-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Systematic Integration of Structural and Functional Data into Multi-scale Models of Mouse Primary Visual Cortex",
+  "year": 2020,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2020.01.040",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yazan N. Billeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Binghuang Cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergey L. Gratiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kael Dai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ramakrishnan Iyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathan W. Gouwens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 356,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

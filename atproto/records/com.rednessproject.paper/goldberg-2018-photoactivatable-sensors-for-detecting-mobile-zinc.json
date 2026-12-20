@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Photoactivatable Sensors for Detecting Mobile Zinc",
+  "year": 2018,
+  "venue": "Journal of the American Chemical Society",
+  "doi": "10.1021/jacs.7b12766",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacob M. Goldberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fang Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chanan D. Sessler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Yang Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William H. Loucks"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Csaba Kozma",
+  "institution": "University of Wisconsin-Madison",
+  "identifiers": {
+    "orcid": "0000-0002-1894-4611",
+    "openalex": "A5057277954",
+    "googleScholar": "aI8u_WUAAAAJ",
+    "googleScholarSource": "web search (high confidence): PhD student, Newcastle University; epilepsy, consciousness; COGITATE protocol and 2025 Nature papers"
+  },
+  "external": {
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 22,
+    "citations": 877,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellia-2021-consciousness-and-the-fallacy-of-misplaced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gascoigne-2024-incomplete-resection-of-the-intracranial-electroencephalographic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/juan-2022-distinct-signatures-of-loss-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kozma-2019-role-of-south-african-researchers-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kozma-2024-identifying-epileptogenic-abnormality-by-decomposing-intracranial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

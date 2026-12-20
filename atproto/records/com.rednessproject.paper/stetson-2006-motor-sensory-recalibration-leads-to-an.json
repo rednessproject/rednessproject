@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motor-Sensory Recalibration Leads to an Illusory Reversal of Action and Sensation",
+  "year": 2006,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2006.08.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chess Stetson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xu Cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Read Montague"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    }
+  ],
+  "citedByCount": 407,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

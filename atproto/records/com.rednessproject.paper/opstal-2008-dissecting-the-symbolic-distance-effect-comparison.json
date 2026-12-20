@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dissecting the symbolic distance effect: Comparison and priming effects in numerical and nonnumerical orders",
+  "year": 2008,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/pbr.15.2.419",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Gevers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wendy De Moor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Verguts"
+    }
+  ],
+  "citedByCount": 197,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

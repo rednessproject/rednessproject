@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenal Blending and the Palette Problem",
+  "year": 2014,
+  "venue": "Thought A Journal of Philosophy",
+  "doi": "10.1002/tht3.113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/luke-roelofs"
+    }
+  ],
+  "citedByCount": 42,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE NATURE OF RATIONALITY",
+  "year": 1993,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.2307/j.ctt7rwk2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 1088,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

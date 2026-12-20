@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Niccolo Negro",
+  "title": "Former postdoctoral researcher, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Former postdoc in the Mudrik lab."
+  },
+  "account": "did:plc:ln4ahfhzbbgihqwf5gzywi3s",
+  "social": {
+    "bluesky": "niccolonegro.bsky.social",
+    "x": "niccolo_negro",
+    "evidence": {
+      "note": "https://niccolo-negro-research.owlstown.net (X link); Bluesky bio: Azrieli Postdoc Fellow, Tel Aviv University",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-1561-799X",
+    "openalex": "A5010121659",
+    "googleScholar": "27_i63MAAAAJ",
+    "googleScholarSource": "web search (high confidence): Tel Aviv University; philosophy of mind, consciousness, philosophy of science"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 27,
+    "citations": 221,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2020-phenomenology-first-versus-third-person-approaches",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2024-dis-confirming-theories-of-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cea-2023-fundamental-tension-in-integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2023-theories-of-consciousness-and-a-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cea-2024-only-consciousness-truly-exists-two-problems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2022-emergentist-integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2025-extrapolating-other-consciousnesses-the-prospects-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/usher-2023-when-philosophical-nuance-matters-safeguarding-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

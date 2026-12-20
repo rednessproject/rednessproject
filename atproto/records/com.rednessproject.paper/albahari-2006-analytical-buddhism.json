@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Analytical Buddhism",
+  "year": 2006,
+  "venue": "Palgrave Macmillan UK eBooks",
+  "doi": "10.1057/9780230800540",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "citedByCount": 110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

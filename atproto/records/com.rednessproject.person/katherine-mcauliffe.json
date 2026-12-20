@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Katherine McAuliffe",
+  "institution": "Boston College",
+  "identifiers": {
+    "orcid": "0000-0002-4230-0250",
+    "wikidata": "Q105840512",
+    "openalex": "A5057595868",
+    "wikipedia": "https://en.wikipedia.org/wiki/Katherine_McAuliffe"
+  },
+  "external": {
+    "description": "evolutionary anthropologist",
+    "institution": "Boston College"
+  },
+  "metrics": {
+    "works": 156,
+    "citations": 5778,
+    "hIndex": 32,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blake-2015-ontogeny-of-fairness-in-seven-societies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blake-2011-i-had-so-much-it-didnt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thornton-2006-teaching-in-wild-meerkats",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcauliffe-2017-developmental-foundations-of-human-fairness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcauliffe-2014-costly-third-party-punishment-in-young",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jordan-2014-development-of-in-group-favoritism-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brock-2009-female-mate-choice-in-mammals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blake-2014-developmental-origins-of-fairness-the-knowledge"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

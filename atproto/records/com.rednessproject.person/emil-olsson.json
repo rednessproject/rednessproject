@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Emil Olsson",
+  "institution": "University of California, Irvine",
+  "account": "did:plc:gbbozcbf3ryqf6oiyvwylpi4",
+  "social": {
+    "bluesky": "emilwolsson.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0009-0000-1709-3547",
+    "openalex": "A5020535787",
+    "googleScholar": "8mSbBRYAAAAJ",
+    "googleScholarSource": "web search (high confidence): UC Irvine; neuroimaging, consciousness, metacognition, neuroAI"
+  },
+  "external": {
+    "institution": "Lund University",
+    "website": "https://www.lens.org/lens/orcid/0009-0000-1709-3547"
+  },
+  "metrics": {
+    "works": 23,
+    "citations": 80,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/berron-2024-remote-and-unsupervised-digital-memory-assessments",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2025-what-makes-mental-images-vivid-sharpness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olsson-2017-customers-perception-of-neuro-linguistic-programming",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/berron-2024-remote-and-unsupervised-digital-memory-assessments-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/porsner-2006-passion-lojalitet-en-studie-om-varumarkeskulten",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bjorkstrand-2026-effect-of-app-based-mindfulness-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

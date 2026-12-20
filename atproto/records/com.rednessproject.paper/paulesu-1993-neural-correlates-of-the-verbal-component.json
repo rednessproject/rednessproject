@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural correlates of the verbal component of working memory",
+  "year": 1993,
+  "venue": "Nature",
+  "doi": "10.1038/362342a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eraldo Paulesu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    }
+  ],
+  "citedByCount": 2482,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

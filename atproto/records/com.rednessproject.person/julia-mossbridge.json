@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Julia Mossbridge",
+  "account": "did:plc:kawv5h4nm2vl4kadeifasnfb",
+  "social": {
+    "bluesky": "gocerp.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/gocerp.bsky.social (display name 'Julia Mossbridge, PhD'; posts on AARO, postdoc research)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3915-8433",
+    "wikidata": "Q112554743",
+    "openalex": "A5041330256"
+  },
+  "external": {
+    "description": "American psychologist and neurologist",
+    "institution": "University of San Diego"
+  },
+  "metrics": {
+    "works": 86,
+    "citations": 1028,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2012-predictive-physiological-anticipation-preceding-seemingly-unpred",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2014-predicting-the-unpredictable-critical-analysis-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/martinez-2012-interactive-coding-of-visual-spatial-frequency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2018-precognition-as-a-form-of-prospection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baruss-2016-transcendent-mind-rethinking-the-science-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwartz-2017-academy-for-the-advancement-of-postmaterialist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2006-perceptual-learning-evidence-for-separate-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2011-changes-in-auditory-frequency-guide-visual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

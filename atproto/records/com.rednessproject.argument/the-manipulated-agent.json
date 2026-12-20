@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Manipulated Agent",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Derk Pereboom, 1995; 2001",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether externally engineered desires undermine agency despite normal conscious reasoning."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-2001-living-without-free-will",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pereboom-1995-determinism-al-dente"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

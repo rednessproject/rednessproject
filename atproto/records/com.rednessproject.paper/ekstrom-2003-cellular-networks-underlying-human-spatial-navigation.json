@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cellular networks underlying human spatial navigation",
+  "year": 2003,
+  "venue": "Nature",
+  "doi": "10.1038/nature01964",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arne D. Ekstrom"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy B. Caplan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony A. Fields"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eve A. Isham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ehren Lee Newman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1722,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

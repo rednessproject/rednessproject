@@ -1,0 +1,62 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain-State Transfer",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Bernard Williams, 1970; Sydney Shoemaker, 1984",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 24,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Does transferring psychological information without transferring the brain preserve identity?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-prince-and-the-cobbler",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker",
+    "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/williams-1970-self-and-the-future",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1984-personal-identity-a-materialists-account"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

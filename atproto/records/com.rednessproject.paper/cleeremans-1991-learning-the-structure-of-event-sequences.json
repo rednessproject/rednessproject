@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Learning the structure of event sequences.",
+  "year": 1991,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/0096-3445.120.3.235",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James L. McClelland"
+    }
+  ],
+  "citedByCount": 768,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

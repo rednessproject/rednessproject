@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How the Mind Works",
+  "year": 1997,
+  "venue": "Dominican Scholar (Dominican University of California)",
+  "openalex": "W7134440424",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    }
+  ],
+  "citedByCount": 2479,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

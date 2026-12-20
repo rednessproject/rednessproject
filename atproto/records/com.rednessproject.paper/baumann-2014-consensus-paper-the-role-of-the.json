@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consensus Paper: The Role of the Cerebellum in Perceptual Processes",
+  "year": 2014,
+  "venue": "The Cerebellum",
+  "doi": "10.1007/s12311-014-0627-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oliver Baumann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronald Borra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M. Bower"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathleen E. Cullen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christophe Habas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard B. Ivry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 514,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

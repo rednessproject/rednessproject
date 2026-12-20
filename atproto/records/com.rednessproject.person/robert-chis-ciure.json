@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Chis Ciure",
+  "aliases": [
+    "Robert Chis-Ciure"
+  ],
+  "account": "did:plc:4q6rb5q5boh4ogjjc33z37mr",
+  "social": {
+    "bluesky": "robertchisciure.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8008-132X",
+    "openalex": "A5054414386",
+    "googleScholar": "7V9C7skAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "institution": "University of Sussex",
+    "website": "https://robertchisciure.com/"
+  },
+  "metrics": {
+    "works": 18,
+    "citations": 129,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2024-measure-centrality-index-for-systematic-empirical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellia-2022-consciousness-and-complexity-neurobiological-naturalism-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2025-cognition-all-the-way-down-20",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2021-facing-up-to-the-hard-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2022-transcendental-deduction-of-integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2025-consciousness-science-and-constitutive-a-priori",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciure-2024-kants-a-priori-between-necessity-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zheng-2025-loops-all-the-way-up-recurrency"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "All in Good Time: Long-Lasting Postdictive Effects Reveal Discrete Perception",
+  "year": 2020,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2020.07.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leila Drissi-Daoudi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+    }
+  ],
+  "citedByCount": 154,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

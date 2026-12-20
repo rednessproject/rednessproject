@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Successor-like representation guides the prediction of future events in human visual cortex and hippocampus",
+  "year": 2023,
+  "venue": "eLife",
+  "doi": "10.7554/elife.78904",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kusch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 61,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

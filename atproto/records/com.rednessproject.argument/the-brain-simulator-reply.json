@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Brain Simulator Reply",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Response to Searle, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether computationally reproducing neural processes is sufficient for understanding."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Yes, organisation: a program that simulates the brain neuron by neuron would understand."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1980-minds-brains-and-programs"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

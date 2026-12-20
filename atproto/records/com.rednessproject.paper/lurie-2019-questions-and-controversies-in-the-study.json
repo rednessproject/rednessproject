@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Questions and controversies in the study of time-varying functional connectivity in resting fMRI",
+  "year": 2019,
+  "venue": "Network Neuroscience",
+  "doi": "10.1162/netn_a_00116",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Lurie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel A. Kessler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danielle S. Bassett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard F. Betzel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J Breakspear"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shella Dawn Keilholz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 724,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

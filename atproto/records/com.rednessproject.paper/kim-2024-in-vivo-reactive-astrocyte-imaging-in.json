@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "In Vivo Reactive Astrocyte Imaging in Patients With Schizophrenia Using Fluorine 18–Labeled THK5351",
+  "year": 2024,
+  "venue": "JAMA Network Open",
+  "doi": "10.1001/jamanetworkopen.2024.10684",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minah Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Woori Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sunah Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harin-oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jongrak Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jungha Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

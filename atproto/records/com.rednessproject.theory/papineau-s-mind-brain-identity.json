@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Brain Identity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "David Papineau defends a straightforward neurobiological physicalism in which conscious states are brain states. He treats the felt explanatory gap as a real psychological experience with no evidential weight, an illusion produced by dualist habits of thought and by how phenomenal concepts work, which he calls the \"antipathetic fallacy\".",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2020-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papineau-2020-we-must-shed-our-metaphysical-assumptions"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/papineau-s-mind-brain-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From social behaviour to brain synchronization: Review and perspectives in hyperscanning",
+  "year": 2011,
+  "venue": "IRBM",
+  "doi": "10.1016/j.irbm.2011.01.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillaume-dumas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fanny Lachat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques M. Martinerie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacqueline Nadel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathalie George"
+    }
+  ],
+  "citedByCount": 224,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

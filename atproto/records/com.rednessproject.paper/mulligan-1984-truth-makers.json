@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Truth-Makers",
+  "year": 1984,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2107686",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin Mulligan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter M. Simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    }
+  ],
+  "citedByCount": 753,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

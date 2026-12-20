@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Culture-sensitive neural substrates of human cognition: a transcultural neuroimaging approach",
+  "year": 2008,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn2456",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shihui Han"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "citedByCount": 659,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rhythmic Sampling within and between Objects despite Sustained Attention at a Cued Location",
+  "year": 2013,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2013.10.063",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian C. Fiebelkorn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sabine Kästner"
+    }
+  ],
+  "citedByCount": 470,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

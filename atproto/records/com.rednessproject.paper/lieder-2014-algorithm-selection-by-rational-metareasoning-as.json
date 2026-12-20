@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Algorithm selection by rational metareasoning as a model of human strategy selection",
+  "year": 2014,
+  "doi": "10.13140/2.1.2563.1686",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Falk Lieder"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica B. Hamrick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stuart Russell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Hay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas L. Griffiths"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panpsychism Inside Physics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Philosopher of physics David Wallace motivates panpsychism as a synthesis that keeps the strengths of materialism and dualism. Consciousness is the intrinsic nature of physical entities, so it has causal power within the laws of physics while the physical world stays causally closed. No extra forces are required; the equations of physics describe conscious reality as seen from the inside.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 23,
+          "byteEnd": 36
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-wallace"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wallace"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wallace-s-panpsychism-inside-physics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

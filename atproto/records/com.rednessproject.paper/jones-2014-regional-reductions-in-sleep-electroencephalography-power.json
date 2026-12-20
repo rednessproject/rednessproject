@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Regional Reductions in Sleep Electroencephalography Power in Obstructive Sleep Apnea: A High-Density EEG Study",
+  "year": 2014,
+  "venue": "SLEEP",
+  "doi": "10.5665/sleep.3424",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabio Ferrarelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

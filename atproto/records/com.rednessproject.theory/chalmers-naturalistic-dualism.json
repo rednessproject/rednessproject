@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Naturalistic Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "David Chalmers's naturalistic dualism tries to reconcile two claims he takes as undeniable: conscious experience cannot be reduced to brain states, and the natural world is all there is. Consciousness is therefore a fundamental feature of reality that is not physical yet is fully natural. The view rejects both reductive physicalism and supernatural explanation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-facing-up-to-the-problem-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind-in-search-of-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chalmers-naturalistic-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

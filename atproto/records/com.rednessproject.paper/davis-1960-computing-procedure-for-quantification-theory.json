@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Computing Procedure for Quantification Theory",
+  "year": 1960,
+  "venue": "Journal of the ACM",
+  "doi": "10.1145/321033.321034",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin D. Davis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+    }
+  ],
+  "citedByCount": 3356,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

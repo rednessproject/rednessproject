@@ -1,0 +1,22 @@
+{
+  "name": "redness",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint --version && oxlint --quiet",
+    "lint:fix": "oxlint --quiet --fix",
+    "fmt:check": "oxfmt --check",
+    "fmt": "oxfmt"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@yarnpkg/types": "^4.0.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0"
+  },
+  "packageManager": "yarn@4.19.0"
+}

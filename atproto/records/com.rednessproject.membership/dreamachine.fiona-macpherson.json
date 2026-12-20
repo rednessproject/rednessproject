@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine",
+  "position": 3,
+  "role": "scientific team (philosopher)",
+  "section": "Centre for the Study of Perceptual Experience",
+  "institution": "University of Glasgow",
+  "source": "https://dreamachine.world/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

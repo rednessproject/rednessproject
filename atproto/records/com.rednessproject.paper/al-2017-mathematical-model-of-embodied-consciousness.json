@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A mathematical model of embodied consciousness",
+  "year": 2017,
+  "doi": "10.1016/j.jtbi.2017.05.032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Rudrauf, Daniel Bennequin, et al"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

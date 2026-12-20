@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "B. A. Farrell",
+  "title": "Philosopher",
+  "institution": "University of Oxford",
+  "bio": {
+    "text": "Oxford philosopher and psychologist whose 'Martian' case anticipated Nagel's bat.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 69,
+          "byteEnd": 80
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/what-is-it-like-to-be-a-bat"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q125474348",
+    "openalex": "A5110011822"
+  },
+  "external": {
+    "description": "South African-British philosopher and broadcaster",
+    "institution": "University of Oxford"
+  },
+  "metrics": {
+    "works": 44,
+    "citations": 210,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1950-experience"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1961-can-psychoanalysis-be-refuted",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallerstein-1984-standing-of-psychoanalysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1978-progress-of-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1979-mental-illness-a-conceptual-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1946-iii-an-appraisal-of-therapeutic-positivism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1975-philosophy-of-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1974-purposive-explanation-in-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1964-status-of-psychoanalytic-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

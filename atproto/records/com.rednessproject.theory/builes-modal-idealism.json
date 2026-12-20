@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Modal Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Builes argues that idealism is true as a matter of metaphysical necessity, so every fundamental entity is conscious and every fundamental property is phenomenal. Only one world is fundamental, and all other possible worlds exist as thoughts within a divine mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-builes"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-builes"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/builes-2024-modal-idealism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/builes-modal-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

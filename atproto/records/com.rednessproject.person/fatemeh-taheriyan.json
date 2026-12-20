@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fatemeh Taheriyan",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0000-0002-6988-8103",
+    "openalex": "A5012790419",
+    "googleScholar": "uAYgzGcAAAAJ",
+    "googleScholarSource": "web search (medium confidence): PhD student, verified at pitt.edu (not MPI Empirical Aesthetics); computational neuroscience, neuroimaging; co-author on 2025-2026 Scientific Data open-dataset papers"
+  },
+  "external": {
+    "institution": "Max Planck Institute for Empirical Aesthetics"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 19,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taheriyan-2018-applying-ga-optimization-algorithm-for-interval",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taheriyan-2019-presenting-a-neuroid-model-of-wind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2026-open-multi-center-meg-eeg-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalaf-2026-open-access-multi-site-fmri-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taheriyan-2023-use-of-arterial-blood-contrast-abc"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

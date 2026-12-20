@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The impact of poor sleep on cognition and activities of daily living after traumatic brain injury: A review",
+  "year": 2014,
+  "venue": "Australian Occupational Therapy Journal",
+  "doi": "10.1111/1440-1630.12164",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Pascale Beauregard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carolina L. Bottari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Christine Ouellet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadia Gosselin"
+    }
+  ],
+  "citedByCount": 76,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

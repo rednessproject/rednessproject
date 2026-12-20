@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention in Psychology, Neuroscience, and Machine Learning",
+  "year": 2020,
+  "venue": "Frontiers in Computational Neuroscience",
+  "doi": "10.3389/fncom.2020.00029",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/grace-lindsay"
+    }
+  ],
+  "citedByCount": 448,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

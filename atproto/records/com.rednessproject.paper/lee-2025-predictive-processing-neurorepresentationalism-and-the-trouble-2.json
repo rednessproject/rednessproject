@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive processing, Neurorepresentationalism and the trouble with Computational Functionalism",
+  "year": 2025,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/a6znq_v3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

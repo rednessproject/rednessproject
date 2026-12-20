@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Probing the Neural Geometry of Conscious Object Perception in Time",
+  "year": 2026,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0843-26.2026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ayaka Hachisuka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas J. Baumgarten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dillan Spector"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michel Bitbol",
+  "identifiers": {
+    "orcid": "0000-0003-0893-5022",
+    "wikidata": "Q3309032",
+    "openalex": "A5070527034",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michel_Bitbol"
+  },
+  "external": {
+    "description": "French philosopher of science",
+    "institution": "Centre National de la Recherche Scientifique",
+    "website": "https://paysgermaniques.fr/bitbol-michel/"
+  },
+  "metrics": {
+    "works": 232,
+    "citations": 3633,
+    "hIndex": 32,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-1987-ion-regulation-of-phosphatidylserine-and-phosphatidylethanolamine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-2004-autopoiesis-with-or-without-cognition-defining",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2018-studying-the-experience-of-meditation-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2009-validity-of-first-person-descriptions-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-1996-schrodingers-philosophy-of-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-1988-measurement-of-outward-translocation-of-phospholipids",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-2017-neurophenomenology-and-the-micro-phenomenological-interview",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2017-what-is-it-like-to-meditate"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

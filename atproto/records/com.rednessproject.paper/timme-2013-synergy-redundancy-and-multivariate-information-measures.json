@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synergy, redundancy, and multivariate information measures: an experimentalist’s perspective",
+  "year": 2013,
+  "venue": "Journal of Computational Neuroscience",
+  "doi": "10.1007/s10827-013-0458-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas M. Timme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wesley T. Alford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Flecker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    }
+  ],
+  "citedByCount": 276,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

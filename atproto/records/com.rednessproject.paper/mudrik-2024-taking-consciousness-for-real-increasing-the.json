@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Taking consciousness for real: Increasing the ecological validity of the study of conscious vs. unconscious processes",
+  "year": 2024,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2024.03.031",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rony-hirschhorn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Korisky"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

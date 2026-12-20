@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Accurate Sound Localization in Reverberant Environments Is Mediated by Robust Encoding of Spatial Cues in the Auditory Midbrain",
+  "year": 2009,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2009.02.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sasha-devore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antje Ihlefeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth E. Hancock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barbara G. Shinn‐Cunningham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bertrand Delgutte"
+    }
+  ],
+  "citedByCount": 108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

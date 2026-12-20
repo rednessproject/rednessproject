@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Modeling",
+  "year": 1977,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-1-4684-2190-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edwin-lewis"
+    }
+  ],
+  "citedByCount": 81,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

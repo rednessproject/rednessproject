@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toll-like receptors modulate adult hippocampal neurogenesis",
+  "year": 2007,
+  "venue": "Nature Cell Biology",
+  "doi": "10.1038/ncb1629",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Asya Rolls"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ravid Shechter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anat London"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ayal Ronen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rinat Levy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 678,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

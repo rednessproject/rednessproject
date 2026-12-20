@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Origin, synchronization, and propagation of sleep slow waves in children",
+  "year": 2023,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2023.120133",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Castelnovo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Althea Lividini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulia Avvenuti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvia Miano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

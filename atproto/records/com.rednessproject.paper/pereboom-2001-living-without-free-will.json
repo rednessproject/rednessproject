@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Living Without Free Will",
+  "year": 2001,
+  "venue": "Cambridge University Press",
+  "doi": "10.1017/cbo9780511498824",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+    }
+  ],
+  "citedByCount": 1521,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

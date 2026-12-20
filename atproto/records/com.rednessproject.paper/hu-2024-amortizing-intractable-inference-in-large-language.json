@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Amortizing intractable inference in large language models",
+  "year": 2024,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2310.04363",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Edward Hu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moksh Jain"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-elmoznino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Younesse Kaddar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guillaume Lajoie"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 155,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

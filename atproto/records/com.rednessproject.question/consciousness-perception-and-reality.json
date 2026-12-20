@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Consciousness, perception and reality",
+  "question": {
+    "text": "What is the relationship between experienced reality and external reality?"
+  },
+  "position": 7,
+  "notes": [
+    {
+      "text": "Molyneux's problem is especially notable because a centuries-old thought experiment eventually became amenable to empirical investigation through studies of people whose sight was surgically restored.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 18
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/molyneuxs-problem"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lesion mapping of cognitive control and value-based decision making in the prefrontal cortex",
+  "year": 2012,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1206608109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Gläscher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph Adolphs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damásio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Bechara"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew R. Calamia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 594,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

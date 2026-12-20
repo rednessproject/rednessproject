@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reciprocal organization of the cerebral hemispheres",
+  "year": 2010,
+  "venue": "Dialogues in Clinical Neuroscience",
+  "doi": "10.31887/dcns.2010.12.4/imcgilchrist",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    }
+  ],
+  "citedByCount": 62,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

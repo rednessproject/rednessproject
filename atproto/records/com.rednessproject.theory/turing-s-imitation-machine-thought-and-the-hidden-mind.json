@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Imitation, Machine Thought, and the Hidden Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Alan Turing did not offer a theory of experience; he changed how machine minds could be assessed. His universal machine showed that computation depends on formal organisation, not physical medium, and he proposed the imitation game as behavioural evidence of thought despite the privacy of consciousness. His work shaped functionalism and AI, but does not show that computation or matching behaviour is enough for subjective experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alan-turing"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alan-turing"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/turing-s-imitation-machine-thought-and-the-hidden-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Contingentism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Michael Tye's contingentism is an identity theory with a modal qualification: phenomenal states are the same as brain states in the actual world, but not in every possible world. More recently he has moved toward a form of panpsychism, holding that a basic protoconsciousness exists at the most fundamental level.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tye-2019-homunculi-heads-and-silicon-chips-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tye-2021-vagueness-and-the-evolution-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tye-2023-new-solution-to-the-hard-problem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tye-s-contingentism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

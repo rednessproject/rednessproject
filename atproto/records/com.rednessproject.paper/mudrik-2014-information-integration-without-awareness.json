@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Information integration without awareness",
+  "year": 2014,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2014.04.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathan Faivre"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 330,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

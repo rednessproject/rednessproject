@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Levin",
+  "social": {
+    "x": "drmichaellevin",
+    "evidence": {
+      "note": "https://x.com/drmichaellevin (provided by the user)",
+      "confidence": "high"
+    },
+    "useXAvatar": true
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5765-6591",
+    "wikidata": "Q6832223",
+    "openalex": "A5064159188",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Levin_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "University of Chicago"
+  },
+  "metrics": {
+    "works": 96,
+    "citations": 12760,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2006-detecting-topological-order-in-a-ground",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2005-string-net-condensation-a-physical-mechanism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rudner-2013-anomalous-edge-states-and-the-bulk",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2007-tensor-renormalization-group-approach-to-two",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2012-braiding-statistics-approach-to-symmetry-protected",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2007-particle-hole-symmetry-and-the-pfaffian",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2009-fractional-topological-insulators",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2013-protected-edge-modes-without-symmetry"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Frontal Cortex Mediates Unconsciously Triggered Inhibitory Control",
+  "year": 2008,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1278-08.2008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Richard Ridderinkhof"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes J. Fahrenfort"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Steven Scholte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    }
+  ],
+  "citedByCount": 320,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

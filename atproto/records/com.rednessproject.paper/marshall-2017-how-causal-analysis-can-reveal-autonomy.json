@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How causal analysis can reveal autonomy in models of biological systems",
+  "year": 2017,
+  "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+  "doi": "10.1098/rsta.2016.0358",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hyunju Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sara Imari Walker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

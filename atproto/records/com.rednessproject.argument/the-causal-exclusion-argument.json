@@ -1,0 +1,85 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Causal Exclusion Argument",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Jaegwon Kim, 1998",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If physical causes are sufficient to explain behavior, what causal work remains for consciousness?"
+  },
+  "scenario": {
+    "text": "Suppose your decision to raise your arm causes your arm to rise. The arm movement also has a sufficient physical cause in your brain, and physics is causally closed: every physical event that has a cause has a sufficient physical cause. Unless every action is caused twice over, the mental event seems to have nothing left to do. Jaegwon Kim developed the argument from 1989 onward.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 330,
+          "byteEnd": 341
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Either mental properties are identical to physical properties, or they are causally inert. Non-reductive physicalism, which holds that mental properties are distinct from physical ones but causally effective, cannot be sustained."
+  },
+  "responses": [
+    {
+      "text": "Proportionality (Stephen Yablo, 'Mental Causation', 1992): mental properties stand to physical ones as determinables to determinates, and the mental property can be the cause because it is better proportioned to the effect."
+    },
+    {
+      "text": "Harmless overdetermination (Karen Bennett 2003): mental and physical causes overdetermine effects only in a harmless sense, because the mental property is necessitated by the physical one, unlike two independent shooters."
+    },
+    {
+      "text": "Interventionist causation (Christian List and Peter Menzies 2009): on a difference-making account of causation, the exclusion principle fails, and the higher-level mental property can be the cause while the physical realiser is not.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 27,
+            "byteEnd": 41
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "argues",
+      "claim": "Unless mental properties are physical, they do no causal work that physical causes do not already do."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-1998-mind-in-a-physical-world"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

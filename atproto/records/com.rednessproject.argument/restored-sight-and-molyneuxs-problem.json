@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Restored Sight and Molyneux's Problem",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Richard Held et al., 2011"
+  },
+  "investigates": {
+    "text": "Whether cross-modal perceptual knowledge transfers without prior experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Newly sighted patients do not at first recognise by sight shapes they know by touch, but learn to within days."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/molyneuxs-problem",
+      "relation": "tests"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/held-2011-newly-sighted-fail-to-match-seen"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

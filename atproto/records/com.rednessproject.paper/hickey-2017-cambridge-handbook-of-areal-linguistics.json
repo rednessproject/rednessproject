@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Cambridge Handbook of Areal Linguistics",
+  "year": 2017,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/9781107279872",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-hickey"
+    }
+  ],
+  "citedByCount": 237,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

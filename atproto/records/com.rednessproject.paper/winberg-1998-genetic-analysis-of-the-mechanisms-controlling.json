@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Genetic Analysis of the Mechanisms Controlling Target Selection: Complementary and Combinatorial Functions of Netrins, Semaphorins, and IgCAMs",
+  "year": 1998,
+  "venue": "Cell",
+  "doi": "10.1016/s0092-8674(00)81187-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret L. Winberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Corey S. Goodman"
+    }
+  ],
+  "citedByCount": 299,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

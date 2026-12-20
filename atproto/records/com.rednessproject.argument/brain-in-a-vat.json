@@ -1,0 +1,200 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain in a Vat",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Gilbert Harman, 1973; Hilary Putnam, 1981",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 35
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience can establish the existence or nature of the external world."
+  },
+  "scenario": {
+    "text": "A scientist removes your brain, keeps it alive in a vat of nutrients, and connects its nerve endings to a computer. The computer sends the brain exactly the signals it would receive from a body living a normal life, so your experiences are unchanged. Nothing in your experience could tell you whether this has happened."
+  },
+  "conclusion": {
+    "text": "Gilbert Harman (1973) used it as a modern form of Descartes's evil demon: experience alone cannot establish that an external world of the kind we believe in exists. Hilary Putnam (1981) introduced it to argue that the sceptical hypothesis is self-refuting.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 62,
+          "byteEnd": 72
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evil-demon"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 165,
+          "byteEnd": 178
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Semantic externalism (Hilary Putnam, Reason, Truth and History, 1981): a brain that has always been in a vat cannot refer to real brains and vats, so its sentence 'I am a brain in a vat' is false whenever it is uttered, and we can know we are not envatted.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 22,
+            "byteEnd": 35
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 37,
+            "byteEnd": 62
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1981-reason-truth-and-history"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Limits of Putnam's proof (Anthony Brueckner 1986; Crispin Wright 1992): reconstructions of the argument show that it at best proves that the sentence 'I am a brain in a vat' is false in my language, which falls short of refuting the sceptic about recently envatted brains.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 10,
+            "byteEnd": 16
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Denying closure (Fred Dretske 1970; Robert Nozick 1981): one can know one has hands without knowing one is not a brain in a vat, because knowledge is not closed under known entailment.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 29
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 36,
+            "byteEnd": 49
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Matrix as metaphysics (David Chalmers 2005): an envatted brain's beliefs are mostly true, because they are about the computational processes that actually cause its experiences; the scenario is a metaphysical hypothesis about the world, not a sceptical one.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 23,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evil-demon",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman",
+    "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harman-1973-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1981-reason-truth-and-history"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

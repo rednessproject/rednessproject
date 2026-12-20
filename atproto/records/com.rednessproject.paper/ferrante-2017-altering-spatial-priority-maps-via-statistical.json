@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Altering spatial priority maps via statistical learning of target selection and distractor filtering",
+  "year": 2017,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2017.09.027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/oscar-ferrante"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessia Patacca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valeria Di Caro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chiara Della Libera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisa Santandrea"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo Chelazzi"
+    }
+  ],
+  "citedByCount": 261,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

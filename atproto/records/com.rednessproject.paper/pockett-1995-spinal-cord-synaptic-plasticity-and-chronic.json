@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spinal Cord Synaptic Plasticity and Chronic Pain",
+  "year": 1995,
+  "venue": "Anesthesia & Analgesia",
+  "doi": "10.1213/00000539-199501000-00026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

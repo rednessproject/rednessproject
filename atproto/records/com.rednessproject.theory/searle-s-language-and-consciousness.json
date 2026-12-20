@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language and Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "John Searle sees language and consciousness as depending on each other: much of consciousness is shaped by language, and the parts of language that matter most are the conscious ones. Language widens what we can consciously think, feel and imagine, and some experiences, such as regret or longing, would not be possible without linguistic thought.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-2002-consciousness-and-language"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/searle-s-language-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

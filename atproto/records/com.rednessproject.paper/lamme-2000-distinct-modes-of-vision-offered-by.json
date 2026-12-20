@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The distinct modes of vision offered by feedforward and recurrent processing",
+  "year": 2000,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/s0166-2236(00)01657-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+    }
+  ],
+  "citedByCount": 2750,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

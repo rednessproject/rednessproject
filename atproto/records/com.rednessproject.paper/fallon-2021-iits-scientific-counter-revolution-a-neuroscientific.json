@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "IIT’s Scientific Counter-Revolution: A Neuroscientific Theory’s Physical and Metaphysical Implications",
+  "year": 2021,
+  "venue": "Entropy",
+  "doi": "10.3390/e23080942",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-fallon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James C. Blackmon"
+    }
+  ],
+  "citedByCount": 29,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

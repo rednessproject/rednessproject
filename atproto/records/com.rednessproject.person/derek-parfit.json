@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Derek Parfit",
+  "lifespan": "1942–2017",
+  "title": "Senior Research Fellow",
+  "institution": "All Souls College, Oxford",
+  "bio": {
+    "text": "Argued that personal identity is not what matters in survival, using teletransportation, fission and spectrum cases.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 69,
+          "byteEnd": 87
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q962160",
+    "openalex": "A5036832475",
+    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Parfit"
+  },
+  "external": {
+    "description": "British philosopher (1942–2017)",
+    "institution": "Omsk State Technical University"
+  },
+  "metrics": {
+    "works": 167,
+    "citations": 10845,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicikqypvypuxx5fnz3gppf2kwssfcgkj6sk6kelxqyvh4vntlxm44"
+      },
+      "mimeType": "image/jpeg",
+      "size": 35476
+    },
+    "author": "Anna Riedl",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Derek_Parfit_at_Harvard-April_21,_2015-Effective_Altruism_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1986-11-reasons-and-persons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1997-equality-and-priority",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1971-personal-identity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-2011-on-what-matters-volume-one",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1997-i-derek-parfit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1982-future-generations-further-problems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1991-equality-or-priority",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-2011-on-what-matters-volume-two"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

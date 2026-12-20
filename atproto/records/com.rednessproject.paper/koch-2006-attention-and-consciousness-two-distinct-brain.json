@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention and consciousness: two distinct brain processes",
+  "year": 2006,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2006.10.012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    }
+  ],
+  "citedByCount": 1191,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

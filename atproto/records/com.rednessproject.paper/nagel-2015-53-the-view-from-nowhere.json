@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "53. The View from Nowhere",
+  "year": 2015,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.1515/9781400848393-054",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

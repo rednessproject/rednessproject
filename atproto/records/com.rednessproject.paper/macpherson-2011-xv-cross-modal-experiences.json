@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "XV-Cross-Modal Experiences",
+  "year": 2011,
+  "venue": "Proceedings of the Aristotelian Society (Hardback)",
+  "doi": "10.1111/j.1467-9264.2011.00317.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson"
+    }
+  ],
+  "citedByCount": 85,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Single-Dose Psilocybin for a Treatment-Resistant Episode of Major Depression",
+  "year": 2022,
+  "venue": "New England Journal of Medicine",
+  "doi": "10.1056/nejmoa2206443",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guy M. Goodwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Óscar Álvarez Bobo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter C. Arden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annie Baker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James C. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1437,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

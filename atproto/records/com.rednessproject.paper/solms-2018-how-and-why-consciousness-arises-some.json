@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How and why consciousness arises: Some considerations from physics and physiology",
+  "year": 2018,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W2975648870",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 225,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

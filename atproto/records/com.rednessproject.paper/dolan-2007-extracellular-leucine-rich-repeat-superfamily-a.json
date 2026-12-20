@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The extracellular Leucine-Rich Repeat superfamily; a comparative survey and analysis of evolutionary relationships and expression patterns",
+  "year": 2007,
+  "venue": "BMC Genomics",
+  "doi": "10.1186/1471-2164-8-320",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jackie Dolan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen Walshe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Alsbury"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karsten Hokamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sean O’Keeffe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tatsuya Okafuji"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 213,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

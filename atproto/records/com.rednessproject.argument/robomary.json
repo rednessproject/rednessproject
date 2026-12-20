@@ -1,0 +1,92 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "RoboMary",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Daniel Dennett, 2005",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a system with complete knowledge of its own workings could put itself into a colour experience it has never had, and so know what it is like in advance."
+  },
+  "scenario": {
+    "text": "RoboMary is a robot built like a standard colour-seeing robot, but her colour cameras have been replaced with black-and-white ones. She knows everything about her own design. Using a model of herself, she works out exactly which internal states seeing a red tomato would produce, and then puts herself into those states directly, without any coloured input."
+  },
+  "conclusion": {
+    "text": "Daniel Dennett argued that RoboMary would know what seeing red is like before ever seeing red, and that nothing in the case gives a reason to think a human Mary with complete physical knowledge differs in principle.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Michael Beaton, in What RoboDennett Still Doesn't Know (2005), argued that the RoboMary case does not show that the knowledge argument fails.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 112,
+            "byteEnd": 134
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-knowledge-argument"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "Yes: a system that knows its own physical design can derive what a new colour experience is like from that knowledge."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room",
+      "relation": "reply-to"
+    },
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2005-what-robomary-knows",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2007-what-robomary-knows"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

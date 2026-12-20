@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jesse J. Prinz",
+  "identifiers": {
+    "orcid": "0000-0001-6855-0023",
+    "wikidata": "Q6186758",
+    "openalex": "A5062813481",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Prinz"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "The Graduate Center, CUNY"
+  },
+  "metrics": {
+    "works": 215,
+    "citations": 10547,
+    "hIndex": 49,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2002-furnishing-the-mind-concepts-and-their",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2006-emotional-basis-of-moral-judgments",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2011-against-empathy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2012-conscious-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eskine-2011-bad-taste-in-the-mouth-gustatory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2009-emotional-construction-of-morals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2011-is-empathy-necessary-for-morality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/knobe-2007-intuitions-about-consciousness-experimental-studies"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

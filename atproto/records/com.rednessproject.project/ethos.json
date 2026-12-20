@@ -1,0 +1,401 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "ETHOS",
+  "fullName": "Empirical Tests of Higher-Order Theories of Consciousness",
+  "url": "https://www.arc-ethos.org/",
+  "description": {
+    "text": "ETHOS is a structured adversarial collaboration among proponents of different higher-order theories (HOSS, SOMA, HOROR and PRM), which are usually treated as one camp but make different predictions. It tests two axes of disagreement: whether higher-order representations are rich (fully determining experience) or sparse (tracking the reliability of first-order states), and whether they can misrepresent their first-order targets. Three experiments across six institutions use psychophysical adaptation (Exp. 1), fMRI/MEG decoding of imagination versus perception (Exp. 2A/2B), and hypnotic and imaginative suggestion with EEG (Exp. 3). The theory leaders Fleming and Cleeremans deliberately stay out of running the experiments. TWCF lists the grant (22032) as 'Empirical tests of higher-order theories of consciousness (HOTTEST)'; the project site expands ETHOS as both 'Empirical Tests of Higher-Order theories of consciousnesS' and 'ETHos of Open Science'.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 101,
+          "byteEnd": 105
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-state-space"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 107,
+          "byteEnd": 111
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/self-organizing-metacognitive-account"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 113,
+          "byteEnd": 118
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-representation-of-a-representation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 123,
+          "byteEnd": 126
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 657,
+          "byteEnd": 664
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 669,
+          "byteEnd": 679
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 730,
+          "byteEnd": 734
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2023-12",
+  "end": "2028",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories"
+  ],
+  "timeline": [
+    {
+      "date": "2021-05",
+      "description": {
+        "text": "STAC workshop at UCL hosted by Axel Cleeremans and Steve Fleming (second session August 2021) on HOT, HOSS, PRM and SOMA",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 31,
+              "byteEnd": 46
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 51,
+              "byteEnd": 64
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 102,
+              "byteEnd": 106
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-state-space"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 108,
+              "byteEnd": 111
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 116,
+              "byteEnd": 120
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/self-organizing-metacognitive-account"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2023-12",
+      "description": {
+        "text": "Proposal funded by TWCF (grant 22032, $3,464,328)",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 19,
+              "byteEnd": 23
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2023-12-01",
+      "description": {
+        "text": "Grant period begins (1 Dec 2023 to 29 Sep 2028)"
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/22032"
+    },
+    {
+      "date": "2024",
+      "description": {
+        "text": "Project launched in summer 2024 under Stephen Fleming and Axel Cleeremans",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 38,
+              "byteEnd": 53
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 58,
+              "byteEnd": 73
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/how-ethos-empirical-tests-of-higher-order-theories-of-consciousness-is-accelerating-research-on-consciousness"
+    },
+    {
+      "date": "2025-03-31",
+      "description": {
+        "text": "TWCF blog profiles ETHOS; experimental designs targeted for completion by July 2025 with pilot work ongoing",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/how-ethos-empirical-tests-of-higher-order-theories-of-consciousness-is-accelerating-research-on-consciousness"
+    },
+    {
+      "date": "2025",
+      "description": {
+        "text": "Experiment 1 preregistration ('Using history dependence to evaluate the richness of representations supporting awareness') released"
+      },
+      "source": "https://www.arc-ethos.org/outputs"
+    },
+    {
+      "date": "2025-05",
+      "description": {
+        "text": "Xueyi Huang presents Experiment 2A work at the Vision Sciences Society meeting",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 11
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/xueyi-huang"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.arc-ethos.org/news"
+    },
+    {
+      "date": "2025-09-12",
+      "description": {
+        "text": "First in-person ETHOS meeting, ULB, Brussels, with all sites and advisory board"
+      },
+      "source": "https://www.arc-ethos.org/events"
+    },
+    {
+      "date": "2026-04-06",
+      "description": {
+        "text": "OSF project for Experiment 2B preregistration ('The representational structure of imagined and perceived conscious experiences in the brain') created",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 48,
+              "byteEnd": 139
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2026-representational-structure-of-imagined-and-perceived"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://osf.io/8qsxg/overview?view_only=64813621710748c1871d848369a2d041"
+    },
+    {
+      "date": "2026",
+      "description": {
+        "text": "Megan Peters moves to UCL Experimental Psychology and Jorge Morales receives tenure at Duke, both from summer 2026",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 12
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 54,
+              "byteEnd": 67
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.arc-ethos.org/news"
+    },
+    {
+      "date": "2026-09-11",
+      "description": {
+        "text": "Second in-person ETHOS meeting, UCL, London, while protocols are being finalised"
+      },
+      "source": "https://www.arc-ethos.org/events"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2025-computational-higher-order-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-using-history-dependence-to-evaluate-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/2026-representational-structure-of-imagined-and-perceived",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lush-2025-reversing-the-rubber-hand-illusion-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lush-2025-how-participants-create-illusory-experiences-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lush-2025-belief-reinforcing-unusual-experiences-may-arise",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lush-2026-mesmers-error-beliefs-reverse-the-rubber",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lush-2026-how-participants-confound-experiments-by-generating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corneille-2026-addressing-demand-artifacts-in-psychological-research",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dienes-2026-what-to-pre-register-to-severely",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ozsu-2026-building-world-models-by-learning-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheldrake-2026-hypnosis-and-suggestion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-performance-of-mind-from-movement-mental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-vivid-imagery-is-reported-faster-than"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

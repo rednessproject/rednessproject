@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Field Expansion for Homonymous Hemianopia by Optically Induced Peripheral Exotropia",
+  "year": 2000,
+  "venue": "Optometry and Vision Science",
+  "doi": "10.1002/j.1538-9235.2000.tb01168.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli"
+    }
+  ],
+  "citedByCount": 194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

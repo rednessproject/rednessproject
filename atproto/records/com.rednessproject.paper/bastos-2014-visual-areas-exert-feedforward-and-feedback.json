@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual Areas Exert Feedforward and Feedback Influences through Distinct Frequency Channels",
+  "year": 2014,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2014.12.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "André M. Bastos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julien Vezoli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan‐Mathijs Schoffelen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Oostenveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jarrod Robert Dowdall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1475,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

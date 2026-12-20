@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stroboscopic light stimulation safety within and beyond laboratory settings: Observational evidence and practical guidance",
+  "year": 2026,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0359958",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/trevor-hewitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timo Torsten Schmidt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josemir Wanderley Sander"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danny Nacker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Thurbon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

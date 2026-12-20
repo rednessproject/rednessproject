@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Active sampling and decision making in Drosophila chemotaxis",
+  "year": 2011,
+  "venue": "Nature Communications",
+  "doi": "10.1038/ncomms1455",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg J. Stephens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthieu Louis"
+    }
+  ],
+  "citedByCount": 278,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

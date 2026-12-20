@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can psychoanalysis be refuted?",
+  "year": 1961,
+  "venue": "Inquiry",
+  "doi": "10.1080/00201746108601324",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell"
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

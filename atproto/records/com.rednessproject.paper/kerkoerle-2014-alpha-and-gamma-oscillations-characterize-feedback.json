@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Alpha and gamma oscillations characterize feedback and feedforward processing in monkey visual cortex",
+  "year": 2014,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1402773111",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timo van Kerkoerle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew W. Self"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruno Dagnino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie-Alice Gariel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jasper Poort"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris van der Togt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1001,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

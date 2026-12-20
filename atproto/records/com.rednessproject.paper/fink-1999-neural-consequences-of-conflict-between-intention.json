@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural consequences of conflict between intention and the senses",
+  "year": 1999,
+  "venue": "Brain",
+  "doi": "10.1093/brain/122.3.497",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gereon R. Fink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon Driver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 492,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

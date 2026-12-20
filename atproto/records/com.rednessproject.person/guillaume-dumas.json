@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Guillaume Dumas",
+  "institution": "Université de Montréal",
+  "account": "did:plc:hmypydg2aiddaaefnmf4lgn2",
+  "social": {
+    "bluesky": "introspection.bsky.social",
+    "x": "introspection"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2253-1844",
+    "openalex": "A5024477949",
+    "googleScholar": "TakXk9MAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "http://www.extrospection.eu"
+  },
+  "metrics": {
+    "works": 381,
+    "citations": 12145,
+    "hIndex": 52,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lord-2020-autism-spectrum-disorder",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dumas-2010-inter-brain-synchronization-during-social-interaction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldstein-2018-brain-to-brain-coupling-during-handholding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loth-2017-eu-aims-longitudinal-european-autism-project",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zabihi-2018-dissecting-the-heterogeneous-cortical-anatomy-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dumas-2011-from-social-behaviour-to-brain-synchronization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charman-2017-eu-aims-longitudinal-european-autism-project",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dumas-2014-human-dynamic-clamp-as-a-paradigm"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

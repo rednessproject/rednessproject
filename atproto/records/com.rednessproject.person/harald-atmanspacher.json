@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Harald Atmanspacher",
+  "identifiers": {
+    "orcid": "0009-0000-7240-6817",
+    "openalex": "A5051550039"
+  },
+  "external": {
+    "institution": "University of Essex"
+  },
+  "metrics": {
+    "works": 287,
+    "citations": 4983,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/atmanspacher-2002-weak-quantum-theory-complementarity-and-entanglement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wackerbauer-1994-comparative-classification-of-complexity-measures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2013-potential-of-using-quantum-theory-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bishop-2006-contextual-emergence-in-the-description-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/atmanspacher-2004-quantum-zeno-features-of-bistable-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/atmanspacher-2010-proposed-test-of-temporal-nonlocality-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/allefeld-2009-mental-states-as-macrostates-emerging-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/atmanspacher-2012-dual-aspect-monism-a-la-pauli"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

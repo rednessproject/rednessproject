@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of perceptual consciousness from within: A narrative review of human intracranial research",
+  "year": 2026,
+  "venue": "eLife",
+  "doi": "10.7554/elife.109604.4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-stockart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexis Robin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milan Brázdil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Kahane"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

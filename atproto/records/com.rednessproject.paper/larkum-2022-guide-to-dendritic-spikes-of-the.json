@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Guide to Dendritic Spikes of the Mammalian Cortex In Vitro and In Vivo",
+  "year": 2022,
+  "venue": "Neuroscience",
+  "doi": "10.1016/j.neuroscience.2022.02.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiameng Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Duverdin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    }
+  ],
+  "citedByCount": 89,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Architectural Theory of Consciousness",
+  "kind": "theory",
+  "abbreviation": "ATC",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Philip Bitar's architectural theory of consciousness takes the structure of the mind as the basis for explaining consciousness. The entry gives no further detail on the mechanism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-bitar"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-bitar"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitar-2023-why-human-life-makes-sense-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bitar-s-architectural-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

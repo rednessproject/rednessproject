@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The WNBA and Athletic Performance Based on Sexual Orientation",
+  "year": 2022,
+  "venue": "International Journal of Humanities Social Sciences and Education",
+  "doi": "10.20431/2349-0381.0904002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jarryd Willis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joie Haydel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret Satchwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tugral-bek-awrang-zeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juanshu Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Yim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

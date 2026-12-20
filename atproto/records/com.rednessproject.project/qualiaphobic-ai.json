@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Qualiaphobic AI",
+  "fullName": "Qualiaphobic artificial neural networks",
+  "url": "https://www.bicamerallabs.org/qualiaphobia/",
+  "description": {
+    "text": "A Bicameral Labs project proposing 'qualiaphobic' artificial neural network architectures: systems deliberately built so that no plausible current or future theory of consciousness would judge them conscious. The argument draws on formal results about which theories are trivial or unfalsifiable. It is presented as the organization's first public research output after launch.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 2,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/bicameral-labs"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2026",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2026-11-09",
+      "description": {
+        "text": "Preprint 'Qualiaphobic artificial neural networks (and why to build them)' posted to arXiv (2611.12809).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 10,
+              "byteEnd": 73
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2026-qualiaphobic-artificial-neural-networks-and-why"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arxiv.org/abs/2611.12809"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2026-qualiaphobic-artificial-neural-networks-and-why"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

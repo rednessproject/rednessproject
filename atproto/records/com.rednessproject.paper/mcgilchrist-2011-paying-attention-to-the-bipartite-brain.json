@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Paying attention to the bipartite brain",
+  "year": 2011,
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(11)60422-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical capacity constraints for visual working memory: dissociation of fMRI load effects in a fronto-parietal network",
+  "year": 2003,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2003.07.021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David E.J. Linden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Bittner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James A. Waltz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikolaus Kriegeskorte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rainer Goebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 388,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jaak Panksepp",
+  "identifiers": {
+    "wikidata": "Q115083",
+    "openalex": "A5082888564",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jaak_Panksepp"
+  },
+  "external": {
+    "description": "American-Estonian neuroscientist (1943-2017)",
+    "institution": "Washington State University"
+  },
+  "metrics": {
+    "works": 554,
+    "citations": 59117,
+    "hIndex": 114,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidp3mno2ul3jooqbeuellbjcdlomx466si5iybrv7aedbf3qzp47m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38752
+    },
+    "author": "Andres Tennus / Tartu Ülikool",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaak_Panksepp_(2004).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/panksepp-1998-affective-neuroscience-the-foundations-of-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2006-self-referential-processing-in-our-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ikemoto-1999-role-of-nucleus-accumbens-dopamine-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/panksepp-2004-affective-consciousness-core-emotional-feelings-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/panksepp-1982-toward-a-general-psychobiological-theory-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/burgdorf-2005-neurobiology-of-positive-emotions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/panksepp-1995-emotional-sources-of-chills-induced-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nelson-1998-brain-substrates-of-infant-mother-attachment"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

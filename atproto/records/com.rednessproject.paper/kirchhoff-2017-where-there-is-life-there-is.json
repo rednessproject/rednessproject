@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Where There is Life There is Mind: In Support of a Strong Life-Mind Continuity Thesis",
+  "year": 2017,
+  "venue": "Entropy",
+  "doi": "10.3390/e19040169",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael D. Kirchhoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+    }
+  ],
+  "citedByCount": 148,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

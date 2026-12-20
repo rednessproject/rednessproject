@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the relationship between implicit and explicit modes in the learning of a complex rule structure.",
+  "year": 1980,
+  "venue": "Journal of Experimental Psychology Human Learning & Memory",
+  "doi": "10.1037/0278-7393.6.5.492",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saul M. Kassin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Selma A. Lewis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary Cantor"
+    }
+  ],
+  "citedByCount": 424,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

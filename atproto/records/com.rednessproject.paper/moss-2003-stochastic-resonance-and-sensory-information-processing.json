@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stochastic resonance and sensory information processing: a tutorial and review of application",
+  "year": 2003,
+  "venue": "Clinical Neurophysiology",
+  "doi": "10.1016/j.clinph.2003.09.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Moss"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter G. Sannita"
+    }
+  ],
+  "citedByCount": 1140,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

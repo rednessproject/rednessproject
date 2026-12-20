@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Restructuring insight: An integrative review of insight in problem-solving, meditation, psychotherapy, delusions and psychedelics",
+  "year": 2023,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2023.103494",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kadi Tulver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristjan Kaup"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    }
+  ],
+  "citedByCount": 95,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

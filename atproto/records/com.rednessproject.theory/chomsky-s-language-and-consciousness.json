@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language and Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Although Noam Chomsky transformed the theory of language, consciousness has not been a main focus of his work. The entry presents his view that consciousness may not be a solvable mystery and that its difficulty reflects how little is understood about matter itself.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 9,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/noam-chomsky"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/noam-chomsky"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chomsky-1987-language-and-problems-of-knowledge-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chomsky-2020-new-horizons-in-the-study-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chomsky-2022-mind-chathttps-wwwyoutubecom-watchv-g2vx5ze-p8sgoogle"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chomsky-s-language-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

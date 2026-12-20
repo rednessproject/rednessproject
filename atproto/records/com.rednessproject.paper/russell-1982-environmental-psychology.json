@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Environmental Psychology",
+  "year": 1982,
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.ps.33.020182.003251",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James A. Russell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    }
+  ],
+  "citedByCount": 373,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

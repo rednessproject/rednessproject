@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional neuroanatomy of biological motion perception in humans",
+  "year": 2001,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.191374198",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucia Maria Vaina"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey M. Solomon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanjida Chowdhury"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John W. Belliveau"
+    }
+  ],
+  "citedByCount": 572,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

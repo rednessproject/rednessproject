@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "François Kammerer",
+  "account": "did:plc:asjfzgz7z55dqnv3pq43t7hb",
+  "social": {
+    "bluesky": "lovingautomaton.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5792-0439",
+    "wikidata": "Q52840639",
+    "openalex": "A5061671485"
+  },
+  "external": {
+    "description": "French psychiatrist and psychoanalyst (1951- )",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 68,
+    "citations": 960,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2019-illusion-of-conscious-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2017-can-you-believe-it-illusionism-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2022-how-should-we-study-animal-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2022-ethics-without-sentience-facing-up-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2019-normative-challenge-for-illusionist-views-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2016-hardest-aspect-of-the-illusion-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2023-what-forms-could-introspective-systems-take",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2022-how-can-you-be-so-sure"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

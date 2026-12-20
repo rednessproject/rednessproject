@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Non-Reductive Neurophilosophy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Georg Northoff describes his approach as non-reductive neurophilosophy, mainly a method rather than a theory. It systematically links conceptual models of brain and mind with empirical brain data without reducing either to the other, so that phenomena otherwise outside the scope of consciousness research can be studied. He presents this integration of theory and data as usable in both philosophy and neuroscience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2022-my-way-to-non-reductive-neurophilosophy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/northoff-s-non-reductive-neurophilosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

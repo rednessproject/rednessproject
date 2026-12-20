@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Emotion Concepts and their Function in a Large Language Model",
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2604.07729",
+  "openalex": "W7153670073",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Sofroniew"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isaac Kauvar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William Saunders"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Runjin Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Henighan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sasha Hydrie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 185,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

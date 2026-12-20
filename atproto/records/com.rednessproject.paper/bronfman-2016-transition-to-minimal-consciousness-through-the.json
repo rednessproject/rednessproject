@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Transition to Minimal Consciousness through the Evolution of Associative Learning",
+  "year": 2016,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2016.01954",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zohar Z. Bronfman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attenuation of the Post-Movement Beta Rebound in Patients with Epilepsy",
+  "year": 2025,
+  "venue": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+  "openalex": "W7126821847",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-r-mazumder"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

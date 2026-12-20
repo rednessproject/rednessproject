@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamo-frontal Psychosis",
+  "year": 1993,
+  "venue": "The British Journal of Psychiatry",
+  "doi": "10.1192/bjp.163.1.113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura H. Goldstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danitza Jadresic"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter B. C. Fenwick"
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

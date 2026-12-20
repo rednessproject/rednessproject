@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ultra Reliable UAV Communication Using Altitude and Cooperation Diversity",
+  "year": 2017,
+  "venue": "IEEE Transactions on Communications",
+  "doi": "10.1109/tcomm.2017.2746105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Mahdi Azari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kwang‐Cheng Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sofie Pollin"
+    }
+  ],
+  "citedByCount": 488,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

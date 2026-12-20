@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Capacity of Visual Short-Term Memory is Set Both by Visual Information Load and by Number of Objects",
+  "year": 2004,
+  "venue": "Psychological Science",
+  "doi": "10.1111/j.0963-7214.2004.01502006.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George A. Alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    }
+  ],
+  "citedByCount": 1581,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

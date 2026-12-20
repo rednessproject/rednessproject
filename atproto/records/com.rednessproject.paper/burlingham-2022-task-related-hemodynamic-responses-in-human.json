@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Task-related hemodynamic responses in human early visual cortex are modulated by task difficulty and behavioral performance",
+  "year": 2022,
+  "venue": "eLife",
+  "doi": "10.7554/elife.73018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlie S. Burlingham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minyoung Ryoo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saghar Mirbagheri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Heeger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisha P. Merriam"
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

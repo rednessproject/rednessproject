@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimizing the rapid measurement of detection thresholds in infants",
+  "year": 2015,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/15.11.2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pete R. Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kalwarowsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oliver Braddick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janette Atkinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marko Nardini"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

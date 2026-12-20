@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Catherine M. Reason",
+  "identifiers": {
+    "openalex": "A5005262980"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 12,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2019-no-go-theorem-for-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2024-no-supervenience-theorem-and-its-implications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2017-comment-on-the-paper-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2017-theoretical-solution-of-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2019-diagonal-argument-strikes-again-why-physical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2018-theoretical-limit-to-physicalism-a-non"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Delayed-choice experiments in quantum interference",
+  "year": 1987,
+  "venue": "Physical Review A",
+  "doi": "10.1103/physreva.35.2532",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Hellmuth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Herbert Walther"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wolfgang P. Schleich"
+    }
+  ],
+  "citedByCount": 205,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

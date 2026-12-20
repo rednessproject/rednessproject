@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Meditation and the Brain",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "This section covers what meditation can reveal about consciousness, which the scientific community generally accepts as at least enriching descriptions of experience. One finding it notes is that extreme meditative states can desynchronize brain activity in a way that resembles anesthesia rather than sleep."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/meditation-and-the-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

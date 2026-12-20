@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The psychological reality of linguistic segments",
+  "year": 1965,
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/s0022-5371(65)80081-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerry A. Fodor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-bever"
+    }
+  ],
+  "citedByCount": 503,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

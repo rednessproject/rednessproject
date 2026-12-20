@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Promoting Open Science: A Holistic Approach to Changing Behaviour",
+  "year": 2021,
+  "venue": "Collabra Psychology",
+  "doi": "10.1525/collabra.30137",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Gebhard Robson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Myriam A. Baum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer L Beaudry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Beitner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilmar Brohmer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason Michael Chin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 86,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Prescription Opioid and Heroin Crisis: A Public Health Approach to an Epidemic of Addiction",
+  "year": 2015,
+  "venue": "Annual Review of Public Health",
+  "doi": "10.1146/annurev-publhealth-031914-122957",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Kolodny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David T. Courtwright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine S. Hwang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter W. Kreiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John L. Eadie"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1600,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

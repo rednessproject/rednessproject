@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Emergent neural dynamics and geometry for generalization in a transitive inference task",
+  "year": 2024,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1011954",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ramin Khajeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuel Beirán"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Cueva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daphna Shohamy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

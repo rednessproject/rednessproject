@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Palatable Conceptions of Disembodied Being: Terra Incognita in the Space of Possible Minds",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2503.16348",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

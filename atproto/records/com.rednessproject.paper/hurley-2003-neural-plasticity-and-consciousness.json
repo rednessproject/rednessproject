@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Plasticity and Consciousness",
+  "year": 2003,
+  "venue": "Biology & Philosophy",
+  "doi": "10.1023/a:1023308401356",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 366,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

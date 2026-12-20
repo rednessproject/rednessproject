@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variation in alternative splicing across human tissues",
+  "year": 2004,
+  "venue": "Genome biology",
+  "doi": "10.1186/gb-2004-5-10-r74",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gene Wei-Ming Yeo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dirk Holste"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-kreiman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher B. Burge"
+    }
+  ],
+  "citedByCount": 680,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

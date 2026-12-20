@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 12,
+  "role": "replication lead (Experiment 2a)",
+  "section": "Experiment leads",
+  "institution": "York University, Glendon College",
+  "source": "https://arc-intrepid.com/team/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

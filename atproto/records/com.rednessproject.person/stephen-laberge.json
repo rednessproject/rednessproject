@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephen LaBerge",
+  "lifespan": "b. 1947",
+  "title": "Psychophysiologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Stephen_LaBerge"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

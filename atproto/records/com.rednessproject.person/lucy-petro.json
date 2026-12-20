@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lucy Petro",
+  "institution": "University of Glasgow",
+  "identifiers": {
+    "orcid": "0000-0002-8255-5776",
+    "wikidata": "Q58056332",
+    "openalex": "A5071713943",
+    "googleScholar": "kLPX1_AAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name Lucy S. Petro, University of Glasgow; neuroscience, cortical feedback in V1 with Muckli"
+  },
+  "external": {
+    "description": "researcher, ORCID id # 0000-0002-8255-5776",
+    "institution": "Queen Elizabeth University Hospital",
+    "website": "http://muckli.psy.gla.ac.uk/index.php/people/postdocs/lucy-s-petro"
+  },
+  "metrics": {
+    "works": 73,
+    "citations": 2169,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muckli-2015-contextual-feedback-to-superficial-layers-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schyns-2007-dynamics-of-visual-information-integration-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muckli-2013-network-interactions-non-geniculate-input-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schyns-2009-transmission-of-facial-expressions-of-emotion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2018-perspective-on-cortical-layering-and-layer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petro-2017-contextual-modulation-of-primary-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petro-2014-contributions-of-cortical-feedback-to-sensory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amunts-2024-coming-decade-of-digital-brain-research"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

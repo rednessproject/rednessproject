@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bridging the Responsibility Gap in Automated Warfare",
+  "year": 2013,
+  "venue": "Philosophy & Technology",
+  "doi": "10.1007/s13347-013-0138-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan Tonkens"
+    }
+  ],
+  "citedByCount": 101,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

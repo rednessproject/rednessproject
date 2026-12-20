@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Selective Representing and World-Making",
+  "year": 2002,
+  "venue": "Minds and Machines",
+  "doi": "10.1023/a:1016159621665",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

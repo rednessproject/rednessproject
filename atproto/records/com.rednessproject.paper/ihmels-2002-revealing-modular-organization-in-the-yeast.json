@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Revealing modular organization in the yeast transcriptional network",
+  "year": 2002,
+  "venue": "Nature Genetics",
+  "doi": "10.1038/ng941",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Ihmels"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gilgi Friedlander"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sven Bergmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ofer Sarig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naama Barkai"
+    }
+  ],
+  "citedByCount": 761,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "G. E. Moore",
+  "lifespan": "1873–1958",
+  "title": "Philosopher",
+  "institution": "University of Cambridge",
+  "bio": {
+    "text": "Observed that consciousness seems 'diaphanous' to introspection."
+  },
+  "identifiers": {
+    "wikidata": "Q295386",
+    "wikipedia": "https://en.wikipedia.org/wiki/G._E._Moore"
+  },
+  "external": {
+    "description": "English philosopher (1873–1958)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibqxkf7mefyn4wp357xowbprztpuoxotucrrmjli37j6porku4rcq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38888
+    },
+    "author": "Ray Strachey, born Rachel Pearsall Conn Costelloe (4 June 1887 London – 16 July 1940)",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1914_George_Edward_Moore_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moore-1903-refutation-of-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

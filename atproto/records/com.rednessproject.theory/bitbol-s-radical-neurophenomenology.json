@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Radical Neurophenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Bitbol extends Varela's neurophenomenology with the aim of dissolving the hard problem. He argues that consciousness cannot be explained objectively because it is the precondition of every explanation, and shifts attention from explaining lived experience to transforming it. Consciousness and objectivity arise together, with neither having metaphysical priority.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-2012-neurophenomenology-an-ongoing-practice-of-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitbol-2015-review-of-waking-dreaming-being-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/antonova-2016-on-the-too-often-overlooked-radicality"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bitbol-s-radical-neurophenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

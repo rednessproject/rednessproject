@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Selective binocular integration in mouse visual cortex: binocular but not monocular neurons respond distinctly to congruent stimuli",
+  "year": 2026,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.64898/2026.09.09.750336",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathis Bassler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mototaka Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

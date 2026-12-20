@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Experimental Evidence for Synchronization to a Musical Beat in a Nonhuman Animal",
+  "year": 2009,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2009.03.038",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aniruddh-patel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Rehner Iversen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Micah R. Bregman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irena Schulz"
+    }
+  ],
+  "citedByCount": 581,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

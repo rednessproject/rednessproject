@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Collective Unconscious and Synchronicity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Jung proposed a collective unconscious, a hidden, partly nonphysical layer of reality to which each person's unconscious mind is connected. Its main features are archetypes, recurring universal symbols and images that can influence individual minds, and synchronicity, meaningful but acausal links between physical or mental events. Archetypes shape both kinds of event, and synchronicity connects them through meaning rather than cause.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/carl-jung"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carl-jung"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/jung-s-collective-unconscious-and-synchronicity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

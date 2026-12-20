@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/dorottya-hetenyi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 48,
+  "role": "research assistant",
+  "section": "Alumni (MEG, Birmingham)",
+  "institution": "University of Birmingham",
+  "joined": "2019",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Sept 2019 - Apr 2022"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

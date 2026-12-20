@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is the Richness of Our Visual World an Illusion? Transsaccadic Memory for Complex Scenes",
+  "year": 1995,
+  "venue": "Perception",
+  "doi": "10.1068/p241075",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gavin J. Brelstaff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kay Nelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Trościanko"
+    }
+  ],
+  "citedByCount": 241,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

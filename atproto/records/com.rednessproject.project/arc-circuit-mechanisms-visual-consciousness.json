@@ -1,0 +1,181 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Circuit mechanisms of visual consciousness (TWCF 30261)",
+  "fullName": "The circuit mechanisms of visual consciousness: experimentally testing contrasting predictions of theories of consciousness",
+  "url": "https://www.templetonworldcharity.org/projects-resources/project-database/30261",
+  "description": {
+    "text": "A TWCF Accelerating Research on Consciousness grant at the University of Amsterdam that asks whether conscious perception depends mainly on recurrent interactions within visual cortex or on communication between regions such as visual and prefrontal cortex. Using optogenetics and visual masking in mice, the team first develops a way to estimate whether a mouse is conscious of a stimulus, validated against human experiments, then inactivates specific feedback pathways and records from multiple areas. TWCF states the results bear on Global Neuronal Workspace Theory, Higher-Order Thought, Integrated Information Theory and Recurrent Processing Theory.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 2,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 7,
+          "byteEnd": 45
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 505,
+          "byteEnd": 509
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 537,
+          "byteEnd": 569
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 571,
+          "byteEnd": 591
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/rosenthal-s-higher-order-thought"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 593,
+          "byteEnd": 622
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 627,
+          "byteEnd": 654
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF 30261; USD 229,985)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2022-09-01",
+  "end": "2027-06-30",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory"
+  ],
+  "timeline": [
+    {
+      "date": "2022-07-27",
+      "description": {
+        "text": "Listed among recently awarded ARC grants.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 30,
+              "byteEnd": 33
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/templeton-world-charity-foundation-announces-recently-awarded-accelerating-research"
+    },
+    {
+      "date": "2022-09-01",
+      "description": {
+        "text": "Grant period starts (to 30 June 2027)."
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30261"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

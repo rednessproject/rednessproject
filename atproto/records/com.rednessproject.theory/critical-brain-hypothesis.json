@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Critical Brain Hypothesis",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "The Critical Brain Hypothesis, described by John Beggs, holds that neural networks perform best when their connections are neither too weak nor too strong, keeping activity near a critical point between order and chaos. Networks organise themselves toward this point, which maximises information flow, storage and flexibility, and activity there follows power laws, like avalanches in a sandpile.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 44,
+          "byteEnd": 54
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beggs-2023-when-does-the-brain-operate-at"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/critical-brain-hypothesis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

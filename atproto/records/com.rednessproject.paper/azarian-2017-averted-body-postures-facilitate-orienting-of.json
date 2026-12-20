@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Averted body postures facilitate orienting of the eyes",
+  "year": 2017,
+  "venue": "Acta Psychologica",
+  "doi": "10.1016/j.actpsy.2017.02.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George Arthur Buzzell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth G. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Dornstauder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew S. Peterson"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

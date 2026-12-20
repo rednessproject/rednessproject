@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Carolyn Dicey Jennings",
+  "account": "did:plc:kau5jkbkl4owc2j7pbwsbuub",
+  "social": {
+    "bluesky": "cdj.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2222-1096",
+    "wikidata": "Q130534691",
+    "openalex": "A5026932592",
+    "googleScholar": "7jMeQyUAAAAJ",
+    "googleScholarSource": "https://faculty.ucmerced.edu/cjennings3/"
+  },
+  "external": {
+    "description": "scientist",
+    "institution": "University of California, Merced",
+    "website": "https://faculty.ucmerced.edu/cjennings3/"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 19,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kallens-2022-networks-in-philosophy-social-networks-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tabatabaeian-2023-dynamic-attentional-mechanisms-of-creative-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chernykhovskaya-2015-implicit-association-in-mathematics-and-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jennings-2007-poetry"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

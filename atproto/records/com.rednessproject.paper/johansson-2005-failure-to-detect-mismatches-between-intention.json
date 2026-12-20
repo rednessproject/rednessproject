@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Failure to Detect Mismatches Between Intention and Outcome in a Simple Decision Task",
+  "year": 2005,
+  "venue": "Science",
+  "doi": "10.1126/science.1111709",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petter Johansson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lars Hall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sverker Sikström"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Olsson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

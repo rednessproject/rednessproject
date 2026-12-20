@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Causal-Role Central-State Materialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "David Armstrong's central-state materialism defines each mental state by the causal role it typically plays between stimuli, behaviour and other mental states, and leaves it to science to find what physical state fills that role. In humans these are brain states, so sensations, beliefs and experiences simply are brain states. Felt qualities are given no independent ontological weight, which is where critics place the explanatory gap.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 417,
+          "byteEnd": 436
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-gap"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-malet-armstrong"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/armstrong-s-causal-role-central-state-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

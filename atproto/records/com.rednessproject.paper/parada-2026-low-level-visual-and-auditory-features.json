@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Low-level visual and auditory features predict preferences of commercials",
+  "year": 2026,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2026.1918605",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valentina Parada"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/inbal-gur-arie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dino J. Levy"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

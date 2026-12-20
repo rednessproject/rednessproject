@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "All this is verily Brahman: A nondual account of the origins of the Universe.",
+  "year": 2025,
+  "url": "https://ispcjournal.org/35-3/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-pulido-moyano"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

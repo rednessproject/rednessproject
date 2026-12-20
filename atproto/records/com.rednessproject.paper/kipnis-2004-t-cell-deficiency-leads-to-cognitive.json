@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "T cell deficiency leads to cognitive dysfunction: Implications for therapeutic vaccination for schizophrenia and other psychiatric conditions",
+  "year": 2004,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0402268101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Kipnis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hagit Cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Cardon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Schwartz"
+    }
+  ],
+  "citedByCount": 561,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

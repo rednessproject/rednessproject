@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Cambridge History of Later Medieval Philosophy: From the Rediscovery of Aristotle to the Disintegration of Scholasticism, 1100–1600",
+  "year": 1982,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/chol9780521226059",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Norman Kretzmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony Kenny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Pinborg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+    }
+  ],
+  "citedByCount": 882,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

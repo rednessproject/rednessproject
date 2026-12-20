@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Default mode network synchrony reflects shared understanding",
+  "year": 2025,
+  "venue": "Current Opinion in Behavioral Sciences",
+  "doi": "10.1016/j.cobeha.2025.101540",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Ohad"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yohay-zvi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaara Yeshurun"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

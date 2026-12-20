@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual Feature Integration and the Temporal Correlation Hypothesis",
+  "year": 1995,
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev.ne.18.030195.003011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles Montgomery Gray"
+    }
+  ],
+  "citedByCount": 3529,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

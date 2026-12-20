@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The marriage of sense and soul : integrating science and religion",
+  "year": 1999,
+  "venue": "Broadway Books",
+  "openalex": "W2172110648",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ken-wilber"
+    }
+  ],
+  "citedByCount": 375,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

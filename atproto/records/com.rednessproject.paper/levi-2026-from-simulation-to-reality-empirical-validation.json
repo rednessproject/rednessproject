@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From simulation to reality: Empirical validation of the superiority of da in indexing sensitivity in recognition-memory experiments.",
+  "year": 2026,
+  "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+  "doi": "10.1037/xlm0001651",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caren M. Rotello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonatan Goshen‐Gottstein"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

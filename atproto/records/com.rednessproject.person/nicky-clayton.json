@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicky Clayton",
+  "institution": "London School of Economics and Political Science",
+  "identifiers": {
+    "orcid": "0000-0003-1835-423X",
+    "wikidata": "Q15429254",
+    "googleScholar": "F3y6qFgAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nicky_Clayton"
+  },
+  "external": {
+    "description": "British professor of comparative cognition",
+    "website": "http://www.nickyclayton.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifthyig3aucvo6kbn3b2w5kqny2xaboc2eelkxr7mth6xh2y6y3b4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 106756
+    },
+    "author": "VPRO",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nicky_Clayton_on_the_theory_of_mind_01.png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

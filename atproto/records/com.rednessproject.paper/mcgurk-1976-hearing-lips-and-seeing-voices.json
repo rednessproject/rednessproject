@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hearing Lips and Seeing Voices",
+  "year": 1976,
+  "venue": "Nature",
+  "doi": "10.1038/264746a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John MacDonald"
+    }
+  ],
+  "citedByCount": 7570,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Covariant Loop Quantum Gravity: An Elementary Introduction to Quantum Gravity and Spinfoam Theory",
+  "year": 2014,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9781107706910",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carlo-rovelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesca Vidotto"
+    }
+  ],
+  "citedByCount": 1120,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

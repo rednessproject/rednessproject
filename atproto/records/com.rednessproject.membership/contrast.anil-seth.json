@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 11,
+  "role": "founding board / steering committee",
+  "institution": "University of Sussex (Sussex Centre for Consciousness Science)",
+  "joined": "2022",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

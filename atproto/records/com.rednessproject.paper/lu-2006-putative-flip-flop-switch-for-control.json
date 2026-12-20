@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A putative flip–flop switch for control of REM sleep",
+  "year": 2006,
+  "venue": "Nature",
+  "doi": "10.1038/nature04767",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jun Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David L. Sherman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clifford B. Saper"
+    }
+  ],
+  "citedByCount": 1367,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

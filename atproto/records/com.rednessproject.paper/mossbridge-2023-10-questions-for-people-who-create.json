@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "10 Questions for People Who Create Minds",
+  "year": 2023,
+  "url": "https://jmossbridge.medium.com/10-questions-for-people-who-create-minds-22b39ab6e5c4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Harry Frankfurt",
+  "lifespan": "1929–2023",
+  "title": "Professor of Philosophy",
+  "institution": "Princeton University",
+  "bio": {
+    "text": "Argued that moral responsibility does not require alternative possibilities."
+  },
+  "identifiers": {
+    "wikidata": "Q740969",
+    "openalex": "A5089572584",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Frankfurt"
+  },
+  "external": {
+    "description": "American philosopher (1929–2023)",
+    "institution": "Princeton University"
+  },
+  "metrics": {
+    "works": 154,
+    "citations": 20063,
+    "hIndex": 43,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiedhljrp4xkqfiddel24nnigqqdto37i4yk3v7zvt23hbb6q3yjva"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26218
+    },
+    "author": "American Council of Learned Societies (ACLS)",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Harry_Frankfurt_at_2017_ACLS_Annual_Meeting.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1969-alternate-possibilities-and-moral-responsibility"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1971-freedom-of-the-will-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1969-alternate-possibilities-and-moral-responsibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1988-importance-of-what-we-care-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-2005-on-bullshit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1987-equality-as-a-moral-ideal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1998-necessity-volition-and-love",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1982-importance-of-what-we-care-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1988-freedom-of-the-will-and-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

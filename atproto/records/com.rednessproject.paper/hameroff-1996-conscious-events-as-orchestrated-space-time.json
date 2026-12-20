@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious events as orchestrated space-time selections",
+  "year": 1996,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W2611639936",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 451,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

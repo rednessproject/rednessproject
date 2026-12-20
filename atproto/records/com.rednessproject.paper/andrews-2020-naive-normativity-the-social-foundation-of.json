@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Naïve Normativity: The Social Foundation of Moral Cognition",
+  "year": 2020,
+  "venue": "Journal of the American Philosophical Association",
+  "doi": "10.1017/apa.2019.30",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    }
+  ],
+  "citedByCount": 117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

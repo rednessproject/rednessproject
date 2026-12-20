@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Communication Hypothesis of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Sergei A. Fedotov treats consciousness as a specialized brain function for encoding personal information into messages. Being aware of a mental image means the information is ready to be passed to another person through words, gestures or other signs. The hypothesis aims to study subjective phenomena objectively by examining how messages form in neurons and in interpersonal exchange, and it defines awareness as grasping events in terms of their significance.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sergei-a-fedotov"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sergei-a-fedotov"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fedotovs-communication-hypothesis-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

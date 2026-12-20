@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lingua ex Machina: Reconciling Darwin and Chomsky with the Human Brain",
+  "year": 2000,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/4246.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derek Bickerton"
+    }
+  ],
+  "citedByCount": 266,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

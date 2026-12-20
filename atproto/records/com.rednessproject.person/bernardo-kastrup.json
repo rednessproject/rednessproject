@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bernardo Kastrup",
+  "account": "did:plc:uevnk3olqz3imqqjvbjn4act",
+  "social": {
+    "bluesky": "bernardokastrup.bsky.social",
+    "x": "BernardoKastrup"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-1953-1755",
+    "wikidata": "Q94688057",
+    "openalex": "A5046285851",
+    "googleScholar": "wFypi3MAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bernardo_Kastrup"
+  },
+  "external": {
+    "description": "Dutch computer scientist and philosopher",
+    "institution": "Radboud University Medical Center",
+    "website": "https://bernardokastrup.com/"
+  },
+  "metrics": {
+    "works": 36,
+    "citations": 436,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidcdoyxa5zt2gcjh7uuprzbk5ianbglhlhb2p7sa5hmatlaulv6s4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33861
+    },
+    "author": "Rebel Wisdom",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bernardo_Kastrup_-_2021_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2003-concise-a-compiler-driven-cpld-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2018-universe-in-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2017-ontological-solution-to-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2017-on-the-plausibility-of-idealism-refuting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2017-there-is-an-unconscious-but-it",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2018-next-paradigm",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2017-making-sense-of-the-mental-universe",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kastrup-2018-conflating-abstraction-with-empirical-observation-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

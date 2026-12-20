@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can you believe it? Illusionism and the illusion meta-problem",
+  "year": 2017,
+  "venue": "Philosophical Psychology",
+  "doi": "10.1080/09515089.2017.1388361",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+    }
+  ],
+  "citedByCount": 97,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

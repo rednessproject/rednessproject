@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward the Agile and Comprehensive International Governance of AI and Robotics [point of view]",
+  "year": 2019,
+  "venue": "Proceedings of the IEEE",
+  "doi": "10.1109/jproc.2019.2899422",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary E. Marchant"
+    }
+  ],
+  "citedByCount": 92,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

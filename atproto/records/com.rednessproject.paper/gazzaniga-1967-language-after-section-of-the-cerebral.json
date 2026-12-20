@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "LANGUAGE AFTER SECTION OF THE CEREBRAL COMMISSURES",
+  "year": 1967,
+  "venue": "Brain",
+  "doi": "10.1093/brain/90.1.131",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "citedByCount": 594,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

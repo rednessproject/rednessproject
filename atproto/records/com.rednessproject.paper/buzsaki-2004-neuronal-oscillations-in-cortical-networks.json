@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuronal Oscillations in Cortical Networks",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1099745",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Draguhn"
+    }
+  ],
+  "citedByCount": 7777,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

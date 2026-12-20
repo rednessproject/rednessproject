@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Living Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "This view holds that elementary consciousness is present in all living, organic things but not in inanimate matter, making mind pan-biological rather than pan-physical. Being organic is a precondition for consciousness, and traces of mentality exist throughout living tissue to varying degrees. It rejects panpsychism's universality and proposes a hierarchy of consciousness within the living body."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2025-living-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mcginn-s-living-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

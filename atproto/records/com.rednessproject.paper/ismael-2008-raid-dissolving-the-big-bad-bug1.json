@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Raid!Dissolving the Big, Bad Bug1",
+  "year": 2008,
+  "venue": "Noûs",
+  "doi": "10.1111/j.1468-0068.2008.00681.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    }
+  ],
+  "citedByCount": 75,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

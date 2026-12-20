@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fluoxetine and suicide: a meta-analysis of controlled trials of treatment for depression.",
+  "year": 1991,
+  "venue": "BMJ",
+  "doi": "10.1136/bmj.303.6804.685",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce E. Dornseif"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janet C. Bosomworth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mary E. Sayler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alvin H. Rampey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John H. Heiligenstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 378,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

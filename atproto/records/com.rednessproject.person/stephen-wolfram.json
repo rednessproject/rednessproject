@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephen Wolfram",
+  "social": {
+    "x": "stephen_wolfram"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1884-7501",
+    "wikidata": "Q310798",
+    "openalex": "A5022077412",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Wolfram"
+  },
+  "external": {
+    "description": "British-American scientist and businessman (born 1959)",
+    "institution": "Wolfram Research (United States)",
+    "website": "https://www.stephenwolfram.com/"
+  },
+  "metrics": {
+    "works": 570,
+    "citations": 24936,
+    "hIndex": 48,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreic4bd446yxzva7esny3p5tfnveg63vcf6rdhjg4fvdo6kwhq6dubu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33720
+    },
+    "author": "Stephen Wolfram's PR team/Stephen Faust",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stephen_Wolfram_PR.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1983-statistical-mechanics-of-cellular-automata",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1984-universality-and-complexity-in-cellular-automata",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1984-cellular-automata-as-models-of-complexity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1986-theory-and-applications-of-cellular-automata",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fox-1978-observables-for-the-analysis-of-event",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1986-cellular-automaton-fluids-1-basic-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1991-mathematica-a-system-for-doing-mathematics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-1984-computation-theory-of-cellular-automata"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

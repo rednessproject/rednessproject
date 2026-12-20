@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Outline of a Theory of Truth",
+  "year": 1975,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2024634",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+    }
+  ],
+  "citedByCount": 1993,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

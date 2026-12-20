@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "One World, Two Aspects: Psychophysical Complementarity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Developed through Wolfgang Pauli's dialogue with Carl Jung, this speculative ontology treats psyche and matter as complementary manifestations of a deeper, neutral reality ordered by archetypes. Conscious experience is neither reduced to brain processes nor made the foundation of the world. It is the subjective pole of a wider order in which symbolic, mathematical, emotional and physical structures may share common roots.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-pauli"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 49,
+          "byteEnd": 58
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/carl-jung"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-pauli"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pauli-s-one-world-two-aspects-psychophysical-complementarity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

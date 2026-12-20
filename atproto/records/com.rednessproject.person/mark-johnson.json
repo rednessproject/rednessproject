@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mark Johnson",
+  "aliases": [
+    "Michael Edward Johnson"
+  ],
+  "identifiers": {
+    "orcid": "0000-0003-4229-2585",
+    "wikidata": "Q6767862",
+    "googleScholar": "YG-icwwAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mark_H._Johnson"
+  },
+  "external": {
+    "description": "British cognitive neuroscientist (b. 1960)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

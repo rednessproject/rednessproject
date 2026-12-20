@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Enhancement: Methods, Ethics, Regulatory Challenges",
+  "year": 2009,
+  "venue": "Science and Engineering Ethics",
+  "doi": "10.1007/s11948-009-9142-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anders Sandberg"
+    }
+  ],
+  "citedByCount": 914,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory gating in a computer model of the CA3 neural network of the hippocampus",
+  "year": 1996,
+  "venue": "Biological Psychiatry",
+  "doi": "10.1016/0006-3223(95)00624-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen A. Flach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lawrence E. Adler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg A. Gerhardt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine L. Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paula C. Bickford"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

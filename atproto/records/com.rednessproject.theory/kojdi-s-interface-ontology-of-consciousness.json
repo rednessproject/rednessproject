@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Interface Ontology of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Drawing on Kant's transcendental idealism, Petar Kojdić treats the empirical world as an interface between a non-empirical ground and the cognitive limits of finite agents. Consciousness is the capacity that stabilizes this interface, locking onto and integrating lawlike patterns so a unified, coherent world appears to a subject. It is presented as a condition for the world's intelligibility rather than an add-on within a pre-existing physical world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 56
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/petar-kojdic"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/petar-kojdic"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kojdi-s-interface-ontology-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Responsiveness to suggestions following waking and imagination instructions and following induction of hypnosis.",
+  "year": 1966,
+  "venue": "Journal of Abnormal Psychology",
+  "doi": "10.1037/h0023323",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ernest R. Hilgard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    }
+  ],
+  "citedByCount": 188,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

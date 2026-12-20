@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Qualia Space",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Here consciousness is an independent, irreducible feature of reality that exists in addition to the fundamental laws of physics, such as the four forces, spacetime and mass-energy. Phenomenal properties are organised within a distinct qualia space. The conceptual structures of Integrated Information Theory are given as an example, though the view need not be universal or classically panpsychist.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 278,
+          "byteEnd": 307
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2015-consciousness-here-there-and-everywhere"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/qualia-space"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

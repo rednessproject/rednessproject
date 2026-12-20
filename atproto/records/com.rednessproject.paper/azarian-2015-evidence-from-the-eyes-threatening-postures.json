@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence from the eyes: Threatening postures hold attention",
+  "year": 2015,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-015-0942-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth G. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew S. Peterson"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

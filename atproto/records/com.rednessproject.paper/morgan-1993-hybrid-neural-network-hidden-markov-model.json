@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "HYBRID NEURAL NETWORK/HIDDEN MARKOV MODEL SYSTEMS FOR CONTINUOUS SPEECH RECOGNITION",
+  "year": 1993,
+  "venue": "International Journal of Pattern Recognition and Artificial Intelligence",
+  "doi": "10.1142/s0218001493000455",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nelson H. Morgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hervé A. Bourlard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve J. Renals"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Horacio Franco"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

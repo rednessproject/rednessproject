@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pierre-Simon Laplace",
+  "lifespan": "1749–1827",
+  "title": "Mathematician",
+  "bio": {
+    "text": "Described an intellect able to predict the universe from its present state."
+  },
+  "identifiers": {
+    "wikidata": "Q44481",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace"
+  },
+  "external": {
+    "description": "French mathematician and astronomer (1749–1827)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih6mescs7fy6pmgcapyux7a5kkifm5kygnafos4u44ovanl5uveh4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 45610
+    },
+    "author": "Jean-Baptiste Paulin Guérin",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pierre-Simon,_marquis_de_Laplace_(1745-1827)_-_Gu%C3%A9rin.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laplace-1814-philosophical-essay-on-probabilities"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

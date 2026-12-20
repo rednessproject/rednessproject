@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The hippocampus: hub of brain network communication for memory",
+  "year": 2011,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.05.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Paolo Battaglia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karim Benchenane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anton Sirota"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sidney I. Wiener"
+    }
+  ],
+  "citedByCount": 447,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

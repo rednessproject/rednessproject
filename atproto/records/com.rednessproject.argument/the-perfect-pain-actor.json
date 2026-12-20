@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Perfect Pain Actor",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Hilary Putnam, 1963",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could someone perfectly reproduce the behavior associated with pain without feeling pain?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: pain behaviour can occur without pain, so behaviour does not constitute pain."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1963-brains-and-behavior"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

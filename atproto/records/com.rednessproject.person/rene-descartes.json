@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "René Descartes",
+  "lifespan": "1596–1650",
+  "title": "Philosopher",
+  "bio": {
+    "text": "Developed the dream and evil-demon arguments in pursuit of indubitable knowledge.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 24,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evil-demon"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q9191",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+  },
+  "external": {
+    "description": "French philosopher, mathematician, and scientist (1596–1650)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigxkjpcvwcwezgnutitpg6uu346pjt5sg4gscmzaijyeq3ryimqvu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33230
+    },
+    "author": "After Frans Hals",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/descartes-1641-meditations-on-first-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

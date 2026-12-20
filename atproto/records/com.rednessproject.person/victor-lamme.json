@@ -1,0 +1,63 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Victor Lamme",
+  "institution": "University of Amsterdam",
+  "bio": {
+    "text": "Neuroscientist who developed recurrent processing theory, which ties visual consciousness to local recurrent activity in sensory cortex. Theory leader for the first-order side of FOHO.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 56
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 179,
+          "byteEnd": 183
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4013-3687",
+    "openalex": "A5027609044",
+    "googleScholar": "QU5-DJEAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Amsterdam; neuroscience, recurrent processing and consciousness"
+  },
+  "external": {
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 263,
+    "citations": 25809,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2006-towards-a-true-neural-stance-on"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2000-distinct-modes-of-vision-offered-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2006-towards-a-true-neural-stance-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2003-why-visual-attention-and-awareness-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-1995-neurophysiology-of-figure-ground-segregation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelfsema-1998-object-based-attention-in-the-primary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zipser-1996-contextual-modulation-in-primary-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-1998-feedforward-horizontal-and-feedback-processing-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2015-no-report-paradigms-extracting-the-true"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

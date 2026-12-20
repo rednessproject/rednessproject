@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electrophysiology of mammalian thalamic neurones in vitro",
+  "year": 1982,
+  "venue": "Nature",
+  "doi": "10.1038/297406a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henrik Jahnsen"
+    }
+  ],
+  "citedByCount": 768,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

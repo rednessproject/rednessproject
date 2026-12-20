@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness, Accessibility, and the Mesh Between Psychology and Neuroscience",
+  "year": 2007,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x07002786",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "citedByCount": 1365,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Olanzapine versus Placebo and Haloperidol",
+  "year": 1996,
+  "venue": "Neuropsychopharmacology",
+  "doi": "10.1016/0893-133x(95)00069-p",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary D. Tollefson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winston G. Satterlee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd M. Sanger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan H. Hamilton"
+    }
+  ],
+  "citedByCount": 843,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

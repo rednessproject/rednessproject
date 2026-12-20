@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Raymond Tallis",
+  "social": {
+    "x": "ProfRayTallis",
+    "evidence": {
+      "note": "https://x.com/ProfRayTallis (bio: Physician. Philosopher. Political activist.)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q7299177",
+    "openalex": "A5077920199",
+    "wikipedia": "https://en.wikipedia.org/wiki/Raymond_Tallis"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Manchester"
+  },
+  "metrics": {
+    "works": 512,
+    "citations": 9048,
+    "hIndex": 44,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tyson-2006-balance-disability-after-stroke",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hamdy-1996-cortical-topography-of-human-swallowing-musculature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bowen-1999-reasons-for-variability-in-the-reported",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lindley-1992-inappropriate-medication-is-a-major-cause",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallace-1998-age-specific-incidence-and-prevalence-rates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hamdy-1998-recovery-of-swallowing-after-dysphagic-stroke",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tallis-2011-aping-mankind-neuromania-darwinitis-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tyson-2007-sensory-loss-in-hospital-admitted-people"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

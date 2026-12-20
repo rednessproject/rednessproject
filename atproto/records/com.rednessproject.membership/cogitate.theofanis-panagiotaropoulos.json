@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 44,
+  "role": "collaborator (GNW)",
+  "section": "Collaborators",
+  "institution": "Inserm (team page); National and Kapodistrian University of Athens / BRFAA (2025 Nature affiliation)",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Listed as Fanis Panagiotaropoulos on team page"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

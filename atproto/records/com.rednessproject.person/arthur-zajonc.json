@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arthur Zajonc",
+  "identifiers": {
+    "openalex": "A5025944071"
+  },
+  "external": {
+    "institution": "Mind and Life Institute"
+  },
+  "metrics": {
+    "works": 59,
+    "citations": 2037,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barbezat-2014-contemplative-practices-in-higher-education-powerful",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zajonc-2013-contemplative-pedagogy-a-quiet-revolution-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hellmuth-1987-delayed-choice-experiments-in-quantum-interference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zajonc-2006-love-and-knowledge-recovering-the-heart",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/duerr-2003-survey-of-transformative-and-spiritual-dimensions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zajonc-1991-quantum-eraser",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zajonc-2016-contemplation-in-education",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zajonc-1995-catching-the-light-the-entwined-history"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

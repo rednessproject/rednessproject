@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/thupten-jinpa",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mind-and-life-institute",
+  "position": 10,
+  "role": "board chair emeritus",
+  "source": "https://www.mindandlife.org/about/board-of-directors-and-founders",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

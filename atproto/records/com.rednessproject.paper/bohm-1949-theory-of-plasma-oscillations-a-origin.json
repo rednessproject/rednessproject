@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory of Plasma Oscillations. A. Origin of Medium-Like Behavior",
+  "year": 1949,
+  "venue": "Physical Review",
+  "doi": "10.1103/physrev.75.1851",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugene P. Gross"
+    }
+  ],
+  "citedByCount": 795,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

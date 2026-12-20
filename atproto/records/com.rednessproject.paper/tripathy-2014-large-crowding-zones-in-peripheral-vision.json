@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Large crowding zones in peripheral vision for briefly presented stimuli",
+  "year": 2014,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/14.6.11",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harold E. Bedell"
+    }
+  ],
+  "citedByCount": 42,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

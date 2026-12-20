@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Howard Hunt Pattee",
+  "identifiers": {
+    "orcid": "0000-0002-2484-1133",
+    "wikidata": "Q12364080",
+    "openalex": "A5006888069",
+    "googleScholar": "v66_ifEAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Howard_H._Pattee"
+  },
+  "external": {
+    "description": "American biologist",
+    "institution": "Binghamton University"
+  },
+  "metrics": {
+    "works": 108,
+    "citations": 3489,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidyjgfpgq2qrxj3npbskojgkn4s2wu3ti6caowvtxsyftccsqctru"
+      },
+      "mimeType": "image/jpeg",
+      "size": 27525
+    },
+    "author": "Kk",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:HowardPattee08.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-1973-hierarchy-theory-the-challenge-of-complex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-1977-dynamic-and-linguistic-modes-of-complex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-2001-physics-of-symbols-bridging-the-epistemic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-1987-simulations-realizations-and-theories-of-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-1978-complementarity-principle-in-biological-and-social",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pattee-2012-laws-language-and-life-howard-pattees",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/conrad-1970-evolution-experiments-with-an-artificial-ecosystem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cariani-1989-on-the-design-of-devices-with"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

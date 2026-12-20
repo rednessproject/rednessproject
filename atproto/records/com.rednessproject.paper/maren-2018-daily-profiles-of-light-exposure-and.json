@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Daily Profiles of Light Exposure and Evening Use of Light-emitting Devices in Young Adults Complaining of a Delayed Sleep Schedule",
+  "year": 2018,
+  "venue": "Journal of Biological Rhythms",
+  "doi": "10.1177/0748730418757007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Solenne Van der Maren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christophe Moderie"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean Paquet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Véronique Daneault"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Dumont"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

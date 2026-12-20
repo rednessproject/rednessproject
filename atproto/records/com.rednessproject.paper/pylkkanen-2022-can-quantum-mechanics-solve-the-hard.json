@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can quantum mechanics solve the hard problem of consciousness?",
+  "year": 2022,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Basil Hiley, Paavo Pylkkänen"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

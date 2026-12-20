@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adrian Owen",
+  "aliases": [
+    "Adrian M. Owen"
+  ],
+  "title": "Professor of Cognitive Neuroscience",
+  "institution": "Western University",
+  "bio": {
+    "text": "Used fMRI mental imagery to detect covert awareness in unresponsive patients."
+  },
+  "account": "did:plc:lzoyx6qsojsjmfukt6fnf7ep",
+  "social": {
+    "bluesky": "comadork.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5738-3765",
+    "wikidata": "Q4685251",
+    "googleScholar": "wPFn1OsAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adrian_Owen"
+  },
+  "external": {
+    "description": "British neuroscientist and author",
+    "website": "http://www.owenlab.uwo.ca"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigpwsthc3oid63tq5rnxauafuqhlkyw3oh5s2kl67g56awttqw2by"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28096
+    },
+    "author": "Martin.R.Coleman",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Adrianowen.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2006-detecting-awareness-in-the-vegetative-state"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

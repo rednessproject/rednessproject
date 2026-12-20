@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tractatus Theologico-Politicus: Gebhardt Edition (1925). Translated by S. Shirley. Introduction by B.S. Gregory",
+  "year": 1991,
+  "venue": "BRILL eBooks",
+  "doi": "10.1163/9789004451506",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Shirley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brad S. Gregory"
+    }
+  ],
+  "citedByCount": 103,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

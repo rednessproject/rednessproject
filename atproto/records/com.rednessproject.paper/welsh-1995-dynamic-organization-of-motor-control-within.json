@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic organization of motor control within the olivocerebellar system",
+  "year": 1995,
+  "venue": "Nature",
+  "doi": "10.1038/374453a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Patrick Welsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric J. Lang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Izumi Suglhara"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    }
+  ],
+  "citedByCount": 721,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

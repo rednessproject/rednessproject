@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hybrid Information Systems: Who Is in Control?",
+  "year": 2022,
+  "venue": "International Society for the Study of Information Summit (IS4SI Summit)",
+  "doi": "10.3390/proceedings2022081109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-boyd"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

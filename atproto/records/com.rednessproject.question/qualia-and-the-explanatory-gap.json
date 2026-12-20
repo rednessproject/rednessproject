@@ -1,0 +1,64 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Qualia and the explanatory gap",
+  "question": {
+    "text": "Can an objective, physical description exhaust the facts about subjective experience?"
+  },
+  "position": 1,
+  "notes": [
+    {
+      "text": "Mary's Room and Nagel's bat concern the limits of knowledge and perspective; zombies and absent qualia concern the possible separation of experience from physical or functional organization. These are related but importantly distinct challenges.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 11
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 27
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/what-is-it-like-to-be-a-bat"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 77,
+            "byteEnd": 84
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 89,
+            "byteEnd": 102
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

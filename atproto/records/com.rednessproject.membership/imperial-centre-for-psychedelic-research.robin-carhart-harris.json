@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/robin-carhart-harris",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/imperial-centre-for-psychedelic-research",
+  "position": 1,
+  "role": "founding head",
+  "joined": "2019",
+  "source": "https://www.imperial.ac.uk/news/190994/imperial-launches-worlds-first-centre-psychedelics/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

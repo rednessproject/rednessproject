@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Machine Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Hilary Putnam's machine functionalism defines mental states by their causal roles linking inputs, internal states and behavioural outputs, rather than by their physical makeup. Consciousness is then like software running on hardware, so minds could exist in many physical forms and brain structure does not uniquely fix mental states.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1973-meaning-and-reference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1988-why-functionalism-didnt-work",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1975-nature-of-mental-states"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/putnam-s-machine-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

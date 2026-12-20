@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The atman project : a transpersonal view of human development",
+  "year": 1980,
+  "venue": "Theosophical Pub. House eBooks",
+  "openalex": "W1552115348",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ken-wilber"
+    }
+  ],
+  "citedByCount": 266,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Natural State of Subatomic Particles: Implications for Superposition & Quantum Entanglement",
+  "year": 2022,
+  "venue": "Journal of consciousness exploration & research",
+  "openalex": "W7220578010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

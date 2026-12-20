@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fields or firings? Comparing the spike code and the electromagnetic field hypothesis",
+  "year": 2023,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2023.1029715",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tam Hunt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

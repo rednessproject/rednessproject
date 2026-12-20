@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Malet Armstrong",
+  "identifiers": {
+    "wikidata": "Q1173590",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Malet_Armstrong"
+  },
+  "external": {
+    "description": "Australian philosopher (1926-2014)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihji4g7ox2w3wl4ip245jjzla5sql6k4nwwcoxkwoubwc7ihxl6dy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 40891
+    },
+    "author": "Damato",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:DavidMArmstrong.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

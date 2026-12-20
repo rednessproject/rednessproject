@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Transparency of Experience",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "G. E. Moore, 1903",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/g-e-moore"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether introspection reveals properties of experience itself or only the objects apparently experienced."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "Introspection reveals only the objects experienced, not intrinsic qualities of the experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/g-e-moore"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moore-1903-refutation-of-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

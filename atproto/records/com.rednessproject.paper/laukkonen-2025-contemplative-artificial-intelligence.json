@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contemplative Artificial Intelligence",
+  "year": 2025,
+  "venue": "Cross Connect (Southern Cross University)",
+  "doi": "10.48550/arxiv.2504.15125",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fionn Inglis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shamil-chandaria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lars Sandved-Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edmundo Lopez-Sola"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

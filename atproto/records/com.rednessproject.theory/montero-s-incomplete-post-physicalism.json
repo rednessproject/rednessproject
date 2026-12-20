@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Incomplete Post-Physicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Barbara Montero argues that because it is hard to say what being physical means, the mind-body problem should be reframed. Rather than asking how mind fits into a physical world, it should ask how mind fits into a world that is fundamentally non-mental. Consciousness is physical, but the concept of the physical is incomplete, and contrasting mental with non-mental makes the debate clearer.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/barbara-montero"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barbara-montero"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/montero-2009-what-is-the-physical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/montero-1999-body-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/montero-2001-post-physicalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/montero-s-incomplete-post-physicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Universal Critical Dynamics in High Resolution Neuronal Avalanche Data",
+  "year": 2012,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.108.208102",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nir Friedman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shinya Ito"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Braden A. W. Brinkman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Masanori Shimono"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. E. Lee DeVille"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karin A. Dahmen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 575,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

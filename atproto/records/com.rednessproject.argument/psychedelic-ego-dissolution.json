@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Psychedelic Ego Dissolution",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Whether rich experience can persist with a diminished sense of personal identity."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "tests",
+      "claim": "Rich experience can continue while the sense of being a self is greatly reduced."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

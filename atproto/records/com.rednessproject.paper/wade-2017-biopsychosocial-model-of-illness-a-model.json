@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The biopsychosocial model of illness: a model whose time has come",
+  "year": 2017,
+  "venue": "Clinical Rehabilitation",
+  "doi": "10.1177/0269215517709890",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derick T Wade"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    }
+  ],
+  "citedByCount": 1198,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

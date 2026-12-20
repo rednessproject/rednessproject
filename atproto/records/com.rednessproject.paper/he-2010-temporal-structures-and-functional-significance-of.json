@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Temporal Structures and Functional Significance of Scale-free Brain Activity",
+  "year": 2010,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2010.04.020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Martin Zempel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abraham Z. Snyder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcus E. Raichle"
+    }
+  ],
+  "citedByCount": 1095,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

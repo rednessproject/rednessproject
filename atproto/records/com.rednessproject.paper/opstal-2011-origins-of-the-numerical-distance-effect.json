@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The origins of the numerical distance effect: The same–different task",
+  "year": 2011,
+  "venue": "Journal of Cognitive Psychology",
+  "doi": "10.1080/20445911.2011.466796",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Verguts"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rudolf Steiner",
+  "identifiers": {
+    "orcid": "0009-0004-4722-5458",
+    "openalex": "A5022674769"
+  },
+  "external": {
+    "institution": "University of Mannheim"
+  },
+  "metrics": {
+    "works": 1360,
+    "citations": 2267,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1996-foundations-of-human-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1995-intuitive-thinking-as-a-spiritual-path",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1996-education-of-the-child",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1987-einleitungen-zu-goethes-naturwissenschaftlichen-schriften-zugleich",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rnholt-2014-room-for-thinking-the-spatial-dimension",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1982-anthroposophische-menschenerkenntnis-und-medizin-elf-vortrage",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1919-die-kernpunkte-der-sozialen-frage-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1996-education-of-the-child-and-early"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

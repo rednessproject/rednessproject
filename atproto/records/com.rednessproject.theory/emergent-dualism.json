@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Originated by William Hasker, emergent dualism holds that mind is not fundamental but arises when physical systems are organised enough to generate a new nonphysical conscious subject through unknown meta-psychophysical laws, not by direct divine creation. From the unity of consciousness Hasker argues that what emerges is an individual, not a property. Such a soul might outlast the brain, the laws could apply to non-biological systems, and having the physical world produce the soul eases the pairing problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 289,
+          "byteEnd": 295
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/emergent-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

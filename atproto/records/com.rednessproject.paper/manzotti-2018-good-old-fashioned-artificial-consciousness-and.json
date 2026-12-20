@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Good Old-Fashioned Artificial Consciousness and the Intermediate Level Fallacy",
+  "year": 2018,
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2018.00039",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Chella"
+    }
+  ],
+  "citedByCount": 44,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

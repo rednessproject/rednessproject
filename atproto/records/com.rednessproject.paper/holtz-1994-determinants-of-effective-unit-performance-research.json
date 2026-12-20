@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Determinants of Effective Unit Performance: Research on Measuring and Managing Unit Training Readiness.",
+  "year": 1994,
+  "openalex": "W24731208",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert F. Holtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Howard H. McFann"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

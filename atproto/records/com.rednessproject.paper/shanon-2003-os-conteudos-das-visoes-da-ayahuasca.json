@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Os conteúdos das visões da ayahuasca",
+  "year": 2003,
+  "venue": "Mana",
+  "doi": "10.1590/s0104-93132003000200004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

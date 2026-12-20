@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness Explained",
+  "year": 1991,
+  "venue": "Little, Brown",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

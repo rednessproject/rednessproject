@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "True nature of consciousness: solving the biggest mystery of your mind",
+  "year": 2019,
+  "url": "https://www.newscientist.com/article/mg24332480-000-true-nature-of-consciousness-solving-the-biggest-mystery-of-your-mind/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

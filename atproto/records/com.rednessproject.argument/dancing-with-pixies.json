@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Dancing with Pixies",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "J. Mark Bishop, 2002",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether computational accounts of experience risk attributing consciousness to arbitrary physical systems."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: if computation sufficed, any open physical system would implement every mind, which is absurd."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/referential-decoupling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/putnams-computational-triviality-argument",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bishop-2002-dancing-with-pixies-strong-artificial-intelligence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

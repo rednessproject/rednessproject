@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computation theory of cellular automata",
+  "year": 1984,
+  "venue": "Communications in Mathematical Physics",
+  "doi": "10.1007/bf01217347",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "citedByCount": 730,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

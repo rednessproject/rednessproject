@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "SoundSight: a mobile sensory substitution device that sonifies colour, distance, and temperature",
+  "year": 2021,
+  "venue": "Journal on Multimodal User Interfaces",
+  "doi": "10.1007/s12193-021-00376-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giles Hamilton-Fletcher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marianna Obrist"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

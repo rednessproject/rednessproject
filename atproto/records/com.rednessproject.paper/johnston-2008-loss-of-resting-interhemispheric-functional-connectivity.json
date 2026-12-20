@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Loss of Resting Interhemispheric Functional Connectivity after Complete Section of the Corpus Callosum",
+  "year": 2008,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0573-08.2008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M. Johnston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanjeev Vaishnavi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew D. Smyth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dongyang Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Martin Zempel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 332,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

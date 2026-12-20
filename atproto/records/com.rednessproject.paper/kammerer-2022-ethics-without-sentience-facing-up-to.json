@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ethics Without Sentience: Facing Up to the Probable Insignificance of Phenomenal Consciousness",
+  "year": 2022,
+  "venue": "Journal of Consciousness Studies",
+  "doi": "10.53765/20512201.29.3.180",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

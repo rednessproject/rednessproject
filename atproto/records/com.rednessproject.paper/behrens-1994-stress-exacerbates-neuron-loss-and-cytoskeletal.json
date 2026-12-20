@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stress exacerbates neuron loss and cytoskeletal pathology in the hippocampus",
+  "year": 1994,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.14-09-05373.1994",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Becky Stein-Behrens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark P. Mattson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ingrid Chang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M Yeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "citedByCount": 357,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

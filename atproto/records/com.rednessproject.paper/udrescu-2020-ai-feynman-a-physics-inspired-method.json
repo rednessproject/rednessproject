@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI Feynman: A physics-inspired method for symbolic regression",
+  "year": 2020,
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.aay2631",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silviu‐Marian Udrescu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+    }
+  ],
+  "citedByCount": 1884,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

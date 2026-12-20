@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimizing timing and dose of exogenous melatonin administration in neuropsychiatric pediatric populations: a meta-analysis on sleep outcomes",
+  "year": 2025,
+  "venue": "Sleep Medicine Reviews",
+  "doi": "10.1016/j.smrv.2025.102158",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanni Cenerini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Letizia Lo Giudice"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francy Cruz Sanabria"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessio Crippa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

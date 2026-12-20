@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Symposia Papers: Four-Dimensional Objects",
+  "year": 1990,
+  "venue": "Noûs",
+  "doi": "10.2307/2215526",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "citedByCount": 234,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

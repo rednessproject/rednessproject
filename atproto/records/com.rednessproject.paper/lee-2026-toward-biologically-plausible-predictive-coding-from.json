@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward biologically plausible predictive coding:From spiking neurons to cortical microcircuits and cortico-subcortical loops",
+  "year": 2026,
+  "venue": "UvA-DARE (University of Amsterdam)",
+  "openalex": "W7128111432",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

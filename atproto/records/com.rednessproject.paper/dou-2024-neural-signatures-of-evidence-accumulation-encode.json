@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Signatures of Evidence Accumulation Encode Subjective Perceptual Confidence Independent of Performance",
+  "year": 2024,
+  "venue": "Psychological Science",
+  "doi": "10.1177/09567976241246561",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Dou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleymi J. Martinez Arango"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/olenka-graham-castaneda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leopoldo Arellano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Mcintyre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claire Yballa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 44,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

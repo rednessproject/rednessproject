@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceived velocity of moving chromatic gratings",
+  "year": 1984,
+  "venue": "Journal of the Optical Society of America A",
+  "doi": "10.1364/josaa.1.000893",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olga Eizner Favreau"
+    }
+  ],
+  "citedByCount": 421,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "C. D. Broad",
+  "aliases": [
+    "C.D. Broad"
+  ],
+  "lifespan": "1887–1971",
+  "title": "Knightbridge Professor of Moral Philosophy",
+  "institution": "University of Cambridge",
+  "bio": {
+    "text": "English philosopher whose emergentism and 'mathematical archangel' anticipated the explanatory-gap debate.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 79,
+          "byteEnd": 98
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-gap"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q1022453",
+    "openalex": "A5072207737",
+    "wikipedia": "https://en.wikipedia.org/wiki/C._D._Broad"
+  },
+  "external": {
+    "description": "English philosopher (1887–1971)",
+    "institution": "University of Cambridge"
+  },
+  "metrics": {
+    "works": 306,
+    "citations": 3615,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibbfd74nrj2aaz57td4vs46dxlb3nreslnxi4cijylpxzbhwuryku"
+      },
+      "mimeType": "image/jpeg",
+      "size": 108607
+    },
+    "author": "Paul Arthur Schilpp.",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:C._D._Broad_philosopher.png"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1925-mind-and-its-place-in-nature"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1949-relevance-of-psychical-research-to-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1954-emotion-and-sentiment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1971-broads-critical-essays-in-moral-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-2014-five-types-of-ethical-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1945-vii-some-reflections-on-moral-sense",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1918-i-on-the-relation-between-induction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/s-1934-determinism-indeterminism-and-libertarianism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1934-xiii-is-goodness-a-name-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fernando Rosas",
+  "aliases": [
+    "Fernando E. Rosas"
+  ],
+  "title": "Lecturer in Informatics",
+  "institution": "University of Sussex",
+  "bio": {
+    "text": "Researcher at the intersection of complexity science, computational neuroscience and artificial intelligence."
+  },
+  "account": "did:plc:s5cxdmie7r2w6qrsskt7trdz",
+  "social": {
+    "bluesky": "frosas.bsky.social",
+    "x": "_fernando_rosas",
+    "evidence": {
+      "note": "https://x.com/_fernando_rosas (posts his own preprints on causal emergence and the synergistic core, co-authored with Mediano, Seth and Carhart-Harris)",
+      "confidence": "high"
+    },
+    "useXAvatar": true
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7790-6183",
+    "wikidata": "Q92991203",
+    "openalex": "A5020498855",
+    "googleScholar": "OZNAs2wAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user; profile 'Fernando E. Rosas', University of Sussex (also Oxford), emergence and computational neuroscience"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0001-7790-6183)",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 277,
+    "citations": 8889,
+    "hIndex": 49,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azari-2017-ultra-reliable-uav-communication-using-altitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/luppi-2022-synergistic-core-for-human-brain-evolution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosas-2019-quantifying-high-order-interdependencies-via-multivariate",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/timmermann-2021-psychedelics-alter-metaphysical-beliefs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/timmermann-2023-human-brain-effects-of-dmt-assessed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kettner-2021-psychedelic-communitas-intersubjective-experience-during-psychedeli",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azari-2019-cellular-connectivity-for-uavs-network-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosas-2020-reconciling-emergences-an-information-theoretic-approach"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

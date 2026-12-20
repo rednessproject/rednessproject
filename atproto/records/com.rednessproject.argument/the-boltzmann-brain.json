@@ -1,0 +1,61 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Boltzmann Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Lisa Dyson, Matthew Kleban & Leonard Susskind, 2002; Andreas Albrecht & Lorenzo Sorbo, 2004",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 45
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/leonard-susskind"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 53,
+          "byteEnd": 69
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andreas-albrecht"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a momentarily existing brain with fabricated memories could have genuine consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/temporal-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/leonard-susskind",
+    "at://did:web:rednessproject.com/com.rednessproject.person/andreas-albrecht"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dyson-2002-disturbing-implications-of-a-cosmological-constant",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albrecht-2004-can-the-universe-afford-inflation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

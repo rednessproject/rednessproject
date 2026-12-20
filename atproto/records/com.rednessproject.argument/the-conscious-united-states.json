@@ -1,0 +1,109 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Conscious United States",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Eric Schwitzgebel, 2015",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the criteria materialists use to attribute consciousness to animals would also make a nation such as the United States conscious."
+  },
+  "scenario": {
+    "text": "The United States contains hundreds of millions of people exchanging information through speech, writing and electronic networks. As a whole it monitors its environment, responds to threats, represents itself and its interests, and behaves in goal-directed ways. Ask what feature a materialist could point to that makes a rabbit or a hypothetical alien conscious but denies consciousness to the United States."
+  },
+  "conclusion": {
+    "text": "Eric Schwitzgebel argued that the most plausible materialist accounts of consciousness offer no principled ground for denying it to the United States, so materialists should either accept that the United States is probably conscious or accept some other strange conclusion.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "François Kammerer, in How a Materialist Can Deny That the United States Is Probably Conscious (2015), argued that a materialist can consistently resist Eric Schwitzgebel's conclusion.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 18
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 153,
+            "byteEnd": 170
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "argues",
+      "claim": "Yes, possibly: if materialism is true, a group of conscious people may itself be a conscious subject."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Standard materialist criteria for consciousness do not rule out spatially distributed systems built from people."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2015-if-materialism-is-true-the-united"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

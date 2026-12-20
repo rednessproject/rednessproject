@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Calculus of Qualia as Logical Primitives",
+  "kind": "theory",
+  "abbreviation": "CQ",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "The Calculus of Qualia is a formal system that includes non-referential terms, logical primitives that present qualia directly in awareness instead of referring to them. On this approach qualia are irreducible logical primitives, so their intrinsic nature cannot be explained any further."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-merriam"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2022-calculus-of-qualia-9-20-2022",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-2024-beyond-reference-a-calculus-of-qualia"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/merriam-s-calculus-of-qualia-as-logical-primitives"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The membrane potential of rat diaphragm muscle fibres and the effect of denervation.",
+  "year": 1976,
+  "venue": "The Journal of Physiology",
+  "doi": "10.1113/jphysiol.1976.sp011301",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. J. Bray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J. Hawken"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. I. Hubbard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L Wilson"
+    }
+  ],
+  "citedByCount": 87,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

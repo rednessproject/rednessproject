@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Skepticism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Hacker denies that consciousness is a thing, substance or single phenomenon that neuroscience could isolate or explain. The word covers a complex set of capacities and states, including perception, thought, emotion, intention and self-awareness, which he treats as interconnected capacities of whole persons rather than of brain parts.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-2003-philosophical-foundations-of-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-2013-intellectual-powers-a-study-of-human"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hacker-s-skepticism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

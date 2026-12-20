@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Source localization using deep neural networks in a shallow water environment",
+  "year": 2018,
+  "venue": "The Journal of the Acoustical Society of America",
+  "doi": "10.1121/1.5036725",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhaoqiong Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zaixiao Gong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haibin Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonghong Yan"
+    }
+  ],
+  "citedByCount": 151,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

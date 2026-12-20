@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Playful Self-Involution of Divine Consciousness: Sri Aurobindo’s Evolutionary Cosmopsychism and His Response to the Individuation Problem",
+  "year": 2022,
+  "venue": "The Monist",
+  "doi": "10.1093/monist/onab025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-medhananda"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

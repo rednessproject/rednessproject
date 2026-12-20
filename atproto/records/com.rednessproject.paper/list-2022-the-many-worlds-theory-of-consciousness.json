@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The many-worlds theory of consciousness",
+  "year": 2022,
+  "venue": "Noûs",
+  "doi": "10.1111/nous.12408",
+  "openalex": "W3015568360",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+    }
+  ],
+  "citedByCount": 50,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

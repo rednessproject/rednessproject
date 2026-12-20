@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Qualion-Mind Paradigm",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Stephen Arnold Mascari proposes a 'biophysically generated dualism' in which nature equips organisms with a higher-level component to account for mental life. Consciousness comes from qualions, stable microphysical energy structures in the body that show supraphysical mental properties. The brain interacts with these qualions, which produce unified fields of consciousness, enable volition and serve as a physical basis for a modern idea of the soul.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 22
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-arnold-mascari"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-arnold-mascari"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mascari-2016-qualion-hypotheses-some-new-proposals-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mascari-2016-qualion-hypotheses-some-new-proposals-on-2"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mascari-s-qualion-mind-paradigm"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

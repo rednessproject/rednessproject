@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Perturbational Complexity Index",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Adenauer Casali et al., 2013"
+  },
+  "investigates": {
+    "text": "Whether the brain's response to perturbation can indicate its capacity for consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "The complexity of brain responses to magnetic stimulation separates conscious from unconscious states across sleep, anaesthesia and disorders of consciousness."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "tests",
+      "claim": "A measure of causal integration, rather than behaviour, tracks consciousness in unresponsive states."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini",
+    "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi",
+    "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/casali-2013-theoretically-based-index-of-consciousness-independent"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

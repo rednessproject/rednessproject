@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Virtual Machines and Consciousness",
+  "year": 2003,
+  "venue": "Sussex Research Online (University of Sussex)",
+  "openalex": "W2118598655",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaron Sloman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ron-chrisley"
+    }
+  ],
+  "citedByCount": 228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mario Bunge",
+  "identifiers": {
+    "wikidata": "Q708853",
+    "openalex": "A5150460284",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mario_Bunge"
+  },
+  "external": {
+    "description": "Argentine-Canadian philosopher (1919-2020)",
+    "institution": "Universidad de Chile",
+    "website": "https://www.mcgill.ca/philosophy/people/emeritus-faculty/bunge"
+  },
+  "metrics": {
+    "works": 131,
+    "citations": 105,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiasop6nlg7zeukxyaxnxv6mj7pyduutemw24tpy3bi2tyfhsjs47i"
+      },
+      "mimeType": "image/jpeg",
+      "size": 56383
+    },
+    "author": "Prof. Mario Bunge",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:MarioBungesmall.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hatcher-1982-logical-foundations-of-mathematics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1967-structure-and-content-of-a-physical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-2025-kausalitat-geschichte-und-probleme",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1990-des-bons-et-des-mauvais-usages",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drimer-1987-economia-y-filosofia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1966-physics-and-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-2013-materiaux-philosophiques-et-scientifiques-pour-un",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1993-explaining-creativity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Free will without consciousness?",
+  "year": 2022,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2022.03.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/inbal-gur-arie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoni Zion Amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yarden-shir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pamela Hieronymi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Maoz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 68,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

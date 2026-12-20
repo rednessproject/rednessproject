@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Double-Aspect Theory of Information",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "In David Chalmers's proposal, information is ontologically fundamental and has two sides, one physical and one phenomenal. A single information structure is realised physically in a system and, at the same time, as subjective experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 3,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-facing-up-to-the-problem-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind-in-search-of-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chalmers-double-aspect-theory-of-information"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

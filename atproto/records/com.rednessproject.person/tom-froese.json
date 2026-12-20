@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tom Froese",
+  "account": "did:plc:owf27iypzaojvtonotabie5k",
+  "social": {
+    "bluesky": "drtomfroese.bsky.social",
+    "x": "DrTomFroese",
+    "evidence": {
+      "note": "https://groups.oist.jp/ecsu",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9899-5274",
+    "wikidata": "Q56990651",
+    "openalex": "A5041658140",
+    "googleScholar": "uKd8pmUAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "description": "researcher (born 1981)",
+    "institution": "Okinawa Institute of Science and Technology Graduate University",
+    "website": "https://www.oist.jp/research/research-units/ecsu/tom-froese"
+  },
+  "metrics": {
+    "works": 229,
+    "citations": 5769,
+    "hIndex": 41,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/froese-2008-enactive-artificial-intelligence-investigating-the-systemic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/froese-2011-enactive-approach-theoretical-sketches-from-cell",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/froese-2012-extended-body-a-case-study-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaegher-2009-on-the-role-of-social-interaction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taylor-2016-open-ended-evolution-perspectives-from-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/froese-2014-embodied-social-interaction-constitutes-social-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/valencia-2020-what-binds-us-inter-brain-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kirchhoff-2017-where-there-is-life-there-is"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Triple Dissociation of Faces, Bodies, and Objects in Extrastriate Cortex",
+  "year": 2009,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2009.01.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Pitcher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph T. Devlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Walsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brad Duchaine"
+    }
+  ],
+  "citedByCount": 366,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

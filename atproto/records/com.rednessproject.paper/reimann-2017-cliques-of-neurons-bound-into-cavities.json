@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function",
+  "year": 2017,
+  "venue": "Frontiers in Computational Neuroscience",
+  "doi": "10.3389/fncom.2017.00048",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Reimann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Max Nolte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Scolamiero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katharine Turner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rodrigo Perin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giuseppe Chindemi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 497,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

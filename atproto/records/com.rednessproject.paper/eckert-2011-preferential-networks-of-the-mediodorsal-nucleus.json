@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Preferential networks of the mediodorsal nucleus and centromedian–parafascicular complex of the thalamus—A DTI tractography study",
+  "year": 2011,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.21389",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ulf Eckert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Coraline D. Metzger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia E. Buchmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jörn Kaufmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annemarie Osoba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Meng Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 99,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Perceptual Reality Monitoring Theory",
+  "kind": "theory",
+  "abbreviation": "PRM",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Hakwan Lau's Perceptual Reality Monitoring Theory is an empirically based higher-order account of conscious perception. A perception is conscious when a higher-order representation, itself non-conscious, marks a first-order perceptual state as a reliable reflection of the external world. This monitoring of reality status is what makes subjective awareness possible.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-michel"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2019-consciousness-metacognition-perceptual-reality-monitoring",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2019-is-consciousness-a-battle-between-your",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2022-in-consciousness-we-trust-the-cognitive"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lau-s-perceptual-reality-monitoring-theory",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/first-order-higher-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Core systems of number",
+  "year": 2004,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2004.05.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa Feigenson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth S. Spelke"
+    }
+  ],
+  "citedByCount": 3081,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

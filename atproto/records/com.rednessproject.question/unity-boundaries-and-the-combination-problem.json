@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Unity, boundaries and the combination problem",
+  "question": {
+    "text": "What determines where one consciousness ends and another begins?"
+  },
+  "position": 5,
+  "notes": [
+    {
+      "text": "These problems are particularly consequential for panpsychism, cosmopsychism and Integrated Information Theory. The issue is not merely whether consciousness exists, but how consciousness is individuated.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 81,
+            "byteEnd": 110
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

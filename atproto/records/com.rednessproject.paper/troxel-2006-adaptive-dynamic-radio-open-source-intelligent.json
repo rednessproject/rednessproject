@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Adaptive Dynamic Radio Open-source Intelligent Team (ADROIT): Cognitively-controlled Collaboration among SDR Nodes",
+  "year": 2006,
+  "venue": "IEEE Workshop on Networking Technologies for Software Defined Radio Networks (SDR)",
+  "doi": "10.1109/sdr.2006.4286321",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gregory D. Troxel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric Blossom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve Boswell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Armando L. Caro Jr."
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isidro Castiñeyra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Colvin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

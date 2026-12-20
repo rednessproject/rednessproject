@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Physicalism, Not Scientism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Alyssa Ney holds that consciousness should be understood within physicalism, but that the notion of the physical should come from fundamental physics rather than from everyday or outdated ideas. Materialists expect science to eventually explain consciousness as it has other complex phenomena, and disagreement with sceptics is traced to differing standards for what counts as an explanation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2018-physicalism-not-scientistm",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2021-finding-the-physical-in-the-mental"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ney-s-physicalism-not-scientism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

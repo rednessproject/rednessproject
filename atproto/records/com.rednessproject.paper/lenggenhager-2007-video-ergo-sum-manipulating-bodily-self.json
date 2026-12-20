@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Video Ergo Sum: Manipulating Bodily Self-Consciousness",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1143439",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bigna Lenggenhager"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tej Tadi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olaf Blanke"
+    }
+  ],
+  "citedByCount": 1489,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

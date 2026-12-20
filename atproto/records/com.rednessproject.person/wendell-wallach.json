@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wendell Wallach",
+  "identifiers": {
+    "orcid": "0000-0002-3111-2844",
+    "wikidata": "Q107058297",
+    "openalex": "A5044236058",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wendell_Wallach"
+  },
+  "external": {
+    "description": "bioethicist and author",
+    "institution": "Carnegie Council for Ethics in International Affairs"
+  },
+  "metrics": {
+    "works": 63,
+    "citations": 2982,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidoapz7x632veuqwapqbxhcdlqvktxavd6po5xhkocj3v5m2piymi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 13741
+    },
+    "author": "ITU Pictures",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2017_AI_for_Good_Global_Summit_(35153936635).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2009-moral-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/allen-2005-artificial-morality-top-down-bottom-up",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/allen-2006-why-machine-ethics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2007-machine-morality-bottom-up-and-top",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2010-conceptual-and-computational-model-of-moral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2010-robot-minds-and-human-ethics-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2020-moral-machines-from-value-alignment-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wallach-2019-toward-the-agile-and-comprehensive-international"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

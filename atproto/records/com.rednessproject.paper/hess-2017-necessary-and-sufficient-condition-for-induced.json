@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A necessary and sufficient condition for induced model structures",
+  "year": 2017,
+  "venue": "Journal of Topology",
+  "doi": "10.1112/topo.12011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Magdalena Kędziorek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Riehl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brooke E. Shipley"
+    }
+  ],
+  "citedByCount": 107,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

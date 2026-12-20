@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pavlov's typology : recent theoretical and experimental developments from the Laboratory of B.M. Teplov, Institute of Psychology, Moscow",
+  "year": 1964,
+  "venue": "Macmillan eBooks",
+  "openalex": "W1535916949",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-alan-gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H.J. Eysenck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. M. Teplov"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

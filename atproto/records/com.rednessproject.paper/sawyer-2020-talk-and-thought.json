@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Talk and Thought",
+  "year": 2020,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780198801856.003.0018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 68,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Martian Pain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "David Lewis, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could a being with completely different physiology experience the same kind of pain as a human?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Pain may be multiply realised: very different physiology could realise the same pain."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/mad-pain",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1980-mad-pain-and-martian-pain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

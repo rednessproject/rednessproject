@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Moral Parliament Tool for Allocating Healthcare Resources",
+  "year": 2026,
+  "venue": "Bioethics",
+  "doi": "10.1111/bioe.70110",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bob Fischer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arvo-munoz-moran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derek-shiller"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

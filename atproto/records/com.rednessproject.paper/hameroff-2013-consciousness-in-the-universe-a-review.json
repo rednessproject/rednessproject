@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness in the universe: A review of the 'Orch OR' theory",
+  "year": 2013,
+  "venue": "Physics of Life Reviews",
+  "doi": "10.1016/j.plrev.2013.08.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 1811,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

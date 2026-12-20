@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Ventral Striatum in Off-Line Processing: Ensemble Reactivation during Sleep and Modulation by Hippocampal Ripples",
+  "year": 2004,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0575-04.2004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eunjeong Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeroen B. Verheul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Lipa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carol Ann Barnes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce L. McNaughton"
+    }
+  ],
+  "citedByCount": 324,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

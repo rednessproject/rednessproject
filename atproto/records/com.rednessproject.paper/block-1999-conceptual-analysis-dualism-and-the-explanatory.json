@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conceptual Analysis, Dualism, and the Explanatory Gap",
+  "year": 1999,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2998259",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert C. Stalnaker"
+    }
+  ],
+  "citedByCount": 730,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

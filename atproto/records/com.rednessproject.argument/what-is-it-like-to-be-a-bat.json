@@ -1,0 +1,109 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "What Is It Like to Be a Bat?",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Thomas Nagel, 1974",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether objective knowledge of an organism can capture its subjective point of view."
+  },
+  "scenario": {
+    "text": "Bats find their way by echolocation, emitting high-frequency shrieks and perceiving the world through the echoes. Thomas Nagel (1974) points out that even if we knew everything about the bat's nervous system and behaviour, we would not know what it is like for the bat to perceive this way. Imagining ourselves hanging upside down and catching insects only tells us what it would be like for us to behave like a bat.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 114,
+          "byteEnd": 126
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "An organism is conscious if there is something it is like to be that organism. Objective, physical descriptions leave out this subjective character, so present physicalism cannot be shown to be true, even if it is true."
+  },
+  "responses": [
+    {
+      "text": "Ability hypothesis (Laurence Nemirow 1980; David Lewis 1988): what we lack is the ability to imagine and recognise bat experience, not knowledge of a fact that physical science leaves out.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 43,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Knowing versus being acquainted (Paul Churchland 1985): Nagel's argument equivocates between knowing facts and having experiences, so it shows only that knowledge by description differs from acquaintance.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 56,
+            "byteEnd": 61
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Neuroethology of the bat (Kathleen Akins, 'What Is It Like to Be Boring and Myopic?', 1993): detailed study of bat echolocation suggests much of the bat's processing may not support a point of view at all, so what science reveals can correct our assumptions about bat experience."
+    },
+    {
+      "text": "Grammatical critique (P. M. S. Hacker, 'Is There Anything It Is Like to Be a Bat?', 2002): the phrase 'what it is like' is a misuse of language that does not pick out a distinctive property of experience."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: objective description leaves out the subjective point of view."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1974-what-is-it-like-to-be"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

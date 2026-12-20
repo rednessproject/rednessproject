@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/adria-moret",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/digital-consciousness-model",
+  "position": 4,
+  "role": "author",
+  "section": "AI Cognition Initiative",
+  "institution": "Rethink Priorities",
+  "joined": "2026",
+  "source": "https://arxiv.org/abs/2601.17060",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Epiphenomenalism (Materialism)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Epiphenomenalism says brain processes fully produce conscious states, yet those states have no effects; behaviour is driven by physical causes alone, so experience is causally idle, like foam riding on a wave. T. H. Huxley stated the view in 1874, calling animals and humans conscious automata, and David Chalmers treats it as unrefuted though unattractive. It respects the causal closure of physics but faces objections from evolution and self-knowledge.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 210,
+          "byteEnd": 222
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 299,
+          "byteEnd": 313
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/epiphenomenalism-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

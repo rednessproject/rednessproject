@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lagrangian theory of structure formation in relativistic cosmology. IV. Lagrangian approach to gravitational waves",
+  "year": 2017,
+  "venue": "Physical review. D/Physical review. D.",
+  "doi": "10.1103/physrevd.96.123538",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Buchert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Wiegand"
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decreased but diverse activity of cortical and thalamic neurons in consciousness-impairing rodent absence seizures",
+  "year": 2023,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-022-35535-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cian P. McCafferty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Fredrick Gruenbaum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renee Tung"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jing‐Jing Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xinyuan Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Salvino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 58,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

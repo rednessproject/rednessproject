@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Back to the future: Autobiographical planning and the functionality of mind-wandering",
+  "year": 2011,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2011.08.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Smallwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 716,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EMOTION AND SENTIMENT",
+  "year": 1954,
+  "venue": "Journal of Aesthetics and Art Criticism",
+  "doi": "10.1111/1540_6245.jaac13.2.0203",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+    }
+  ],
+  "citedByCount": 111,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

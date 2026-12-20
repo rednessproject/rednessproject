@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Color-consciousness conceptualism",
+  "year": 2011,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2010.11.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

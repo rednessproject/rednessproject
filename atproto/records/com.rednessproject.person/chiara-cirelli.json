@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Chiara Cirelli",
+  "institution": "University of Wisconsin",
+  "identifiers": {
+    "orcid": "0000-0003-2563-677X",
+    "openalex": "A5024483689"
+  },
+  "external": {
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 271,
+    "citations": 32002,
+    "hIndex": 82,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2014-sleep-and-the-price-of-plasticity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2005-sleep-function-and-synaptic-homeostasis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2003-sleep-and-synaptic-homeostasis-a-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shaw-2000-correlates-of-sleep-and-waking-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nir-2011-regional-slow-waves-and-spindles-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vyazovskiy-2011-local-sleep-in-awake-rats",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vyazovskiy-2008-molecular-and-electrophysiological-evidence-for-net",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cirelli-2008-is-sleep-essential"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

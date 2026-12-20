@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Acharya Prashant",
+  "social": {
+    "x": "Advait_Prashant"
+  },
+  "identifiers": {
+    "wikidata": "Q108069832"
+  },
+  "external": {
+    "description": "Indian spiritual educator, social reformer, philosopher, author, poet, and public speaker",
+    "website": "https://acharyaprashant.org/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiemn2fsat326klts6juqrxkgic3sjqygxmkqtcdrtfpb7wjijkejm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 21536
+    },
+    "author": "PrashantAdvait Foundation",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Acharya_Prashant_in_an_Interview.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

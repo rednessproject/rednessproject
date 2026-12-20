@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory and Applications of Cellular Automata",
+  "year": 1986,
+  "openalex": "W284492748",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "citedByCount": 1641,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

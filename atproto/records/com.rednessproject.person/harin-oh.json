@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Harin Oh",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0009-0003-2706-6333",
+    "openalex": "A5026485687"
+  },
+  "external": {
+    "institution": "Seoul National University"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 144,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hwang-2021-thalamic-connectivity-system-across-psychiatric-disorders",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2022-large-scale-thalamocortical-triple-network-dysconnectivities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2024-in-vivo-reactive-astrocyte-imaging-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/choe-2024-mri-textural-plasticity-in-limbic-gray",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/balachander-2026-regional-cerebellar-volumetrics-in-obsessive-compulsive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saraiva-2026-regional-functional-and-transcriptomic-decoding-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/choi-2026-reactive-astrocytes-and-network-functional-connectivity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oh-2026-serial-qeeg-as-a-neurophysiological-profiling"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

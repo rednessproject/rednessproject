@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gyula Kovacs",
+  "title": "Replication lead, Experiment 3",
+  "institution": "Friedrich Schiller University Jena",
+  "bio": {
+    "text": "Cognitive neuroscientist in Jena leading the replication of INTREPID's motion-induced blindness experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 60,
+          "byteEnd": 68
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 71,
+          "byteEnd": 95
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/motion-induced-blindness"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2944-6607",
+    "wikidata": "Q99593115",
+    "openalex": "A5043749931",
+    "googleScholar": "xTXqqyIAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "psychologist",
+    "institution": "Friedrich Schiller University Jena"
+  },
+  "metrics": {
+    "works": 125,
+    "citations": 4372,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2025-role-of-active-inference-in-conscious"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saxe-2004-region-of-right-posterior-superior-temporal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kovacs-2005-electrophysiological-correlates-of-visual-adaptation-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagy-2012-lateral-occipital-cortex-in-the-face",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grotheer-2016-can-predictive-coding-explain-repetition-suppression",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kovacs-2007-neural-correlates-of-visually-induced-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ambrus-2020-when-less-is-more-enhanced-statistical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grotheer-2016-neuroimaging-evidence-of-a-bilateral-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grotheer-2014-repetition-probability-effects-depend-on-prior"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

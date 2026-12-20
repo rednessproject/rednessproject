@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Low frequency transcranial electrical stimulation does not entrain sleep rhythms measured by human intracranial recordings",
+  "year": 2017,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-017-01045-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Belen Lafon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-henin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yu Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Friedman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Thesen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 233,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

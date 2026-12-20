@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A multi-modal parcellation of human cerebral cortex",
+  "year": 2016,
+  "venue": "Nature",
+  "doi": "10.1038/nature18933",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew F. Glasser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy S. Coalson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emma C. Robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carl D. Hacker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John W. Harwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5675,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

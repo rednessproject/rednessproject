@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Craig Chapman",
+  "institution": "University of Alberta",
+  "identifiers": {
+    "orcid": "0009-0008-8492-7394",
+    "openalex": "A5061701907"
+  },
+  "external": {
+    "institution": "University of Alberta"
+  },
+  "metrics": {
+    "works": 81,
+    "citations": 4193,
+    "hIndex": 28,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hommel-2019-no-one-knows-what-attention-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallivan-2018-decision-making-in-sensorimotor-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallivan-2014-three-dimensional-reach-trajectories-as-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chapman-2010-reaching-for-the-unknown-multiple-target",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wispinski-2018-models-movements-and-minds-bridging-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallivan-2015-action-plan-co-optimization-reveals-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chapman-2004-effect-of-disrupting-the-human-magnocellular",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallivan-2013-activity-patterns-in-the-category-selective"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

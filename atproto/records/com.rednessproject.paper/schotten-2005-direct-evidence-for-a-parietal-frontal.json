@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Direct Evidence for a Parietal-Frontal Pathway Subserving Spatial Awareness in Humans",
+  "year": 2005,
+  "venue": "Science",
+  "doi": "10.1126/science.1116251",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Thiebaut de Schotten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marika Urbanski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugues Duffau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emmanuelle Volle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Lévy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruno Dubois"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 724,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

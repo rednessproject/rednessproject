@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic predictions: Oscillations and synchrony in top–down processing",
+  "year": 2001,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/35094565",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Karl Engel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Fries"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 3940,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

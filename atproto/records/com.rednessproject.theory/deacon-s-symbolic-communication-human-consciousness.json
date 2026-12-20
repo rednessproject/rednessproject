@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Symbolic Communication (Human Consciousness)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Terrence Deacon holds that consciousness in general developed along with brains in animals that steer movement using distance senses like vision, because of the prediction these require and allow. In humans, symbolic communication has reshaped this consciousness into a virtual awareness oriented toward seeking meaning.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-deacon"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-deacon"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deacon-1998-symbolic-species-the-co-evolution-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/deacon-s-symbolic-communication-human-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

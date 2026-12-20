@@ -1,0 +1,196 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Gradual Neuron Replacement",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Zenon Pylyshyn, 1980; David Chalmers, 1995",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 36
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether consciousness survives replacing biological neurons with functionally equivalent artificial components."
+  },
+  "scenario": {
+    "text": "A person's neurons are replaced one at a time by artificial devices that reproduce each neuron's input-output behaviour exactly. The person stays awake throughout and keeps talking about what they see and feel. In the end the brain contains no biological neurons, yet behaves as before. Zenon Pylyshyn (1980) raised the case against John Searle, and Hans Moravec (1988) and David Chalmers (1995, 2010) developed it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 287,
+          "byteEnd": 301
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 333,
+          "byteEnd": 344
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 350,
+          "byteEnd": 362
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hans-moravec"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 374,
+          "byteEnd": 388
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Proponents argue that since there is no plausible point at which consciousness would vanish, it survives the replacement, and so consciousness depends on functional organisation rather than biological material."
+  },
+  "responses": [
+    {
+      "text": "Biological naturalism (John Searle 1980, 1992): consciousness is caused by specific biological causal powers of brains, so it might shrink or vanish during replacement while behaviour is preserved.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 23,
+            "byteEnd": 34
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Fading qualia and dancing qualia (David Chalmers 1995): consciousness cannot fade or flip unnoticed in a functionally identical rational system, so it is preserved.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 13
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 18,
+            "byteEnd": 32
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 34,
+            "byteEnd": 48
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Uploading and survival (David Chalmers, 'The Singularity: A Philosophical Analysis', 2010): gradual replacement is the form of uploading most likely to preserve both consciousness and personal identity, though identity is less certain than consciousness.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 24,
+            "byteEnd": 38
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Yes, organisation: if functional organisation is preserved, consciousness survives replacing neurons with artificial parts."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour",
+    "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn",
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1980-causal-power-of-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-absent-qualia-fading-qualia-dancing-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

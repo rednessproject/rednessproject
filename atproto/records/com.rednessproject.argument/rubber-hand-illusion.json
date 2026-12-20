@@ -1,0 +1,105 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Rubber Hand Illusion",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Matthew Botvinick & Jonathan Cohen, 1998",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Manipulation of experienced body ownership."
+  },
+  "scenario": {
+    "text": "A participant's real hand is hidden behind a screen while a life-sized rubber hand is placed in front of them. An experimenter strokes the real hand and the rubber hand with brushes at the same time. After a minute or so, many people report feeling the touch on the rubber hand and feeling that it is their own hand (Matthew Botvinick and Jonathan Cohen 1998).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 317,
+          "byteEnd": 334
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "The experience of which body parts are one's own is built by the brain from the correlation of vision and touch and can be changed within minutes."
+  },
+  "responses": [
+    {
+      "text": "Physiological markers (K. C. Armel and V. S. Ramachandran 2003): threatening the rubber hand produces a skin conductance response, which suggests the illusion is more than a verbal report.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 39,
+            "byteEnd": 57
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Premotor integration (H. Henrik Ehrsson, Charles Spence and Richard Passingham 2004): fMRI activity in ventral premotor cortex tracked the strength of the feeling of ownership.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 25,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Top-down body model (Manos Tsakiris and Patrick Haggard 2005): the illusion fails for objects that do not look like hands or are rotated implausibly, so ownership depends on a stored body model as well as synchronous input."
+    },
+    {
+      "text": "Suggestion critique (Peter Lush and colleagues 2020): individual differences in responsiveness to imaginative suggestion predict the strength of the reported illusion, raising the possibility that demand characteristics and expectation contribute to it."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "tests",
+      "claim": "Synchronous stroking makes a rubber hand feel like one's own, so body ownership is built from correlated sensory signals."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/botvinick-1998-rubber-hands-feel-touch-that-eyes"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

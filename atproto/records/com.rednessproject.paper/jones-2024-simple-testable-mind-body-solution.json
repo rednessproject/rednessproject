@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A simple, testable mind–body solution?",
+  "year": 2024,
+  "doi": "10.53765/20512201.31.1.051",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

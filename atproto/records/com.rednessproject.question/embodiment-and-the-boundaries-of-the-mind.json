@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Embodiment and the boundaries of the mind",
+  "question": {
+    "text": "Must consciousness be confined to the brain, or can the body and environment constitute parts of it?"
+  },
+  "position": 11,
+  "notes": [
+    {
+      "text": "The last few are especially interesting because technological advances make approximations of these scenarios increasingly realizable."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

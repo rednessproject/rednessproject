@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The impossibility of moral responsibility",
+  "year": 1994,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/bf00989879",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/galen-strawson"
+    }
+  ],
+  "citedByCount": 955,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

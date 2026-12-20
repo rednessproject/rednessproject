@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Temporal dynamics between the whisker sensorimotor cortex and the olivocerebellar module in awake mice",
+  "year": 2026,
+  "venue": "Frontiers in Cellular Neuroscience",
+  "doi": "10.3389/fncel.2026.1781469",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Caballero Tapia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Javier Márquez‐Ruiz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. M. Cebolla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. Ris"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond Vision: Response of the Mouse Visual Cortex to Multimodal Stimulation",
+  "year": 2025,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.70225",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Caballero Tapia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lut Arckens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurence Ris"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

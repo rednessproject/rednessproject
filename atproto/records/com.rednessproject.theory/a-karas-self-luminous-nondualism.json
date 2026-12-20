@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Luminous Nondualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Śaṅkara holds that pure, self-luminous consciousness is ultimate reality and that the true self is identical with Brahman. Consciousness reveals itself without a second awareness, so it is never an object or product, while perceptions, thoughts and feelings belong to the mind, an insentient subtle-material instrument. It appears as an individual witness only by reflection in the mind; analysis of waking, dream and deep sleep is used to show awareness without content, and liberation is knowing one has always been Brahman.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sankara"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sankara"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/a-karas-self-luminous-nondualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

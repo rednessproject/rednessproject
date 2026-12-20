@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Adaptive Resonance Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Stephen Grossberg's Adaptive Resonance Theory holds that all conscious states are resonant states. When bottom-up input matches top-down expectations, a feedback loop settles into a stable resonance that ties together attention, learning, recognition and prediction. Only resonances involving feature-level representations such as colour or shape become conscious, and mind is treated as an activity rather than a thing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-2019-resonant-brain-how-attentive-conscious-seeing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-2013-adaptive-resonance-theory-how-a-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grossberg-2021-conscious-mind-resonant-brain-how-each"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/grossberg-s-adaptive-resonance-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

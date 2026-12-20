@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clinical presentation of chronic traumatic encephalopathy",
+  "year": 2013,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.0b013e3182a55f7f",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Stern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Hamed Daneshvar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine M. Baugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel R. Seichepine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip H. Montenigro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Riley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 615,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

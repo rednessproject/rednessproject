@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/monique-smulders",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 56,
+  "role": "research assistant",
+  "section": "Alumni (fMRI, Donders)",
+  "institution": "Donders Institute",
+  "joined": "2021",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "May 2021 - Jan 2022"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

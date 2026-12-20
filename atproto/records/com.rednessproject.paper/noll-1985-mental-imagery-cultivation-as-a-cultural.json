@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mental Imagery Cultivation as a Cultural Phenomenon: The Role of Visions in Shamanism [and Comments and Reply]",
+  "year": 1985,
+  "venue": "Current Anthropology",
+  "doi": "10.1086/203305",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Noll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeanne Achterberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erika E. Bourguignon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonard George"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J. Harner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lauri Honko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 206,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

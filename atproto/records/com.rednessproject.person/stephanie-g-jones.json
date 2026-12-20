@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephanie G. Jones",
+  "social": {
+    "x": "StephanieJ_DC"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3034-3015",
+    "wikidata": "Q7608307",
+    "openalex": "A5087584357",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_J._Jones"
+  },
+  "external": {
+    "description": "American legal scholar",
+    "institution": "University of Wisconsin–Madison",
+    "website": "https://dreamslab.psychiatry.wisc.edu/"
+  },
+  "metrics": {
+    "works": 29,
+    "citations": 380,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigmv4pcqajevluo7fgfyhl4lwbozxm2z7wq57ec436toium4uan5m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 25500
+    },
+    "author": "Simplejustice (talk)",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SJJ_Headshot_Wikipedia.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2015-circadian-disruption-in-psychiatric-disorders",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2014-regional-reductions-in-sleep-electroencephalography-power",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/valomon-2021-high-density-electroencephalography-study-reveals-abnormal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2010-seasonal-influences-on-sleep-and-executive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/castelnovo-2023-origin-synchronization-and-propagation-of-sleep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciliento-2023-prevalence-and-localization-of-nocturnal-epileptiform",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schaeffer-2026-enhancement-of-sleep-slow-wave-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2021-sleep-and-emotion-processing-in-paediatric"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

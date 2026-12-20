@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The illusion of conscious experience",
+  "year": 2019,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-018-02071-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+    }
+  ],
+  "citedByCount": 117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

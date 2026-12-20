@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of moral goodness and moral beauty judgments",
+  "year": 2019,
+  "venue": "Brain Research",
+  "doi": "10.1016/j.brainres.2019.146534",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qiuping Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xuan-cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiabao Lin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xuchu Weng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lei Mo"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

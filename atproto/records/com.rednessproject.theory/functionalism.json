@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Functionalism in the philosophy of mind holds that what makes something a mental state is the role it plays, meaning its activities, outputs and results, and not the material it is made of. On this view the medium that carries out the function is not what counts."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

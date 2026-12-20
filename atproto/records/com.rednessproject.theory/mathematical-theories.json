@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mathematical Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "This section covers mathematical approaches to consciousness. One approach uses increasingly rigorous methods, models and simulations to describe and explain the structure, level, content and dynamics of conscious experience; the entry frames this as the first of two ways mathematics can apply."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/mathematical-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

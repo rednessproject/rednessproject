@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Approach to Gravitational Radiation by a Method of Spin Coefficients",
+  "year": 1962,
+  "venue": "Journal of Mathematical Physics",
+  "doi": "10.1063/1.1724257",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ezra Ted Newman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 3212,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

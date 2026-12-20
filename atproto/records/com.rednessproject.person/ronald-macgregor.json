@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ronald MacGregor",
+  "identifiers": {
+    "openalex": "A5066803952"
+  },
+  "external": {
+    "institution": "University of Colorado Boulder"
+  },
+  "metrics": {
+    "works": 103,
+    "citations": 928,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1987-neural-and-brain-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1977-neural-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1974-model-for-repetitive-firing-in-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1978-computer-simulation-of-diffusely-connected-neuronal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1975-pressure-vessel-model-for-nerve-compression",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flach-1996-sensory-gating-in-a-computer-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-1968-model-for-responses-to-activation-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-2008-consciousness-and-the-structure-of-matter"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

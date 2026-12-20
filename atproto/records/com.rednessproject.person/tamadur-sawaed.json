@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tamadur Sawaed",
+  "title": "MA student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Interested in consciousness, semantic representations and meaning formation."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

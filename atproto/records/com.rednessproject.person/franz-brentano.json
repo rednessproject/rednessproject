@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Franz Brentano",
+  "identifiers": {
+    "wikidata": "Q57196",
+    "wikipedia": "https://en.wikipedia.org/wiki/Franz_Brentano"
+  },
+  "external": {
+    "description": "German philosopher and psychologist as well as refounder of the theory of intentionality (1838–1917)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiek6b5bqdmdaqtbvxgnshdc3xccwdg7soz2xuayt6jlfvb36fobdi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 71191
+    },
+    "author": "user:svencb",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Franz_Brentano.jpeg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

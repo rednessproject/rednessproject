@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Morphological Changes in Dendritic Spines Associated with Long-Term Synaptic Plasticity",
+  "year": 2001,
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev.neuro.24.1.1071",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-yuste"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tobias Bonhoeffer"
+    }
+  ],
+  "citedByCount": 1501,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

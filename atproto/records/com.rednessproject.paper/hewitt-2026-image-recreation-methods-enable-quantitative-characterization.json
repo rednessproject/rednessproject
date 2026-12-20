@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Image Recreation Methods Enable Quantitative Characterization of Geometric Visual Hallucinations",
+  "year": 2026,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/2gtsy_v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/trevor-hewitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ethan J. Grove"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

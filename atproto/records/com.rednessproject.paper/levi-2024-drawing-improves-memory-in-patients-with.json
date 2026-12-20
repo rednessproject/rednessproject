@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Drawing improves memory in patients with hippocampal damage",
+  "year": 2024,
+  "venue": "Memory & Cognition",
+  "doi": "10.3758/s13421-023-01505-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Pugsley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Myra A. Fernandes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary R. Turner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Asaf Gilboa"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

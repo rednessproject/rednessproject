@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Eclectic Soul and Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Theosophy combines esoteric ideas from Eastern and Western religions and presents itself as the 'Divine Wisdom' underlying all religions and philosophies. Soul and consciousness are central doctrines and are treated as universal and fundamental. Humans have animal, human and spiritual soul aspects, each tied to a different plane of existence."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edi-bilimoria"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/edi-edi-bilimoria-https-edibilimoriacomgoogle-scholar"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/theosophy-s-eclectic-soul-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

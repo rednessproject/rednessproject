@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Artificial Morality: Top-down, Bottom-up, and Hybrid Approaches",
+  "year": 2005,
+  "venue": "Ethics and Information Technology",
+  "doi": "10.1007/s10676-006-0004-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iva Smit"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    }
+  ],
+  "citedByCount": 478,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

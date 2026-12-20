@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Political Orientations Are Correlated with Brain Structure in Young Adults",
+  "year": 2011,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2011.03.017",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ryota-kanai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Feilden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Firth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geraint E. Rees"
+    }
+  ],
+  "citedByCount": 578,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

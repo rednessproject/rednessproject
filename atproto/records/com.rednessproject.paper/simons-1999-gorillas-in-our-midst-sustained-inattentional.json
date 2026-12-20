@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+  "year": 1999,
+  "venue": "Perception",
+  "doi": "10.1068/p281059",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Chabris"
+    }
+  ],
+  "citedByCount": 3994,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

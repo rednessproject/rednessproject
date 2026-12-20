@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On The Language Instinct",
+  "year": 1994,
+  "venue": "PsycEXTRA Dataset",
+  "doi": "10.1037/e412952005-009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    }
+  ],
+  "citedByCount": 4389,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

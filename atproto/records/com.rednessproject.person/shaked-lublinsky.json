@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shaked Lublinsky",
+  "identifiers": {
+    "orcid": "0009-0002-1006-1627",
+    "openalex": "A5116051304"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 1,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lublinsky-2026-increasing-power-for-detecting-awareness-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lublinsky-2026-individual-differences-in-eye-movements-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lublinsky-2025-unconscious-processing-of-naturalistic-scenes-revealed"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

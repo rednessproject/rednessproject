@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Deaf Scientist",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Howard Robinson, 1982",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/howard-robinson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether knowing all the physical facts about hearing conveys what sound feels like."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: complete physical knowledge of hearing leaves out what sound is like."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/howard-robinson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-1982-matter-and-sense"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

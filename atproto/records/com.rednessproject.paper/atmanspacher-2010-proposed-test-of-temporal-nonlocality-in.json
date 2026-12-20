@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A proposed test of temporal nonlocality in bistable perception",
+  "year": 2010,
+  "venue": "Journal of Mathematical Psychology",
+  "doi": "10.1016/j.jmp.2009.12.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Filk"
+    }
+  ],
+  "citedByCount": 134,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

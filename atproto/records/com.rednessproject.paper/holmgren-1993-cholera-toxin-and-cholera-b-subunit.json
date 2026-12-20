@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cholera toxin and cholera B subunit as oral—mucosal adjuvant and antigen vector systems",
+  "year": 1993,
+  "venue": "Vaccine",
+  "doi": "10.1016/0264-410x(93)90039-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nils Yngve Lycke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cecil C. Czerkinsky"
+    }
+  ],
+  "citedByCount": 374,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

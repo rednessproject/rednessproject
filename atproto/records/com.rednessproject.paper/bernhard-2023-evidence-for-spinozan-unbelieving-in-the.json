@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for Spinozan “Unbelieving” in the Right Inferior Prefrontal Cortex",
+  "year": 2023,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_01964",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Regan Marjorie Bernhard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Frankland"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beau Sievers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua D. Greene"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

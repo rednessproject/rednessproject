@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lenore Blum",
+  "account": "did:plc:d7lbga5mpfoz3pqkfg7zcmo4",
+  "social": {
+    "bluesky": "lenoreblum.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1541-1294",
+    "wikidata": "Q93004",
+    "openalex": "A5073359845",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lenore_Blum"
+  },
+  "external": {
+    "description": "American computer scientist and mathematician (1942-)",
+    "institution": "Carnegie Mellon University",
+    "website": "http://www.cs.cmu.edu/~lblum/"
+  },
+  "metrics": {
+    "works": 85,
+    "citations": 5856,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigsyuivjbzylmflnrmfk7rtfwji2j24ouydhy4tmywnayvvvmtel4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38930
+    },
+    "author": "George Bergman",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lenore_Blum_1998_(facecrop).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1998-complexity-and-real-computation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1989-on-a-theory-of-computation-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1986-simple-unpredictable-pseudo-random-number-generator",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1975-toward-a-mathematical-theory-of-inductive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1998-complexity-and-real-computation-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2022-theory-of-consciousness-from-a-theoretical-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1983-comparison-of-two-pseudo-random-number",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2007-cs4hs-an-outreach-program-for-high"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

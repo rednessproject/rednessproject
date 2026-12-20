@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Large scale screening of neural signatures of consciousness in patients in a vegetative or minimally conscious state",
+  "year": 2014,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awu141",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Diego Sitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Rémi King"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Imen El Karoui"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-rohaut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frédéric Faugeras"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandre Gramfort"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 706,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

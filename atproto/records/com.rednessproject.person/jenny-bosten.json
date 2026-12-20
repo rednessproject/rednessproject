@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jenny Bosten",
+  "identifiers": {
+    "orcid": "0000-0001-8944-0990",
+    "wikidata": "Q59687890",
+    "openalex": "A5062313576"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0001-8944-0990",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 107,
+    "citations": 2286,
+    "hIndex": 27,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bargary-2017-individual-differences-in-human-eye-movements",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/skelton-2017-biological-origins-of-color-categorization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jordan-2010-dimensionality-of-color-vision-in-carriers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mollon-2017-individual-differences-in-visual-science-what",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/verhallen-2017-general-and-specific-factors-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bosten-2015-population-study-of-binocular-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bosten-2005-multidimensional-scaling-reveals-a-color-dimension",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennock-2022-color-biased-regions-in-the-ventral"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EASE: Examination of Anomalous Self-Experience",
+  "year": 2005,
+  "venue": "Psychopathology",
+  "doi": "10.1159/000088441",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josef Parnas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Møller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tilo T. J. Kircher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jørgen Thalbitzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lennart Jansson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Handest"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1066,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

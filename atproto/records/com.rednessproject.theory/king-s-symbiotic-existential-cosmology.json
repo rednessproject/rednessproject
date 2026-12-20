@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Symbiotic Existential Cosmology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Chris King's cosmology treats subjective consciousness and the physical universe as irreducible, asymmetric and complementary partners that interact. Life is seen as a symbiotic, biosphere-wide culmination of a mature universe. Consciousness is said to take part in causal intention and acausal anticipation through physically indeterminate phase-transition states, which King offers as the reason evolution kept subjective consciousness rather than purely computational biology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/chris-king"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 372,
+          "byteEnd": 376
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/chris-king"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-king"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/king-2021-symbiotic-existential-cosmology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/king-2026-towards-a-unified-theory-of-subjective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/king-1978-unified-field-theories-and-the-origin"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/king-s-symbiotic-existential-cosmology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

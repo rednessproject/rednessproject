@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A hierarchical bayesian model of invariant pattern recognition in the visual cortex",
+  "year": 2006,
+  "venue": "International Joint Conference on Neural Networks (IJCNN)",
+  "doi": "10.1109/ijcnn.2005.1556155",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dileep George"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    }
+  ],
+  "citedByCount": 247,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

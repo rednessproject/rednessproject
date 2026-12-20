@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Morphological and semantic regularities in the lexicon",
+  "year": 1975,
+  "venue": "Language",
+  "doi": "10.2307/412891",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1158,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

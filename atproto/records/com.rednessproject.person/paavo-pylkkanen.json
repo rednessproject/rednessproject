@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paavo Pylkkänen",
+  "identifiers": {
+    "orcid": "0000-0001-7838-8293",
+    "wikidata": "Q11034616",
+    "openalex": "A5032215341",
+    "googleScholar": "kbJBFeYAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paavo_Pylkk%C3%A4nen"
+  },
+  "external": {
+    "description": "Finnish philosopher",
+    "institution": "Research Council of Finland",
+    "website": "https://researchportal.helsinki.fi/en/persons/52057986-2076-449d-977f-3a6ff000a9ec"
+  },
+  "metrics": {
+    "works": 60,
+    "citations": 459,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2006-mind-matter-and-the-implicate-order",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiley-2005-can-mind-affect-matter-via-active",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2015-bohms-approach-and-individuality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/walleczek-2019-emergent-quantum-mechanics-david-bohm-centennial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2017-is-there-room-in-quantum-ontology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2018-quantum-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2004-10-can-quantum-analogies-help-us",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2010-implications-of-bohmian-quantum-ontology-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An interhemispheric frontoparietal network supports hypnotic states",
+  "year": 2024,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2024.05.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-niedernhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aninka Charlotte Schroeder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Céline Lercher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mike Brügger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nuno M.P. de Matos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valdas Noreika"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

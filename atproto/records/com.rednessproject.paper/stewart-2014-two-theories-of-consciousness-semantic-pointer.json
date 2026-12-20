@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Two theories of consciousness: Semantic pointer competition vs. information integration.",
+  "year": 2014,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25160821/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Thagard, T.C. Stewart"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

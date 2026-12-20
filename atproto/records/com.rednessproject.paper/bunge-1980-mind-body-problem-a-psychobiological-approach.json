@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Mind-Body Problem: A Psychobiological Approach",
+  "year": 1980,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

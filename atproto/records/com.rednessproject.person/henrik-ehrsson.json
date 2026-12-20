@@ -1,0 +1,65 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Henrik Ehrsson",
+  "title": "Professor of Neuroscience",
+  "institution": "Karolinska Institutet",
+  "bio": {
+    "text": "Studies bodily self-consciousness with the out-of-body illusion and the body-swap illusion.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 63
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/out-of-body-illusion"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 90
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/body-swap-illusion"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2333-345X",
+    "wikidata": "Q91321293",
+    "openalex": "A5068928644"
+  },
+  "external": {
+    "description": "professor in neuroscience",
+    "institution": "Karolinska Institutet"
+  },
+  "metrics": {
+    "works": 215,
+    "citations": 22826,
+    "hIndex": 73,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2007-experimental-induction-of-out-of-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petkova-2008-if-i-were-you-perceptual-illusion"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2004-thats-my-hand-activity-in-premotor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petkova-2008-if-i-were-you-perceptual-illusion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2007-experimental-induction-of-out-of-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2005-touching-a-rubber-hand-feeling-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kalckert-2012-moving-a-rubber-hand-that-feels",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2003-imagery-of-voluntary-movement-of-fingers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ehrsson-2000-cortical-activity-in-precision-versus-power",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/makin-2008-on-the-other-hand-dummy-hands"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

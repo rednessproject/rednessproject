@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Symmetry as a guide to superfluous theoretical structure",
+  "year": 2003,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511535369.024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bas C. van Fraassen"
+    }
+  ],
+  "citedByCount": 128,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

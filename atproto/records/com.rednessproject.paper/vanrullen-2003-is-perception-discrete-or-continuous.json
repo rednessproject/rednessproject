@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is perception discrete or continuous?",
+  "year": 2003,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/s1364-6613(03)00095-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 777,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 42,
+  "role": "member (preregistration co-author)",
+  "section": "Contributors",
+  "source": "https://doi.org/10.1016/j.xpro.2025.103964",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An appraisal of telepathic communication in dreams.",
+  "year": 1968,
+  "venue": "Psychophysiology",
+  "openalex": "W3028641227",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia Knapp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey Skinner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jenna Healey"
+    }
+  ],
+  "citedByCount": 61,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

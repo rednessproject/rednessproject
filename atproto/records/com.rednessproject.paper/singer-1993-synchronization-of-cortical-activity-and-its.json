@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synchronization of Cortical Activity and Its Putative Role in Information Processing and Learning",
+  "year": 1993,
+  "venue": "Annual Review of Physiology",
+  "doi": "10.1146/annurev.ph.55.030193.002025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 1903,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

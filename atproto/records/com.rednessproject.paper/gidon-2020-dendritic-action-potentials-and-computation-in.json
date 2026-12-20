@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dendritic action potentials and computation in human layer 2/3 cortical neurons",
+  "year": 2020,
+  "venue": "Science",
+  "doi": "10.1126/science.aax6239",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy Adam Zolnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pawel Fidzinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Bolduan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Athanasia Papoutsi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Panayiota Poirazi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 669,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,61 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ned Block",
+  "lifespan": "b. 1942",
+  "title": "Silver Professor of Philosophy, Psychology and Neural Science",
+  "institution": "New York University",
+  "website": "https://www.nyu.edu/gsas/dept/philo/faculty/block/",
+  "bio": {
+    "text": "Introduced the distinction between phenomenal and access consciousness and several of the central objections to functionalism."
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0587-6899",
+    "wikidata": "Q1722354",
+    "openalex": "A5001386594",
+    "googleScholar": "0pZiZ7wAAAAJ",
+    "googleScholarSource": "web search (high confidence): Silver Professor, NYU philosophy, psychology and neural science; consciousness, perception",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ned_Block"
+  },
+  "external": {
+    "description": "American philosopher and academic",
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 249,
+    "citations": 20821,
+    "hIndex": 61,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiddq5b2g5t4f3svyikxro6uxaqr5jmckjknvoqdahq4owgrofmvwq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 12276
+    },
+    "author": "Ned Block",
+    "license": "GFDL",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Large_ned.block.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1978-troubles-with-functionalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1981-psychologism-and-behaviorism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1990-inverted-earth",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1995-on-a-confusion-about-a-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2007-consciousness-accessibility-and-the-mesh-between",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2011-perceptual-consciousness-overflows-cognitive-access"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1995-on-a-confusion-about-a-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2007-consciousness-accessibility-and-the-mesh-between",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1986-advertisement-for-a-semantics-for-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2005-two-neural-correlates-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2011-perceptual-consciousness-overflows-cognitive-access",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1999-conceptual-analysis-dualism-and-the-explanatory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1972-what-psychological-states-are-not",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1981-psychologism-and-behaviorism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

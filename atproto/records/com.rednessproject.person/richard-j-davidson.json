@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Richard J. Davidson",
+  "social": {
+    "x": "healthyminds"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8506-4964",
+    "wikidata": "Q2149302",
+    "openalex": "A5044580005",
+    "googleScholar": "vP-2P9wAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Richard_Davidson"
+  },
+  "external": {
+    "description": "American psychologist",
+    "institution": "University of Wisconsin–Madison",
+    "website": "https://centerhealthyminds.org/"
+  },
+  "metrics": {
+    "works": 816,
+    "citations": 133831,
+    "hIndex": 177,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieucu7ucnsmho7syaf2ad3li3pmvfz32h2hujvcj6uzshlkgccoke"
+      },
+      "mimeType": "image/jpeg",
+      "size": 32951
+    },
+    "author": "Shyam.alex",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rajesh_Kasturirangan_at_Mind_and_Life.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-2003-alterations-in-brain-and-immune-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lutz-2008-attention-regulation-and-monitoring-in-meditation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-1994-nature-of-emotion-fundamental-questions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shackman-2011-integration-of-negative-affect-pain-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-2000-dysfunction-in-the-neural-circuitry-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wager-2004-placebo-induced-changes-in-fmri-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1999-functional-neuroanatomy-of-emotion-and-affective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1990-approach-withdrawal-and-cerebral-asymmetry-emotional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

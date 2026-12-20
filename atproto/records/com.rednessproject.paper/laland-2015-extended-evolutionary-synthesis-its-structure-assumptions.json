@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The extended evolutionary synthesis: its structure, assumptions and predictions",
+  "year": 2015,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rspb.2015.1019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin N. Laland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tobias Uller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcus William Feldman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kim Sterelny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gerd B. Müller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Armin Philipp Moczek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1703,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

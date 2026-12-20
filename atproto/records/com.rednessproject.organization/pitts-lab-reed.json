@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Pitts Lab (SCALP)",
+  "kind": "lab",
+  "institution": "Reed College, Psychology Department",
+  "institutionRor": [
+    "00a6ram87"
+  ],
+  "location": "Portland, OR, USA",
+  "url": "https://www.reed.edu/psychology/scalp/",
+  "description": {
+    "text": "Co-lead lab; Michael Pitts co-designed the consortium and supervised fMRI and data quality work.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 26
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Motor Dissociation in Disorders of Consciousness",
+  "year": 2024,
+  "venue": "New England Journal of Medicine",
+  "doi": "10.1056/nejmoa2400645",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yelena G. Bodien"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Judith Allanson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paolo Cardone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arthur Bonhomme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerina C. Carmona"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Camille Chatelle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

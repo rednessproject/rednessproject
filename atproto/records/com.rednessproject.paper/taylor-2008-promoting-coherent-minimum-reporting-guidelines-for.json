@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Promoting coherent minimum reporting guidelines for biological and biomedical investigations: the MIBBI project",
+  "year": 2008,
+  "venue": "Nature Biotechnology",
+  "doi": "10.1038/nbt.1411",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris F. Taylor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dawn Field"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susanna‐Assunta Sansone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan A Aerts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rolf Apweiler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 631,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Explanatory Gap",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Joseph Levine named the \"explanatory gap\": even if a conscious state is a neural state, we cannot see why it feels the way it does. \"Heat is molecular motion\" explains heat's behaviour, while \"pain is C-fibre firing\" leaves the feel unexplained. Levine argues that appeals to special phenomenal concepts only move the problem, and his later work leans toward strong emergentism governed by basic psychophysical laws.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 246,
+          "byteEnd": 252
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/levine-s-explanatory-gap"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

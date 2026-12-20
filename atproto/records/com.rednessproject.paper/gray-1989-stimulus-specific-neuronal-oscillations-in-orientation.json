@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stimulus-specific neuronal oscillations in orientation columns of cat visual cortex.",
+  "year": 1989,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.86.5.1698",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles Montgomery Gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 2762,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

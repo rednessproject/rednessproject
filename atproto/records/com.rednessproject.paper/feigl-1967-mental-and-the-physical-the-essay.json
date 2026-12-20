@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Mental and the Physical: The Essay and a Postscript",
+  "year": 1967,
+  "venue": "Project Muse (Johns Hopkins University)",
+  "openalex": "W1514537192",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "citedByCount": 164,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

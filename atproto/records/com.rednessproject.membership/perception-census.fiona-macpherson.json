@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/perception-census",
+  "position": 2,
+  "role": "co-lead",
+  "section": "Centre for the Study of Perceptual Experience",
+  "institution": "University of Glasgow",
+  "joined": "2022",
+  "source": "https://www.gla.ac.uk/news/archiveofnews/2022/december/headline_904051_en.html",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

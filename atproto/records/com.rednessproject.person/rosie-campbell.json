@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rosie Campbell",
+  "identifiers": {
+    "wikidata": "Q43078924",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rosie_Campbell"
+  },
+  "external": {
+    "description": "British political scientist and academic (born 1976)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

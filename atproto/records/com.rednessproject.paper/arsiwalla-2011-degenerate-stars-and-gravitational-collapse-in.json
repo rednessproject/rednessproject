@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Degenerate stars and gravitational collapse in AdS/CFT",
+  "year": 2011,
+  "venue": "Journal of High Energy Physics",
+  "doi": "10.1007/jhep01(2011)144",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xerxes-d-arsiwalla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan de Boer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyriakos Papadodimas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erik Verlinde"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

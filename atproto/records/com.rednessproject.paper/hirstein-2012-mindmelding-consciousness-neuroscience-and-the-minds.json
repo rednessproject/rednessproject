@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mindmelding: Consciousness, Neuroscience, and the Mind's Privacy",
+  "year": 2012,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

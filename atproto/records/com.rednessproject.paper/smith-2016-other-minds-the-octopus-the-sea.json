@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Other Minds: the Octopus, the Sea, and the Deep Origins of Consciousness",
+  "year": 2016,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-godfrey-smith"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

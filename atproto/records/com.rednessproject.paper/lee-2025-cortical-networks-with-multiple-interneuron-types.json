@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical networks with multiple interneuron types generate oscillatory patterns during predictive coding",
+  "year": 2025,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1013469",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jorge F. Mejías"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ronald Rensink",
+  "title": "Professor of Psychology and Computer Science",
+  "institution": "University of British Columbia",
+  "bio": {
+    "text": "Characterised change blindness with the flicker paradigm.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 30
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/change-blindness"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4105-8845",
+    "wikidata": "Q89556260",
+    "openalex": "A5081437173"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of British Columbia"
+  },
+  "metrics": {
+    "works": 174,
+    "citations": 14390,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-1997-to-see-or-not-to-see"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-1997-to-see-or-not-to-see",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simons-2004-change-blindness-past-present-and-future",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-2000-dynamic-representation-of-scenes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-2002-change-detection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oregan-1999-change-blindness-as-a-result-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lollo-2000-competition-for-consciousness-among-visual-events",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rensink-2000-seeing-sensing-and-scrutinizing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oregan-2000-picture-changes-during-blinks-looking-without"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

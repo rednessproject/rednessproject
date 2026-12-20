@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain-imaging evidence for compression of binary sound sequences in human memory",
+  "year": 2023,
+  "venue": "eLife",
+  "doi": "10.7554/elife.84376",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Planton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liping Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Process Theory (Panpsychism)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Whitehead's process philosophy, classified mainly under neutral monism, appears here because Matthew Segall has brought it into dialogue with recent analytic panpsychism, though most scholars do not see Whitehead as a panpsychist. Reality's basic units are processual events, 'drops of experience', that merge inherited facts with future possibilities, so experience is universal while consciousness is rare and emergent. The combination problem is recast as concrescence, a creative synthesis rather than an addition of parts.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-north-whitehead"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 203,
+          "byteEnd": 212
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-north-whitehead"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-north-whitehead"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-d-segall"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/segall-2020-varieties-of-physicalist-ontology-a-study",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whitehead-1949-process-and-reality"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/whitehead-s-process-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

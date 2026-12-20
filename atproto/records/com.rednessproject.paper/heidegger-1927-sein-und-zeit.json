@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sein und Zeit",
+  "year": 1927,
+  "venue": "Annalen der Philosophie und philosophischen Kritik",
+  "openalex": "W2135635643",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+    }
+  ],
+  "citedByCount": 1445,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

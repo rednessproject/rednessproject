@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Derek Shiller",
+  "institution": "Rethink Priorities",
+  "identifiers": {
+    "orcid": "0000-0003-3768-3012",
+    "openalex": "A5028725488"
+  },
+  "external": {
+    "institution": "Universitat de Barcelona"
+  },
+  "metrics": {
+    "works": 24,
+    "citations": 160,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sekar-2020-engage-with-animal-welfare-in-conservation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2024-functionalism-integrity-and-digital-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2025-how-many-digital-minds-can-dance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2017-in-defense-of-artificial-replacement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2017-problem-of-other-attitudes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/campero-2025-consciousness-in-artificial-intelligence-a-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2015-primitive-solution-to-the-negation-problem"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

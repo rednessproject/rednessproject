@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Use of Arterial Blood Contrast (ABC) to detect resting state networks at short TE",
+  "year": 2023,
+  "venue": "Proceedings on CD-ROM - International Society for Magnetic Resonance in Medicine. Scientific Meeting and Exhibition/Proceedings of the International Society for Magnetic Resonance in Medicine, Scientific Meeting and Exhibition",
+  "doi": "10.58530/2022/2987",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fatemeh-taheriyan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zahrah Fazal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin Klein Gunnewiek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jenni Schulz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "José P. Marques"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Gordon Norris"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

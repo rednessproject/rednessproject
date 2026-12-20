@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Barry Smith",
+  "identifiers": {
+    "orcid": "0000-0003-1384-116X",
+    "openalex": "A5051216244"
+  },
+  "external": {
+    "institution": "University at Buffalo, State University of New York"
+  },
+  "metrics": {
+    "works": 1215,
+    "citations": 39101,
+    "hIndex": 90,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schiffman-2014-diagnostic-criteria-for-temporomandibular-disorders-dc",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2007-obo-foundry-coordinated-evolution-of-ontologies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arp-2015-building-ontologies-with-basic-formal-ontology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2005-relations-in-biomedical-ontologies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grenon-2004-snap-and-span-towards-dynamic-spatial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bhattacharya-2018-immport-toward-repurposing-of-open-access",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mulligan-1984-truth-makers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taylor-2008-promoting-coherent-minimum-reporting-guidelines-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

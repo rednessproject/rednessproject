@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andras Sarkozy",
+  "institution": "Friedrich Schiller University Jena",
+  "identifiers": {
+    "orcid": "0009-0007-0755-2077",
+    "openalex": "A5098757619"
+  },
+  "external": {
+    "institution": "Friedrich Schiller University Jena"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 8,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2025-role-of-active-inference-in-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sarkozy-2024-motion-induced-blindness-shows-spatial-anisotropies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sarkozy-2026-stimulus-category-is-associated-with-conscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

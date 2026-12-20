@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Problem of Consciousness: Essays Towards a Resolution",
+  "year": 1991,
+  "venue": "Blackwell",
+  "openalex": "W2043494669",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "citedByCount": 323,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

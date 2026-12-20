@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bonsai: an event-based framework for processing and controlling data streams",
+  "year": 2015,
+  "venue": "Frontiers in Neuroinformatics",
+  "doi": "10.3389/fninf.2015.00007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gonçalo Lopes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-bonacchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João Frazão"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joana P. Neto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bassam V. Atallah"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sofia Soares"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 671,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

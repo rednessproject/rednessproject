@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hartmut Neven",
+  "identifiers": {
+    "orcid": "0000-0002-9681-6746",
+    "wikidata": "Q5675083",
+    "openalex": "A5012231169",
+    "googleScholar": "r2E5Ak8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hartmut_Neven"
+  },
+  "external": {
+    "description": "German computer scientist",
+    "institution": "Google (United States)"
+  },
+  "metrics": {
+    "works": 200,
+    "citations": 51020,
+    "hIndex": 87,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifyvcs32ahxzualapu6ny4tlrjcoh7zmgrohqw5lu5gip7hk3awza"
+      },
+      "mimeType": "image/jpeg",
+      "size": 149799
+    },
+    "author": "Quantum Computing Guy",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hartmut_Neven.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arute-2019-quantum-supremacy-using-a-programmable-superconducting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcclean-2018-barren-plateaus-in-quantum-neural-network",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/acharya-2024-quantum-error-correction-below-the-surface",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ai-2023-suppressing-quantum-errors-by-scaling-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boixo-2018-characterizing-quantum-supremacy-in-near-term",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2021-power-of-data-in-quantum-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farhi-2020-classification-with-quantum-neural-networks-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/omalley-2016-scalable-quantum-simulation-of-molecular-energies"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

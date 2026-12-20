@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Making of the First Microprocessor",
+  "year": 2009,
+  "venue": "IEEE Solid-State Circuits Magazine",
+  "doi": "10.1109/mssc.2008.930938",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/federico-faggin"
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

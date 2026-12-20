@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Elaborated Reichardt detectors",
+  "year": 1985,
+  "venue": "Journal of the Optical Society of America A",
+  "doi": "10.1364/josaa.2.000300",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan P. H. van Santen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 930,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

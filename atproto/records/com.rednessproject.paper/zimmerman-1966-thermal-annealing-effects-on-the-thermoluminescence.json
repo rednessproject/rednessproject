@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thermal Annealing Effects on the Thermoluminescence of LiF",
+  "year": 1966,
+  "venue": "Health Physics",
+  "doi": "10.1097/00004032-196604000-00007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles R. Rhyner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John R. Cameron"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

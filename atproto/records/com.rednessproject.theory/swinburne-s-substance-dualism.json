@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Substance Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Christian philosopher Richard Swinburne argues that a full account of the world must list its substances and their properties, and that persons include a nonphysical soul. The soul is a mental entity distinct from, though associated with, the body and brain, and it is essential to personal identity and conscious life. Physical facts alone cannot settle who is who over time; only souls track that.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 39
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-2006-interview-with-science-and-religion-news",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-2013-mind-brain-and-free-will"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/swinburne-s-substance-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A MEMS-based flexible multichannel ECoG-electrode array",
+  "year": 2009,
+  "venue": "Journal of Neural Engineering",
+  "doi": "10.1088/1741-2560/6/3/036003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Birthe Rubehn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Oostenveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Fries"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Stieglitz"
+    }
+  ],
+  "citedByCount": 427,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

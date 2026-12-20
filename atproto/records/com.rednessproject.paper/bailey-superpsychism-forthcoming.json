@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Superpsychism [forthcoming]",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan Schneider, Mark Bailey"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

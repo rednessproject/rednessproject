@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Circadian Disruption in Psychiatric Disorders",
+  "year": 2015,
+  "venue": "Sleep Medicine Clinics",
+  "doi": "10.1016/j.jsmc.2015.07.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth M. Benca"
+    }
+  ],
+  "citedByCount": 112,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

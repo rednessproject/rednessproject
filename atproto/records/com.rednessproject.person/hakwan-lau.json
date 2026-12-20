@@ -1,0 +1,84 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hakwan Lau",
+  "title": "Theory leader (affiliation listed as RIKEN on FOHO pages and Institute for Basic Science on ETHOS pages)",
+  "institution": "Institute for Basic Science",
+  "website": "https://cbs.riken.jp/en/faculty/h.lau/",
+  "bio": {
+    "text": "Cognitive neuroscientist behind the perceptual reality monitoring (PRM) higher-order theory. Theory leader in FOHO and ETHOS.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 67,
+          "byteEnd": 70
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/perceptual-reality-monitoring"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 110,
+          "byteEnd": 114
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 119,
+          "byteEnd": 124
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:nyx64cl7oqkc3nqwiu3cnps5",
+  "social": {
+    "bluesky": "hakwan.bsky.social",
+    "x": "hakwanlau"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8433-4232",
+    "wikidata": "Q89744595",
+    "openalex": "A5034494545",
+    "googleScholar": "RGBSG7EAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "psychologist",
+    "institution": "RIKEN Center for Brain Science"
+  },
+  "metrics": {
+    "works": 296,
+    "citations": 20769,
+    "hIndex": 70,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2011-empirical-support-for-higher-order-theories"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2014-how-to-measure-metacognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2011-empirical-support-for-higher-order-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2017-what-is-consciousness-and-could-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2011-signal-detection-theoretic-approach-for-estimating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pessiglione-2007-how-the-brain-translates-money-into",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brown-2019-understanding-the-higher-order-approach-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2004-attention-to-intention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2006-relative-blindsight-in-normal-observers-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

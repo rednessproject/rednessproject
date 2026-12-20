@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Meaning of Life",
+  "year": 2003,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9780203164242",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-cottingham"
+    }
+  ],
+  "citedByCount": 369,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

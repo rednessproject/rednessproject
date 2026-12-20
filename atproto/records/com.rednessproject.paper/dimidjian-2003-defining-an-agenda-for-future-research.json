@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Defining an Agenda for Future Research on the Clinical Application of Mindfulness Practice",
+  "year": 2003,
+  "venue": "Clinical Psychology Science and Practice",
+  "doi": "10.1093/clipsy.bpg019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sona-dimidjian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marsha Marie Linehan"
+    }
+  ],
+  "citedByCount": 492,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

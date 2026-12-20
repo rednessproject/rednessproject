@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Filling in of the Visual Blind Spot: Some Rules of Thumb",
+  "year": 1995,
+  "venue": "Perception",
+  "doi": "10.1068/p240827",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank H. Durgin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis Michael Levi"
+    }
+  ],
+  "citedByCount": 82,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

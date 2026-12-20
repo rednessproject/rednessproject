@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual reality monitoring: Neural mechanisms dissociating imagination from reality",
+  "year": 2022,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2022.104557",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    }
+  ],
+  "citedByCount": 134,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

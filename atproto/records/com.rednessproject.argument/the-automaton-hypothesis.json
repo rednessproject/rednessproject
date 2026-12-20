@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Automaton Hypothesis",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "René Descartes, 1641",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could every person besides oneself be an unconscious automaton?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/descartes-1641-meditations-on-first-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

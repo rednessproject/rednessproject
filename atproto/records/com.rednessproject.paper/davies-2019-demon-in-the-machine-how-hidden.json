@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Demon in the Machine: How Hidden Webs of Information Are Solving the Mystery of Life",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

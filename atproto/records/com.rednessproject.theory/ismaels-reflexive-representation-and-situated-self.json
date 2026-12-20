@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Reflexive Representation and Situated Self",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Jenann Ismael accounts for the first-person structure of consciousness through reflexive representation, without claiming that self-representation is what consciousness is. Mental states can represent the world while also presenting their own character, which explains self-identification, privacy, ownership and the explanatory gap without dualism. She separates self-consciousness, a formal property of reflexive media, from consciousness, a qualitative property only some have, and leaves phenomenality unreduced.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 313,
+          "byteEnd": 332
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-gap"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ismaels-reflexive-representation-and-situated-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

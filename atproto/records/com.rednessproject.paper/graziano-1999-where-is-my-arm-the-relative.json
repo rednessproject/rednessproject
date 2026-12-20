@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Where is my arm? The relative role of vision and proprioception in the neuronal representation of limb position",
+  "year": 1999,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.96.18.10418",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    }
+  ],
+  "citedByCount": 588,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

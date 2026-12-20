@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconditional Quantum Teleportation",
+  "year": 1998,
+  "venue": "Science",
+  "doi": "10.1126/science.282.5389.706",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Akira Furusawa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jens Lykke Sørensen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel L. Braunstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harry J. Kimble"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugene Simon Polzik"
+    }
+  ],
+  "citedByCount": 3430,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

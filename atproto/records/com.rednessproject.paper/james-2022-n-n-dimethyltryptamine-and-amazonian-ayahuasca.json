@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "N,N‐dimethyltryptamine and Amazonian ayahuasca plant medicine",
+  "year": 2022,
+  "venue": "Human Psychopharmacology Clinical and Experimental",
+  "doi": "10.1002/hup.2835",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward James"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas L Robertshaw"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Sessa"
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

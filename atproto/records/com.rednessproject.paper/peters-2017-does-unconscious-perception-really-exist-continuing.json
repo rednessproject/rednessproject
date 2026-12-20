@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Does unconscious perception really exist? Continuing the ASSC20 debate",
+  "year": 2017,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/nix015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert William Kentridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian B. Phillips"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "citedByCount": 176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

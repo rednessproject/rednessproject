@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Monadic Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Nino Kadić offers a relational account of how simple subjects could make up complex experiences without combining as subjects, aimed at panpsychism's main obstacle. It relies on microphenomenal structuralism, which treats phenomenal qualities at the fundamental level as relational. Microsubjects are still allowed a basic consciousness when considered in isolation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2024-monadic-panpsychism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/monadic-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

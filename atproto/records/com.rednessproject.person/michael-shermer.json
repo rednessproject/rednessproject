@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Shermer",
+  "social": {
+    "x": "michaelshermer"
+  },
+  "identifiers": {
+    "wikidata": "Q126225",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Shermer"
+  },
+  "external": {
+    "description": "American science writer",
+    "website": "http://www.michaelshermer.com"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiacmlgnp2da3fxbu6d5q6fxuk2njwvk4bnzpvm6yrlokq62sdqsle"
+      },
+      "mimeType": "image/jpeg",
+      "size": 36034
+    },
+    "author": "David Patton",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Michael_Shermer_wiki_portrait4.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

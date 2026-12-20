@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Natural Frequencies of Human Corticothalamic Circuits",
+  "year": 2009,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0445-09.2009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Rosanova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adenauer Girardi Casali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valentina Bellina"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Federico Resta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maurizio Mariotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    }
+  ],
+  "citedByCount": 765,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human visual consciousness involves large scale cortical and subcortical networks independent of task report and eye movement activity",
+  "year": 2022,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-022-35117-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sharif I. Kronemer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Aksen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Z. Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jun Hwan Ryu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qilong Xin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhaoxiong Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 93,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Time Course of Visual Processing: From Early Perception to Decision-Making",
+  "year": 2001,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/08989290152001880",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon J. Thorpe"
+    }
+  ],
+  "citedByCount": 837,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

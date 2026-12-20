@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparison of beam generation techniques using a phase only spatial light modulator",
+  "year": 2016,
+  "venue": "Optics Express",
+  "doi": "10.1364/oe.24.006249",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel F. Offer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonja Franke‐Arnold"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aidan S. Arnold"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neal Radwell"
+    }
+  ],
+  "citedByCount": 176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

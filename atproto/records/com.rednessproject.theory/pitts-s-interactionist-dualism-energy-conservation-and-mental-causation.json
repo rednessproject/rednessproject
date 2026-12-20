@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Interactionist Dualism: Energy Conservation and Mental Causation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "J. Brian Pitts argues that the long-standing objection to interactionist dualism from conservation of energy and momentum is circular. Once the locality of conservation laws and their dependence on symmetries are taken into account, non-conservation could simply follow from interaction. Local violations in places such as brains would not threaten physics as a whole and might even be expected if dualism is true.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-brian-pitts"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-brian-pitts"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2020-conservation-laws-and-the-philosophy-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2021-conservation-of-energy-missing-features-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2019-how-dualists-should-not-respond-to"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pitts-s-interactionist-dualism-energy-conservation-and-mental-causation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

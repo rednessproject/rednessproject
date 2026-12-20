@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hippocampus Leads Ventral Striatum in Replay of Place-Reward Information",
+  "year": 2009,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.1000173",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carien S. Lansink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pieter M. Goltstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan V. Lankelma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce L. McNaughton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 464,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

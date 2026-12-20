@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Lockwood",
+  "lifespan": "1944–2018",
+  "title": "Philosopher",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Lockwood_(philosopher)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

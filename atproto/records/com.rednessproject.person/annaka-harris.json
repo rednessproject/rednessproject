@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Annaka Harris",
+  "account": "did:plc:cz7qycc3xxffqkg3fofage2j",
+  "social": {
+    "bluesky": "annakaharris.bsky.social",
+    "x": "annakaharris"
+  },
+  "identifiers": {
+    "wikidata": "Q65598551",
+    "wikipedia": "https://en.wikipedia.org/wiki/Annaka_Harris"
+  },
+  "external": {
+    "description": "editor and author",
+    "website": "https://annakaharris.com/"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

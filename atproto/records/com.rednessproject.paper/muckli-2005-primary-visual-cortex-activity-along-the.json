@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Primary Visual Cortex Activity along the Apparent-Motion Trace Reflects Illusory Perception",
+  "year": 2005,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.0030265",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Axel Kohler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikolaus Kriegeskorte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 268,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

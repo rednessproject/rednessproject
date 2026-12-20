@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Studying unconscious processing: Contention and consensus",
+  "year": 2024,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/bkxzh_v2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-stockart"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maor-schreiber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Amerio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Carmel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leon Y. Deouell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain mechanisms for perceptual and reward-related decision-making",
+  "year": 2012,
+  "venue": "Progress in Neurobiology",
+  "doi": "10.1016/j.pneurobio.2012.01.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gustavo Deco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edmund T. Rolls"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ranulfo Romo"
+    }
+  ],
+  "citedByCount": 238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

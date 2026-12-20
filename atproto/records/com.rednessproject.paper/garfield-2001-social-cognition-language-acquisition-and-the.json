@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Social Cognition, Language Acquisition and The Development of the Theory of Mind",
+  "year": 2001,
+  "venue": "Mind & Language",
+  "doi": "10.1111/1468-0017.00180",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Candida C. Peterson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tricia Perry"
+    }
+  ],
+  "citedByCount": 364,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

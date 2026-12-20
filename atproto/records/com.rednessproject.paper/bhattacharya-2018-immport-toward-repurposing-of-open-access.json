@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ImmPort, toward repurposing of open access immunological assay data for translational and clinical research",
+  "year": 2018,
+  "venue": "Scientific Data",
+  "doi": "10.1038/sdata.2018.15",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanchita Bhattacharya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Dunn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cristel G. Thomas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Schaefer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jieming Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 758,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

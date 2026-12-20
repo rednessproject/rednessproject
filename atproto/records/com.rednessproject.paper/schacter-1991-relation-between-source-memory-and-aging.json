@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The relation between source memory and aging.",
+  "year": 1991,
+  "venue": "Psychology and Aging",
+  "doi": "10.1037/0882-7974.6.4.559",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel L. Schacter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John F. Kihlstrom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Valdiserri"
+    }
+  ],
+  "citedByCount": 284,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

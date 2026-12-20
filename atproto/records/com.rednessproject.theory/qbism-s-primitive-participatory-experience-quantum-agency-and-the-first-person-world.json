@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Primitive, Participatory Experience: Quantum Agency and the First-Person World",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "QBism, developed by Christopher Fuchs and Ruediger Schack, is an interpretation of quantum mechanics rather than a theory of how consciousness is generated. It is included because it treats experience as primitive and puts the individual agent's personal experience at the foundation of quantum theory. That framing gives it strong implications for phenomenal consciousness without proposing any quantum-neural mechanism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 42,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ruediger-schack"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruediger-schack"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/qbism-s-primitive-participatory-experience-quantum-agency-and-the-first-person-world"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Executive \"Brake Failure\" following Deactivation of Human Frontal Lobe",
+  "year": 2006,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn.2006.18.3.444",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Chambers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark A. Bellgrove"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark G. Stokes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tracy R. Henderson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugh Garavan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Hamilton Robertson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 653,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

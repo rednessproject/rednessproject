@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Dissociation under Ketamine",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Edward Domino, Peter Chodoff & Guenter Corssen, 1965"
+  },
+  "investigates": {
+    "text": "Whether external responsiveness can disappear while internal experience remains."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "Unresponsiveness under ketamine can coexist with vivid experience, so lack of response is not lack of consciousness."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Experience during ketamine anaesthesia is often known only from later reports, not from behaviour at the time."
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/domino-1965-pharmacologic-effects-of-ci-581-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

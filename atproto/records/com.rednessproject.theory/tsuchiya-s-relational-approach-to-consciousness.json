@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Relational Approach to Qualia",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Naotsugu Tsuchiya presents less a theory than a method, the Qualia Structure Paradigm, for describing and eventually defining consciousness through exhaustive accounts of how experiences relate to each other. Using category theory, it maps qualia as relational structures rather than isolated properties, and it emphasizes structural similarities in experience across different minds.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2025-is-my-red-your-red-evaluating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saigo-2021-relational-approach-to-consciousness-categories-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saigo-2022-enriched-category-as-a-model-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tsuchiya-s-relational-approach-to-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

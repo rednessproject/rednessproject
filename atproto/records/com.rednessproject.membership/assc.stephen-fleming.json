@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/assc",
+  "position": 10,
+  "role": "member-at-large",
+  "joined": "2026",
+  "source": "https://theassc.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

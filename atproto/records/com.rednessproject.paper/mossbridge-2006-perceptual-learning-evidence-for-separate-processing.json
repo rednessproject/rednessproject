@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual-Learning Evidence for Separate Processing of Asynchrony and Order Tasks",
+  "year": 2006,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2254-06.2006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew B. Fitzgerald"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin S. O’Connor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beverly A. Wright"
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

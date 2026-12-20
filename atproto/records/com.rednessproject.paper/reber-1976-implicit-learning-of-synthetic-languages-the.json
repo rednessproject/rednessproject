@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit learning of synthetic languages: The role of instructional set.",
+  "year": 1976,
+  "venue": "Journal of Experimental Psychology Human Learning & Memory",
+  "doi": "10.1037/0278-7393.2.1.88",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "citedByCount": 636,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

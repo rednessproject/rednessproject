@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lagrangian theory of structure formation in relativistic cosmology. III. Gravitoelectric perturbation and solution schemes at any order",
+  "year": 2015,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.92.023512",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandre Alles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Buchert"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Wiegand"
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Causal Efficacy of Consciousness",
+  "year": 2020,
+  "venue": "Entropy",
+  "doi": "10.3390/e22080823",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

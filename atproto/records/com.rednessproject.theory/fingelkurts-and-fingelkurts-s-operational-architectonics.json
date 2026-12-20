@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Operational Architectonics",
+  "kind": "theory",
+  "abbreviation": "OA",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Alexander and Andrew Fingelkurts's Operational Architectonics framework links brain activity and experience through the \"operation\", a bounded, functionally meaningful event in space and time that applies to both. Brief neuronal assemblies produce local electromagnetic fields detectable by EEG, and these combine into operational modules that bind sensory and cognitive content into unified moments, so brain and mind share a matching spatiotemporal structure."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alexander-andrew-fingelkurts"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neves-2009-phenomenological-architecture-of-a-mind-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neves-2010-natural-world-physical-brain-operational-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fingelkurts-2013-operational-architectonics-methodology-for-eeg-analysis"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fingelkurts-and-fingelkurts-s-operational-architectonics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

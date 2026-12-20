@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The cognitive neuroscience of lucid dreaming",
+  "year": 2019,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2019.03.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Arthuro Mota-Rolim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Dresler"
+    }
+  ],
+  "citedByCount": 241,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Global Brain Theory: Neural Darwinism. The Theory of Neuronal Group Selection. Gerald M. Edelman. Basic Books, New York, 1987. xxii, 371 pp., illus. $29.95.",
+  "year": 1988,
+  "venue": "Science",
+  "doi": "10.1126/science.240.4860.1802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    }
+  ],
+  "citedByCount": 202,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

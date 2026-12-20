@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reading the mind's eye: Decoding category information during mental imagery",
+  "year": 2009,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2009.11.084",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leila Reddy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Serre"
+    }
+  ],
+  "citedByCount": 353,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Competition between functional brain networks mediates behavioral variability",
+  "year": 2007,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2007.08.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clare A. M. Kelly"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bharat B. Biswal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Xavier Castellanos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Peter Milham"
+    }
+  ],
+  "citedByCount": 1413,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Brain-Built World-Model: Qualia, Comparators, Late-Error Detection",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Jeffrey Gray treated experience as a multimodal display of the organism and its world built by the brain. It forms too slowly to steer most immediate behaviour, but provides a space where actual outcomes are compared with predictions, helping detect errors in the unconscious systems that do control action. Gray acknowledged that this explains the content and function of consciousness but not why it is felt.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 308,
+          "byteEnd": 312
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-alan-gray"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-alan-gray"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gray-s-brain-built-world-model-qualia-comparators-late-error-detection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

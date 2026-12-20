@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "oxc.oxc-vscode",
+    "GitHub.vscode-pull-request-github",
+    "codeandstuff.package-json-upgrade",
+    "streetsidesoftware.code-spell-checker"
+    // "webpro.vscode-knip"
+  ]
+}

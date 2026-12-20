@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Intrinsic Electrophysiological Properties of Mammalian Neurons: Insights into Central Nervous System Function",
+  "year": 1988,
+  "venue": "Science",
+  "doi": "10.1126/science.3059497",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    }
+  ],
+  "citedByCount": 2552,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

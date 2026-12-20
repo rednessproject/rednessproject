@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Simon van Gaal",
+  "institution": "University of Amsterdam",
+  "account": "did:plc:abwakbu55a6o4obp4xjjx5jf",
+  "social": {
+    "bluesky": "svangaal.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6628-4534",
+    "wikidata": "Q92131978",
+    "openalex": "A5005327084",
+    "googleScholar": "hGoKHvYAAAAJ",
+    "googleScholarSource": "web search (high confidence): Associate professor, Psychology Brain & Cognition, University of Amsterdam; consciousness, cognitive control"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0001-6628-4534)",
+    "institution": "Vrije Universiteit Amsterdam",
+    "website": "https://www.consciousbrainlab.com/"
+  },
+  "metrics": {
+    "works": 173,
+    "citations": 4853,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gaal-2008-frontal-cortex-mediates-unconsciously-triggered-inhibitory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gaal-2010-unconscious-activation-of-the-prefrontal-no",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gaal-2012-role-of-consciousness-in-cognitive-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gaal-2011-unconscious-high-level-information-processing-implication",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boot-2017-creative-cognition-and-dopaminergic-modulation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2012-dynamic-interactions-between-large-scale-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fahrenfort-2018-from-erps-to-mvpa-using-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gaal-2009-dissociating-consciousness-from-inhibitory-control-evidence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

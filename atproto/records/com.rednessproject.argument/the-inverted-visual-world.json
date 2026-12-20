@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Inverted Visual World",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "George Stratton, 1896–1897",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-stratton"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether adaptation to radically altered sensory input changes the structure of experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/inversion"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/george-stratton"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stratton-1897-vision-without-inversion-of-the-retinal"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

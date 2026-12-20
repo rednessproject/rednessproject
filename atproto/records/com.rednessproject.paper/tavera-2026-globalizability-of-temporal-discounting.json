@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The globalizability of temporal discounting",
+  "year": 2026,
+  "venue": "OSF Preprints (OSF Preprints)",
+  "openalex": "W7160580231",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felice L. Tavera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kailin Xu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ludvig Daae Bjørndal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eduardo García‐Garzón"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amma Panin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Burghart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

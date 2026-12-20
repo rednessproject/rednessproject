@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher Dimensions and Mental Space",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Bernard Carr suggests that consciousness is a fundamental part of reality grounded in a higher dimension he calls mental space, beyond spacetime. He argues that even consciousness-caused collapse would not fit consciousness into physics. The brain restricts experience, while mind works in an expanded space connecting minds and matter, which have been joined since the universe began rather than one emerging from the other.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-carr"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-carr"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carr-2015-hyperspatial-models-of-matter-and-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/carr-s-quantum-theory-psi-mental-space"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

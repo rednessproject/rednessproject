@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Detecting depression and mental illness on social media: an integrative review",
+  "year": 2017,
+  "venue": "Current Opinion in Behavioral Sciences",
+  "doi": "10.1016/j.cobeha.2017.07.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sharath Chandra Guntuku"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret L. Kern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lyle Ungar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "johannes Christopher Eichstaedt"
+    }
+  ],
+  "citedByCount": 982,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

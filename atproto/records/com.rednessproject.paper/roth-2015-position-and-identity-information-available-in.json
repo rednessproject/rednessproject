@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Position and Identity Information Available in fMRI Patterns of Activity in Human Visual Cortex",
+  "year": 2015,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0752-15.2015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ehud Zohary"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

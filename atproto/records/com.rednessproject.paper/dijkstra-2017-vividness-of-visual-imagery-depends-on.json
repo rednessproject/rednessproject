@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vividness of Visual Imagery Depends on the Neural Overlap with Perception in Visual Areas",
+  "year": 2017,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.3022-16.2016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sander Bosch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcel A. J. van Gerven"
+    }
+  ],
+  "citedByCount": 354,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

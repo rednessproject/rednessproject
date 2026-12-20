@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "International randomized-controlled trial of transcranial Direct Current Stimulation in depression",
+  "year": 2017,
+  "venue": "Brain stimulation",
+  "doi": "10.1016/j.brs.2017.10.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colleen K A Loo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mustafa M. Husain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William Maffitt McDonald"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John P. O’Reardon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angelo Alonzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 240,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

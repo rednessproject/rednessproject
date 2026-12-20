@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alan Turing",
+  "lifespan": "1912–1954",
+  "title": "Mathematician",
+  "bio": {
+    "text": "Founder of computability theory who proposed the imitation game as a test for machine intelligence."
+  },
+  "identifiers": {
+    "wikidata": "Q7251",
+    "googleScholar": "VWCHlwkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  "external": {
+    "description": "English computer scientist (1912–1954)",
+    "website": "http://www.turingarchive.org/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreie7swc6x5ajjr3rpifctnnrlctx4xbrbhirrjb5i2b4yaaaatutqu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28829
+    },
+    "author": "Elliott &amp; Fry",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/turing-1950-computing-machinery-and-intelligence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

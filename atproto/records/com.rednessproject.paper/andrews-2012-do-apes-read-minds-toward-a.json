@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Do Apes Read Minds? Toward a New Folk Psychology",
+  "year": 2012,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/9283.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    }
+  ],
+  "citedByCount": 274,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

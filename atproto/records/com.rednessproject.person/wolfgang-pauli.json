@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wolfgang Pauli",
+  "identifiers": {
+    "wikidata": "Q65989",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Pauli"
+  },
+  "external": {
+    "description": "physicist, Nobel prize winner (1900–1958)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifeo46q7jffy6wfjendq5re5s6odooakx2dal3bt7sstccb6l3b6m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28836
+    },
+    "author": "Bettina Katzenstein",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Pauli,_Wolfgang.tif"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

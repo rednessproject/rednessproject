@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lives without imagery – Congenital aphantasia",
+  "year": 2015,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2015.05.019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-zeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michaela Dewar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Della Sala"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

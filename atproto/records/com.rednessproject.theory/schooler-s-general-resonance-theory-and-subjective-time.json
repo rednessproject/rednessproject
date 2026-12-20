@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "General Resonance Theory and Subjective Time",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Schooler combines two ideas. General Resonance Theory, developed with Tam Hunt, holds that consciousness involves many nested levels of awareness that interact through resonance. The idea of subjective time holds that consciousness arises as an observer moves through objective time relative to an additional, so far unrecognized dimension of subjective time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 53
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/hunt-and-schooler-s-general-resonance-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-2014-future-directions-in-precognition-research-more",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-2019-easy-part-of-the-hard-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-2002-re-representing-consciousness-dissociations-between-experience"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schooler-s-general-resonance-theory-and-subjective-time"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

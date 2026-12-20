@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Concepts of Supervenience",
+  "year": 1984,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2107423",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 744,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

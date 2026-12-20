@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Directing Voluntary Temporal Attention Increases Fixational Stability",
+  "year": 2018,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1926-18.2018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shlomit Yuval‐Greenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

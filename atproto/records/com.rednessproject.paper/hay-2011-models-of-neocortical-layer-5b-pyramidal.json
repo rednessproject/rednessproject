@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Models of Neocortical Layer 5b Pyramidal Cells Capturing a Wide Range of Dendritic and Perisomatic Active Properties",
+  "year": 2011,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1002107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Etay Hay"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sean-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Schürmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Markram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idan Segev"
+    }
+  ],
+  "citedByCount": 404,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

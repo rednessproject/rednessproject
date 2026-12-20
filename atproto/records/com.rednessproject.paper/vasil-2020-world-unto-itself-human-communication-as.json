@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A World Unto Itself: Human Communication as Active Inference",
+  "year": 2020,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2020.00417",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jared Vasil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Benjamin Badcock"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-constant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell J. D. Ramstead"
+    }
+  ],
+  "citedByCount": 135,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

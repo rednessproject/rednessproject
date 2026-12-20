@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Probability in Deterministic Physics",
+  "year": 2009,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.5840/jphil2009106214",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

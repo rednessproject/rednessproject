@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Subjective Back-Referral and How Long It Takes to Become Conscious of a Stimulus: A Reinterpretation of Libet's Data",
+  "year": 2002,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1006/ccog.2002.0549",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Evolving Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Jesuit palaeontologist Pierre Teilhard de Chardin saw evolution as fundamentally the rise of consciousness within a cosmos of increasing complexity. Greater material complexity brings greater inner consciousness, driven by a unifying energy of love, until mind becomes planet-wide. God and the world evolve together toward the Omega Point, a personal and cosmic culmination in which God also emerges.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 23,
+          "byteEnd": 49
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-teilhard-de-chardin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-teilhard-de-chardin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1959-phenomenon-of-man-trans-wall-bernard",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chardin-1964-future-of-man-trans-denny-norman"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/teilhard-de-chardin-s-evolving-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

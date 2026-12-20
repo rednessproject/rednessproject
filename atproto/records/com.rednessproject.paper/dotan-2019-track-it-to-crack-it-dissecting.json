@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Track It to Crack It: Dissecting Processing Stages with Finger Tracking",
+  "year": 2019,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2019.10.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dror Dotan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro Pinheiro‐Chagas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 79,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

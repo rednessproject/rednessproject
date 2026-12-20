@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Association for Mathematical Consciousness Science (AMCS)",
+  "kind": "organization",
+  "location": "Munich, Germany",
+  "url": "https://amcs-community.org/",
+  "description": {
+    "text": "AMCS is an international association of scientists and philosophers that promotes mathematical approaches to the scientific study of consciousness. It is a registered association (Verein) under German law seated in Munich, with a constitution dated 8 January 2021. It runs the Models of Consciousness conference series, online seminar series and workshops."
+  },
+  "founded": "2021",
+  "timeline": [
+    {
+      "date": "2019",
+      "description": {
+        "text": "First Models of Consciousness conference (MoC1)."
+      },
+      "source": "https://amcs-community.org/"
+    },
+    {
+      "date": "2021-01-08",
+      "description": {
+        "text": "AMCS constitution adopted."
+      },
+      "source": "https://amcs-community.org/"
+    },
+    {
+      "date": "2022-09-05",
+      "description": {
+        "text": "MoC3 held at Stanford University (5-9 September)."
+      },
+      "source": "https://amcs-community.org/"
+    },
+    {
+      "date": "2023-04-26",
+      "description": {
+        "text": "AMCS issues an open letter calling for faster consciousness research."
+      },
+      "source": "https://amcs-community.org/"
+    },
+    {
+      "date": "2026-10-12",
+      "description": {
+        "text": "MoC7 at the University of Copenhagen (12-16 October)."
+      },
+      "source": "https://amcs-community.org/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neglected conscious subject in consciousness science: Commentary on “Beyond task response—Pre-stimulus activity modulates contents of consciousness” by G. Northoff, F. Zilio & J. Zhang",
+  "year": 2024,
+  "doi": "10.1016/j.plrev.2024.06.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

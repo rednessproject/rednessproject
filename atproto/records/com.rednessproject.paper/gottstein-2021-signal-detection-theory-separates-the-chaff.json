@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Signal-detection theory separates the chaff of bias from the wheat of memory: Illuminating the triviality of high-confidence judgments",
+  "year": 2021,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2021.108116",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonatan Goshen‐Gottstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Mickes"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

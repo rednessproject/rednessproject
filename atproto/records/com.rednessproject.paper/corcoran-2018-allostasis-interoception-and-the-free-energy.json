@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Allostasis, interoception, and the free energy principle: Feeling our way forward",
+  "year": 2018,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780198811930.003.0015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "citedByCount": 69,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

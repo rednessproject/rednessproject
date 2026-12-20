@@ -1,0 +1,149 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The COGITATE Adversarial Collaboration",
+  "kind": "experiment",
+  "origin": {
+    "text": "Cogitate Consortium, 2023 to 2025"
+  },
+  "investigates": {
+    "text": "Whether pre-registered, opposing predictions of Integrated Information Theory and Global Neuronal Workspace Theory hold up when tested by theory-neutral labs.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 48,
+          "byteEnd": 77
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 82,
+          "byteEnd": 114
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "scenario": {
+    "text": "Proponents of Integrated Information Theory and Global Neuronal Workspace Theory agreed in advance on what each theory predicts and what results would count against it. Independent labs then showed participants clearly visible faces, objects, letters and symbols for varying durations while recording fMRI, MEG and intracranial EEG, and tested where and how long the conscious content was represented.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 48,
+          "byteEnd": 80
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "The Cogitate Consortium reported in Nature (2025) that the results challenged central predictions of both theories, while showing that a pre-registered adversarial design can produce results both sides accepted in advance as relevant."
+  },
+  "responses": [
+    {
+      "text": "In 2023, after preliminary results were announced, an open letter led by Stephen Fleming and signed by over a hundred researchers called Integrated Information Theory pseudoscience, starting a public dispute about how the collaboration had been presented.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 73,
+            "byteEnd": 88
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 137,
+            "byteEnd": 166
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Lionel Naccache, Stanislas Dehaene and colleagues (2025) replied defending the Global Neuronal Workspace framework against the paper's reading of its predictions.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 15
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 34
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "tests",
+      "claim": "Key predictions of both theories failed: posterior cortex lacked the sustained synchronisation IIT predicted, and prefrontal cortex lacked the ignition at stimulus offset GNWT predicted."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Conscious content was decodable from posterior cortex, while prefrontal cortex represented only some aspects of it."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

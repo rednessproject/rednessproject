@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive coding with spiking neurons and feedforward gist signaling",
+  "year": 2024,
+  "venue": "Frontiers in Computational Neuroscience",
+  "doi": "10.3389/fncom.2024.1338280",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shirin Dora"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jorge F. Mejías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sander M. Bohté"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 29,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

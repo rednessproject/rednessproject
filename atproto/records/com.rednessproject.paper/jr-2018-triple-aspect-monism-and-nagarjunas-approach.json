@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Triple-Aspect Monism and Nagarjuna's Approach to Meditation",
+  "year": 2018,
+  "url": "https://philpapers.org/rec/LEITMA-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edilene de Souza Leite, Alfredo Pereira Jr."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

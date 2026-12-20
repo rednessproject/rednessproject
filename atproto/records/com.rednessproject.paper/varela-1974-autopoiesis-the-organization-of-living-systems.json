@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+  "year": 1974,
+  "venue": "Biosystems",
+  "doi": "10.1016/0303-2647(74)90031-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Humberto R. Maturana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Uribe"
+    }
+  ],
+  "citedByCount": 2558,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

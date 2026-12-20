@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Extended Mind",
+  "year": 1998,
+  "venue": "Analysis",
+  "doi": "10.1093/analys/58.1.7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "citedByCount": 9143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

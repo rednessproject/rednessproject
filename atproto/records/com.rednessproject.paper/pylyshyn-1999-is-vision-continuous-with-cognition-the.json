@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is vision continuous with cognition?: The case for cognitive impenetrability of visual perception",
+  "year": 1999,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x99002022",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 1444,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

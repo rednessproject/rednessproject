@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Donald Davidson",
+  "lifespan": "1917–2003",
+  "title": "Philosopher",
+  "institution": "University of California, Berkeley",
+  "bio": {
+    "text": "Philosopher of language and action who introduced Swampman.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 50,
+          "byteEnd": 58
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/swampman"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q311772",
+    "openalex": "A5103783172",
+    "wikipedia": "https://en.wikipedia.org/wiki/Donald_Davidson_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher (1917–2003)",
+    "institution": "University of California, Berkeley"
+  },
+  "metrics": {
+    "works": 383,
+    "citations": 33742,
+    "hIndex": 72,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1987-knowing-ones-own-mind"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1963-actions-reasons-and-causes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1967-logical-form-of-action-sentences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-2001-essays-on-actions-and-events",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1967-truth-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1973-on-the-very-idea-of-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-2001-inquiries-into-truth-and-interpretation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1978-what-metaphors-mean",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1987-knowing-ones-own-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

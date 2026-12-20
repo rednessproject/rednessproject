@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Truth and objectivity in conceptual engineering",
+  "year": 2020,
+  "venue": "Inquiry",
+  "doi": "10.1080/0020174x.2020.1805708",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 95,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

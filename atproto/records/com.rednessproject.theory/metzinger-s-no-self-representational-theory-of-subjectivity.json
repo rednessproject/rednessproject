@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "No-Self Representational Theory of Subjectivity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Thomas Metzinger gives a representational and functional analysis of the first-person perspective. The brain builds a self-model that is transparent, meaning it is not experienced as a model, which produces the feeling of being a self even though no such self exists. What is usually called conscious thought is mostly a passive, subpersonal process and only occasionally a mental action.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2016-whats-the-use-of-consciousness-how",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2000-subjectivity-of-subjective-experience-a-representationalist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2004-being-no-one-the-self-model"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/metzinger-s-no-self-representational-theory-of-subjectivity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

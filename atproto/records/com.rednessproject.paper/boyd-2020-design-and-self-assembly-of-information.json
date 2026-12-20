@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Design and self-assembly of information systems",
+  "year": 2020,
+  "venue": "Interdisciplinary Science Reviews",
+  "doi": "10.1080/03080188.2020.1712816",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-boyd"
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

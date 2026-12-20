@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Anesthesia Awareness",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Dissociation between responsiveness, experience and subsequent memory."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Patients can experience surgery while unable to respond, and some later recall it, so responsiveness, experience and memory come apart."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "Lack of response under anaesthesia does not reliably show absence of experience."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

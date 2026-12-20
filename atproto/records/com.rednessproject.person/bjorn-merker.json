@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Björn Merker",
+  "identifiers": {
+    "wikidata": "Q4919751",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bjorn_Merker"
+  },
+  "external": {
+    "description": "Swedish neuroscientist"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

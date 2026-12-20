@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reading in perspective: What real cops and pretend burglars look for in a story.",
+  "year": 1983,
+  "venue": "Journal of Educational Psychology",
+  "doi": "10.1037/0022-0663.75.4.500",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ernest T. Goetz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diane Lemonnier Schallert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph E. Reynolds"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "citedByCount": 126,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

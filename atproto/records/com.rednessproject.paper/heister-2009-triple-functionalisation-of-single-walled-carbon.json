@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Triple functionalisation of single-walled carbon nanotubes with doxorubicin, a monoclonal antibody, and a fluorescent marker for targeted cancer therapy",
+  "year": 2009,
+  "venue": "Carbon",
+  "doi": "10.1016/j.carbon.2009.03.057",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Heister"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vera Neves"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carmen Tîlmaciu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kamil Lipert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vanesa Sanz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen M. Coley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 291,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

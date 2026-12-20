@@ -1,0 +1,73 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "CONSCIOUS",
+  "fullName": "Computational Neurophenomenology: Explaining Conscious Experiences in terms of Neural Mechanisms",
+  "url": "https://cordis.europa.eu/project/id/101019254",
+  "description": {
+    "text": "CONSCIOUS is an ERC Advanced Grant led by Anil Seth at the University of Sussex that aims to move from correlations between brain activity and consciousness to explanations in terms of neural mechanisms. One strand develops measures of emergence and applies them to neurophysiological data from different global states of consciousness to test whether the unity of experience emerges from neural dynamics. The other builds machine-learning models of the brain as a 'prediction machine' and tests them with behavioural and neuroimaging experiments on specific perceptual experiences. Europe PMC lists about 30 publications acknowledging the grant, including work on integrated information decomposition, dynamical independence and stroboscopic hallucinations.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 42,
+          "byteEnd": 51
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "European Research Council (grant 101019254; EU contribution EUR 2,436,768)"
+  },
+  "program": {
+    "text": "ERC Advanced Grant (ERC-2020-ADG)"
+  },
+  "start": "2022-01-01",
+  "end": "2028-03-31",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing"
+  ],
+  "timeline": [
+    {
+      "date": "2021-04-22",
+      "description": {
+        "text": "University of Sussex announces the EUR 2.43 million, five-year ERC Advanced grant to Anil Seth.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 85,
+              "byteEnd": 94
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.sussex.ac.uk/broadcast/read/55209"
+    },
+    {
+      "date": "2022-01-01",
+      "description": {
+        "text": "Grant starts (runs to 31 March 2028)."
+      },
+      "source": "https://cordis.europa.eu/project/id/101019254"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/d-2022-greater-than-the-parts-a-review",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ak-2023-dynamical-independence-discovering-emergent-macroscopic-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ab-2025-toward-a-unified-taxonomy-of-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/m-2025-hemispherotomy-leads-to-persistent-sleep-like",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2026-on-the-minimal-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

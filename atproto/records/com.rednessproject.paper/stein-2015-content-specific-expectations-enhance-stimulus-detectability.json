@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Content-specific expectations enhance stimulus detectability by increasing perceptual sensitivity.",
+  "year": 2015,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/xge0000109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marius V. Peelen"
+    }
+  ],
+  "citedByCount": 131,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rafael Malach",
+  "institution": "Weizmann Institute of Science",
+  "identifiers": {
+    "orcid": "0000-0002-2869-680X",
+    "wikidata": "Q69497380",
+    "openalex": "A5003443873",
+    "googleScholar": "6nWsLJwAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Reichman University"
+  },
+  "metrics": {
+    "works": 252,
+    "citations": 35681,
+    "hIndex": 81,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasson-2004-intersubject-synchronization-of-cortical-activity-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/malach-1995-object-related-activity-revealed-by-functional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tootell-1995-functional-analysis-of-human-mt-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spector-2004-human-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spector-1999-differential-processing-of-objects-under-various",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spector-2001-fmr-adaptation-a-tool-for-studying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mukamel-2005-coupling-between-neuronal-firing-field-potentials",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levy-2001-center-periphery-organization-of-human-object"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

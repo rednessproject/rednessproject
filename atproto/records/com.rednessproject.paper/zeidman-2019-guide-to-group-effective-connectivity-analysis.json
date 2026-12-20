@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A guide to group effective connectivity analysis, part 1: First level analysis with DCM for fMRI",
+  "year": 2019,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2019.06.031",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Zeidman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amirhossein Jafarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadège Corbin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohamed Lamine Seghier"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adeel-razi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cathy J. Price"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 408,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

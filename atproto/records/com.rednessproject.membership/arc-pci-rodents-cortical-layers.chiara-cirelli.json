@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+  "position": 1,
+  "role": "Director",
+  "institution": "University of Wisconsin",
+  "joined": "2022",
+  "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30263",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

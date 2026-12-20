@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Near-Death Experiences, Survival, Past Lives",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "This section covers near-death experiences, survival after death and past-life reports, which receive limited treatment on the site. Reports suggest consciousness may operate when brain activity is absent or badly impaired, and genuine cases would contradict materialist theories while supporting nonphysical ones. Robert Lawrence Kuhn says he is open to the evidence but remains skeptical of the core claim.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 315,
+          "byteEnd": 335
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/near-death-experiences-survival-past-lives"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

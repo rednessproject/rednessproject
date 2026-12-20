@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Irreducible Mind: toward a Psychology for the 21st Century",
+  "year": 2007,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E.F. Kelly, E.W. Kelly, A. Crabtree, A. Gauld, M. Grosso, B. Greyson (Eds.)"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

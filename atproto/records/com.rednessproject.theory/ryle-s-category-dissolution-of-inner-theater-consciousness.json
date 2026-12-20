@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Category-Dissolution of Inner-Theater Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Gilbert Ryle offered a diagnosis rather than a theory: he argued that the demand for an account of a private inner theatre of qualia and mental episodes is confused. Cartesian dualism, the \"Ghost in the Machine\", commits a category mistake by treating mental terms as naming hidden inner events of the same type as bodily ones; for Ryle, consciousness is instead a manner of intelligent performance.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 332,
+          "byteEnd": 336
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ryle-s-category-dissolution-of-inner-theater-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

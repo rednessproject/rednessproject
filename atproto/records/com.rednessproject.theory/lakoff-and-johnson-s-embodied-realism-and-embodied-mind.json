@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Embodied Realism and Embodied Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "George Lakoff and Mark Johnson hold that the mind is embodied: thought runs on a brain that evolved to control a body, so even concepts like colour are shaped by sensorimotor makeup. Phenomenal consciousness is treated as real and neurally based, but its contents, categories, unity and imagery come from the brain's dealings with the world, organized by unconscious frames, image schemas and metaphorical mappings rather than detached reason or a separate mental substance.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 30
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mark-johnson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-johnson"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lakoff-and-johnson-s-embodied-realism-and-embodied-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

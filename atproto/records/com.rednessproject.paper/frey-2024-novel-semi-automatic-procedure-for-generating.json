@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A novel, semi-automatic procedure for generating slow change blindness stimuli",
+  "year": 2024,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niae004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/haley-g-frey"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Biyu J. He"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

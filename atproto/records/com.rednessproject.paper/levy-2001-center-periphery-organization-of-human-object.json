@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Center–periphery organization of human object areas",
+  "year": 2001,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/87490",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ifat Levy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Hasson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Galia Avidan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Talma Hendler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 763,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

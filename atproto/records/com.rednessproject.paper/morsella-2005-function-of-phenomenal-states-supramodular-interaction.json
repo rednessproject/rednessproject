@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Function of Phenomenal States: Supramodular Interaction Theory.",
+  "year": 2005,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.112.4.1000",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    }
+  ],
+  "citedByCount": 332,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/abi-behar-montefiore",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/center-for-consciousness-studies-arizona",
+  "position": 2,
+  "role": "assistant director and senior program manager",
+  "source": "https://consciousness.arizona.edu/science-consciousness-conferences",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

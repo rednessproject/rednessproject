@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Left neglect for near but not far space in man",
+  "year": 1991,
+  "venue": "Nature",
+  "doi": "10.1038/350498a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Marshall"
+    }
+  ],
+  "citedByCount": 649,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

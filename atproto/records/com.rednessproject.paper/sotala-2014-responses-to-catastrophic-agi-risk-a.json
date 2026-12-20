@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Responses to catastrophic AGI risk: a survey",
+  "year": 2014,
+  "venue": "Physica Scripta",
+  "doi": "10.1088/0031-8949/90/1/018001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kaj Sotala"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-v-yampolskiy"
+    }
+  ],
+  "citedByCount": 153,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

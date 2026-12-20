@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Updated classification of epileptic seizures: Position paper of the International League Against Epilepsy",
+  "year": 2025,
+  "venue": "Epilepsia",
+  "doi": "10.1111/epi.18338",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sándor Beniczky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugen Trinka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elaine C. Wirrell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fatema Abdulla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raidah Saleem Albaradie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Alonso‐Vanegas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 621,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

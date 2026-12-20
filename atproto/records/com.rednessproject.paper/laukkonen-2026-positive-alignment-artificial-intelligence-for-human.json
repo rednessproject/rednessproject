@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Positive Alignment: Artificial Intelligence for Human Flourishing",
+  "year": 2026,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2605.10310",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sébastien Krier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chloé Bakalar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shamil-chandaria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Morten L. Kringelbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Elwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

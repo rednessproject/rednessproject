@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness",
+  "position": 1,
+  "role": "designed and launched the initiative; manages the Accelerating Research platform strategy via Research Philanthropy Advisors",
+  "source": "https://www.templetonworldcharity.org/blog/how-ethos-empirical-tests-of-higher-order-theories-of-consciousness-is-accelerating-research-on-consciousness",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

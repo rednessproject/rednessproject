@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Model for Visual Memory Tasks",
+  "year": 1963,
+  "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+  "doi": "10.1177/001872086300500103",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 964,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

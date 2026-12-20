@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+  "year": 2026,
+  "venue": "International Conference on Machine Learning",
+  "doi": "10.48550/arxiv.2601.10387",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christina Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jack Gallagher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Michala"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kyle-fish"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jack Lindsey"
+    }
+  ],
+  "citedByCount": 187,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

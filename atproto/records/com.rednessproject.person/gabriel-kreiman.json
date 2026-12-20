@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gabriel Kreiman",
+  "institution": "Boston Children's Hospital, Harvard Medical School",
+  "bio": {
+    "text": "Neuroscientist; iEEG site PI at Harvard and supervisor of the iEEG team."
+  },
+  "social": {
+    "x": "gkreiman",
+    "evidence": {
+      "note": "https://klab.tch.harvard.edu/ (lab site pages titled 'Follow @gkreiman')",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3505-8475",
+    "wikidata": "Q57069755",
+    "openalex": "A5081541767",
+    "googleScholar": "WxZ_6nsAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Kreiman"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Boston Children's Hospital"
+  },
+  "metrics": {
+    "works": 234,
+    "citations": 22188,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/su-2004-gene-atlas-of-the-mouse-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2010-widespread-transcription-at-neuronal-activity-regulated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quiroga-2005-invariant-visual-representation-by-single-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lotter-2016-deep-predictive-coding-networks-for-video",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hung-2005-fast-readout-of-object-identity-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rees-2002-neural-correlates-of-consciousness-in-humans",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yeo-2004-variation-in-alternative-splicing-across-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kreiman-2000-category-specific-visual-responses-of-single"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

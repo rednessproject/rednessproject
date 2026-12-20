@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Social Anxiety and Attention away from Emotional Faces",
+  "year": 1999,
+  "venue": "Cognition & Emotion",
+  "doi": "10.1080/026999399379032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David M. Clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anke Ehlers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yi Ping Chen"
+    }
+  ],
+  "citedByCount": 484,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

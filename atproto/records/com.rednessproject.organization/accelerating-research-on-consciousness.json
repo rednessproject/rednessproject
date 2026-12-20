@@ -1,0 +1,100 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Accelerating Research on Consciousness (ARC)",
+  "kind": "program",
+  "institution": "Templeton World Charity Foundation",
+  "institutionRor": [
+    "00x0z1472"
+  ],
+  "url": "https://www.acceleratingresearch.org/",
+  "description": {
+    "text": "TWCF initiative (described as a $20M commitment in 2019 and a $30M commitment on the current TWCF site) that funds Structured Adversarial Collaborations between proponents of rival theories of consciousness; its first STAC workshop was held in March 2018 and five projects are funded (COGITATE, INTREPID, FOHO, Primates & Mice, ETHOS).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 93,
+          "byteEnd": 97
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 285,
+          "byteEnd": 293
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 295,
+          "byteEnd": 303
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 305,
+          "byteEnd": 309
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 311,
+          "byteEnd": 326
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 328,
+          "byteEnd": 333
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

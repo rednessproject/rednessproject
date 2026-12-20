@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tipping the Scales: Peptide-Dependent Dysregulation of Neural Circuit Dynamics in Alzheimer’s Disease",
+  "year": 2020,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2020.06.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fred Wolf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bart De Strooper"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Aurel Busche"
+    }
+  ],
+  "citedByCount": 173,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

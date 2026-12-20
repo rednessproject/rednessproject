@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Simultaneous Denoising, Deconvolution, and Demixing of Calcium Imaging Data",
+  "year": 2016,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2015.11.037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eftychios A. Pnevmatikakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Soudry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuanjun Gao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy A. Machado"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josh Merel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Pfau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

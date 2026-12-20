@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stuart Kauffman",
+  "identifiers": {
+    "orcid": "0000-0001-7094-4312",
+    "wikidata": "Q516009",
+    "googleScholar": "yoPM0F8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stuart_Kauffman"
+  },
+  "external": {
+    "description": "American biophysicist",
+    "website": "http://stuartkauffman.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiasnhhxpcl3m7cju3fphg3qfdphgnt2gq5l6hsracowt7hvy4csom"
+      },
+      "mimeType": "image/jpeg",
+      "size": 39157
+    },
+    "author": "Teemu Rajala",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stuart_Kauffman.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

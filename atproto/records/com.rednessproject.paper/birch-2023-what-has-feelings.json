@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What has feelings?",
+  "year": 2023,
+  "url": "https://aeon.co/essays/to-understand-ai-sentience-first-understand-it-in-animals",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristin Andrews, Jonathan Birch"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

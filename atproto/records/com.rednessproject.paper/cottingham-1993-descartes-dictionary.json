@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Descartes dictionary",
+  "year": 1993,
+  "venue": "Blackwell eBooks",
+  "openalex": "W2045550041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-cottingham"
+    }
+  ],
+  "citedByCount": 137,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

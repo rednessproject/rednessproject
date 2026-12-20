@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Bullshit",
+  "year": 2005,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.1515/9781400826537",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+    }
+  ],
+  "citedByCount": 1745,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

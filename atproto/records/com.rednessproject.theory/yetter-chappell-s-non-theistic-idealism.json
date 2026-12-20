@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Non-Theistic Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Yetter-Chappell joins epiphenomenalist dualism with a realist idealism modeled loosely on Berkeley but without God. Consciousness is fundamental and makes up reality as a vast unity of experience, yet it has no causal power. Physical laws keep perceptions stable through a unified field of consciousness that is not an agent, which calls for a new explanation of why the physical world persists.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/helen-yetter-chappell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/helen-yetter-chappell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chappell-2017-idealism-without-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chappell-2022-dualism-all-the-way-down-why",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chappell-2025-view-from-everywhere-realist-idealism-without"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/yetter-chappell-s-non-theistic-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

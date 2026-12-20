@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Alzheimer’s disease patient-derived high-molecular-weight tau impairs bursting in hippocampal neurons",
+  "year": 2025,
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2025.04.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Ellingford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Hartmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Debanjan Dasgupta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marten Kehring"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rikesh M. Rajani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 53,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

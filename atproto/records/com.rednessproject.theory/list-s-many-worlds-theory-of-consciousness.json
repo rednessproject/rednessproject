@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Many-Worlds Theory of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Christian List drops the assumption that all conscious subjects' experiences belong to one and the same world. Each subject has its own first-personally centred world, and these worlds are distinct first-personal realizers of a shared third-personal world, which supervenes on them. Combined with a form of modal realism, every subject's centred world is real, but only one is present to each subject. The theory keeps the irreducibly subjective character of experience without lapsing into solipsism, and is the option List's quadrilemma reaches by giving up the claim that there is only one world. It is unrelated to the many-worlds interpretation of quantum mechanics except by analogy.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 520,
+          "byteEnd": 524
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2022-the-many-worlds-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/list-2024-a-quadrilemma-for-theories-of-consciousness"
+  ],
+  "sources": [
+    "https://doi.org/10.1111/nous.12408",
+    "https://doi.org/10.1093/pq/pqae053"
+  ],
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

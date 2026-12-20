@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phenomenology—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "This section introduces phenomenology, the careful philosophical study of consciousness as it is lived and shows itself from the first-person point of view. It describes the structures of experience without depending on any theory of their physical basis or ultimate nature, aiming to clarify how things appear before recasting them as causal mechanisms."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/phenomenology-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

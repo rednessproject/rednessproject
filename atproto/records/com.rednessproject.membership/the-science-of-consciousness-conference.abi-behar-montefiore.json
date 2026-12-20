@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/abi-behar-montefiore",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference",
+  "position": 6,
+  "role": "Conference Director",
+  "section": "Center for Consciousness Studies",
+  "institution": "University of Arizona",
+  "source": "https://hameroff.arizona.edu/center-consciousness-studies/2024-conference",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

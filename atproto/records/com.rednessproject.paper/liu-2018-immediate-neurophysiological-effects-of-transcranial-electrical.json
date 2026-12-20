@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Immediate neurophysiological effects of transcranial electrical stimulation",
+  "year": 2018,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-018-07233-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anli A. Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mihály Vöröslakos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greg Kronberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-henin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew R. Krause"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yu Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 645,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

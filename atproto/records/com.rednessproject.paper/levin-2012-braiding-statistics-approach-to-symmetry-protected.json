@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Braiding statistics approach to symmetry-protected topological phases",
+  "year": 2012,
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.86.115109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zheng‐Cheng Gu"
+    }
+  ],
+  "citedByCount": 710,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

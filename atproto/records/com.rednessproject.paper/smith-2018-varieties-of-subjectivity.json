@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Varieties of Subjectivity",
+  "year": 2018,
+  "url": "https://petergodfreysmith.com/wp-content/uploads/2020/03/Varieties-of-Subjectivity-PSA-2019-preprint.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-godfrey-smith"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

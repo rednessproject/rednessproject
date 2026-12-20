@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Role of Frontal and Parietal Brain Areas in Bistable Perception",
+  "year": 2011,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1727-11.2011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomas H. J. Knapen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joel Pearson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raymond van Ee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Randolph Blake"
+    }
+  ],
+  "citedByCount": 240,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

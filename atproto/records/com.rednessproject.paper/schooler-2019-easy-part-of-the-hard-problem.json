@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Easy Part of the Hard Problem: A Resonance Theory of Consciousness",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tam Hunt, Jonathan Schooler"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

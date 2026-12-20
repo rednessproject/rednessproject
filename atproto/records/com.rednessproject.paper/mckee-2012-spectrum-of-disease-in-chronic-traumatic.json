@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The spectrum of disease in chronic traumatic encephalopathy",
+  "year": 2012,
+  "venue": "Brain",
+  "doi": "10.1093/brain/aws307",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ann Carolyn McKee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thor D. Stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Nowinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Stern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Hamed Daneshvar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Victor E. Alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2287,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

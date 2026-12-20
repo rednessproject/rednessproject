@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/sussex-centre-for-consciousness-science",
+  "position": 9,
+  "role": "faculty (Chair in Psychiatry)",
+  "source": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/people",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

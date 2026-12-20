@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Three-Aspect Model",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Starting from the view that telepathy and clairvoyance are real and nonphysical, Graboi proposes three aspects of consciousness: matter, a nonphysical mind and pure awareness as an absolute. Pure awareness energy interacts with a brain to produce consciousness in the mind, which exists in a nonphysical dimension, and this is what makes telepathy and clairvoyance possible.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 81,
+          "byteEnd": 87
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-g-graboi"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-g-graboi"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graboi-2023-three-aspect-model-for-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/graboi-s-three-aspect-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pablo Oyarzo",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0000-0002-2706-5889",
+    "openalex": "A5003186916"
+  },
+  "external": {
+    "institution": "Aarhus University"
+  },
+  "metrics": {
+    "works": 14,
+    "citations": 39,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oyarzo-2022-attentional-and-meta-cognitive-processes-underlying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sartzetaki-2025-human-brain-as-a-dynamic-mixture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oyarzo-2025-adaptive-recruitment-of-cortex-wide-recurrence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gifford-2024-what-opportunities-do-large-scale-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gifford-2026-large-dataset-of-human-eeg-responses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gifford-2026-eeg-moments-dataset-emd",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vidaurre-2025-link-between-gender-inequality-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oyarzo-2025-ada-a-decoding-algorithm-for-temporally"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

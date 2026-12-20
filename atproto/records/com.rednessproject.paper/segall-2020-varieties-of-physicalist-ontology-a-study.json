@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The varieties of physicalist ontology: a study in Whitehead's process-relational alternative. Philosophy, theology and the sciences",
+  "year": 2020,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-d-segall"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

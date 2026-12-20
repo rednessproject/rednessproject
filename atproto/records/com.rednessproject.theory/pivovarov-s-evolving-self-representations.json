@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Evolving Self-Representations",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Igor Pivovarov's TEVSER roots consciousness in the evolution of homeostatic regulation. Following the Good Regulator Theorem, the models in an organism's regulators form its self-representation, which develops through twelve idealized levels. Proto-qualia appear when regulatory signals gain distinct identities within one integrated internal space, then 'here', attention and 'now' build a structured world. Self-representational dynamics are claimed to be experience seen from within, with testable predictions and conditions for machine consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/igor-pivovarov"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/igor-pivovarov"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pivovarov-s-evolving-self-representations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

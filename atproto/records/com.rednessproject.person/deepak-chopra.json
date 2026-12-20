@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Deepak Chopra",
+  "social": {
+    "x": "DeepakChopra",
+    "evidence": {
+      "note": "https://www.deepakchopra.com",
+      "confidence": "high"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

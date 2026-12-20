@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Theory of Everything",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Campbell's theory of everything takes consciousness as the fundamental reality and the physical world as a virtual reality existing only in minds. People are individuated units of consciousness, immortal and interconnected parts of a Larger Consciousness System. That system computes virtual universes, and individuals choose to take part in life on Earth to advance their own and collective consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-campbell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-campbell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/campbell-2007-my-big-toe-a-trilogy-unifying"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/campbell-s-theory-of-everything"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

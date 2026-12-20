@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantity of experience: brain-duplication and degrees of consciousness",
+  "year": 2006,
+  "doi": "10.1007/s11023-006-9036-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

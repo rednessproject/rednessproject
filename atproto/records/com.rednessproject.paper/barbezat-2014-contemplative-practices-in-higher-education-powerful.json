@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contemplative practices in higher education : powerful methods to transform teaching and learning",
+  "year": 2014,
+  "venue": "Jossey-Bass eBooks",
+  "openalex": "W566078455",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Barbezat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mirabai Bush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Parker J. Palmer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc"
+    }
+  ],
+  "citedByCount": 521,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

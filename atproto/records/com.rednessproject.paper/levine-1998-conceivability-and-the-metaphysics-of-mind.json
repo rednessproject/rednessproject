@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conceivability and the Metaphysics of Mind",
+  "year": 1998,
+  "venue": "Noûs",
+  "doi": "10.1111/0029-4624.00134",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+    }
+  ],
+  "citedByCount": 125,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

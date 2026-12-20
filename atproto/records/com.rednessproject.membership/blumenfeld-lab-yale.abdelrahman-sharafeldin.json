@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/blumenfeld-lab-yale",
+  "position": 3,
+  "role": "member",
+  "source": "https://europepmc.org/article/PMC/PMC12137136",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

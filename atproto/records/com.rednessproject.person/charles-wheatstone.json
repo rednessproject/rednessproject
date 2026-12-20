@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Charles Wheatstone",
+  "lifespan": "1802–1875",
+  "title": "Physicist and inventor",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wheatstone"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

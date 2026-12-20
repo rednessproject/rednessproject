@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What binds us? Inter-brain neural synchronization and its implications for theories of human consciousness",
+  "year": 2020,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niaa010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Lucía Valencia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+    }
+  ],
+  "citedByCount": 151,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

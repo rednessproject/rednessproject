@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Precise spatial tuning of visually driven alpha oscillations in human visual cortex",
+  "year": 2025,
+  "venue": "eLife",
+  "doi": "10.7554/elife.90387.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenichi Yuasa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iris I. A. Groen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanni Piantoni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-montenegro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adeen Flinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sasha-devore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

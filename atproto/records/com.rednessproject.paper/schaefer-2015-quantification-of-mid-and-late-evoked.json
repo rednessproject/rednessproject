@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantification of mid and late evoked sinks in laminar current source density profiles of columns in the primary auditory cortex",
+  "year": 2015,
+  "venue": "Frontiers in Neural Circuits",
+  "doi": "10.3389/fncir.2015.00052",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Markus K. Schaefer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred Kössl"
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

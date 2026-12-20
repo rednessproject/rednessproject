@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jason Resch",
+  "social": {
+    "x": "jasonkresch"
+  },
+  "identifiers": {
+    "orcid": "0009-0009-9000-485X",
+    "openalex": "A5087365010",
+    "googleScholar": "Aj6lNcgAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "website": "https://alwaysasking.com/about-jason/"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 247,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-2011-aont-rs-blending-security-and-performance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jarecki-2019-updatable-oblivious-key-management-for-storage",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-2013-reliability-models-for-highly-fault-tolerant",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-2026-are-uploads-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-2026-information-in-the-universe-a-synthesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-2026-deriving-physics-from-the-set-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

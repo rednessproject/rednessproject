@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Pepperell",
+  "identifiers": {
+    "orcid": "0000-0002-4728-4122",
+    "openalex": "A5045436171"
+  },
+  "external": {
+    "institution": "Cardiff Metropolitan University",
+    "website": "http://www.robertpepperell.com"
+  },
+  "metrics": {
+    "works": 157,
+    "citations": 1552,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2003-posthuman-condition-consciousness-beyond-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2000-postdigital-membrane",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ishai-2007-perception-memory-and-aesthetics-of-indeterminate",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-1995-posthuman-condition-consciousness-beyond-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2018-consciousness-as-a-physical-process-caused",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baldwin-2016-perceived-size-and-shape-of-objects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2011-connecting-art-and-the-brain-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pepperell-2006-seeing-without-objects-visual-indeterminacy-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gilbert Ryle",
+  "identifiers": {
+    "wikidata": "Q313386",
+    "openalex": "A5014360177",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gilbert_Ryle"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "Northeast Catholic College"
+  },
+  "metrics": {
+    "works": 171,
+    "citations": 7143,
+    "hIndex": 33,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-2006-concept-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-1946-i-knowing-how-and-knowing-that",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-2009-concept-of-mind-60th-anniversary-edition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-2003-concept-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-1966-platos-progress",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-2009-collected-essays-1929-1968",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-2015-dilemmas-the-tarner-lectures-1953",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryle-1953-ordinary-language"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

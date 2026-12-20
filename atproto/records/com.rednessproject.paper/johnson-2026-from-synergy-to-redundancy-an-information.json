@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From synergy to redundancy: An information-relation account of consciousness",
+  "year": 2026,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/cz4bw_v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrés Canales‐Johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Rebbin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/borjan-milinkovic"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin A. A. Ince"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin A. Vinck"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

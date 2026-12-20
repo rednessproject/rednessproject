@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "When does the brain operate at peak performance?",
+  "year": 2023,
+  "url": "https://www.quantamagazine.org/a-physical-theory-for-when-the-brain-performs-best-20230131/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

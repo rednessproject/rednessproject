@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Organized Constraint and Emergence of Self",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Terrence Deacon argues that life and consciousness both depend on the emergence of a self, whose core is a process that creates and maintains its own constraints. Neural systems resist entropy by actively preserving internal order and shifting activity as needed, so consciousness is not located in one place but is a changing pattern of constraint-driven organisation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-deacon"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-deacon"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deacon-2011-incomplete-nature-how-mind-emerged-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deacon-2011-consciousness-is-a-matter-of-constraint"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/deacon-s-self-organized-constraint-and-emergence-of-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

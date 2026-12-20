@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Modular Consciousness Instinct",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Michael S. Gazzaniga sees consciousness as an evolved capacity of a layered, modular brain. Specialized systems produce brief conscious contents that seem continuous, and a left-hemisphere interpreter builds causal stories and an autobiographical self, a picture drawn from split-brain and lesion studies. Experience and neural activity are treated as complementary descriptions of one physical system, though what makes modular processing phenomenal and unified remains open.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gazzaniga-s-modular-consciousness-instinct"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

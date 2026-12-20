@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decoding the Dynamics of Action, Intention, and Error Detection for Conscious and Subliminal Stimuli",
+  "year": 2014,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2465-13.2014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Rémi King"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

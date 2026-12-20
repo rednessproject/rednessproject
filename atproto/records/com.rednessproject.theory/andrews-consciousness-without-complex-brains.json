@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Without Complex Brains",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Kristin Andrews, who studies animal minds, argues that consciousness research has been held back by the common assumption that only organisms with complex brains can be conscious. She holds that a complex brain is not required and that simpler animals may also have conscious experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2020-animal-mind-an-introduction-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2020-how-to-study-animal-minds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2023-what-has-feelings"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/andrews-consciousness-without-complex-brains"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

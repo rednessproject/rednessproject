@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Physical Causation and Difference-Making",
+  "year": 2009,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1093/bjps/axp037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

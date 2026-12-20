@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Alignment of brain embeddings and artificial contextual embeddings in natural language points to common geometric patterns",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-024-46631-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ariel Goldstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Avigail Grinstein-Dabush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariano Schain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haocheng Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhuoqiao Hong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bobbi Aubrey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 122,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

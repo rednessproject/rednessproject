@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reactivity from judgments of learning is not only due to memory forecasting: evidence from associative memory and frequency judgments",
+  "year": 2022,
+  "venue": "Metacognition and Learning",
+  "doi": "10.1007/s11409-022-09301-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark J. Huff"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

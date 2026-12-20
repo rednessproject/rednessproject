@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Body Powers: NCC are Philosophically and Religiously Neutral",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Owen argues that the search for neural correlates of consciousness commits researchers to no particular position, physicalist, dualist or otherwise, so atheist materialists and theist dualists can pursue it alike. In his own view consciousness does not emerge from the brain; rather, the brain exists to express a unified conscious form.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2019-physically-sufficient-neural-mechanisms-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2024-neglected-conscious-subject-in-consciousness-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2024-theoretical-neurobiology-of-consciousness-applied-to"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/owen-s-mind-body-powers-ncc-are-philosophically-and-religiously-neutral"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

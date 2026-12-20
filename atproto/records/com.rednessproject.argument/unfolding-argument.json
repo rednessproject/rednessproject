@@ -1,0 +1,236 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Unfolding Argument",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Adrien Doerig et al., 2019",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "A recurrent network is transformed into a functionally equivalent feedforward network. Must its consciousness change?"
+  },
+  "scenario": {
+    "text": "Integrated information theory and other causal structure theories say that whether a system is conscious depends on its recurrent internal connections. Adrien Doerig, Aaron Schurger, Kathryn Hess and Michael Herzog (2019) note that any recurrent network can be 'unfolded' into a feedforward network with exactly the same input-output behaviour. Integrated information theory says the recurrent network may be conscious and the feedforward one is not, yet no experiment based on behaviour or reports could tell them apart.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 152,
+          "byteEnd": 165
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 167,
+          "byteEnd": 181
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 183,
+          "byteEnd": 195
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 200,
+          "byteEnd": 214
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 345,
+          "byteEnd": 374
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Causal structure theories are either already falsified or unfalsifiable, because their predictions can change while all the data we use to infer consciousness stays the same. A scientific theory of consciousness must therefore be based on function."
+  },
+  "responses": [
+    {
+      "text": "Beyond behaviourism (Naotsugu Tsuchiya, Thomas Andrillon and Andrew Haun 2020): inferring consciousness only from input-output behaviour is too narrow; causal structure theories can be tested through other evidence, such as the structure of experience and neural measurements.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 21,
+            "byteEnd": 38
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 61,
+            "byteEnd": 72
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-haun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Brain states matter (Johannes Kleiner 2020): scientists accept reports from brains, not from arbitrary unfolded networks, so the systems actually studied constrain which substitutions are relevant.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 21,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Phenomenology first (Niccolò Negro 2020): integrated information theory starts from axioms about experience rather than from reports, so the unfolding argument relies on a third-person methodology the theory does not accept.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 43,
+            "byteEnd": 72
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Reply to critics (Michael Herzog, Aaron Schurger and Adrien Doerig 2022): first-person experience cannot rescue causal structure theories, because any test still has to go through reports or other behaviour.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 18,
+            "byteEnd": 32
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 34,
+            "byteEnd": 48
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 53,
+            "byteEnd": 66
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "No: any recurrent network can be unfolded into a feedforward one with the same behaviour, so causal-structure theories are either false or unfalsifiable."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig",
+    "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger",
+    "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess",
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/2019-unfolding-argument"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

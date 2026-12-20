@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Hypothesis that Animals are Automata, and Its History",
+  "year": 1874,
+  "venue": "Fortnightly Review",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

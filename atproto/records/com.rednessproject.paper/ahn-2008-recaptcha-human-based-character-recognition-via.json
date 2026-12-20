@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "reCAPTCHA: Human-Based Character Recognition via Web Security Measures",
+  "year": 2008,
+  "venue": "Science",
+  "doi": "10.1126/science.1160379",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luis von Ahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Maurer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin P. McMillen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Abraham"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    }
+  ],
+  "citedByCount": 1379,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

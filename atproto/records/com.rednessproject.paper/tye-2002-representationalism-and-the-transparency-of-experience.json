@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Representationalism and the Transparency of Experience",
+  "year": 2002,
+  "venue": "Noûs",
+  "doi": "10.1111/1468-0068.00365",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "citedByCount": 466,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

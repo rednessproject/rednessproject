@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Xu Ji",
+  "identifiers": {
+    "orcid": "0000-0002-3754-228X",
+    "openalex": "A5023545041"
+  },
+  "external": {
+    "institution": "Chinese Academy of Sciences",
+    "website": "https://people.ucas.ac.cn/~ioa_xuji"
+  },
+  "metrics": {
+    "works": 137,
+    "citations": 2643,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ji-2019-invariant-information-clustering-for-unsupervised-image",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rebuffi-2020-there-and-back-again-revisiting-backpropagation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2018-source-localization-using-deep-neural-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/xie-2022-adaptive-ship-radiated-noise-recognition-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/niu-2023-advances-and-applications-of-machine-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ren-2022-ualf-a-learnable-front-end-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/xie-2024-unraveling-complex-data-diversity-in-underwater",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ji-2023-underwater-acoustic-target-recognition-based-on"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

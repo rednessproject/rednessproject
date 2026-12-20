@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ultimate Mystery (Mysterianism)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "McGinn argues that the link between mind and brain is real and natural but permanently beyond human understanding because of the limits of our cognitive capacities. He separates objective difficulty from subjective difficulty: consciousness may be biologically simple while remaining conceptually closed to us. He rejects supernatural and dualist answers.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1989-can-we-solve-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1993-problems-in-philosophy-the-limits-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2000-mysterious-flame-conscious-minds-in-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mcginn-s-ultimate-mystery-mysterianism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

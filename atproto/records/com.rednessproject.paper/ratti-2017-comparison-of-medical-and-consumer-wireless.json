@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparison of Medical and Consumer Wireless EEG Systems for Use in Clinical Trials",
+  "year": 2017,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2017.00398",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Ratti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shani Waninger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Berka"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-ruffini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ajay Kumar Verma"
+    }
+  ],
+  "citedByCount": 258,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

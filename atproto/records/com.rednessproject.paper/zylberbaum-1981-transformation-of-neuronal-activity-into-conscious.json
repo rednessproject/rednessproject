@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The transformation of neuronal activity into conscious experience: the syntergic theory",
+  "year": 1981,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Grinberg-Zylberbaum"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

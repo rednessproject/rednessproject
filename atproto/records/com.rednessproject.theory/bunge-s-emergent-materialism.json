@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Materialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Mario Bunge rejects any separate mental entity as unsupported by data and at odds with modern science, calling for a psychobiological approach in which behaviour expresses neural processes and mind is described in precise state-space terms. Mental states are real but material, emerging from brain activity as neural functions shaped by learning. He rejects both dualism and reduction to physics or chemistry.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mario-bunge"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1977-emergence-and-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1980-mind-body-problem-a-psychobiological-approach",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bunge-1989-from-neuron-to-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bunge-s-emergent-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

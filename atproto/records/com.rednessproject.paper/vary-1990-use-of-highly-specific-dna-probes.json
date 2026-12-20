@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Use of highly specific DNA probes and the polymerase chain reaction to detect Mycobacterium paratuberculosis in Johne's disease",
+  "year": 1990,
+  "venue": "Journal of Clinical Microbiology",
+  "doi": "10.1128/jcm.28.5.933-937.1990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P H Vary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Phil R. Andersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E P Green"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Hermon-Taylor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    }
+  ],
+  "citedByCount": 393,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

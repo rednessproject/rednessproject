@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Conceptual and Computational Model of Moral Decision Making in Human and Artificial Agents",
+  "year": 2010,
+  "venue": "Topics in Cognitive Science",
+  "doi": "10.1111/j.1756-8765.2010.01095.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stan Franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Allen"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

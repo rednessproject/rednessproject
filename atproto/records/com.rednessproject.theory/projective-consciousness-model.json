@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Projective Consciousness Model",
+  "kind": "theory",
+  "abbreviation": "PCM",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "David Rudrauf's Projective Consciousness Model is a mathematical account of embodied consciousness intended to connect what experience is like with what it does. It proposes that the brain represents space and experience using projective geometry, choosing viewpoints that combine sensory input, memory and goals through active inference. These projective transformations shape the conscious perspective and govern shifts between perceiving, imagining and acting.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-2017-mathematical-model-of-embodied-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/projective-consciousness-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

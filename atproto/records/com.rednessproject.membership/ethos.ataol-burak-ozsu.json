@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ataol-burak-ozsu",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+  "position": 29,
+  "role": "research assistant (Experiment 2B)",
+  "section": "Experiment 2B",
+  "institution": "University College London",
+  "joined": "2025",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

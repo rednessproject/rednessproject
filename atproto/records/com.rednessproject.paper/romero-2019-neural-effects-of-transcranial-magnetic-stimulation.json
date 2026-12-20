@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural effects of transcranial magnetic stimulation at the single-cell level",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-019-10638-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria C. Romero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marco Davare"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Janssen"
+    }
+  ],
+  "citedByCount": 225,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

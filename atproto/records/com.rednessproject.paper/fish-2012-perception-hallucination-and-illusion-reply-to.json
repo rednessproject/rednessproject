@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perception, hallucination, and illusion: reply to my critics",
+  "year": 2012,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-012-0072-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

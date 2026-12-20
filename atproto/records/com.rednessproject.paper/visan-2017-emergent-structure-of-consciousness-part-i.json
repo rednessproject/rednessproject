@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Emergent Structure of Consciousness (Part I)",
+  "year": 2017,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W2752860998",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cosmin-visan"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

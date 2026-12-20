@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "fMR-adaptation: a tool for studying the functional properties of human cortical neurons",
+  "year": 2001,
+  "venue": "Acta Psychologica",
+  "doi": "10.1016/s0001-6918(01)00019-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kalanit Grill-Spector"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 1193,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

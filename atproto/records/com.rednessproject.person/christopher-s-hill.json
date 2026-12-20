@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher S. Hill",
+  "identifiers": {
+    "orcid": "0000-0001-9931-0831",
+    "wikidata": "Q59675262",
+    "openalex": "A5108787586"
+  },
+  "external": {
+    "description": "neuroscience researcher ORCID ID = 0000-0001-9931-0831",
+    "institution": "University of Arkansas at Fayetteville"
+  },
+  "metrics": {
+    "works": 13,
+    "citations": 242,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-1988-neurophilosophy-toward-a-unified-science-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2014-imaginability-conceivability-possibility-and-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1993-sensations-a-defense-of-type-materialism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-1992-van-inwagen-on-the-consequence-argument",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2014-conceivability-and-possibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2014-substitutional-theory-of-truth-reference-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2002-review-purple-haze-the-puzzle-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2019-mind-identity-theory-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

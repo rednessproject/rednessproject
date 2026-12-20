@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of memory in counterfactual valuation.",
+  "year": 2023,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/xge0001364",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Joseph Gershman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daphna Shohamy"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

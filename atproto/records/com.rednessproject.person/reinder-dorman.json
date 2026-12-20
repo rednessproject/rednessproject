@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Reinder Dorman",
+  "title": "INTREPID project manager",
+  "institution": "University of Amsterdam",
+  "bio": {
+    "text": "Project manager of the INTREPID consortium and co-author of its adversarial collaborative review.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 23,
+          "byteEnd": 42
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/intrepid-consortium"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9596-7051",
+    "openalex": "A5020116661"
+  },
+  "external": {
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 55,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2025-integrated-information-and-predictive-processing-theories"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2026-integrated-information-and-predictive-processing-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dorman-2017-50-years-of-stereoblindness-reconciliation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dorman-2023-spike-based-coupling-between-single-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/husic-2026-sound-evoked-orofacial-motion-only-affects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kirkels-2020-perceptual-coupling-based-on-depth-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

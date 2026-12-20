@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Natural evolution and human consciousness",
+  "year": 2014,
+  "url": "https://www.academia.edu/10144048/Natural_Evolution_and_Human_Consciousness",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

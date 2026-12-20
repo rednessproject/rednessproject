@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Olanzapine versus placebo: results of a double-blind, fixed-dose olanzapine trial",
+  "year": 1996,
+  "venue": "Psychopharmacology",
+  "doi": "10.1007/bf02245617",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd M. Sanger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winston G. Satterlee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary D. Tollefson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan H. Hamilton"
+    }
+  ],
+  "citedByCount": 412,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

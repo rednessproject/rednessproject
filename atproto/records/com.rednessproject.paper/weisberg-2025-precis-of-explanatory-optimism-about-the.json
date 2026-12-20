@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Précis of Explanatory Optimism about the Hard Problem of Consciousness",
+  "year": 2025,
+  "url": "https://www.ingentaconnect.com/content/imp/jcs/2025/00000032/f0020007/art00008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/josh-weisberg"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

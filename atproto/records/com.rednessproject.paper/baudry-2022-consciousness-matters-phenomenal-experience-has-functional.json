@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness matters: phenomenal experience has functional value",
+  "year": 2022,
+  "doi": "10.1093/nc/niac007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Axel Cleeremans, Catherine Tallon-Baudry"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "When and why people think beliefs are “debunked” by scientific explanations of their origins",
+  "year": 2019,
+  "venue": "Mind & Language",
+  "doi": "10.1111/mila.12238",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lara Buchak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tania Lombrozo"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

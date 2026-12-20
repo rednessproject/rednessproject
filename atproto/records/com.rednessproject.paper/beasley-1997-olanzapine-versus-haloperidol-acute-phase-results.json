@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Olanzapine versus haloperidol: acute phase results of the international double-blind olanzapine trial",
+  "year": 1997,
+  "venue": "European Neuropsychopharmacology",
+  "doi": "10.1016/s0924-977x(96)00392-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan H. Hamilton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A.M. Crawford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mary Anne Dellva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary D. Tollefson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 298,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

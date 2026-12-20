@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Finding out about filling-in: A guide to perceptual completion for visual science and the philosophy of perception",
+  "year": 1998,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x98001757",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luiz Pessoa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 475,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

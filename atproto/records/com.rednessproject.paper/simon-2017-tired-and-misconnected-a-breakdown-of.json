@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tired and misconnected: A breakdown of brain modularity following sleep deprivation",
+  "year": 2017,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.23596",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eti Ben Simon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adi Maron‐Katz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nir-lahav"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ron Shamir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Talma Hendler"
+    }
+  ],
+  "citedByCount": 77,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Causality and Properties",
+  "year": 1980,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-017-3528-5_7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "citedByCount": 889,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

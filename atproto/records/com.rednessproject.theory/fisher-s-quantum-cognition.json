@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Cognition",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Physicist Matthew Fisher suggests the brain may carry out quantum processing using the nuclear spins of phosphorus atoms as neural qubits, with phosphate ions transporting them. Phosphorus bound in Posner molecules could keep entanglement intact and affect neuron firing through calcium release. The proposal stands out for naming a specific biological structure as a candidate long-lived quantum memory.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-fisher"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-fisher"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fisher-2015-quantum-cognition-the-possibility-of-processing"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fisher-s-quantum-cognition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

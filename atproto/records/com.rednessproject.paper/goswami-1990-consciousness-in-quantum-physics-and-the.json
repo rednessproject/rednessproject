@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness in quantum physics and the mind-body problem",
+  "year": 1990,
+  "venue": "The Journal of mind and behavior",
+  "openalex": "W3126606493",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+    }
+  ],
+  "citedByCount": 71,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

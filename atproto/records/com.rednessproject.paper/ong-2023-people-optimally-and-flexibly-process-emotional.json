@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "People optimally and flexibly process emotional information across multiple modalities",
+  "year": 2023,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/5pr6w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Desmond C. Ong"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marianne Cumella Reddan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhengxuan Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isabella Kahhalé"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

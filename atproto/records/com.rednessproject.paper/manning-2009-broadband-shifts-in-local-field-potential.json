@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Broadband Shifts in Local Field Potential Power Spectra Are Correlated with Single-Neuron Spiking in Humans",
+  "year": 2009,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2041-09.2009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy R. Manning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua J. Jacobs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itzhak Fried"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-kahana"
+    }
+  ],
+  "citedByCount": 1076,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

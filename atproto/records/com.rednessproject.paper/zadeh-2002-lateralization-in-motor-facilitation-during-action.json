@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lateralization in motor facilitation during action observation: a TMS study",
+  "year": 2002,
+  "venue": "Experimental Brain Research",
+  "doi": "10.1007/s00221-002-1037-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa Aziz‐Zadeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fumiko Maeda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Mazziotta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marco Iacoboni"
+    }
+  ],
+  "citedByCount": 295,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

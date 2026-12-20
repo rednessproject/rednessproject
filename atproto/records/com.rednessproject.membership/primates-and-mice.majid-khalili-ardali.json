@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/majid-khalili-ardali",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+  "position": 10,
+  "role": "Lead Author",
+  "section": "NeuroSpin",
+  "institution": "NeuroSpin, CEA",
+  "source": "https://www.acceleratingresearch.org/animal-models/team-saalmann",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

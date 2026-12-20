@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Understanding the minds of others: A neuroimaging meta-analysis",
+  "year": 2016,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2016.03.020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Molenberghs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Halle Johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julie D. Henry"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-b-mattingley"
+    }
+  ],
+  "citedByCount": 603,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

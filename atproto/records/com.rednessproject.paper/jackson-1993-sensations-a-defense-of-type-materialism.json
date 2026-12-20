@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensations: A Defense of Type Materialism.",
+  "year": 1993,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2185695",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

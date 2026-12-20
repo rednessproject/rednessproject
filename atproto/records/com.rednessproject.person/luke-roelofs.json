@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Luke Roelofs",
+  "account": "did:plc:fvcnmhdawdgxnlp5abn5qk3b",
+  "social": {
+    "bluesky": "lukeroelofs.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2424-8583",
+    "openalex": "A5039348899"
+  },
+  "external": {
+    "institution": "The University of Texas at Arlington"
+  },
+  "metrics": {
+    "works": 56,
+    "citations": 567,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2019-combining-minds-how-to-think-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2022-sentientism-motivation-and-philosophical-vulcans",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2016-unity-of-consciousness-within-subjects-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2014-phenomenal-blending-and-the-palette-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2019-can-we-sum-subjects-evaluating-panpsychisms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2015-combining-minds-a-defence-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2018-panpsychism-intuitions-and-the-great-chain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roelofs-2014-what-are-the-dimensions-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

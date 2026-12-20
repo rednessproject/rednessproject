@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Introspective Illusionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "François Kammerer argues that phenomenal consciousness does not exist but only seems to, and that this illusionist view serves physicalism better than standard alternatives. The appearance arises because introspection relies on flawed concepts drawn from a naive theory of mind, and it feels compelling because we treat introspective access as epistemically privileged.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2025-defining-consciousness-and-denying-its-existence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2019-illusion-of-conscious-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kammerer-2022-how-can-you-be-so-sure"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kammerer-s-introspective-illusionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

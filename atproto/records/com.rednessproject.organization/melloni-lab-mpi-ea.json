@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Neural Circuits, Consciousness and Cognition Research Group (Melloni)",
+  "kind": "lab",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "institutionRor": [
+    "000rdbk18"
+  ],
+  "location": "Frankfurt am Main, Germany",
+  "description": {
+    "text": "Lead institution and coordinating group of COGITATE; ran pilots, iEEG analysis, data release and project management.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 51
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

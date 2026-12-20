@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CEPC Conceptual Design Report: Volume 2 - Physics & Detector",
+  "year": 2018,
+  "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+  "doi": "10.2172/3818573",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "USDOE"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Barreiro Guimarães da Costa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Science Studio of the Ten Thousand Talents Project"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "State Administration of Foreign Experts Affairs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "National 1000 Talents Program of China"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ta-You Wu Memorial Award"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 907,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

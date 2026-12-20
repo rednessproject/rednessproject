@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Topological synchronization of chaotic systems",
+  "year": 2022,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-022-06262-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nir-lahav"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. Sendiña–Nadal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chittaranjan Hens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Baruch Ksherim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Baruch Barzel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reuven Cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

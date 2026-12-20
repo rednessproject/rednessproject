@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond cosmopsychism and the great I Am: how the world might be grounded in universal ‘advaitic’ consciousness",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

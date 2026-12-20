@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ingressing Minds from Platonic Space",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Michael Levin's framework holds that brains do not generate phenomenal consciousness on their own as purely physical devices. Instead, minds 'ingress' into the physical world from a structured, non-physical Platonic space of patterns, much as mathematical truths and biological forms are said to. That space contains both low-agency patterns, such as facts about prime numbers, and high-agency patterns, including kinds of minds.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2025-ingressing-minds-causal-patterns-beyond-genetics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2025-platonic-space-where-cognitive-and-morphological"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/levin-s-ingressing-minds-from-platonic-space"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

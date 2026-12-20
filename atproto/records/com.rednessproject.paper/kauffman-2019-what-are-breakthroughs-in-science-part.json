@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What are breakthroughs in science? (Part 3)",
+  "year": 2019,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-kauffman"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

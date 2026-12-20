@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Francis Crick",
+  "identifiers": {
+    "wikidata": "Q123280",
+    "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick"
+  },
+  "external": {
+    "description": "British molecular biologist, biophysicist, neuroscientist; co-discoverer of the structure of DNA (1916–2004)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicvoryrhmklftdtxm5pd7kbixq4qd4pqioyvoajbg27q4a5ibbzm4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 42472
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Francis_Crick_1995.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

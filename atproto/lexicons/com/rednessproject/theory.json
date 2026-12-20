@@ -1,0 +1,69 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.theory",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A theory of consciousness, or a Landscape of Consciousness section that introduces a category (overview) or surveys several views (topic). Record key is the theory's slug. Projects that test it link here from their side.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "kind", "createdAt"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 300,
+            "description": "Name without the authors' possessive prefix."
+          },
+          "kind": {
+            "type": "string",
+            "knownValues": ["theory", "overview", "topic"]
+          },
+          "abbreviation": {
+            "type": "string",
+            "maxLength": 30
+          },
+          "category": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "The most specific com.rednessproject.theoryCategory: the subcategory when there is one."
+          },
+          "summary": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText"
+          },
+          "proponents": {
+            "type": "array",
+            "items": {
+              "type": "union",
+              "refs": [
+                "com.rednessproject.defs#personRef",
+                "com.rednessproject.defs#namedAgent"
+              ]
+            }
+          },
+          "keyPapers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.paper record."
+            }
+          },
+          "sources": {
+            "type": "array",
+            "description": "Pages the entry was compiled from.",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Untangling cross-frequency coupling in neuroscience",
+  "year": 2014,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/j.conb.2014.08.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Viola Priesemann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Wibral"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luiz Lana"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gordon Pipa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 677,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

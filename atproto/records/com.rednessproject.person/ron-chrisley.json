@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ron Chrisley",
+  "account": "did:plc:vtdbhtvfbooqvn43yerjeiac",
+  "social": {
+    "bluesky": "chrisley.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-1177-1789",
+    "wikidata": "Q82078842",
+    "openalex": "A5043597597",
+    "googleScholar": "9Cy00wEAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 69,
+    "citations": 1877,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kohonen-1988-statistical-pattern-recognition-with-neural-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sloman-2003-virtual-machines-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chrisley-2003-embodied-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chrisley-1994-why-everything-doesnt-realize-every-computation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sloman-2005-architectural-basis-of-affective-states-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chrisley-2008-philosophical-foundations-of-artificial-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chrisley-2016-functionalism-revisionism-and-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

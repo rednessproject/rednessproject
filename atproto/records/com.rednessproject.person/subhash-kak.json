@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Subhash Kak",
+  "identifiers": {
+    "orcid": "0000-0001-5426-9759",
+    "wikidata": "Q92830",
+    "openalex": "A5037012612",
+    "wikipedia": "https://en.wikipedia.org/wiki/Subhash_Kak"
+  },
+  "external": {
+    "description": "Indian computer scientist",
+    "institution": "Oklahoma State University"
+  },
+  "metrics": {
+    "works": 414,
+    "citations": 5337,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihs6gm4mtemv5dxv36bij4ch34puik4hjtq3xsnhnwo7qkml2bacm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 55017
+    },
+    "author": "KirstenRichards",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Subhash_Kak_at_Single_Photon_Workshop,_Geneva,_July_2015.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-1995-quantum-neural-computing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-1995-on-quantum-neural-computing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-2006-three-stage-quantum-cryptography-protocol",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yu-2012-survey-of-prediction-using-social-media",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tejomurtula-1999-inverse-kinematics-in-robotics-using-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parakh-2009-online-data-storage-using-implicit-security",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-2007-quantum-information-and-entropy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-1970-discrete-hilbert-transform"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

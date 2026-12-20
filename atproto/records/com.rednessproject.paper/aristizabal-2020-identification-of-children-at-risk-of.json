@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Identification of Children at Risk of Schizophrenia via Deep Learning and EEG Responses",
+  "year": 2020,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "doi": "10.1109/jbhi.2020.2984238",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Ahmedt‐Aristizabal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tharindu Fernando"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon Denman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sridha Sridharan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Johnston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 118,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

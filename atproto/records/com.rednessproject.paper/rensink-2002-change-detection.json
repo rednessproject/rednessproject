@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Change Detection",
+  "year": 2002,
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev.psych.53.100901.135125",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+    }
+  ],
+  "citedByCount": 1188,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

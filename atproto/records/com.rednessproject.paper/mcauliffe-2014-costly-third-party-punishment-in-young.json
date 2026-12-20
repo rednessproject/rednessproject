@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Costly third-party punishment in young children",
+  "year": 2014,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2014.08.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jillian Jordan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Warneken"
+    }
+  ],
+  "citedByCount": 316,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

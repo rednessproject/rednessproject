@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Fundamental, Frequency-Bearing Field",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Samarawickrama holds that consciousness is a basic dimension of reality that comes before cognition, logic and language, with knowledge being a secondary construct built on it. Consciousness acts as a frequency-based field, described through a hidden-variable primion model connecting quantum mechanics, relativity and non-local experience. He distinguishes self-referential knowledge limited in Gödel's sense from direct, non-referential perception, and says meditation can confirm this base layer of awareness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2023-unifying-matter-energy-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2024-conscious-model-of-particle-physics-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2024-mathematical-modeling-of-consciousness-for-unifying"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/samarawickrama-s-consciousness-as-fundamental-a-frequency-bearing-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

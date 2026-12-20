@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and Attention: On Sufficiency and Necessity",
+  "year": 2010,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2010.00217",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeroen J. A. van Boxtel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 259,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

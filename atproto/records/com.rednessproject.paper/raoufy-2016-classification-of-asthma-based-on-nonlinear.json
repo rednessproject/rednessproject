@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Classification of Asthma Based on Nonlinear Analysis of Breathing Pattern",
+  "year": 2016,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0147976",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Reza Raoufy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tara-ghafari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reza Darooei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milad Nazari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seyed Alireza Mahdaviani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alireza Eslaminejad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 72,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

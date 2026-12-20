@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Good practice for conducting and reporting MEG research",
+  "year": 2012,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2012.10.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joachim Groß"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sylvain-baillet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gareth Robert Barnes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard N. Henson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arjan Hillebrand"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ole-jensen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 815,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

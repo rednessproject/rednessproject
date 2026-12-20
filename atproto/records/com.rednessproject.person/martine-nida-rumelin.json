@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Martine Nida-Rümelin",
+  "identifiers": {
+    "wikidata": "Q1905562",
+    "wikipedia": "https://en.wikipedia.org/wiki/Martine_Nida-R%C3%BCmelin"
+  },
+  "external": {
+    "description": "German philosopher"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Colin Klein",
+  "identifiers": {
+    "orcid": "0000-0002-7406-4010",
+    "wikidata": "Q89340838",
+    "openalex": "A5077337094"
+  },
+  "external": {
+    "description": "Australian philosophy scholar and researcher (born 1979)",
+    "institution": "Australian National University"
+  },
+  "metrics": {
+    "works": 121,
+    "citations": 5868,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibl5ykeocotqckq4lpzfilzdt37wqtykd7k4lng3q4mhrbl6oopfq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 112047
+    },
+    "author": "ANU TV",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Colin_Klein_(born_1979)_in_the_video_%27ANU_by_2025%27.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barron-2016-what-insects-can-tell-us-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vlasceanu-2024-addressing-climate-change-with-behavioral-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klein-2015-what-the-body-commands-the-imperative",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klein-2016-insects-have-the-capacity-for-subjective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klein-2007-imperative-theory-of-pain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ritchie-2017-decoding-the-brain-neural-representation-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

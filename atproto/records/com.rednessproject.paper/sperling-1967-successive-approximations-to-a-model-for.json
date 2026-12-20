@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Successive approximations to a model for short term memory",
+  "year": 1967,
+  "venue": "Acta Psychologica",
+  "doi": "10.1016/0001-6918(67)90070-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 681,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

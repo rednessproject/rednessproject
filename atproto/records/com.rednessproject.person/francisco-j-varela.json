@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Francisco J. Varela",
+  "aliases": [
+    "Francisco Varela"
+  ],
+  "identifiers": {
+    "orcid": "0000-0001-8403-4467",
+    "wikidata": "Q923582",
+    "openalex": "A5086234972",
+    "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Varela"
+  },
+  "external": {
+    "description": "Chilean biologist (1946-2001)",
+    "institution": "Fundación para la Lucha contra las Enfermedades Neurológicas de la Infancia"
+  },
+  "metrics": {
+    "works": 300,
+    "citations": 65994,
+    "hIndex": 82,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih53by7ra5y2erjwgmteaobozxxgjenzfx6s6sbqulqxa6at7ofda"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31875
+    },
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Francisco_Varela_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-1991-embodied-mind-cognitive-science-and-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maturana-1980-autopoiesis-and-cognition-the-realization-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-2001-brainweb-phase-synchronization-and-large-scale",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lachaux-1999-measuring-phase-synchrony-in-brain-signals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-2017-embodied-mind-cognitive-science-and-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-1974-autopoiesis-the-organization-of-living-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maturana-1987-tree-of-knowledge-the-biological-roots",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rodriguez-1999-perceptions-shadow-long-distance-synchronization-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Complex Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Complex Idealism holds that reality is at bottom a continuous, mental and informational flow of duration, and that consciousness is an indivisible unity that computation cannot model. Rather than emerging from material structures, mind is a primary continuous movement. The word complex refers to a dual-aspect structure of existence in which real and imaginary domains intersect."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-rj-richard-arendsen"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/arendsen-s-complex-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

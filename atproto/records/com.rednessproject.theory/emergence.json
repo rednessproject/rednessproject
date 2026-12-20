@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Emergence holds that genuinely new properties, including those of living systems and mental states, arise from physical properties that obey only the laws of physics. Complex interactions among parts yield behaviour the parts alone do not account for, and higher-level phenomena may require their own laws rather than always being explainable from the bottom up."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2008-strong-and-weak-emergence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davies-2008-re-emergence-of-emergence-the-emergentist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davies-2008-preface"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/emergence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Deep Roots of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Joseph LeDoux argues that human consciousness and behaviour are best understood by viewing evolution from the standpoint of the earliest living organisms. Nervous systems first evolved to detect threats and aid survival, and conscious states came later on top of these mechanisms.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2021-as-soon-as-there-was-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2019-deep-history-of-ourselves-the-four"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ledoux-s-deep-roots-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

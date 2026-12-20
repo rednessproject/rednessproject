@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Argument for Panpsychism From Experience of Causation",
+  "year": 2019,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9781315717708-23",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hedda-hassel-m-rch"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

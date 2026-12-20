@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effect of similarity and duration on spatial interaction in peripheral vision",
+  "year": 1994,
+  "venue": "Spatial Vision",
+  "doi": "10.1163/156856894x00350",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis Michael Levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Toet"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank L. Kooi"
+    }
+  ],
+  "citedByCount": 439,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

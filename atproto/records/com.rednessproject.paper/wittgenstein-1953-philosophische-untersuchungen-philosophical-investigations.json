@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophische Untersuchungen = Philosophical investigations",
+  "year": 1953,
+  "openalex": "W1580915421",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. E. M. Anscombe"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joachim Schulte"
+    }
+  ],
+  "citedByCount": 338,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

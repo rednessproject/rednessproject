@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Chest wall motion during tidal breathing",
+  "year": 1997,
+  "venue": "Journal of Applied Physiology",
+  "doi": "10.1152/jappl.1997.83.5.1531",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne De Groote"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Wantier"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Estenne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuel Paiva"
+    }
+  ],
+  "citedByCount": 301,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

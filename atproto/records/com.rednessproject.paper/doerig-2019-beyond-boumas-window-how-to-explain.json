@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond Bouma's window: How to explain global aspects of crowding?",
+  "year": 2019,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1006580",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alban Bornet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth E. Rosenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gregory Francis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaron Clarke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    }
+  ],
+  "citedByCount": 63,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

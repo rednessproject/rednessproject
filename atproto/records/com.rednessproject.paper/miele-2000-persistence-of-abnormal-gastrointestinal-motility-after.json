@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Persistence of Abnormal Gastrointestinal Motility After Operation for Hirschsprung's Disease",
+  "year": 2000,
+  "venue": "The American Journal of Gastroenterology",
+  "doi": "10.1111/j.1572-0241.2000.02014.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erasmo Miele"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annamaria Staiano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caterina Toraldo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ciro Esposito"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ray E. Clouse"
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

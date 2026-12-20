@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GSMN-TB: a web-based genome-scale network model of Mycobacterium tuberculosismetabolism",
+  "year": 2007,
+  "venue": "Genome biology",
+  "doi": "10.1186/gb-2007-8-5-r89",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dany J. V. Beste"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tracy. Hooper"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Graham R. Stewart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bhushan K. Bonde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claudio A. Avignone-Rossa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael E. Bushell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

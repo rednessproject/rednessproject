@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Brain Circuits and Cycles Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "This entry covers older explanations that tie consciousness to large-scale brain circuits, such as pathways linking prefrontal, cingulate and parietal cortex, and to cycles of activity. Thalamocortical and cortico-cortical pathways process and synchronise information through oscillations, but rhythms like gamma waves and feedback loops are now seen as necessary rather than sufficient, and these ideas have been absorbed into more developed theories."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/brain-circuits-and-cycles-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

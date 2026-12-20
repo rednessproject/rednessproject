@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Entropic Brain Hypothesis",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Robin Carhart-Harris proposes that the entropy of spontaneous brain activity indexes how rich a conscious state is, within limits beyond which consciousness may be lost. Psychedelics raise entropy and neural flexibility, producing looser, richer experience, while normal waking consciousness keeps entropy in check in favour of order, stability and self-awareness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robin-carhart-harris"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/r-l-carhart-harris"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2014-entropic-brain-a-theory-of-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2018-entropic-brain-revisited"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/carhart-harris-s-entropic-brain-hypothesis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

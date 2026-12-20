@@ -1,0 +1,174 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain Fission",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "David Wiggins, 1967; Derek Parfit, 1971",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 21,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If your hemispheres are transplanted into two bodies, which resulting person is you?"
+  },
+  "scenario": {
+    "text": "Your brain's two hemispheres are separated and each is transplanted into a different body; since either hemisphere alone would carry your memories and character, each resulting person is psychologically continuous with you. Both wake up believing they are you. David Wiggins (1967) raised the case and Derek Parfit (1971, 1984) developed it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 261,
+          "byteEnd": 274
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 302,
+          "byteEnd": 314
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "You cannot be identical to both, since they are two people, and there is no reason to choose one over the other. Parfit concluded that identity is not what matters in survival: what matters is psychological continuity, which can hold one-to-many.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 113,
+          "byteEnd": 119
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Identity is not what matters (Derek Parfit, 'Personal Identity', 1971; Reasons and Persons, 1984): fission is about as good as ordinary survival, even though neither resulting person is you.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 42
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 71,
+            "byteEnd": 90
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Multiple occupancy (David Lewis, 'Survival and Identity', 1976): two persons shared your body before the fission and diverge afterwards, so identity and what matters in survival never come apart.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Closest continuer theory (Robert Nozick, Philosophical Explanations, 1981): you survive as whichever later person is your closest sufficiently close continuer; with two equally close candidates, you cease to exist.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 26,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Identity may not be what matters: both successors have an equal claim, so survival need not be one-to-one."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/division"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-brain-transplant",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins",
+    "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiggins-1967-identity-and-spatio-temporal-continuity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1971-personal-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 3,
+  "role": "co-author; steering committee",
+  "institution": "Max Planck Institute for Empirical Aesthetics; NYU Grossman School of Medicine",
+  "joined": "2021",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

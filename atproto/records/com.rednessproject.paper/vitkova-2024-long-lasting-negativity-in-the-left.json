@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Long-lasting negativity in the left motoric brain structures during word memory inhibition in the Think/No-Think paradigm",
+  "year": 2024,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-024-60378-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Viktoriya Vitkova"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ariane Bazan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Maria Cebolla"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

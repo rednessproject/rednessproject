@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ole Jensen",
+  "institution": "University of Oxford (formerly University of Birmingham)",
+  "bio": {
+    "text": "Neuroscientist; MEG site PI for the Birmingham data collection."
+  },
+  "account": "did:plc:ojznusckdfbpvmfvogeps5hr",
+  "social": {
+    "bluesky": "olejensen.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/olejensen.bsky.social (bio: brain oscillations, links neuosc.com)",
+      "confidence": "high"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

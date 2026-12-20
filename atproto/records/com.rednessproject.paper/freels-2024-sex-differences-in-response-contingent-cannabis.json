@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sex Differences in Response-Contingent Cannabis Vapor Administration During Adolescence Mediate Enduring Effects on Behavioral Flexibility and Prefrontal Microglia Activation in Rats",
+  "year": 2024,
+  "venue": "Cannabis and Cannabinoid Research",
+  "doi": "10.1089/can.2023.0014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy G. Freels"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sara R. Westbrook"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erica Zamberletti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hayden R. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra N. Malena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jorge Ferrer",
+  "identifiers": {
+    "wikidata": "Q6277981",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jorge_Ferrer"
+  },
+  "external": {
+    "description": "American psychologist"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigyz23asylzpfmpmjy2t2tlko3s3wuolzgv54nhuash3xohz3spgq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 108043
+    },
+    "author": "Invincible2012",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TEXxColor.png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

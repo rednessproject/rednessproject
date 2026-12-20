@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Common genetic variants influence human subcortical brain structures",
+  "year": 2015,
+  "venue": "Nature",
+  "doi": "10.1038/nature14101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "The Alzheimer’s Disease Neuroimaging Initiative"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derrek P. Hibar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "EPIGEN"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "IMAGEN"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "SYS"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason L. Stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 890,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind and Cosmos",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Nagel, known for asking what it is like to be a bat, argues that efforts to explain consciousness by materialism, psychophysical identity or reduction are clearly mistaken, and that we currently have no idea what a physical explanation of a mental phenomenon would look like. He rejects both theism and strict materialism and looks for a secular alternative in which mind is fundamental.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1974-what-is-it-like-to-be",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1979-panpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1997-last-word"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nagel-s-mind-and-cosmos"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

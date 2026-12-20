@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Das Problem der sozialen Wirklichkeit",
+  "year": 1971,
+  "venue": "Martinus Nijhoff Publishers eBooks",
+  "openalex": "W595369828",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alfred Schütz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. L. van Breda"
+    }
+  ],
+  "citedByCount": 72,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

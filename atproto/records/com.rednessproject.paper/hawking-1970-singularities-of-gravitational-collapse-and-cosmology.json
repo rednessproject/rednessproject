@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The singularities of gravitational collapse and cosmology",
+  "year": 1970,
+  "venue": "Proceedings of the Royal Society of London A Mathematical and Physical Sciences",
+  "doi": "10.1098/rspa.1970.0021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen William Hawking"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 2898,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

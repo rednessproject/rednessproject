@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reproducibility and replicability of rodent phenotyping in preclinical studies",
+  "year": 2018,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2018.01.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neri Kafkafi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph Agassi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elissa J. Chesler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Crabbe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim E. Crusio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Eilam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 250,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

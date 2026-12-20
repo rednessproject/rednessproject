@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Pitts",
+  "title": "Professor of Psychology",
+  "institution": "Reed College",
+  "website": "https://www.reed.edu/psychology/scalp/",
+  "bio": {
+    "text": "Psychologist at Reed College and COGITATE co-lead, known for no-report paradigms that separate neural correlates of awareness from those of reporting.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 33,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 61,
+          "byteEnd": 80
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/no-report-paradigms"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9824-3443",
+    "wikidata": "Q90646709",
+    "openalex": "A5039275994"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0002-9824-3443)",
+    "institution": "Reed College"
+  },
+  "metrics": {
+    "works": 73,
+    "citations": 3823,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2014-isolating-neural-correlates-of-conscious-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2014-isolating-neural-correlates-of-conscious-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2014-gamma-band-activity-and-the-p3",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2021-making-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitts-2012-visual-processing-of-contour-patterns-under",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2020-distinguishing-the-neural-correlates-of-perceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dembski-2021-perceptual-awareness-negativity-a-physiological-correlate"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

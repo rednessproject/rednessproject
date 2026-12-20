@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical Activity in Precision- Versus Power-Grip Tasks: An fMRI Study",
+  "year": 2000,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.2000.83.1.528",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anders Fagergren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomas Jonsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Westling"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roland S. Johansson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans Forssberg"
+    }
+  ],
+  "citedByCount": 702,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Bad Taste in the Mouth: Gustatory Disgust Influences Moral Judgment",
+  "year": 2011,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797611398497",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kendall J. Eskine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Natalie A. Kacinik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jesse-j-prinz"
+    }
+  ],
+  "citedByCount": 489,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

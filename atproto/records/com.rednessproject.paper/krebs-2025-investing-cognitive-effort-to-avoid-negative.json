@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Investing cognitive effort to avoid negative environmental impacts: Deciding whether to use generative AI to complete a writing task",
+  "year": 2025,
+  "venue": "Open Science Framework",
+  "doi": "10.17605/osf.io/mybe9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth Krebs"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kusch"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

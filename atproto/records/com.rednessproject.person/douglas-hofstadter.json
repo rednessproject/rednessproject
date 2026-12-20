@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Douglas Hofstadter",
+  "identifiers": {
+    "wikidata": "Q319308",
+    "openalex": "A5072338864",
+    "wikipedia": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+  },
+  "external": {
+    "description": "American physicist, computer scientist and professor of cognitive science",
+    "institution": "Indiana University Bloomington"
+  },
+  "metrics": {
+    "works": 201,
+    "citations": 11472,
+    "hIndex": 28,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieud3rubsthxfz6mruj4qsfrqdktvlhh3xnjq33ch6u4lsxi3wnee"
+      },
+      "mimeType": "image/jpeg",
+      "size": 53465
+    },
+    "author": "Maurizio Codogno, it:Utente:.mau.",
+    "license": "CC BY 2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hofstadter2002.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-1976-energy-levels-and-wave-functions-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-1979-godel-escher-bach",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lieberson-1980-godel-escher-bach-an-eternal-golden",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-1995-fluid-concepts-and-creative-analogies-computer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-2001-epilogue-analogy-as-the-core-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-1995-fluid-concepts-and-creative-analogies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1992-high-level-perception-representation-and-analogy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-copycat-project-a-model-of-mental"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

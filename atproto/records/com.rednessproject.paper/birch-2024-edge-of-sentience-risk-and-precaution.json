@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI",
+  "year": 2024,
+  "doi": "10.1093/9780191966729.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    }
+  ],
+  "citedByCount": 447,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

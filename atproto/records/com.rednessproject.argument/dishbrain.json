@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "DishBrain",
+  "kind": "experiment",
+  "origin": {
+    "text": "Brett Kagan and colleagues, 2022"
+  },
+  "investigates": {
+    "text": "Whether neurons grown in a dish and connected to a simple game can learn, and whether that learning is evidence of sentience."
+  },
+  "scenario": {
+    "text": "Human and mouse neurons are cultured on a multi-electrode array. Electrical stimulation tells the culture where the ball is in a simplified game of Pong, and the culture's activity moves the paddle. Missing the ball produces unpredictable stimulation; hitting it produces predictable stimulation."
+  },
+  "conclusion": {
+    "text": "Brett Kagan and colleagues reported that within minutes the cultures improved their performance, and described the system as exhibiting sentience in the sense of responding to sensory input to reduce unpredictability."
+  },
+  "responses": [
+    {
+      "text": "Fuat Balci and colleagues, in A Response to Claims of Emergent Intelligence and Sentience in a Dish (2023), argued that the results show adaptive learning, not sentience."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "Cultured neurons can adapt their activity to a game environment, but learning alone does not show that they feel anything."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kagan-2022-in-vitro-neurons-learn-and-exhibit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A construct-first approach to consciousness science",
+  "year": 2024,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2023.105480",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fazekas P, Cleeremans A, Overgaard M"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

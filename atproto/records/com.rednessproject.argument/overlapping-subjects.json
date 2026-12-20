@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Overlapping Subjects",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether the same physical component can belong to multiple experiences or conscious subjects simultaneously."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

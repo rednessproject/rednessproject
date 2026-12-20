@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentience criteria to persuade the reasonable sceptic",
+  "year": 2022,
+  "venue": "Animal Sentience",
+  "doi": "10.51291/2377-7478.1741",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-butlin"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

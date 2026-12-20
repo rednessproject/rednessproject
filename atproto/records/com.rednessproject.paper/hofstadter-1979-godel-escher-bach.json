@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gödel, Escher, Bach",
+  "year": 1979,
+  "openalex": "W3190240787",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "citedByCount": 870,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

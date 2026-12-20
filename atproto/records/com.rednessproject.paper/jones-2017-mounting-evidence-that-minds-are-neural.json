@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mounting evidence that minds are neural EM fields interacting with brains",
+  "year": 2017,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W3088710361",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamic reticular neurons provide cell type-specific modulation of sound processing in the auditory thalamus",
+  "year": 2026,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3003693",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Solymar Rolón‐Martínez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Austin J. Mendoza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher F. Angeloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Audrey C. Drotos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Aizenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

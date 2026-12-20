@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Full-body illusions and minimal phenomenal selfhood",
+  "year": 2008,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2008.10.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olaf Blanke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 1301,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

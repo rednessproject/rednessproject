@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coupling the State and Contents of Consciousness",
+  "year": 2019,
+  "venue": "Frontiers in Systems Neuroscience",
+  "doi": "10.3389/fnsys.2019.00043",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mototaka Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renate Rutiku"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Talis Bachmann"
+    }
+  ],
+  "citedByCount": 178,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

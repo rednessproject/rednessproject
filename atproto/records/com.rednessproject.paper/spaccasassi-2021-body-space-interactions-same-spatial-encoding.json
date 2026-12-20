@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Body–Space Interactions: Same Spatial Encoding but Different Influence of Valence for Reaching and Defensive Purposes",
+  "year": 2021,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_01749",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chiara Spaccasassi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Chris Dijkerman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angelo Maravita"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/oscar-ferrante"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maartje C. de Jong"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

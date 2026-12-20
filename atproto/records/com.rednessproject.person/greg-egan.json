@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Greg Egan",
+  "lifespan": "b. 1961",
+  "title": "Science fiction writer",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Greg_Egan"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

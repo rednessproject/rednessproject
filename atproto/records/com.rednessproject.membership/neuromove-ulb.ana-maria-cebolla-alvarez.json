@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ana-maria-cebolla-alvarez",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/neuromove-ulb",
+  "position": 2,
+  "role": "PI",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

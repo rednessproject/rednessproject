@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/adam-engle",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mind-and-life-institute",
+  "position": 3,
+  "role": "co-founder; president",
+  "joined": "1991",
+  "left": "2011",
+  "former": true,
+  "source": "https://www.mindandlife.org/about/board-of-directors-and-founders",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gottfried Wilhelm Leibniz",
+  "aliases": [
+    "Gottfried Leibniz"
+  ],
+  "lifespan": "1646–1716",
+  "title": "Philosopher and mathematician",
+  "bio": {
+    "text": "Argued in the mill passage that perception cannot be explained by mechanical parts."
+  },
+  "identifiers": {
+    "wikidata": "Q9047",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  "external": {
+    "description": "German mathematician and philosopher (1646–1716)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihqowxwtnvqxmc57b76mpdl2q4vx3o7oqul6olijnrzkvahylbb4a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22618
+    },
+    "author": "Christoph Bernhard Francke",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leibniz-1714-monadology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

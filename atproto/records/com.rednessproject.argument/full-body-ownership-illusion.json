@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Full-Body Ownership Illusion",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Bigna Lenggenhager et al., 2007"
+  },
+  "investigates": {
+    "text": "Identification with a different physical or virtual body."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "tests",
+      "claim": "Ownership can be extended to a different or virtual whole body when multisensory signals agree."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/rubber-hand-illusion",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger",
+    "at://did:web:rednessproject.com/com.rednessproject.person/olaf-blanke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lenggenhager-2007-video-ergo-sum-manipulating-bodily-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Analog Organization of Cortex",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Earl Miller holds that cognition and consciousness come from the fast, flexible organisation of the cortex produced by travelling brain waves doing analog computation. These waves do more than carry information: they coordinate millions of neurons and control processing in real time. When wave patterns grow large enough to unify the cortex, consciousness results, supporting flexibility, planning and tasks that need a unified representation."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2025-state-space-trajectories-and-traveling-waves",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2025-convergent-effects-of-different-anesthetics-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buschman-2007-top-down-versus-bottom-up-control"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/miller-s-brain-waves-analog-organization-of-cortex"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

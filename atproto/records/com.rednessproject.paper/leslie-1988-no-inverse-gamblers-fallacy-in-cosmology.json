@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "No Inverse Gambler's Fallacy in Cosmology",
+  "year": 1988,
+  "venue": "Mind",
+  "doi": "10.1093/mind/xcvii.386.269",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-leslie"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

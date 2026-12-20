@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Modal Argument Against Mind–Brain Identity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Saul Kripke offered an argument rather than a positive model of consciousness. States like pain are essentially defined by how they feel, so if pain were identical to a brain state the identity would have to hold necessarily, yet it seems possible for one to occur without the other. This modal reasoning is presented as the most influential argument of its kind against reducing consciousness to the physical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kripke-s-modal-argument-against-mind-brain-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

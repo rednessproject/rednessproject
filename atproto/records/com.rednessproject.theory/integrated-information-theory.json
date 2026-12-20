@@ -1,0 +1,67 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Integrated Information Theory",
+  "kind": "theory",
+  "abbreviation": "IIT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Integrated Information Theory, developed by Giulio Tononi and backed by Christof Koch, identifies consciousness with a maximally integrated cause-effect structure in a physical system. It starts from properties held to be true of every experience, turns them into postulates about physical systems, and quantifies integration as Φ. Consciousness is treated as an intrinsic structural property, not a function or computation, and the theory is presented as measurable and testable, though contested.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 44,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 85
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2014-from-the-phenomenology-to-the-mechanisms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2015-consciousness-here-there-and-everywhere",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haun-2019-why-does-space-feel-the-way"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tononi-s-integrated-information-theory",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/cogitate",
+    "https://www.acceleratingresearch.org/intrepid",
+    "https://www.acceleratingresearch.org/animal-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

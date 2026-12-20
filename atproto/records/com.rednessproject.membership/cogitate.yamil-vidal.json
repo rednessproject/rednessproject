@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/yamil-vidal",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 30,
+  "role": "postdoc",
+  "section": "Researchers (fMRI, Donders)",
+  "institution": "Donders Centre for Cognitive Neuroimaging",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

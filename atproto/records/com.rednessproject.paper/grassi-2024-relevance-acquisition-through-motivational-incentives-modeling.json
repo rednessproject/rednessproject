@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Relevance acquisition through motivational incentives: Modeling the time-course of associative learning and the role of visual features",
+  "year": 2024,
+  "venue": "Imaging Neuroscience",
+  "doi": "10.1162/imag_a_00162",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Grassi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louisa Kulke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-lepauvre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annekathrin Schacht"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

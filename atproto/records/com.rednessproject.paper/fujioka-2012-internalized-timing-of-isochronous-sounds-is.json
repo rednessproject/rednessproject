@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Internalized Timing of Isochronous Sounds Is Represented in Neuromagnetic Beta Oscillations",
+  "year": 2012,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.4107-11.2012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Takako Fujioka"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward W. Large"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernhard Roß"
+    }
+  ],
+  "citedByCount": 736,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

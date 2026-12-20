@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consensus Goals in the Field of Visual Metacognition",
+  "year": 2022,
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/17456916221075615",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dobromir Rahnev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tarryn Balsdon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent de Gardelle"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kobe Desender"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 76,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

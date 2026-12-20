@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mobility of an Impurity in a Fermi Liquid",
+  "year": 1969,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.23.111",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Lekner"
+    }
+  ],
+  "citedByCount": 144,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

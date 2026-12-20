@@ -1,0 +1,217 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Primates & Mice",
+  "fullName": "Testing Global Neuronal Workspace and Integrated Information Theories of Consciousness in Animal Models",
+  "url": "https://www.acceleratingresearch.org/animal-models",
+  "description": {
+    "text": "This structured adversarial collaboration tests opposing predictions of Global Neuronal Workspace theory and Integrated Information Theory about the neural correlates of consciousness in non-human primates and mice, as an animal counterpart to the human COGITATE study. Animals perform a go/no-go detection task with stimuli of varying duration and backward masking, while high-density Neuropixels probes record single neurons across the cortex. Electrical microstimulation in monkeys and optogenetics in mice provide causal manipulations, and the design aims to separate activity tied to experience from activity tied to report. Experiments are replicated across labs at UW-Madison, the Allen Institute, the University of Pennsylvania and NeuroSpin/Athens; the protocol was published in PLOS One in 2026.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 104
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 109,
+          "byteEnd": 138
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 254,
+          "byteEnd": 262
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 349,
+          "byteEnd": 365
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/backward-masking"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 688,
+          "byteEnd": 703
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2021-12",
+  "end": "2026",
+  "status": "unknown",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+  ],
+  "timeline": [
+    {
+      "date": "2019-10",
+      "description": {
+        "text": "STAC workshop at the Allen Institute for Brain Science (host Christof Koch) on IIT vs GNWT in animal models",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 21,
+              "byteEnd": 36
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 61,
+              "byteEnd": 74
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 79,
+              "byteEnd": 82
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 86,
+              "byteEnd": 90
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2021-12",
+      "description": {
+        "text": "Proposal funded by TWCF (grant TWCF0590, $3,499,941)",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 19,
+              "byteEnd": 23
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/our-priorities/discovery/accelerating-research-consciousness/our-structured-adversarial-collaboration-projects"
+    },
+    {
+      "date": "2021-12-01",
+      "description": {
+        "text": "Grant period begins (1 Dec 2021 to 30 Sep 2026)"
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/0590"
+    },
+    {
+      "date": "2026-02-25",
+      "description": {
+        "text": "Study protocol published in PLOS One (received 14 Jan 2026)"
+      },
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342770"
+    },
+    {
+      "date": "2026-09-30",
+      "description": {
+        "text": "Scheduled end of grant period"
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/0590"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

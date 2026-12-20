@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "As soon as there was life, there was danger: the deep history of survival behaviours and the shallower history of consciousness",
+  "year": 2021,
+  "doi": "10.1098/rstb.2021.0292",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

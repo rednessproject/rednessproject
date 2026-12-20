@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Accountability in AI: From principles to industry-specific accreditation",
+  "year": 2022,
+  "venue": "AI Communications",
+  "doi": "10.3233/aic-210080",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simo Dragičević"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sanjoy Sarkar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Artur d’Avila Garcez"
+    }
+  ],
+  "citedByCount": 76,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

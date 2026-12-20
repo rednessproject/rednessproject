@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Computational Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "This section covers computational theories of mind, which grew as computers became able to emulate memory, perception, reasoning, decision-making and language, most recently through large language models. It notes that cognitive science developed largely on the basis of these theories."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/computational-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

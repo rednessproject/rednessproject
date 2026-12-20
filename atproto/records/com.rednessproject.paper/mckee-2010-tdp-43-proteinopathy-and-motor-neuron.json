@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "TDP-43 Proteinopathy and Motor Neuron Disease in Chronic Traumatic Encephalopathy",
+  "year": 2010,
+  "venue": "Journal of Neuropathology & Experimental Neurology",
+  "doi": "10.1097/nen.0b013e3181ee7d85",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ann Carolyn McKee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brandon E. Gavett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Stern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Nowinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert C. Cantu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil W. Kowall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 701,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

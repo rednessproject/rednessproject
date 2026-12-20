@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reproduction and Resistance to Stress: When and How",
+  "year": 2003,
+  "venue": "Journal of Neuroendocrinology",
+  "doi": "10.1046/j.1365-2826.2003.01033.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Wingfield"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "citedByCount": 1362,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

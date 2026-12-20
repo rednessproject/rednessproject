@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Education and the significance of life",
+  "year": 1955,
+  "venue": "V. Gollancz eBooks",
+  "openalex": "W1491461487",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jiddu-krishnamurti"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

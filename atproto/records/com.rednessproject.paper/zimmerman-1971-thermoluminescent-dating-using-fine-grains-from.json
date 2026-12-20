@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THERMOLUMINESCENT DATING USING FINE GRAINS FROM POTTERY*",
+  "year": 1971,
+  "venue": "Archaeometry",
+  "doi": "10.1111/j.1475-4754.1971.tb00028.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    }
+  ],
+  "citedByCount": 608,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

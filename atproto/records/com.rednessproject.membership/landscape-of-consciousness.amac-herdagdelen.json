@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/amac-herdagdelen",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/landscape-of-consciousness",
+  "position": 7,
+  "role": "data analysis",
+  "source": "https://loc.closertotruth.com/landscape/team-and-acknowledgments",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

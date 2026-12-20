@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Temporality and the stream of consciousness",
+  "question": {
+    "text": "Does consciousness fundamentally exist across time, or is it composed of instantaneous states?"
+  },
+  "position": 9,
+  "notes": [
+    {
+      "text": "Several of these are recurring hypothetical scenarios rather than thought experiments with standardized names."
+    },
+    {
+      "text": "The deeper issue is whether consciousness depends on a state, transition, trajectory, causal history or temporally extended physical process."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

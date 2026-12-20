@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John von Neumann",
+  "identifiers": {
+    "wikidata": "Q17455",
+    "openalex": "A5112237696",
+    "googleScholar": "6kEXBa0AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann"
+  },
+  "external": {
+    "description": "Hungarian and American mathematician and physicist (1903–1957)",
+    "institution": "United States Government Accountability Office"
+  },
+  "metrics": {
+    "works": 234,
+    "citations": 27195,
+    "hIndex": 59,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifvul2eaxxzfv3blz7scjfj3h56uemazhliaw4s3ub766cyx55nvi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37097
+    },
+    "license": "Attribution",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birkhoff-1936-logic-of-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-2007-theory-of-games-and-economic-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-1993-first-draft-of-a-report-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charney-1950-numerical-integration-of-the-barotropic-vorticity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-1941-distribution-of-the-ratio-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-2018-mathematical-foundations-of-quantum-mechanics-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-1930-allgemeine-eigenwerttheorie-hermitescher-funktionaloperatoren",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neumann-1945-first-draft-of-a-report-on"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

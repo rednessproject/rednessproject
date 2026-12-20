@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Entangled Spins at the NMDA Receptor",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "German Cavelier proposes that conscious experience is registered in entangled radical-pair spin states linked to NMDA receptors. Information held in these states is then passed into the spike-frequency and timing codes of the surrounding neural circuits. The account traces electronic wavefunctions up through successive scales, from photons and spins to molecular shape, ion-channel gating and circuit oscillations, ending in the spiking patterns from which qualia are said to arise.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/german-cavelier"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/german-cavelier"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/caveliers-entangled-spins-at-the-nmda-receptor"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Insight and the selection of ideas",
+  "year": 2023,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2023.105363",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret E. Webb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carola Salvi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason M. Tangen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heleen A. Slagter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 81,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

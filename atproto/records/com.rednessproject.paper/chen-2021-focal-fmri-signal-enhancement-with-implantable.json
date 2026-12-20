@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Focal fMRI signal enhancement with implantable inductively coupled detectors",
+  "year": 2021,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2021.118793",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yi Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qi Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sangcheon Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hang Zeng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chunqi Qian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention regulation and monitoring in meditation",
+  "year": 2008,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2008.01.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Lutz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heleen A. Slagter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John D. Dunne"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    }
+  ],
+  "citedByCount": 3428,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

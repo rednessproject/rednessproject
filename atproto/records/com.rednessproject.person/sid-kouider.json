@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sid Kouider",
+  "identifiers": {
+    "orcid": "0000-0002-5998-8821",
+    "wikidata": "Q28912388",
+    "openalex": "A5015196854"
+  },
+  "external": {
+    "description": "brain researcher",
+    "institution": "Centre National de la Recherche Scientifique",
+    "website": "http://www.lscp.net/persons/sidk/"
+  },
+  "metrics": {
+    "works": 127,
+    "citations": 8142,
+    "hIndex": 46,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2017-what-is-consciousness-and-could-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2007-levels-of-processing-during-non-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2010-how-rich-is-consciousness-the-partial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goupil-2016-infants-ask-for-help-when-they",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2013-neural-marker-of-perceptual-consciousness-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2005-acquisition-of-english-number-marking-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2006-cerebral-bases-of-subliminal-and-supraliminal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kouider-2004-partial-awareness-creates-the-illusion-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

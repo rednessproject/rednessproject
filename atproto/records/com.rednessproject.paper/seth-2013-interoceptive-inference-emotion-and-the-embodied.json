@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interoceptive inference, emotion, and the embodied self",
+  "year": 2013,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2013.09.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 2277,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

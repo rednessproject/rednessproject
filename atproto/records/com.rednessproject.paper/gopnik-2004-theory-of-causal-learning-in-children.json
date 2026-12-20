@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Theory of Causal Learning in Children: Causal Maps and Bayes Nets.",
+  "year": 2004,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.111.1.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alison Gopnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Marc Sobel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Schulz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Kushnir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Danks"
+    }
+  ],
+  "citedByCount": 1428,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

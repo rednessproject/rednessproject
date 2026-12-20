@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "State of Matter",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Starting from the premise that everything is physics, Max Tegmark suggests consciousness is how information feels when processed in certain complex ways. He treats it as a state of matter, which he calls perceptronium, by analogy with solid, liquid and gas. Principles of information, integration, independence and dynamics are proposed to separate conscious from non-conscious matter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 54,
+          "byteEnd": 65
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tegmark-2015-consciousness-is-a-state-of-matter",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tegmark-2014-our-mathematical-universe-my-quest-for"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tegmark-s-state-of-matter"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

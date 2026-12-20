@@ -1,0 +1,88 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Mind & Life Institute",
+  "kind": "organization",
+  "identifiers": {
+    "ror": "0243m8266"
+  },
+  "location": "Charlottesville, VA, USA",
+  "url": "https://www.mindandlife.org/",
+  "description": {
+    "text": "The Mind & Life Institute was founded in 1987 by the 14th Dalai Lama, the scientist and philosopher Francisco Varela, and the lawyer and entrepreneur Adam Engle, with the mission of bridging science and contemplative wisdom. It runs dialogues between scientists and contemplatives, a Summer Research Institute, research grants and online learning programs.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 100,
+          "byteEnd": 116
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 150,
+          "byteEnd": 160
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-engle"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "1987",
+  "timeline": [
+    {
+      "date": "1987",
+      "description": {
+        "text": "Mind & Life Institute founded by Tenzin Gyatso (the 14th Dalai Lama), Francisco Varela and Adam Engle.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 33,
+              "byteEnd": 46
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tenzin-gyatso"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 70,
+              "byteEnd": 86
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 91,
+              "byteEnd": 101
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-engle"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.mindandlife.org/about/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

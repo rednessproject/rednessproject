@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Alterations in Brain and Immune Function Produced by Mindfulness Meditation",
+  "year": 2003,
+  "venue": "Psychosomatic Medicine",
+  "doi": "10.1097/01.psy.0000077505.67574.e3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon Kabat‐Zinn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica R. Schumacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melissa A. Rosenkranz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Muller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saki Santorelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3706,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

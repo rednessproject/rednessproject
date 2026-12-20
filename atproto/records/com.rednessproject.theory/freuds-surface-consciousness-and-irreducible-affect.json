@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Surface Consciousness and Irreducible Affect",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Sigmund Freud treated consciousness as real but secondary, intermittent and limited: the mind extends well beyond awareness, and what reaches consciousness is shaped by unconscious wishes, feelings, conflicts, defences, memories and symbolic substitutions. His significance for consciousness studies lies in separating mind from consciousness, breaking with the Cartesian equation of the two, and treating mental life as dynamically layered.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sigmund-freud"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sigmund-freud"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/freuds-surface-consciousness-and-irreducible-affect"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

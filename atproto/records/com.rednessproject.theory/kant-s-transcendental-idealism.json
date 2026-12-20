@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Transcendental Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Kant does not treat phenomenal consciousness as an inner arena or an introspectable mental substance. It is the sensory, time-ordered, qualitative side of experience. It becomes experience of objects only through a priori forms of intuition, synthesis by imagination and understanding, and the unity of apperception that lets representations belong to one subject.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/immanuel-kant"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/immanuel-kant"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kant-s-transcendental-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

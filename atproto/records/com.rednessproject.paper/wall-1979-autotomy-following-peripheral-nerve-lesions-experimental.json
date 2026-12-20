@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autotomy following peripheral nerve lesions: experimental anesthesia dolorosa",
+  "year": 1979,
+  "venue": "Pain",
+  "doi": "10.1016/0304-3959(79)90002-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick David Wall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rivka Inbal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John W Scadding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Schonfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ze’ev Seltzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 756,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

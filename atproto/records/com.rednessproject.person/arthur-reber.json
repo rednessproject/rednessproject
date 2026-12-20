@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arthur Reber",
+  "identifiers": {
+    "orcid": "0000-0002-8960-0509",
+    "openalex": "A5004541413"
+  },
+  "external": {
+    "institution": "University of British Columbia"
+  },
+  "metrics": {
+    "works": 158,
+    "citations": 12694,
+    "hIndex": 42,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1967-implicit-learning-of-artificial-grammars",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1989-implicit-learning-and-tacit-knowledge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1976-implicit-learning-of-synthetic-languages-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1995-penguin-dictionary-of-psychology-2nd-ed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1991-implicit-and-explicit-learning-individual-differences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-2003-implicit-learning-and-tacit-knowledge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1969-transfer-of-syntactic-structure-in-synthetic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reber-1980-on-the-relationship-between-implicit-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

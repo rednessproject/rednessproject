@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A commentary on: Seth AK. Conscious artificial intelligence and biological naturalism.",
+  "year": 2025,
+  "url": "https://osf.io/preprints/psyarxiv/4hjc5_v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin J. Mitchell, Carolyn Dicey Jennings"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

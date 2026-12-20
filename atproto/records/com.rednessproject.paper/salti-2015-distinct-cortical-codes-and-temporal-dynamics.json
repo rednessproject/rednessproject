@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distinct cortical codes and temporal dynamics for conscious and unconscious percepts",
+  "year": 2015,
+  "venue": "eLife",
+  "doi": "10.7554/elife.05652",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moti Salti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simo Monto"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Rémi King"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lauri T. Parkkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 126,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

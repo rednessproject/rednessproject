@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconscious Activation of the Prefrontal No-Go Network",
+  "year": 2010,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2992-09.2010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Richard Ridderinkhof"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Steven Scholte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    }
+  ],
+  "citedByCount": 308,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

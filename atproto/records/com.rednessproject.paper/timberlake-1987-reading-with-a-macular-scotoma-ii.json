@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reading with a macular scotoma. II. Retinal locus for scanning text.",
+  "year": 1987,
+  "venue": "PubMed",
+  "openalex": "W1506136860",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George T. Timberlake"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E A Essock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reed A. Augliere"
+    }
+  ],
+  "citedByCount": 185,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

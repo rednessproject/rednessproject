@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Experienced Melody",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Edmund Husserl, 1905",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/edmund-husserl"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "How successive notes are experienced as a unified melody rather than disconnected sounds."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/edmund-husserl"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/husserl-1905-on-the-phenomenology-of-the-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

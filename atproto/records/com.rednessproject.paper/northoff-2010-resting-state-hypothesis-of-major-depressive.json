@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The ‘resting-state hypothesis’ of major depressive disorder—A translational subcortical–cortical framework for a system disorder",
+  "year": 2010,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2010.12.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine Wiebking"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "citedByCount": 238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Covert Consciousness in Unresponsive Patients",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Adrian Owen et al., 2006",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrian-owen"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Possible awareness despite an absence of ordinary behavioral communication."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "tests",
+      "claim": "Some behaviourally unresponsive patients show command-following brain activity, so behaviour underestimates consciousness."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Awareness can be present without any ability to report it through behaviour."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/adrian-owen",
+    "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2006-detecting-awareness-in-the-vegetative-state"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

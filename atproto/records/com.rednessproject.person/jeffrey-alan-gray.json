@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jeffrey Alan Gray",
+  "identifiers": {
+    "wikidata": "Q1381241",
+    "openalex": "A5104044200",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jeffrey_Alan_Gray"
+  },
+  "external": {
+    "description": "British psychologist (1934–2004)"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 284,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-2006-consciousness-creeping-up-on-the-hard",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-1997-obituary-hans-jurgen-eysenck-1916-97",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abdulla-1997-changes-in-the-sensitivity-of-frontal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-1964-pavlovs-typology-recent-theoretical-and-experimental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finlay-2003-message-from-the-new-editors",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-1947-single-sensory-ending-preparation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

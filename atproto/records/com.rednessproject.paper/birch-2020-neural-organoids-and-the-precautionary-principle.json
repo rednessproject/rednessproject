@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Organoids and the Precautionary Principle",
+  "year": 2020,
+  "venue": "The American Journal of Bioethics",
+  "doi": "10.1080/15265161.2020.1845858",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+    }
+  ],
+  "citedByCount": 90,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

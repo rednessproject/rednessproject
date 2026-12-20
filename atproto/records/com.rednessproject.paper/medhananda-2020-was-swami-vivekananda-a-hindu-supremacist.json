@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Was Swami Vivekananda a Hindu Supremacist? Revisiting a Long-Standing Debate",
+  "year": 2020,
+  "venue": "Religions",
+  "doi": "10.3390/rel11070368",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-medhananda"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

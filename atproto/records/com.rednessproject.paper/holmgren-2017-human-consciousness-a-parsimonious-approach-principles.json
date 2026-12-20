@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human consciousness - a parsimonious approach - Principles for concept formation, for abstraction, and for the foundations of logic, mathematics, physics, and biology.",
+  "year": 2017,
+  "url": "https://www.researchgate.net/publication/313463118_Human_consciousness_-_a_parsimonious_approach_Principles_for_concept_formation_for_abstraction_and_for_the_foundations_of_logic_mathematics_physics_and_biology?channel=doi&linkId=589b247aaca2721f0db63bc5&showFulltext=true",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Somatosensory activations during the observation of touch and a case of vision–touch synaesthesia",
+  "year": 2005,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awh500",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah‐Jayne Blakemore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Davina Bristow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geoffrey Bird"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    }
+  ],
+  "citedByCount": 706,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

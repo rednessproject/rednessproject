@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cerebral specialization and interhemispheric communication: Does the corpus callosum enable the human condition?",
+  "year": 2000,
+  "venue": "Brain",
+  "doi": "10.1093/brain/123.7.1293",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    }
+  ],
+  "citedByCount": 1683,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

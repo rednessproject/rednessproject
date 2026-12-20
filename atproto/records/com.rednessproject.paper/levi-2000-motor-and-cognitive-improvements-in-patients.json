@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motor and cognitive improvements in patients with Huntington's disease after neural transplantation",
+  "year": 2000,
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(00)03310-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne‐Catherine Bachoud‐Lévi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Rémy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Paul Nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Brugières"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Pascal Lefaucheur"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Bourdet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 509,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

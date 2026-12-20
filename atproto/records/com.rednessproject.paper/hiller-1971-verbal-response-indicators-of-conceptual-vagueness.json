@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Verbal Response Indicators of Conceptual Vagueness",
+  "year": 1971,
+  "venue": "American Educational Research Journal",
+  "doi": "10.3102/00028312008001151",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Humans learn to trace meaningful relationships with their eyes",
+  "year": 2025,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.25.9.1782",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ataol-burak-ozsu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcel Linka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diana Kollenda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin de Haas"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

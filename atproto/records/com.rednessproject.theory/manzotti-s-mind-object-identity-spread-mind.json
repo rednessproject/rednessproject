@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Object Identity (\"Spread Mind\")",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Riccardo Manzotti's Mind-Object Identity, or Spread Mind, is a physicalist thesis that experiencing an object is identical to the external object itself, not to brain processes. Phenomenal consciousness is therefore not an emergent property of the brain. The body and brain are causal conditions that enable experience, while the experienced object is the experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2019-mind-object-identity-a-solution-to"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/manzotti-s-mind-object-identity-spread-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

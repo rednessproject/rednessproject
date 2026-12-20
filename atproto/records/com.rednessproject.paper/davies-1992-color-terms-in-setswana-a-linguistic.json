@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Color terms in Setswana: a linguistic and perceptual approach",
+  "year": 1992,
+  "venue": "Linguistics",
+  "doi": "10.1515/ling.1992.30.6.1065",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irl Davies"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catriona MacDermid"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Greville G. Corbett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Jerrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiny Jerrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

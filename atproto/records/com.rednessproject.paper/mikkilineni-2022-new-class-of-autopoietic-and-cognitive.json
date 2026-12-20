@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A New Class of Autopoietic and Cognitive Machines",
+  "year": 2022,
+  "venue": "Information",
+  "doi": "10.3390/info13010024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

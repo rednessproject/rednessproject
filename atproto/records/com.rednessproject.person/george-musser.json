@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Musser",
+  "account": "did:plc:qkfeox7i5tb6ehhlr6zgzwq6",
+  "social": {
+    "bluesky": "georgemusser.com",
+    "x": "gmusser",
+    "mastodon": "gmusser@mastodon.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-7055-8806",
+    "wikidata": "Q5542737",
+    "wikipedia": "https://en.wikipedia.org/wiki/George_Musser"
+  },
+  "external": {
+    "description": "American science writer",
+    "website": "http://georgemusser.com"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

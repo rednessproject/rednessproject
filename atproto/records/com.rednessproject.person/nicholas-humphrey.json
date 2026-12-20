@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicholas Humphrey",
+  "identifiers": {
+    "orcid": "0000-0002-4429-8270",
+    "wikidata": "Q1984899",
+    "openalex": "A5027072204",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_Humphrey"
+  },
+  "external": {
+    "description": "British neuropsychologist",
+    "institution": "University of Cambridge"
+  },
+  "metrics": {
+    "works": 166,
+    "citations": 5597,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiefgrywe4cohlgichwoqi5gx5xzw3y7fxpccb5ooqg5d3wzajxi3a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24536
+    },
+    "author": "LittleHow",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nick_Humphrey.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1976-social-function-of-intellect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1992-history-of-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1984-consciousness-regained-chapters-in-the-development",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1974-vision-in-a-monkey-without-striate",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1967-vision-in-monkeys-after-removal-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2011-soul-dust-the-magic-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcmanus-1973-turning-the-left-cheek",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-1968-responses-to-visual-stimuli-of-units"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Linear non-conservative unsupervised domain adaptation for cross-subject EMG gesture recognition",
+  "year": 2025,
+  "venue": "Biomedical Signal Processing and Control",
+  "doi": "10.1016/j.bspc.2025.108283",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Colot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cédric Simar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ana-maria-cebolla-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gianluca Bontempi"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

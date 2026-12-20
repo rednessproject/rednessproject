@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Different influences of facial attractiveness on judgments of moral beauty and moral goodness",
+  "year": 2019,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-019-48649-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xuan-cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qiuping Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wuji Lin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiabao Lin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lei Mo"
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

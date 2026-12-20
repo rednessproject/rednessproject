@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Edmund Husserl",
+  "lifespan": "1859–1938",
+  "title": "Philosopher",
+  "bio": {
+    "text": "Founder of phenomenology; analysed retention and protention in time-consciousness."
+  },
+  "identifiers": {
+    "wikidata": "Q58586",
+    "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Husserl"
+  },
+  "external": {
+    "description": "German philosopher, known as the father of phenomenology (1859–1938)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicez77jiszbhom2z3luepxflzfmxfqi4giqg525jvk73jhmtyupyu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 35455
+    },
+    "author": "Unknown (Mondadori Publishers)",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/husserl-1905-on-the-phenomenology-of-the-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

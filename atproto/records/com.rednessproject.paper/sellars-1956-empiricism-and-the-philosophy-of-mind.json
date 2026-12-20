@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Empiricism and the philosophy of mind",
+  "year": 1956,
+  "venue": "University of Minnesota Digital Conservancy (University of Minnesota)",
+  "openalex": "W583209683",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+    }
+  ],
+  "citedByCount": 1691,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Epiphenomenal Consciousness",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "T. H. Huxley, 1874",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience could accompany physical processes without influencing them."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "argues",
+      "claim": "No: experience may be a by-product of brain processes with no effect on them."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/causal-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huxley-1874-on-the-hypothesis-that-animals-are"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

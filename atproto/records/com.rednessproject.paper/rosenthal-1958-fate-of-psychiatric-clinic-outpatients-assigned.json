@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE FATE OF PSYCHIATRIC CLINIC OUTPATIENTS ASSIGNED TO PSYCHOTHERAPY",
+  "year": 1958,
+  "venue": "The Journal of Nervous and Mental Disease",
+  "doi": "10.1097/00005053-195810000-00004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerome David Frank"
+    }
+  ],
+  "citedByCount": 216,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

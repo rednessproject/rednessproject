@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Artificial Intelligence Safety Engineering: Why Machine Ethics Is a Wrong Approach",
+  "year": 2012,
+  "venue": "Studies in applied philosophy, epistemology and rational ethics",
+  "doi": "10.1007/978-3-642-31674-6_29",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-v-yampolskiy"
+    }
+  ],
+  "citedByCount": 155,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

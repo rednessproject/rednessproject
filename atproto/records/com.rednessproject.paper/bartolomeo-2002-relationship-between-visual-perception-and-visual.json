@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Relationship Between Visual Perception and Visual Mental Imagery: A Reappraisal of the Neuropsychological Evidence",
+  "year": 2002,
+  "venue": "Cortex",
+  "doi": "10.1016/s0010-9452(08)70665-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+    }
+  ],
+  "citedByCount": 321,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

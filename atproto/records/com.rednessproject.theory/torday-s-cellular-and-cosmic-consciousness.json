@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cellular and Cosmic Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Physiologist John Torday derives consciousness from cell physiology, built up from environmental factors absorbed through symbiogenesis. It has two tiers: the semi-permeable cell membrane, and the integration of physiological data through cell-to-cell communication, with the whole ultimately traced back to the cosmos. Symbiogenesis and quantum entanglement are said to join local cellular memory to non-local cosmic consciousness, the cell acting like a Möbius strip between inner biology and the wider universe.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-torday"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-torday"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/torday-2022-consciousness-embodied-quantum-entanglement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/torday-2022-evolution-gravity-and-the-topology-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/torday-2023-holism-of-cosmology-and-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/torday-s-cellular-and-cosmic-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

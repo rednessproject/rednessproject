@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Who am I?: Changing models of reality in Meditation",
+  "year": 1986,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. J. Blackmore"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

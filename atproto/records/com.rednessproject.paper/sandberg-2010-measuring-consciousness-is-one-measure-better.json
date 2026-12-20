@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measuring consciousness: Is one measure better than the other?",
+  "year": 2010,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2009.12.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristian Sandberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bert Timmermans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Morten Storm Overgaard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    }
+  ],
+  "citedByCount": 510,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

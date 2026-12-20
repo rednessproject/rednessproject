@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Continuity, Causation And Cyclicity: A Cultural Neurophenomenoloǵy Of Time-Consciousness",
+  "year": 2008,
+  "venue": "Time and Mind",
+  "doi": "10.2752/175169708x309761",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Jason Throop"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

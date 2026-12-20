@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: yarn
+
+      - run: yarn install --immutable
+
+      - name: Lint
+        run: yarn lint
+
+      - name: Format
+        run: yarn fmt:check
+
+      - name: Lexicon types are generated from the lexicons
+        working-directory: apps/web
+        run: yarn atproto:types --check
+
+      - name: Records match their lexicons and links resolve
+        working-directory: apps/web
+        run: yarn atproto:check
+
+      # Facets and the backlink index are derived from the records. Rebuild
+      # them and fail if the PR left them stale, so contributors only have to
+      # edit the records and can run the same commands to fix the diff.
+      - name: Facets and index are up to date
+        working-directory: apps/web
+        run: |
+          yarn atproto:facets
+          if ! git diff --quiet -- ../../atproto; then
+            git diff --stat -- ../../atproto
+            echo "::error::Derived data is stale. Run 'yarn atproto:facets' in apps/web and commit the result."
+            exit 1
+          fi
+
+      - name: Typecheck
+        working-directory: apps/web
+        run: yarn ts
+
+      # vercel.json serves dist/client and sends unknown URLs to the fallback.
+      - name: Build
+        working-directory: apps/web
+        run: |
+          yarn build
+          test -f dist/client/__spa-fallback.html

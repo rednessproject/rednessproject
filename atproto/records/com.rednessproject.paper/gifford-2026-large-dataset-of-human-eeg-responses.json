@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing",
+  "year": 2026,
+  "venue": "Scientific Data",
+  "doi": "10.1038/s41597-026-08751-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandro T. Gifford"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne W. Zonneveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christina Sartzetaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iris I. A. Groen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Radoslaw Martin Cichy"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,58 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Inverted Earth",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Ned Block, 1990",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether phenomenal qualities can remain unchanged while their representational content changes."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "Phenomenal character is not fixed by representational content, so representationalist accounts leave something out."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/inversion"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-spectrum",
+      "relation": "variant-of"
+    },
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/twin-earth",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1990-inverted-earth"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Russellian Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Building on Bertrand Russell, this view holds that physics captures only the structure and relations of matter, leaving its intrinsic nature unspecified. Those hidden intrinsic properties are phenomenal or proto-phenomenal and ground consciousness. Consciousness thereby becomes part of fundamental reality without any appeal to non-physical causes, placing the view between materialism and dualism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bertrand-russell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bertrand-russell"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/russellian-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

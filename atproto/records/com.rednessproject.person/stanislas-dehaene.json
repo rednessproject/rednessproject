@@ -1,0 +1,99 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stanislas Dehaene",
+  "institution": "INSERM-CEA Cognitive Neuroimaging Unit, NeuroSpin; Collège de France",
+  "bio": {
+    "text": "Cognitive neuroscientist and main proponent of Global Neuronal Workspace Theory; the GNWT adversary in COGITATE.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 47,
+          "byteEnd": 79
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 85,
+          "byteEnd": 89
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 103,
+          "byteEnd": 111
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:zrjevdjvtkww3z5g3nx6edwj",
+  "social": {
+    "bluesky": "standehaene.bsky.social",
+    "x": "StanDehaene"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-7418-8275",
+    "wikidata": "Q543380",
+    "openalex": "A5075892407",
+    "googleScholar": "2Dd5uoIAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stanislas_Dehaene"
+  },
+  "external": {
+    "description": "French neuroscientist",
+    "institution": "Université Paris-Sud",
+    "website": "http://www.unicog.org/pm/pmwiki.php/Main/StanislasDehaene"
+  },
+  "metrics": {
+    "works": 907,
+    "citations": 138027,
+    "hIndex": 174,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidyg7cylvk54h326ctltrd23ydtbm6emb3ra5bsrsfogxd743n3lu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31295
+    },
+    "author": "Per Henning/NTNU",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Stanislas_Dehaene_2014.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-1998-neuronal-model-of-a-global-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2001-towards-a-cognitive-neuroscience-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2011-experimental-and-theoretical-approaches-to-conscious"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2011-experimental-and-theoretical-approaches-to-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feigenson-2004-core-systems-of-number",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2001-towards-a-cognitive-neuroscience-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-1993-mental-representation-of-parity-and-number",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2003-three-parietal-circuits-for-number-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-1992-varieties-of-numerical-abilities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2006-conscious-preconscious-and-subliminal-processing-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2000-visual-word-form-area-spatial-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional Networks in Emotional Moral and Nonmoral Social Judgments",
+  "year": 2002,
+  "venue": "NeuroImage",
+  "doi": "10.1006/nimg.2002.1118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo de Oliveira‐Souza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivanei Edson Bramati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordan Henry Grafman"
+    }
+  ],
+  "citedByCount": 604,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

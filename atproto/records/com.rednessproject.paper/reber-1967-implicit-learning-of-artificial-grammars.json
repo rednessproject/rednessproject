@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit learning of artificial grammars",
+  "year": 1967,
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "doi": "10.1016/s0022-5371(67)80149-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "citedByCount": 2390,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

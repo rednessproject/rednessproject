@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Darwinian Mechanism in Neocortex",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "William Calvin describes consciousness as the current winner of Darwinian copying contests among spatiotemporal firing patterns in the association areas of the neocortex. Patterns copy themselves with variation, compete for cortical territory and spread when favoured by experience, circumstances and goals. Selection thus works inside the brain on behavioural timescales, and consciousness is a passing victor rather than a constant state."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1998-competing-for-consciousness-a-darwinian-mechanism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/calvin-s-darwinian-mechanism-in-neocortex"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

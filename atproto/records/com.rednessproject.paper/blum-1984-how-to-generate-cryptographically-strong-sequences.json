@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How to Generate Cryptographically Strong Sequences of Pseudorandom Bits",
+  "year": 1984,
+  "venue": "SIAM Journal on Computing",
+  "doi": "10.1137/0213053",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvio M. Micali"
+    }
+  ],
+  "citedByCount": 1381,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

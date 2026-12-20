@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamical independence: Discovering emergent macroscopic processes in complex dynamical systems",
+  "year": 2023,
+  "venue": "Physical Review E",
+  "doi": "10.1103/physreve.108.014304",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barnett L, Seth AK"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motor-language coupling: Direct evidence from early Parkinson’s disease and intracranial cortical recordings",
+  "year": 2012,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2012.02.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Agustín M. Ibáñez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan F. Cardona"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yamil-vidal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alejandro Omar Blenkmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pía Aravena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "María Roca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 175,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

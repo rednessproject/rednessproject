@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Neural Marker of Perceptual Consciousness in Infants",
+  "year": 2013,
+  "venue": "Science",
+  "doi": "10.1126/science.1232509",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carsten Stahlhut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sofie V. Gelskov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo S. Barbosa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Dutat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent de Gardelle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 280,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distinct brain mechanisms for conscious versus subliminal error detection",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.01.054",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sébastien Marti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

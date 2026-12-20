@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bob Doyle",
+  "identifiers": {
+    "wikidata": "Q4932310",
+    "openalex": "A5055370344"
+  },
+  "external": {
+    "description": "American philosopher"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 92,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doyle-2011-free-will-the-scandal-in-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-2010-jamesian-free-will-the-two-stage",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doyle-2016-metaphysics-problems-paradoxes-and-puzzles-solved"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

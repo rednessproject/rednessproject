@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mechanical Phantasms and the Material Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Thomas Hobbes treated sensation, memory, imagination, thought, emotion and deliberation as activities of a bodily organism, explainable by matter and motion with no immaterial soul required. On his account, motions from outside objects travel through the senses to the brain and heart, which push back with a counter-motion or \"endeavor\"; the felt side of that reaction is the phantasm.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hobbes-s-mechanical-phantasms-and-the-material-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

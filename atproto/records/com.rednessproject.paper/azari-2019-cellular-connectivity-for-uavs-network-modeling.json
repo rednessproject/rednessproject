@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cellular Connectivity for UAVs: Network Modeling, Performance Analysis, and Design Guidelines",
+  "year": 2019,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "doi": "10.1109/twc.2019.2910112",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Mahdi Azari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sofie Pollin"
+    }
+  ],
+  "citedByCount": 251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

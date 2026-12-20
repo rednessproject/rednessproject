@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Possibility of Resurrection",
+  "year": 1978,
+  "venue": "International Journal for Philosophy of Religion",
+  "doi": "10.1007/bf00138364",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

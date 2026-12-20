@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Brian Maniscalco",
+  "institution": "University of California, Irvine",
+  "identifiers": {
+    "orcid": "0000-0003-3116-6188",
+    "wikidata": "Q82445975",
+    "openalex": "A5073508688",
+    "googleScholar": "o9iR1H0AAAAJ",
+    "googleScholarSource": "web search (high confidence): UC Irvine; consciousness, metacognition, perceptual decision making"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of California, Riverside"
+  },
+  "metrics": {
+    "works": 61,
+    "citations": 4466,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2011-signal-detection-theoretic-approach-for-estimating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rounis-2010-theta-burst-transcranial-magnetic-stimulation-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccurdy-2013-anatomical-coupling-between-distinct-metacognitive-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2011-attention-induces-conservative-subjective-biases-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2014-signal-detection-theory-analysis-of-type",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fleming-2014-action-specific-disruption-of-perceptual-confidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2017-perceptual-confidence-neglects-decision-incongruent-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2020-confidence-database"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

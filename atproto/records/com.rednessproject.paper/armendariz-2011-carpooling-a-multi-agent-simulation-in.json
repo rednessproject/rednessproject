@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Carpooling: A Multi-Agent Simulation In Netlogo",
+  "year": 2011,
+  "venue": "European Conference on Modelling and Simulation (ECMS)",
+  "doi": "10.7148/2011-0061-0067",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan C. Burguillo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana M. Peleteiro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geralrd Arnould"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Djamel Khadraoui"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

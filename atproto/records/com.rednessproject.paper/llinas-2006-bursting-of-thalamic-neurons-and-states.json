@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bursting of Thalamic Neurons and States of Vigilance",
+  "year": 2006,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00166.2006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mircea Steriade"
+    }
+  ],
+  "citedByCount": 792,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

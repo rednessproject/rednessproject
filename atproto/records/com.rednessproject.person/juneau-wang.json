@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Juneau Wang",
+  "institution": "Boston University",
+  "account": "did:plc:xf3japmbdp6nty6c2fgntnps",
+  "social": {
+    "bluesky": "juneauwang.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0009-0005-2869-0570",
+    "openalex": "A5104162051",
+    "googleScholar": "Z_L2ttoAAAAJ",
+    "googleScholarSource": "web search (high confidence): Boston University; attention and perception, co-authored with R. N. Denison (Denison Lab)"
+  },
+  "external": {
+    "institution": "Boston University"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 7,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ikezu-2026-concordant-effects-of-tsg101-deficiency-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2026-denisonlab-auditory-temporal-attention-v100-initial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2025-temporal-cueing-improves-auditory-perception-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2023-comparing-auditory-and-visual-temporal-attention"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

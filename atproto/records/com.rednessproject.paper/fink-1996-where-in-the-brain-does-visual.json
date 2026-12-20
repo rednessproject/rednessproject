@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Where in the brain does visual attention select the forest and the trees?",
+  "year": 1996,
+  "venue": "Nature",
+  "doi": "10.1038/382626a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gereon R. Fink"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raymond J. Dolan"
+    }
+  ],
+  "citedByCount": 701,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

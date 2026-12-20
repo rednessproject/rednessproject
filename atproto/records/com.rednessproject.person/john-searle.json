@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Searle",
+  "title": "Slusser Professor Emeritus of Philosophy",
+  "institution": "University of California, Berkeley",
+  "bio": {
+    "text": "Proposed the Chinese Room argument and biological naturalism, the view that consciousness is caused by specific biological processes.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q295012",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Searle"
+  },
+  "external": {
+    "description": "American philosopher (1932–2025)",
+    "website": "http://ist-socrates.berkeley.edu/~jsearle/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibswc3i4igcgwaau2jj3gqczr3r4xllwdtuzpxgwzwotwyj4n6dra"
+      },
+      "mimeType": "image/jpeg",
+      "size": 18217
+    },
+    "author": "FranksValli",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:John_Searle_speaking_at_Google_1.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1980-minds-brains-and-programs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1990-is-the-brains-mind-a-computer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1992-rediscovery-of-the-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

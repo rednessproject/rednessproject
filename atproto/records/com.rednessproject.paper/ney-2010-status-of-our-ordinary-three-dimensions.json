@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Status of our Ordinary Three Dimensions in a Quantum Universe1",
+  "year": 2010,
+  "venue": "Noûs",
+  "doi": "10.1111/j.1468-0068.2010.00797.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+    }
+  ],
+  "citedByCount": 92,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for metacognitive bias in perception of voluntary action",
+  "year": 2019,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2019.104041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Camille Chardin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Haggard"
+    }
+  ],
+  "citedByCount": 50,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

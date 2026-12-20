@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Triumph of God over Evil: Theodicy for a World of Suffering",
+  "year": 2008,
+  "openalex": "W2913901310",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    }
+  ],
+  "citedByCount": 126,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

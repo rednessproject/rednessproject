@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Will AI Tell Lies to Save Sick Children? Litmus-Testing AI Values Prioritization with AIRiskDilemmas",
+  "year": 2026,
+  "venue": "International Conference on Learning Representations",
+  "doi": "10.48550/arxiv.2505.14633",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yu Ying Chiu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhilin Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sharan Maiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yejin Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kyle-fish"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sydney Levine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

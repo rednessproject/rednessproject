@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thinking about Consciousness",
+  "year": 2002,
+  "doi": "10.1093/0199243824.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+    }
+  ],
+  "citedByCount": 1037,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

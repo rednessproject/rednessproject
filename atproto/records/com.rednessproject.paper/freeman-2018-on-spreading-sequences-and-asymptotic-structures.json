@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On spreading sequences and asymptotic structures",
+  "year": 2018,
+  "venue": "Transactions of the American Mathematical Society",
+  "doi": "10.1090/tran/7189",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward William Odell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bünyamin Sarı"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bentuo Zheng"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

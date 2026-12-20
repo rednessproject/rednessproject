@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Niccolò Bonacchi",
+  "institution": "ISPA - Instituto Universitário; Champalimaud Research, Lisbon",
+  "account": "did:plc:u4a3lgjox4ot7nsfks4znbgl",
+  "social": {
+    "bluesky": "nbonacchi.bsky.social",
+    "x": "nbonacchi",
+    "evidence": {
+      "note": "https://williamjamescr.org/people/social-cognitive-and-applied-neuroscience/niccolo-bonacchi/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5228-6918",
+    "wikidata": "Q87171709",
+    "openalex": "A5083944156",
+    "googleScholar": "ii0Eww0AAAAJ",
+    "googleScholarSource": "https://williamjamescr.org/people/social-cognitive-and-applied-neuroscience/niccolo-bonacchi/"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Champalimaud Foundation",
+    "website": "https://www.ispa.pt/corpo-docente/niccolo-bonacchi/"
+  },
+  "metrics": {
+    "works": 30,
+    "citations": 2385,
+    "hIndex": 13,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lopes-2015-bonsai-an-event-based-framework-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/meshulam-2025-brain-wide-map-of-neural-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rodriguez-2021-standardized-and-reproducible-measurement-of-decision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/findling-2025-brain-wide-representations-of-prior-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poo-2021-spatial-maps-in-piriform-cortex-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2024-lightning-pose-improved-animal-pose-estimation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

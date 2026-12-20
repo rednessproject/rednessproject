@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A general-purpose mechanism of visual feature association in visual word identification and beyond",
+  "year": 2021,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2020.12.017",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yamil-vidal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eva Viviani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Davide Zoccolan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Davide Crepaldi"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

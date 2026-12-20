@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sound frequency predicts the bodily location of auditory-induced tactile sensations in synesthetic and ordinary perception",
+  "year": 2026,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niaf064",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lua-koenig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Ro"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

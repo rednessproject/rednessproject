@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andrew Haun",
+  "institution": "University of Wisconsin-Madison",
+  "account": "did:plc:7koi6ccmv62hqcm2bnscakbm",
+  "social": {
+    "bluesky": "andrewhaun.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9458-8957",
+    "wikidata": "Q50238263",
+    "openalex": "A5057024619",
+    "googleScholar": "G8KWY8YAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Wisconsin-Madison; visual perception, IIT 4.0, papers with Tononi"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 84,
+    "citations": 1999,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2023-integrated-information-theory-iit-40-formulating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zheng-2005-new-metric-based-on-extended-spatial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haun-2019-why-does-space-feel-the-way",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/afrasiabi-2021-consciousness-depends-on-integration-between-parietal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haun-2017-are-we-underestimating-the-richness-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellia-2021-consciousness-and-the-fallacy-of-misplaced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2025-consciousness-or-pseudo-consciousness-a-clash",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2020-reply-to-the-unfolding-argument-beyond"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

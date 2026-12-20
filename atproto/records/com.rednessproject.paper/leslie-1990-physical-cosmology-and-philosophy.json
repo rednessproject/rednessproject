@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Physical cosmology and philosophy",
+  "year": 1990,
+  "venue": "Macmillan eBooks",
+  "openalex": "W1632747468",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-leslie"
+    }
+  ],
+  "citedByCount": 42,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

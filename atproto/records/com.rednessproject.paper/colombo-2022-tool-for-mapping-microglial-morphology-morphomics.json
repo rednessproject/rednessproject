@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A tool for mapping microglial morphology, morphOMICs, reveals brain-region and sex-dependent phenotypes",
+  "year": 2022,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-022-01167-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gloria Colombo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan John Cubero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lida Kanari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandro Venturino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rouven Schulz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Scolamiero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 105,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

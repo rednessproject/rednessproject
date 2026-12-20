@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can sequence learning be implicit? New evidence with the process dissociation procedure",
+  "year": 2001,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/bf03196171",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnaud Destrebecqz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    }
+  ],
+  "citedByCount": 613,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

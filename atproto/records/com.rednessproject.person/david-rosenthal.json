@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Rosenthal",
+  "institution": "Graduate Center, City University of New York",
+  "account": "did:plc:ccd23mx23cwwj5phtqw7hhkk",
+  "social": {
+    "bluesky": "davidros.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9323-0424",
+    "wikidata": "Q5236958",
+    "openalex": "A5033692266",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_M._Rosenthal_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "National Institute of Mental Health",
+    "website": "https://tinyurl.com/davidrosentha"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 243,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidvmp6tpqxkj3micito323c3a2mzc3yq6zdmo6mvhnnag26445ndq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 222098
+    },
+    "author": "AnnoyedCitationchecker",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:DR-fixed.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1958-fate-of-psychiatric-clinic-outpatients-assigned",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1975-heredity-in-criminality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1979-was-thomas-wolfe-a-borderline",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1961-handbook-of-abnormal-psychology-an-experimental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1978-eugen-bleulers-thoughts-and-views-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1967-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1967-introduction-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

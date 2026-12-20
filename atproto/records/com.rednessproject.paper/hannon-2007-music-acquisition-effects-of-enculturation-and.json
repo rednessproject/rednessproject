@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Music acquisition: effects of enculturation and formal training on development",
+  "year": 2007,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2007.08.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin E. Hannon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    }
+  ],
+  "citedByCount": 630,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

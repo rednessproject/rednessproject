@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cerebral energetics and spiking frequency: The neurophysiological basis of fMRI",
+  "year": 2002,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.132272199",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arien J. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin L. Behar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Douglas L. Rothman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert G. Shulman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fahmeed Hyder"
+    }
+  ],
+  "citedByCount": 372,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

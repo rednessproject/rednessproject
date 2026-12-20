@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "QUANTUM COHERENCE IN MICROTUBULES: A NEURAL BASIS FOR EMERGENT CONSCIOUSNESS? 1",
+  "year": 1994,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W2336212149",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    }
+  ],
+  "citedByCount": 300,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

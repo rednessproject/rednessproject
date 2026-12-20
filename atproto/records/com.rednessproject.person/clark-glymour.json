@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Clark Glymour",
+  "title": "Alumni University Professor Emeritus of Philosophy",
+  "institution": "Carnegie Mellon University",
+  "bio": {
+    "text": "Philosopher of science and causal inference; an early source of the gradual neuron-replacement scenario.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 68,
+          "byteEnd": 94
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q5127247",
+    "openalex": "A5047903148",
+    "googleScholar": "hwm5E4kAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Clark_Glymour"
+  },
+  "external": {
+    "description": "American logician",
+    "institution": "Carnegie Mellon University"
+  },
+  "metrics": {
+    "works": 429,
+    "citations": 26969,
+    "hIndex": 59,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spirtes-2001-causation-prediction-and-search",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spirtes-1993-causation-prediction-and-search",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glymour-2019-review-of-causal-discovery-methods-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gopnik-2004-theory-of-causal-learning-in-children",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/runge-2019-inferring-causation-from-time-series-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spirtes-1991-algorithm-for-fast-recovery-of-sparse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gopnik-2001-causal-learning-mechanisms-in-very-young",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glymour-2001-minds-arrows-bayes-nets-and-graphical"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

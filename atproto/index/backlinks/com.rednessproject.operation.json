@@ -1,0 +1,632 @@
+{
+  "boundary-manipulation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/body-swap-illusion",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/full-body-ownership-illusion",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/nested-consciousness",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/ottos-notebook",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/overlapping-subjects",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/rubber-hand-illusion",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sensory-augmentation",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-artificial-sensory-organ",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blind-mans-cane",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-extended-conscious-mind",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-multiple-body-mind",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-problem-of-the-many",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-robot-reply",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-systems-reply",
+      "path": "operations[0]"
+    }
+  ],
+  "causal-decoupling": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/mad-pain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-consciousness-switch",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-epiphenomenal-consciousness",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evolution-of-epiphenomenal-qualia",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-perfect-pain-suppressor",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-phenomenal-judgment-paradox",
+      "path": "operations[0]"
+    }
+  ],
+  "composition": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-fusion",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/connected-humanity",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/subject-summing-problem",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chinese-gym",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-united-states",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-hundred-feelings",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-million-pixel-camera",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-palette-problem",
+      "path": "operations[0]"
+    }
+  ],
+  "division": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-fission",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradually-disconnecting-a-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-consciousness",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-experiments",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-decombination-problem",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-slicing-problem",
+      "path": "operations[0]"
+    }
+  ],
+  "duplication": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-vs-destructive-uploading",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/reconstructed-self-after-death",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/swampman",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-boltzmann-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-branch-line-case",
+      "path": "operations[0]"
+    }
+  ],
+  "environmental-substitution": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-in-a-vat",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dishbrain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-earth",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-dream-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evil-demon",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-experience-machine",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-hallucination-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-simulation-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/twin-earth",
+      "path": "operations[0]"
+    }
+  ],
+  "gradual-transformation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-vs-destructive-uploading",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradually-disconnecting-a-brain",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/ship-of-theseus",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chip-test",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-combined-spectrum",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-physical-spectrum",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-psychological-spectrum",
+      "path": "operations[0]"
+    }
+  ],
+  "information-restriction": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/allegory-of-the-cave",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/freds-supervision",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/molyneuxs-problem",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/radically-alien-experience",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/robomary",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-ai-consciousness-test",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-archangel",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-deaf-scientist",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-floating-man",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-martian-scientist",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-missing-shade-of-blue",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-turing-test",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/what-is-it-like-to-be-a-bat",
+      "path": "operations[0]"
+    }
+  ],
+  "introspective-manipulation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chase-and-sanborn",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/choice-blindness",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/orwellian-vs-stalinesque-revision",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/phenomenal-overflow",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/superblindsight",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-empty-higher-order-thought",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-experienced-but-unattended-sound",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-forgotten-experience",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-unconscious-higher-order-thought",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-undetectable-qualia-change",
+      "path": "operations[0]"
+    }
+  ],
+  "inversion": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-earth",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-spectrum",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-inverted-visual-world",
+      "path": "operations[0]"
+    }
+  ],
+  "referential-decoupling": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/beetle-in-a-box",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-with-pixies",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/private-sensation-diary",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/putnams-computational-triviality-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-wall-that-implements-a-computer",
+      "path": "operations[0]"
+    }
+  ],
+  "removal": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/absent-qualia",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-organoid-consciousness",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/hydranencephaly",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/micro-experiential-zombies",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/phantom-limbs",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/synaptic-disconnection-during-replay",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-automaton-hypothesis",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-consciousness-switch",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-disembodied-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-empty-higher-order-thought",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-perfect-pain-actor",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-silent-brain",
+      "path": "operations[0]"
+    }
+  ],
+  "replay": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/movie-graph-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/olympia-and-klara",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/synaptic-disconnection-during-replay",
+      "path": "operations[0]"
+    }
+  ],
+  "scaling": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/expander-graphs",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/leibnizs-mill",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/small-network-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-grid",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-photodiode",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-united-states",
+      "path": "operations[1]"
+    }
+  ],
+  "spatial-transformation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/out-of-body-illusion",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/spatially-distributed-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-remotely-embodied-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-slicing-problem",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/where-am-i",
+      "path": "operations[0]"
+    }
+  ],
+  "substitution": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/blockhead",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-state-transfer",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/martian-pain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/mind-uploading",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/paper-and-pencil-computation",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/phenomenal-zombies-with-different-physics",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sensory-substitution",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/simulated-brain-vs-physical-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/substitution-argument",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-brain-simulator-reply",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-brain-transplant",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chip-test",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-harder-problem",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-prince-and-the-cobbler",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-tactile-television",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument",
+      "path": "operations[0]"
+    }
+  ],
+  "temporal-transformation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-accelerated-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-boltzmann-brain",
+      "path": "operations[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-frozen-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-instantaneous-conscious-snapshot",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-reversed-computation",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-sleeping-self",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-slowed-brain",
+      "path": "operations[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-temporally-scattered-brain",
+      "path": "operations[0]"
+    }
+  ]
+}

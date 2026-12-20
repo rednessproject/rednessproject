@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Naturalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Pinker gives a naturalistic, computational and neuroscientific account of access consciousness, noting that all evidence ties consciousness to brain activity and information processing. On phenomenal consciousness he takes a moderate mysterian stance: what experience is like from the inside may be a unique conceptual problem that human minds are poorly built to solve.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-2025-steven-pinker-on-the-problem-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pinker-s-naturalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

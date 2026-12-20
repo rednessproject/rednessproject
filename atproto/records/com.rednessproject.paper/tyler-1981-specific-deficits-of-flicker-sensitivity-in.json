@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Specific deficits of flicker sensitivity in glaucoma and ocular hypertension.",
+  "year": 1981,
+  "venue": "PubMed",
+  "openalex": "W1561165420",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    }
+  ],
+  "citedByCount": 270,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

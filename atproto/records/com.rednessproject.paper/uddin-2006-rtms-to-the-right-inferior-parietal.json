@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "rTMS to the right inferior parietal lobule disrupts self–other discrimination",
+  "year": 2006,
+  "venue": "Social Cognitive and Affective Neuroscience",
+  "doi": "10.1093/scan/nsl003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Istvan Molnar-Szakacs"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marco Iacoboni"
+    }
+  ],
+  "citedByCount": 302,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

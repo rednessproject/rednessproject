@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are mental imagery abilities related to canoe-slalom performance?",
+  "year": 2002,
+  "venue": "Perceptual and Motor Skills",
+  "openalex": "W2936137647",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "DJ Jennings"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tadhg Eoghan Macintyre"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arvo-munoz-moran"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Superpixel-Level Hypergraph Regularized Multiview Clustering for Hyperspectral Images",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "doi": "10.1109/jstars.2026.3673839",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kangning Cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuheng Jia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yao Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renxiang Guan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yun Ding"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

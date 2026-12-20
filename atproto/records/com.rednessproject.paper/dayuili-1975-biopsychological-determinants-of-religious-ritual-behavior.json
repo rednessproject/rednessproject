@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE BIOPSYCHOLOGICAL DETERMINANTS OF RELIGIOUS RITUAL BEHAVIOR",
+  "year": 1975,
+  "venue": "Zygon®",
+  "doi": "10.1111/j.1467-9744.1975.tb00534.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugene G. D'Ayuili"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    }
+  ],
+  "citedByCount": 45,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

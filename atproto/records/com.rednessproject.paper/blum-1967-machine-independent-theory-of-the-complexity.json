@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Machine-Independent Theory of the Complexity of Recursive Functions",
+  "year": 1967,
+  "venue": "Journal of the ACM",
+  "doi": "10.1145/321386.321395",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    }
+  ],
+  "citedByCount": 899,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Misery Implicitly Loves Company: Implicit Homophily and Bully Victimization",
+  "year": 2021,
+  "venue": "SAGE Open",
+  "doi": "10.1177/21582440211038360",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yasmine Saraf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laureen Khalil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jarryd Willis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Yim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gareth Disler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiani Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

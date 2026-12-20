@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Hasker",
+  "identifiers": {
+    "orcid": "0000-0002-9892-3633",
+    "wikidata": "Q8011002",
+    "openalex": "A5067639323",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Hasker"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Huntington University"
+  },
+  "metrics": {
+    "works": 275,
+    "citations": 2119,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinnock-1994-openness-of-god-a-biblical-challenge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-1999-emergent-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-2008-triumph-of-god-over-evil-theodicy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-2013-metaphysics-and-the-tri-personal-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-1992-necessity-of-gratuitous-evil",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-1998-god-time-and-knowledge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peterson-2013-reason-religious-belief-an-introduction-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasker-2011-non-existence-of-molinist-counterfactuals"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

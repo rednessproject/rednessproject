@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework",
+  "year": 2017,
+  "venue": "International Conference on Learning Representations",
+  "openalex": "W2753738274",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irina Higgins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Löıc Matthey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arka Pal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Burgess"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xavier Glorot"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 6903,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/california-institute-for-machine-consciousness",
+  "position": 1,
+  "role": "executive director",
+  "source": "https://en.wikipedia.org/wiki/Joscha_Bach",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

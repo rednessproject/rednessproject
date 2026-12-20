@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Knowledge and the Flow of Information.",
+  "year": 1983,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2184492",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William P. Alston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    }
+  ],
+  "citedByCount": 492,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

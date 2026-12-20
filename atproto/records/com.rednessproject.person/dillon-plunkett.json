@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dillon Plunkett",
+  "identifiers": {
+    "orcid": "0000-0001-7822-6024",
+    "openalex": "A5058696551"
+  },
+  "external": {
+    "institution": "Northeastern University"
+  },
+  "metrics": {
+    "works": 22,
+    "citations": 277,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buchsbaum-2014-inferring-action-structure-and-causal-relationships",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lieder-2014-algorithm-selection-by-rational-metareasoning-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilkenfeld-2015-depth-and-deference-when-and-why",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plunkett-2019-overlooked-evidence-and-a-misunderstanding-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plunkett-2025-self-interpretability-llms-can-describe-complex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plunkett-2019-when-and-why-people-think-beliefs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilkenfeld-2016-folk-attributions-of-understanding-is-there",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bernhard-2023-evidence-for-spinozan-unbelieving-in-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the too often overlooked radicality of neurophenomenology",
+  "year": 2016,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Bitbol, E. Antonova"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

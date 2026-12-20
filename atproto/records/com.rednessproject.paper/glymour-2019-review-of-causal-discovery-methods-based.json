@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Review of Causal Discovery Methods Based on Graphical Models",
+  "year": 2019,
+  "venue": "Frontiers in Genetics",
+  "doi": "10.3389/fgene.2019.00524",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kun Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Spirtes"
+    }
+  ],
+  "citedByCount": 1520,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

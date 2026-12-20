@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is it like to meditate? Methods and issues for a micro-phenomenological description of meditative experience",
+  "year": 2017,
+  "openalex": "W3011495714",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martijn van Beek"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Michel Nissou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Roepstorff"
+    }
+  ],
+  "citedByCount": 114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Ant You Can Save",
+  "year": 2026,
+  "venue": "Chapman & Hall/CRC eBooks",
+  "doi": "10.1201/9781003758389-26",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas L. Mogensen"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

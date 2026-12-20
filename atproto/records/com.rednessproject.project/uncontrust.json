@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "UnconTrust",
+  "fullName": "The UnconTrust Database for Studies of Unconscious Semantic Processing and Attentional Allocation",
+  "url": "http://uncontrustdb.tau.ac.il",
+  "description": {
+    "text": "UnconTrust is an open database and interactive website, a sister resource to ConTraSt, that codes the methods and findings of experiments on unconscious processing in two domains: semantic processing and attentional allocation. Its aim is to let researchers check whether methodological choices (paradigms, awareness measures, analyses) explain the conflicting results on the scope of unconscious processing. At publication it held information on 426 experiments; it does not include the experiments' raw data. It was built in Liad Mudrik's lab at Tel Aviv University and described in Scientific Data in January 2025.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 77,
+          "byteEnd": 85
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 527,
+          "byteEnd": 538
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF0608); Canadian Institute for Advanced Research (CF-0431 - CP24-072)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2025-01-27",
+      "description": {
+        "text": "Database paper published in Scientific Data (vol. 12), describing 426 experiments and the interactive website."
+      },
+      "source": "https://europepmc.org/article/PMC/PMC11772575"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

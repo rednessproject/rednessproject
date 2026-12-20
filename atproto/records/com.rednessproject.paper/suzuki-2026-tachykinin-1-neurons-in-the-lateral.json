@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tachykinin 1 neurons in the lateral habenula signal negative reward prediction error",
+  "year": 2026,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2026.04.032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kana E Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tharusha A Seagoe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Blake Holcomb"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Sylwestrak"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

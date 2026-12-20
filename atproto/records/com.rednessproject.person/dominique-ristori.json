@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dominique Ristori",
+  "institution": "Université Libre de Bruxelles",
+  "identifiers": {
+    "openalex": "A5023953663"
+  },
+  "external": {
+    "institution": "Université Libre de Bruxelles"
+  },
+  "metrics": {
+    "works": 9,
+    "citations": 31,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2022-electrophysiological-alterations-of-the-purkinje-cells",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2022-effects-of-pulsed-wave-chromotherapy-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tapia-2025-beyond-vision-response-of-the-mouse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vitkova-2024-long-lasting-negativity-in-the-left",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-cortical-and-subcortical-alpha-band-electroencephalographic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-temporal-dynamics-between-the-whisker-sensorimotor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-author-response-for-cortical-and-subcortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-supplementary-documentation-interpersonal-distance-and-alpha"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "General Theory of Information and Mindful Machines",
+  "year": 2025,
+  "doi": "10.3390/proceedings2025126003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Mikkilineni"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

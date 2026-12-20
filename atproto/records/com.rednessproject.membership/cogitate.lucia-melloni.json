@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 1,
+  "role": "PI (project lead)",
+  "section": "Leadership",
+  "institution": "Max Planck Institute for Empirical Aesthetics (Neural Circuits, Consciousness and Cognition Research Group); NYU Grossman School of Medicine; Ruhr University Bochum (per 2025 Nature affiliations)",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "TWCF grant lead investigator (TWCF0389); iEEG site PI at NYU per Nature author contributions",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

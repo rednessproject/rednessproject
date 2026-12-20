@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Complementarity in biological systems",
+  "year": 2013,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. D. Theise, M. C. Kafatos"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

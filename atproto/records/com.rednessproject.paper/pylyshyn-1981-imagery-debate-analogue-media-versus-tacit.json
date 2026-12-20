@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The imagery debate: Analogue media versus tacit knowledge.",
+  "year": 1981,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.88.1.16",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    }
+  ],
+  "citedByCount": 1212,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

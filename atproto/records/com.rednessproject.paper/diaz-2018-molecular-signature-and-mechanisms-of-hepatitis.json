@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Molecular Signature and Mechanisms of Hepatitis D Virus–Associated Hepatocellular Carcinoma",
+  "year": 2018,
+  "venue": "Molecular Cancer Research",
+  "doi": "10.1158/1541-7786.mcr-18-0012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giacomo Diaz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronald E. Engle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ashley B. Tice"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marta Melis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-montenegro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jaime Rodriguez‐Canales"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

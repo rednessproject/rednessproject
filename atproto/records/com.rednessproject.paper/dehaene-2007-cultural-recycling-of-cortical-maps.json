@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cultural Recycling of Cortical Maps",
+  "year": 2007,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2007.10.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    }
+  ],
+  "citedByCount": 1619,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

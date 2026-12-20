@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Designing Agent Behavior with the Extensible Agent Behavior Specification Language XABSL",
+  "year": 2004,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/978-3-540-25940-4_10",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Lötzsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans-Dieter Burkhard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Jüngel"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Music, Language, and the Brain",
+  "year": 2007,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780195123753.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aniruddh-patel"
+    }
+  ],
+  "citedByCount": 1271,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher A. Fuchs",
+  "identifiers": {
+    "orcid": "0000-0003-0389-6204",
+    "wikidata": "Q102405822",
+    "openalex": "A5103265089",
+    "googleScholar": "fe9uXzkAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christopher_A._Fuchs"
+  },
+  "external": {
+    "description": "American theoretical physicist",
+    "institution": "University of Massachusetts Boston"
+  },
+  "metrics": {
+    "works": 246,
+    "citations": 18736,
+    "hIndex": 58,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibpgjrzjyopvhuaqnbwxqiacuoimuoi6k7h7zbzxxsfupnps2zwva"
+      },
+      "mimeType": "image/jpeg",
+      "size": 127494
+    },
+    "author": "DutchAgent",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:CAFuchs_1.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/furusawa-1998-unconditional-quantum-teleportation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-1999-quantum-nonlocality-without-entanglement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-1999-cryptographic-distinguishability-measures-for-quantum-mechanical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnum-1996-noncommuting-mixed-states-cannot-be-broadcast",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-2014-introduction-to-qbism-with-an-application",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-2003-quantum-mechanics-as-quantum-information-mostly",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bru-1998-optimal-universal-and-state-dependent-quantum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-1997-optimal-eavesdropping-in-quantum-cryptography-i"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

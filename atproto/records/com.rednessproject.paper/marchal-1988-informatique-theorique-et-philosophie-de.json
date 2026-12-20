@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Informatique théorique et philosophie de l'esprit",
+  "year": 1988,
+  "venue": "Actes du 3ème colloque international de l'ARC, Toulouse, pp. 193–227",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bruno-marchal"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

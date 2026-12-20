@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Movement-related EEG indices of preparation in task switching and motor control",
+  "year": 2006,
+  "venue": "Brain Research",
+  "doi": "10.1016/j.brainres.2006.03.030",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ritske de Jong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas E. Gladwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

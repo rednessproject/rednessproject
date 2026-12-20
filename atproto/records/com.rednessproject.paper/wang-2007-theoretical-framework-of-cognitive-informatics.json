@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Theoretical Framework of Cognitive Informatics",
+  "year": 2007,
+  "venue": "International Journal of Cognitive Informatics and Natural Intelligence",
+  "doi": "10.4018/jcini.2007010101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    }
+  ],
+  "citedByCount": 420,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

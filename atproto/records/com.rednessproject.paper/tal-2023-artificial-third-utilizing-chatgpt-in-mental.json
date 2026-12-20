@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Artificial Third: Utilizing ChatGPT in Mental Health",
+  "year": 2023,
+  "venue": "The American Journal of Bioethics",
+  "doi": "10.1080/15265161.2023.2250297",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amir-tal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zohar Elyoseph"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Haber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Angert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Gur"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomer Simon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

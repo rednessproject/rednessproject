@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory Loss in Hospital-Admitted People With Stroke: Characteristics, Associated Factors, and Relationship With Function",
+  "year": 2007,
+  "venue": "Neurorehabilitation and neural repair",
+  "doi": "10.1177/1545968307305523",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah F. Tyson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Hanley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay Chillala"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea B. Selley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 366,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

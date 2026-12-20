@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Embodied artificial intelligence",
+  "year": 2003,
+  "venue": "Artificial Intelligence",
+  "doi": "10.1016/s0004-3702(03)00055-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ron-chrisley"
+    }
+  ],
+  "citedByCount": 166,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

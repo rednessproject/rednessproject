@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Flying Man and Self-Present Soul",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Avicenna pairs an embodied account of sensory consciousness with a dualist view of the self. The human soul is an immaterial, self-subsisting substance whose existence is identical with a primitive, permanent self-awareness that needs no sensation, bodily awareness or reflective act. His Flying Man thought experiment isolates this awareness by removing all sensation, and he holds that the intellect is nonbodily and the soul survives death.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/avicenna"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avicenna"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/avicenna-s-flying-man-and-self-present-soul"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Non-Reductive Physicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Christian philosopher Nancey Murphy argues that physicalism can work theologically only if reductionism is rejected. Humans are wholly physical, without a separate mind or soul, yet mental life cannot be reduced to biology. Complex systems allow downward causation, in which higher-level wholes influence their physical parts, so personhood rests on the dynamics of the whole organism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 35
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nancey-murphy"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nancey-murphy"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2018-for-non-reductive-physicalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/murphy-s-non-reductive-physicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

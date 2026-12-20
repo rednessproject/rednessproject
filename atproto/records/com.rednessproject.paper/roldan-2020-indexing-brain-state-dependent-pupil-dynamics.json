@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Indexing brain state-dependent pupil dynamics with simultaneous fMRI and optical fiber calcium recording",
+  "year": 2020,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1909937117",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia Pais‐Roldán"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Filip Sobczak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yi Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaoning Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hang Zeng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 74,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

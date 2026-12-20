@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Peckham Experiment",
+  "year": 2009,
+  "venue": "Goldsmiths (University of London)",
+  "openalex": "W1495004325",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Freee Freee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annie Whiles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jo David"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel House"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dean Kenning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Cobb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Seeing the invisible : on Kandinsky",
+  "year": 2009,
+  "venue": "Continuum eBooks",
+  "openalex": "W653260504",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott C. Davidson"
+    }
+  ],
+  "citedByCount": 106,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

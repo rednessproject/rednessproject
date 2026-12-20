@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clinical studies in neuro-psychoanalysis introduction to a depth neuropsychology",
+  "openalex": "W1519762400",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen L. Kaplan-Solms"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+    }
+  ],
+  "citedByCount": 280,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

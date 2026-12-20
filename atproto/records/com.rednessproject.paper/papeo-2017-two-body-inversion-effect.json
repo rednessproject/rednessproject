@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Two-Body Inversion Effect",
+  "year": 2017,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797616685769",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liuba Papeo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Salvador Soto‐Faraco"
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Corbett Bennett",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "orcid": "0009-0001-2847-7754",
+    "openalex": "A5028945213",
+    "googleScholar": "d5v2FbUAAAAJ",
+    "googleScholarSource": "web search (high confidence): Allen Institute for Neural Dynamics; mouse visual system electrophysiology"
+  },
+  "external": {
+    "institution": "Allen Institute"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 2040,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/siegle-2021-survey-of-spiking-in-the-mouse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2013-subthreshold-mechanisms-underlying-state-dependent-modulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2019-higher-order-thalamic-circuits-channel-parallel",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arroyo-2012-prolonged-disynaptic-inhibition-in-the-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jia-2019-high-density-extracellular-probes-reveal-dendritic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2012-mechanisms-generating-dual-component-nicotinic-epscs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arroyo-2014-nicotinic-modulation-of-cortical-circuits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huh-2017-feature-specific-organization-of-feedback-pathways"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The properties of neurognosis",
+  "year": 1996,
+  "venue": "Journal of Social and Evolutionary Systems",
+  "doi": "10.1016/s1061-7361(96)90004-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

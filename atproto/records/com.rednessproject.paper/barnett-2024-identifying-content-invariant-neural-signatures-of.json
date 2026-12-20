@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Identifying content-invariant neural signatures of perceptual vividness",
+  "year": 2024,
+  "venue": "PNAS Nexus",
+  "doi": "10.1093/pnasnexus/pgae061",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjy-barnett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lau M. Andersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Machine morality: bottom-up and top-down approaches for modelling human moral faculties",
+  "year": 2007,
+  "venue": "AI & Society",
+  "doi": "10.1007/s00146-007-0099-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iva Smit"
+    }
+  ],
+  "citedByCount": 195,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Synaptic Disconnection During Replay",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Aru et al., 2022",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 3
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If neural firing is reproduced despite synaptic communication being blocked, does consciousness remain?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/replay",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon",
+    "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru",
+    "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2022-does-brain-activity-cause-consciousness-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

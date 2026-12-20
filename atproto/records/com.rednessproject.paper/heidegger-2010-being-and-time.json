@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Being and time",
+  "year": 2010,
+  "venue": "State University of New York Press eBooks",
+  "openalex": "W1987789700",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joan Stambaugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis J. Schmidt"
+    }
+  ],
+  "citedByCount": 2731,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

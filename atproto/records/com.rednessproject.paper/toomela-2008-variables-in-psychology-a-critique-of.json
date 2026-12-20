@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Variables in Psychology: A Critique of Quantitative Psychology",
+  "year": 2008,
+  "venue": "Integrative Psychological and Behavioral Science",
+  "doi": "10.1007/s12124-008-9059-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Accelerated Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether subjective time scales proportionally with computational speed."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/temporal-transformation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

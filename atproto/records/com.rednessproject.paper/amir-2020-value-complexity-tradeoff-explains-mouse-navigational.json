@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Value-complexity tradeoff explains mouse navigational learning",
+  "year": 2020,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1008497",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reut Suliman-Lavie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maayan Tal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sagiv Shifman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naftali Tishby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Israel Nelken"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

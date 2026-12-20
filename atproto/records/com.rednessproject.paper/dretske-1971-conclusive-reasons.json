@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conclusive reasons",
+  "year": 1971,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048407112341001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    }
+  ],
+  "citedByCount": 649,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

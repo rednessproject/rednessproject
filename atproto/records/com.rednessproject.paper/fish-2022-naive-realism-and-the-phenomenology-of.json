@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Naïve realism and the phenomenology of perception and memory",
+  "year": 2022,
+  "doi": "10.4025/actascihumansoc.v43i3.61023",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

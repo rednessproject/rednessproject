@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Protected Edge Modes without Symmetry",
+  "year": 2013,
+  "venue": "Physical Review X",
+  "doi": "10.1103/physrevx.3.021009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "citedByCount": 371,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

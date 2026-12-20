@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum holism: nonseparability as common ground",
+  "year": 2016,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-016-1201-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenann-ismael"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Schaffer"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

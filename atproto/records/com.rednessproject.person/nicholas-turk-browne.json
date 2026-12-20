@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicholas Turk-Browne",
+  "institution": "Yale University",
+  "identifiers": {
+    "orcid": "0000-0001-7519-3001",
+    "wikidata": "Q98775545",
+    "googleScholar": "KZ65zdAAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "American psychology professor",
+    "website": "https://ntblab.yale.edu/"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

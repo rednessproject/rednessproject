@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stages of brain and cognitive maturation.",
+  "year": 1990,
+  "venue": "Journal of Educational Psychology",
+  "doi": "10.1037/0022-0663.82.4.881",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William J. Hudspeth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    }
+  ],
+  "citedByCount": 263,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and Fundamental Reality",
+  "year": 2017,
+  "venue": "Oxford University Press",
+  "doi": "10.1093/oso/9780190677015.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "citedByCount": 846,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

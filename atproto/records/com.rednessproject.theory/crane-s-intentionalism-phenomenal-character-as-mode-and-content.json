@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Intentionalism: Phenomenal Character as Mode and Content",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Crane holds that intentionality marks the mental and that phenomenal consciousness is a way of having intentional states rather than an extra non-intentional ingredient. A state's phenomenal character is set by its mode, such as seeing or thinking, together with its content, so there are no non-intentional qualia; bodily sensations are intentional through their felt location. Beliefs are never phenomenally conscious though episodes of thinking are, and the view is paired with a non-reductive, emergentist-leaning metaphysics.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-crane"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-crane"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/crane-s-intentionalism-phenomenal-character-as-mode-and-content"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

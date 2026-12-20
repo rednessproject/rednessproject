@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A First Course in Loop Quantum Gravity",
+  "year": 2011,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199590759.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 287,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

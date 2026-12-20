@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modulation of Somatosensory Evoked Potentials During Music and Pink Noise Exposure",
+  "year": 2026,
+  "venue": "Brain Sciences",
+  "doi": "10.3390/brainsci16080802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Maria Cebolla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pablo Fernando Albán Ruiz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Colot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cédric Simar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Viktoriya Vitkova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivier Van Hove"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

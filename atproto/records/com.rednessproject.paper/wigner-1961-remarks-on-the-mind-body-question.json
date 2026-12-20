@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Remarks on the Mind-Body Question",
+  "year": 1961,
+  "venue": "The Scientist Speculates, ed. I. J. Good (Heinemann)",
+  "url": "https://doi.org/10.1007/978-3-642-78374-6_20",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Structural Realism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Kristjan Loorits holds that conscious experiences are entirely structural and exist in the brain as complex higher-order patterns of neural activity. Qualia seem simple and unanalysable only because the brain misrepresents these structural properties as monadic qualities.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kristjan-loorits"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristjan-loorits"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2014-structural-qualia-a-solution-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2018-location-and-boundaries-of-consciousness-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2019-phenomenal-consciousness-as-a-structure-in"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/loorits-s-structural-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Movement‐Related effects in fMRI time‐series",
+  "year": 1996,
+  "venue": "Magnetic Resonance in Medicine",
+  "doi": "10.1002/mrm.1910350312",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Williams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert J. Howard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Turner"
+    }
+  ],
+  "citedByCount": 4137,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The coming decade of digital brain research: A vision for neuroscience at the intersection of technology and computing",
+  "year": 2024,
+  "venue": "Imaging Neuroscience",
+  "doi": "10.1162/imag_a_00137",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katrin Amunts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Markus Axer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Swati Banerjee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lise Bitsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Gunnar Bjaalie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Brauner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 85,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

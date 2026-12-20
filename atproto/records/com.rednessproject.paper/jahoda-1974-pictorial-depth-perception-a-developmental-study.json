@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "PICTORIAL DEPTH PERCEPTION: A DEVELOPMENTAL STUDY",
+  "year": 1974,
+  "venue": "British Journal of Psychology",
+  "doi": "10.1111/j.2044-8295.1974.tb02780.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gustav Jahoda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+    }
+  ],
+  "citedByCount": 77,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

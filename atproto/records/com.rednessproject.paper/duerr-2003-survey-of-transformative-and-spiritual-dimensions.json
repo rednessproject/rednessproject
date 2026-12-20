@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Survey of Transformative and Spiritual Dimensions of Higher Education",
+  "year": 2003,
+  "venue": "Journal of Transformative Education",
+  "doi": "10.1177/1541344603001003002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maia Duerr"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diane Dana"
+    }
+  ],
+  "citedByCount": 135,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

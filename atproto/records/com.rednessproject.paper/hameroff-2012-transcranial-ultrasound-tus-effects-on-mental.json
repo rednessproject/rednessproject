@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transcranial Ultrasound (TUS) Effects on Mental States: A Pilot Study",
+  "year": 2012,
+  "venue": "Brain stimulation",
+  "doi": "10.1016/j.brs.2012.05.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Trakas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Duffield"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emil H. Annabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Bagambhrini Gerace"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick M. Boyle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 268,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

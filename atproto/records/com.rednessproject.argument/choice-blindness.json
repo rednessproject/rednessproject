@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Choice Blindness",
+  "kind": "experiment",
+  "origin": {
+    "text": "Petter Johansson and Lars Hall, 2005"
+  },
+  "investigates": {
+    "text": "Whether people notice when the outcome of their own choice is secretly swapped, and how they explain a choice they did not make."
+  },
+  "scenario": {
+    "text": "Participants see pairs of photographs of faces and choose which is more attractive. The experimenter then hands over the chosen photo and asks why they chose it, but on some trials uses sleight of hand to give them the face they rejected."
+  },
+  "conclusion": {
+    "text": "Petter Johansson, Lars Hall and colleagues reported that most manipulated trials went undetected, and that participants explained their supposed choice with reasons that sometimes referred to features found only in the rejected face."
+  },
+  "responses": [
+    {
+      "text": "Lars Hall, Petter Johansson and colleagues later found the same effect for tastes of jam and tea (2010) and for answers on a political and moral attitudes survey (2012)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "People often fail to notice that their choice was switched and give confident reasons for the choice they did not make."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "tests",
+      "claim": "The reasons people report for a choice can be constructed after the fact."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johansson-2005-failure-to-detect-mismatches-between-intention"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

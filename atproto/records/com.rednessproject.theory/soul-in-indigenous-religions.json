@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Soul in Indigenous Religions",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry surveys ideas of the soul in indigenous and folk religions worldwide, which recognise spiritual aspects of humans, often as vital forces present in both living beings and nature. It suggests that, although such traditions are usually labelled pre-modern and pre-scientific, their reports should still be noted and their implications assessed."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/soul-in-indigenous-religions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“Beast Machine” Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Anil Seth's \"beast machine\" theory builds on predictive processing, treating conscious experience as the brain's perceptual predictions about the causes of sensory signals rather than the signals themselves. The brain continually generates top-down \"controlled hallucinations\" to interpret ambiguous input, so experience is like a waking dream held in check by sensory and bodily feedback.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2021-being-you-a-new-science-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/seth-s-beast-machine-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

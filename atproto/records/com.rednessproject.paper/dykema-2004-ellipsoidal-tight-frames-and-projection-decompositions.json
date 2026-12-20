@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ellipsoidal tight frames and projection decompositions of operators",
+  "year": 2004,
+  "venue": "Illinois Journal of Mathematics",
+  "doi": "10.1215/ijm/1258138393",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ken Dykema"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keri Kornelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David R. Larson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc S. Ordower"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric Weber"
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

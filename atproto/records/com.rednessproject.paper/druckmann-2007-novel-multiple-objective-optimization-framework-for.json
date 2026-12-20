@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A novel multiple objective optimization framework for constraining conductance-based neuron models by experimental data",
+  "year": 2007,
+  "venue": "Frontiers in Neuroscience",
+  "doi": "10.3389/neuro.01.1.1.001.2007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaul Druckmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoav Banitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Schürmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Markram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idan Segev"
+    }
+  ],
+  "citedByCount": 360,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

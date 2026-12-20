@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gaze allocation in natural stimuli: Comparing free exploration to head-fixed viewing conditions",
+  "year": 2009,
+  "venue": "Visual Cognition",
+  "doi": "10.1080/13506280902812304",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes Vockeroth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Schumann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Klaus Bartl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erich Schneider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter König"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 124,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

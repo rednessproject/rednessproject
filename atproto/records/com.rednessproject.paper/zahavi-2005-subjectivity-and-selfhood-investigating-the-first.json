@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Subjectivity and Selfhood: Investigating the First-Person Perspective",
+  "year": 2005,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/6541.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dan-zahavi"
+    }
+  ],
+  "citedByCount": 2046,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

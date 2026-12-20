@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Chris Percy",
+  "title": "Researcher",
+  "institution": "Rethink Priorities",
+  "bio": {
+    "text": "Co-author of the slicing problem for computational theories of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-slicing-problem"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0574-9160",
+    "openalex": "A5018704167"
+  },
+  "external": {
+    "institution": "University of Nevada, Las Vegas"
+  },
+  "metrics": {
+    "works": 44,
+    "citations": 759,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mann-2020-career-ready-how-schools-can-better",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kashefpakdel-2016-career-education-that-works-an-economic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dragicevic-2013-descriptive-analysis-of-demographic-and-behavioral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/percy-2016-predicting-online-gambling-self-exclusion-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/percy-2022-accountability-in-ai-from-principles-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mann-2013-employer-engagement-in-british-secondary-education",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sarkar-2016-accuracy-and-interpretability-trade-offs-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lucid dreaming verified by volitional communication during REM sleep",
+  "year": 1981,
+  "venue": "Perceptual and Motor Skills",
+  "doi": "10.2466/pms.1981.52.3.727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-laberge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lynn E. Nagel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William C. Dement"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent P. Zarcone"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

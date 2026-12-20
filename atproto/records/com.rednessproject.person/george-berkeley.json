@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Berkeley",
+  "identifiers": {
+    "wikidata": "Q82049",
+    "wikipedia": "https://en.wikipedia.org/wiki/George_Berkeley"
+  },
+  "external": {
+    "description": "Irish idealist philosopher and Anglican bishop (1685–1753)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiglukhuo2x3uvinvyslywjnhinbxbjz3v7daoexcrqsll6cqegdny"
+      },
+      "mimeType": "image/jpeg",
+      "size": 57414
+    },
+    "author": "John Smibert",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:George_Berkeley_by_Jonh_Smibert.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

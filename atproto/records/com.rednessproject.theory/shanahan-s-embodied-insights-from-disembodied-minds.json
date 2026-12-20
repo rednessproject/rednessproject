@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Embodied Insights from Disembodied Minds",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Murray Shanahan tests the limits of the concept of consciousness by asking whether disembodied minds, such as large language models running on computers, make sense. In doing so he assumes an embodied and enactive view of biological consciousness, in which cognition comes from interaction among brain, body and world rather than computation alone. Such AI systems strain ordinary ideas of time, self and mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanahan-2025-palatable-conceptions-of-disembodied-being-terra"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shanahan-s-embodied-insights-from-disembodied-minds"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

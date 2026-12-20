@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Passion & lojalitet En studie om varumärkeskulten Apple och dess passionerade och lojala konsumenter",
+  "year": 2006,
+  "venue": "DiVA (Stockholm University)",
+  "openalex": "W1566150131",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Porsner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emil-olsson"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

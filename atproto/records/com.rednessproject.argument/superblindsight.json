@@ -1,0 +1,169 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Superblindsight",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Ned Block, 1995",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could someone access visual information spontaneously and reliably while lacking visual experience?"
+  },
+  "scenario": {
+    "text": "Ned Block (1995) imagines a blindsight patient trained to prompt himself, so that he no longer needs to be forced to guess. Without any experience of the blind field, he would spontaneously know there is an X there and use that information in reasoning and speech, just as sighted people use what they see. Block notes that no actual patient is like this.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/blindsight"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 307,
+          "byteEnd": 312
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Such a person would have access consciousness of the stimulus without phenomenal consciousness of it, which shows that the two concepts are distinct even if they always go together in practice."
+  },
+  "responses": [
+    {
+      "text": "Differences of degree (Daniel Dennett, Consciousness Explained, 1991; 'The Path Not Taken', 1995): Dennett had discussed a similar trained blindsighter and argued that as access becomes as rich and spontaneous as in normal vision, the person would by that fact be seeing consciously; Block inflates a difference in degree into one in kind.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 23,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 99,
+            "byteEnd": 106
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 284,
+            "byteEnd": 289
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Conceptual, not empirical, distinction (Ned Block, response to commentators, 1995): Block replied that the case need not be actual or even nomologically possible; it is enough that it is conceivable, since its job is to show that access and phenomenal consciousness are different concepts that theorists should not run together.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 40,
+            "byteEnd": 49
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 84,
+            "byteEnd": 89
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "Access to visual information and visual experience may come apart."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/blindsight",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1995-on-a-confusion-about-a-function"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

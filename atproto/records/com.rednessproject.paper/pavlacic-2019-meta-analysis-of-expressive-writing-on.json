@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Meta-Analysis of Expressive Writing on Posttraumatic Stress, Posttraumatic Growth, and Quality of Life",
+  "year": 2019,
+  "venue": "Review of General Psychology",
+  "doi": "10.1177/1089268019831645",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey Michael Pavlacic"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin Michelle Buchanan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tabetha Gaile Hopke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan E. Schulenberg"
+    }
+  ],
+  "citedByCount": 97,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

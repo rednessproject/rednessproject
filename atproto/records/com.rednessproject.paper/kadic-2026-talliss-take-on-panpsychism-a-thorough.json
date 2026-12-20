@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tallis’s Take on Panpsychism: A Thorough Assessment",
+  "year": 2026,
+  "venue": "Palgrave Companions",
+  "doi": "10.1007/978-3-032-12907-9_14",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

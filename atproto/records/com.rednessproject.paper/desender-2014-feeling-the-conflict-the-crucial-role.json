@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Feeling the Conflict: The Crucial Role of Conflict Experience in Adaptation",
+  "year": 2014,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797613511468",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kobe Desender"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eva Van den Bussche"
+    }
+  ],
+  "citedByCount": 120,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

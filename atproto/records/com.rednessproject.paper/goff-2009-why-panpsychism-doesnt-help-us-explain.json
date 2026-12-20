@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why Panpsychism Doesn't Help Us Explain Consciousness",
+  "year": 2009,
+  "venue": "Dialectica",
+  "doi": "10.1111/j.1746-8361.2009.01196.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "citedByCount": 199,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

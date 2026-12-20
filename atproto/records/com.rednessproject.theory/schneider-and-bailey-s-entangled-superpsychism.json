@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Entangled Superpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Susan Schneider and Mark Bailey propose superpsychism, in which the fundamental level of physics hosts a more advanced form of consciousness than things in spacetime do. Spacetime emerges from a timeless 'prototime' dimension, where quantum entanglement produces unified consciousness of maximal coherence. Unlike cosmopsychism, the highest consciousness belongs not to the universe as a whole but to a non-spatiotemporal entangled megaobject.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mark-bailey"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-bailey"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bailey-superpsychism-forthcoming"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schneider-and-bailey-s-entangled-superpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

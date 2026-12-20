@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Complexity and real computation",
+  "year": 1998,
+  "venue": "Choice Reviews Online",
+  "doi": "10.5860/choice.35-6275c",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    }
+  ],
+  "citedByCount": 150,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

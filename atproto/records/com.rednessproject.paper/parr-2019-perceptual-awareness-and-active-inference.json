@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual awareness and active inference",
+  "year": 2019,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niz012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Parr"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "citedByCount": 109,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

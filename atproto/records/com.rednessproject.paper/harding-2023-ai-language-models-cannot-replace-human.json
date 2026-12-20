@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI language models cannot replace human research participants",
+  "year": 2023,
+  "venue": "AI & Society",
+  "doi": "10.1007/s00146-023-01725-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqueline-harding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William D’Alessandro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. G. Laskowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-long"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

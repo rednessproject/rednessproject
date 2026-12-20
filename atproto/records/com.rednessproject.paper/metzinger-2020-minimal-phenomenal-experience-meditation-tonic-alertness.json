@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Minimal phenomenal experience: Meditation, tonic alertness, and the phenomenology of “pure” consciousness",
+  "year": 2020,
+  "venue": "Philosophy and the Mind Sciences",
+  "doi": "10.33735/phimisci.2020.i.46",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 269,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

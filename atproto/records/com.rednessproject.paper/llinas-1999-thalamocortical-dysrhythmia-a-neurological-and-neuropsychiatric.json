@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamocortical dysrhythmia: A neurological and neuropsychiatric syndrome characterized by magnetoencephalography",
+  "year": 1999,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.96.26.15222",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Urs Ribary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Jeanmonod"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugene Kronberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Partha P. Mitra"
+    }
+  ],
+  "citedByCount": 1558,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

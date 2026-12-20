@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Environmental impact judgments of meat, vegetarian, and insect burgers: Unifying the negative footprint illusion and quantity insensitivity",
+  "year": 2019,
+  "venue": "Food Quality and Preference",
+  "doi": "10.1016/j.foodqual.2019.103731",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kusch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Florian Fiebelkorn"
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

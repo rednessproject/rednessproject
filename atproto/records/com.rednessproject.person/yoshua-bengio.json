@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yoshua Bengio",
+  "social": {
+    "x": "Yoshua_Bengio",
+    "evidence": {
+      "note": "https://x.com/Yoshua_Bengio (provided by the user)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9322-3515",
+    "wikidata": "Q3572699",
+    "openalex": "A5086198262",
+    "googleScholar": "kukA0LcAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yoshua_Bengio"
+  },
+  "external": {
+    "description": "Canadian computer scientist (born 1964)",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "https://yoshuabengio.org/"
+  },
+  "metrics": {
+    "works": 1383,
+    "citations": 772382,
+    "hIndex": 240,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifvbiawamfonur2bwhibnt6gb6qudlr3ygczcuu67bd5og6jt6jr4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38751
+    },
+    "author": "Maryse Boyce",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_2019_cropped.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lecun-2015-deep-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lecun-1998-gradient-based-learning-applied-to-document",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bahdanau-2014-neural-machine-translation-by-jointly-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cho-2014-learning-phrase-representations-using-rnn-encoder",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velickovic-2017-graph-attention-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glorot-2010-understanding-the-difficulty-of-training-deep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goodfellow-2020-generative-adversarial-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goodfellow-2016-deep-learning"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

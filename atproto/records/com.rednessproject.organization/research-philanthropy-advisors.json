@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Research Philanthropy Advisors",
+  "kind": "organization",
+  "description": {
+    "text": "Manages the strategy, development and maintenance of the acceleratingresearch.org platform."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

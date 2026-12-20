@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Somatosensory amplification and psychological distress in cancer survivors: the mediating role of fear of cancer recurrence",
+  "year": 2025,
+  "venue": "Health Psychology and Behavioral Medicine",
+  "doi": "10.1080/21642850.2025.2525184",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shahaf-bitan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimrit Daches"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilanit Hasson‐Ohayon"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

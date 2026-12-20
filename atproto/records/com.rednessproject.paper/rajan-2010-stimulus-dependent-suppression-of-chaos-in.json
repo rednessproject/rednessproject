@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stimulus-dependent suppression of chaos in recurrent neural networks",
+  "year": 2010,
+  "venue": "Physical Review E",
+  "doi": "10.1103/physreve.82.011903",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kanaka-rajan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Larry F. Abbott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haim Sompolinsky"
+    }
+  ],
+  "citedByCount": 336,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

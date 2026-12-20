@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Handbook of Abnormal Psychology. An experimental approach. H. J. Eysenck, Ed. Pitman, London; Basic Books, New York, 1961. xvi + 816 pp. Illus. $18",
+  "year": 1961,
+  "venue": "Science",
+  "doi": "10.1126/science.133.3464.1590.a",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

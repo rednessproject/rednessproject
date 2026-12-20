@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Conscious Mind: In Search of a Fundamental Theory",
+  "year": 1996,
+  "url": "https://global.oup.com/academic/product/the-conscious-mind-9780195117899",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

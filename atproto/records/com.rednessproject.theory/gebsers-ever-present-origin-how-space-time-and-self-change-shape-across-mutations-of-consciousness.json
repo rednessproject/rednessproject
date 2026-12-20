@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ever-Present Origin: How Space, Time, and Self Change Shape Across Mutations of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Gebser held that human consciousness is not a fixed faculty observing a ready-made world but a structure that changes over history and determines how self, world, space, time, causality and meaning appear. He describes five structures, archaic, magic, mythical, mental and integral, as abrupt mutations rather than steps on a ladder; all remain active today and each can work well or decline into a deficient form.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jean-gebser"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jean-gebser"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gebsers-ever-present-origin-how-space-time-and-self-change-shape-across-mutations-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

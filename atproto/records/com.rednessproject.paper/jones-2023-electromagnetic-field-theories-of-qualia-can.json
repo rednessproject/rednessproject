@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electromagnetic-field theories of qualia: can they improve upon standard neuroscience?",
+  "year": 2023,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2023.1015967",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tam Hunt"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

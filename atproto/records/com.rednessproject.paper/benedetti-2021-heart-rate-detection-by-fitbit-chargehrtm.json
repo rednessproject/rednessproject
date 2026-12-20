@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Heart rate detection by Fitbit ChargeHR™: A validation study versus portable polysomnography",
+  "year": 2021,
+  "venue": "Journal of Sleep Research",
+  "doi": "10.1111/jsr.13346",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paolo Frumento"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Bazzani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paola D’Ascanio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

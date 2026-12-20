@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and complexity: Neurobiological naturalism and integrated information theory",
+  "year": 2022,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2022.103281",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Ellia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-chis-ciure"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

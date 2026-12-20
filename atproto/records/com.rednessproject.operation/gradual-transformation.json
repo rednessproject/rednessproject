@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Gradual transformation",
+  "position": 16,
+  "manipulates": {
+    "text": "Apply arbitrarily small changes until a radically different state is reached."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

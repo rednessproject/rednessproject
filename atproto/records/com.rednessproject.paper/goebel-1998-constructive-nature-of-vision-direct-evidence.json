@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The constructive nature of vision: direct evidence from functional magnetic resonance imaging studies of apparent motion and motion imagery",
+  "year": 1998,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1046/j.1460-9568.1998.00181.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rainer Goebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Darius Khorram‐Sefat"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans Hacker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 541,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

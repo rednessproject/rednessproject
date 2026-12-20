@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the other hand: Dummy hands and peripersonal space",
+  "year": 2008,
+  "venue": "Behavioural Brain Research",
+  "doi": "10.1016/j.bbr.2008.02.041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar R. Makin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas P. Holmes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+    }
+  ],
+  "citedByCount": 609,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

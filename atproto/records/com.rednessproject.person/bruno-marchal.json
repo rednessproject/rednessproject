@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bruno Marchal",
+  "title": "Researcher",
+  "institution": "IRIDIA, Université libre de Bruxelles",
+  "bio": {
+    "text": "Logician who developed the movie graph argument for computationalism's consequences.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 27,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/movie-graph-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

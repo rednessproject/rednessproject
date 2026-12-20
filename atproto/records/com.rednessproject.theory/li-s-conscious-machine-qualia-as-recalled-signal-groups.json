@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Conscious Machine: Qualia as Recalled Signal Groups",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Fangfang Li argues that a fully physical agent can have human-like experience by building objects through prediction and recognising its own signal groups through recall. A machine guided by prediction, exploration, priority and recall, which describes experience's key features without being told about them, should count as conscious. Its qualia are objects defined by recalling its own predictive signals, so why red feels as it does cannot be explained from inside the system.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/li-s-conscious-machine-qualia-as-recalled-signal-groups"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,170 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Subject-Summing Problem",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Philip Goff, 2009; David Chalmers, 2016",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "How multiple distinct subjects could combine into one larger subject."
+  },
+  "scenario": {
+    "text": "Panpsychists hold that fundamental physical entities, such as particles, have very simple experiences of their own. A human brain contains billions of such entities, each, on this view, a subject with its own point of view. Philip Goff (2009) and David Chalmers (2017) ask how these many micro-subjects could add up to one human subject, with its own single point of view.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 224,
+          "byteEnd": 235
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 247,
+          "byteEnd": 261
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "It seems conceivable that any number of subjects could exist together without a further subject arising from them, so the existence of micro-subjects does not explain a macro-subject. This is the most serious form of the combination problem for panpsychism."
+  },
+  "responses": [
+    {
+      "text": "Cosmopsychism (Philip Goff, Consciousness and Fundamental Reality, 2017): start instead from a single cosmic subject and explain ordinary subjects as derived from it.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 15,
+            "byteEnd": 26
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 28,
+            "byteEnd": 65
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2017-consciousness-and-fundamental-reality"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Panqualityism (Sam Coleman, 'The Real Combination Problem', 2014): subjects cannot combine, so the fundamental level has qualities without subjects, and subjects arise from how qualities are combined and accessed.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 15,
+            "byteEnd": 26
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Combinationism (Luke Roelofs, Combining Minds, 2019): subjects can share experiences and compose larger subjects, provided we drop the assumption that one subject's experiences are private to it.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 28
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/luke-roelofs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Phenomenal bonding (Philip Goff 2016): there might be a relation, unknown to us, that joins micro-subjects into a larger subject, playing the role that spatial relations play in physical composition.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff",
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2009-why-panpsychism-doesnt-help-us-explain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2016-combination-problem-for-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/fatemeh-taheriyan",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 37,
+  "role": "data curator",
+  "section": "Data Release Team",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Name shown as 'TAHERYIN' on team page; profile URL uses 'taheriyan'. Spelling unverified."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

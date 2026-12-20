@@ -1,0 +1,68 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Frank Jackson",
+  "lifespan": "b. 1943",
+  "title": "Emeritus Professor of Philosophy",
+  "institution": "Australian National University",
+  "bio": {
+    "text": "Australian philosopher who formulated the knowledge argument against physicalism and later rejected its conclusion.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 38,
+          "byteEnd": 60
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-knowledge-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4219-7986",
+    "wikidata": "Q1365057",
+    "openalex": "A5106307911",
+    "wikipedia": "https://en.wikipedia.org/wiki/Frank_Cameron_Jackson"
+  },
+  "external": {
+    "description": "Australian philosopher",
+    "institution": "Cockcroft Institute"
+  },
+  "metrics": {
+    "works": 278,
+    "citations": 10026,
+    "hIndex": 44,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiawa2xkj6pinlmpoc4stzmnwr46pnewmosk6bfoekfl52xvhvz4k4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33102
+    },
+    "author": "Pashute",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:FrankJackson.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1982-epiphenomenal-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1986-what-mary-didnt-know"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2002-babar-detector",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2003-observation-of-a-narrow-meson-state",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2001-observation-of-cp-violation-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bevan-2014-physics-of-the-b-factories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2002-measurement-of-the-cp-asymmetry-amplitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2001-measurement-of-cp-violating-asymmetries-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2013-bb-detector-upgrades-operation-and-performance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aubert-2003-rates-polarizations-and-asymmetries-in-charmless"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

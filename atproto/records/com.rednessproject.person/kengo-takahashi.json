@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kengo Takahashi",
+  "institution": "University of Amsterdam",
+  "identifiers": {
+    "orcid": "0000-0002-3532-1512",
+    "openalex": "A5085477269",
+    "googleScholar": "orgC55oAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Max Planck Institute for Biological Cybernetics (not University of Amsterdam); neuroscience, pupil dynamics, fMRI, mouse imaging and optogenetics"
+  },
+  "external": {
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 290,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grandjean-2023-consensus-protocol-for-functional-connectivity-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roldan-2020-indexing-brain-state-dependent-pupil-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sobczak-2021-decoding-the-brain-state-dependent-relationship",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chen-2021-focal-fmri-signal-enhancement-with-implantable",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2023-characterizing-brain-stage-dependent-pupil-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-protocol-for-synthesizing-implanting-and-using",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nakada-2025-generalization-performance-of-reservoir-computing-implemented"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

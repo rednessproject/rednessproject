@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Beyond-The-Brain Filtered, Survival Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Mishlove draws on parapsychological evidence and the question of survival after death to argue that the brain does not produce consciousness. Instead, brain and body systems filter, localize, express or limit consciousness that belongs to a wider field of universal mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-mishlove"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeffrey-mishlove"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mishlove-s-beyond-the-brain-filtered-survival-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

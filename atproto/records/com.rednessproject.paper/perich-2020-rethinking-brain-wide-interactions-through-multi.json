@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rethinking brain-wide interactions through multi-region ‘network of networks’ models",
+  "year": 2020,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/j.conb.2020.11.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew G. Perich"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kanaka-rajan"
+    }
+  ],
+  "citedByCount": 104,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

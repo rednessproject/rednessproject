@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Obstructive Sleep Apnoea Syndrome Screening Through Wrist-Worn Smartbands: A Machine-Learning Approach",
+  "year": 2022,
+  "venue": "Nature and Science of Sleep",
+  "doi": "10.2147/nss.s352335",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Barsotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelangelo Maestri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Enrica Bonanni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Do the Colors of Educational Number Tools Improve Children’s Mathematics and Numerosity?",
+  "year": 2020,
+  "venue": "Child Development",
+  "doi": "10.1111/cdev.13314",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louisa J. Rinaldi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca Smees"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

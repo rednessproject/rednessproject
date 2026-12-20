@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Dreamless Sleep Investigations",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Whether experience can occur without subsequent recollection or identifiable dream content."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Awakenings without recalled content sometimes yield reports of experience without content, so lack of recall is not lack of experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

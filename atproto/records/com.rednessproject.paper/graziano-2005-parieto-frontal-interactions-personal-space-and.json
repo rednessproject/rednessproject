@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Parieto-frontal interactions, personal space, and defensive behavior",
+  "year": 2005,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2005.09.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dylan F. Cooke"
+    }
+  ],
+  "citedByCount": 588,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

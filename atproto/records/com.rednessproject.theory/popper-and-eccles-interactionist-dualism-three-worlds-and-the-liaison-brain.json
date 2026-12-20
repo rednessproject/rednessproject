@@ -1,0 +1,73 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Interactionist Dualism: Three Worlds and the Liaison Brain",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Karl Popper and John Eccles hold that consciousness belongs to a nonphysical mental domain that acts causally on the brain, so the physical world is not causally closed. Popper's three-world ontology places experience between physical states and objective thought contents, and he argues evolution could only select consciousness if it affected behaviour. Eccles proposed a self-conscious mind acting on a cortical liaison brain, later through 'psychons' modulating synaptic release; the entry notes these mechanisms lack empirical support.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 27
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-eccles"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 170,
+          "byteEnd": 176
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 356,
+          "byteEnd": 362
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-eccles"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-eccles"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/popper-and-eccles-interactionist-dualism-three-worlds-and-the-liaison-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

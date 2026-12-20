@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theorizing how the brain encodes consciousness based on negentropic entanglement",
+  "year": 2019,
+  "venue": "Journal of Integrative Neuroscience",
+  "doi": "10.31083/j.jin.2019.01.105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleuvelyn A. Cacha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A Z A Latif"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. H. Salleh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Preecha P. Yupapin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

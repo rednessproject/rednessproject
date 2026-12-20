@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Orangutan pantomime: elaborating the message",
+  "year": 2010,
+  "venue": "Biology Letters",
+  "doi": "10.1098/rsbl.2010.0564",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne E. Russon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    }
+  ],
+  "citedByCount": 115,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

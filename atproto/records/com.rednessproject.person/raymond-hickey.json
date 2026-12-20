@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Raymond Hickey",
+  "identifiers": {
+    "orcid": "0000-0003-2354-0205",
+    "wikidata": "Q41798392",
+    "openalex": "A5040492060",
+    "wikipedia": "https://en.wikipedia.org/wiki/Raymond_Hickey"
+  },
+  "external": {
+    "description": "Professor of linguistics",
+    "institution": "University of Limerick",
+    "website": "https://www.uni-due.de/~lan300/HICKEY.htm"
+  },
+  "metrics": {
+    "works": 383,
+    "citations": 6222,
+    "hIndex": 40,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/duncan-2010-ploidy-conveyor-of-mature-hepatocytes-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2010-handbook-of-language-contact",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2007-irish-english-history-and-present-day",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2017-cambridge-handbook-of-areal-linguistics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2005-dublin-english-evolution-and-change",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2003-motives-for-language-change",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nicolas-2016-concise-review-liver-regenerative-medicine-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hickey-2003-how-do-dialects-get-the-features"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

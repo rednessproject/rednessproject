@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "High-performing neural network models of visual cortex benefit from high latent dimensionality",
+  "year": 2024,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1011792",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-elmoznino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Bonner"
+    }
+  ],
+  "citedByCount": 75,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

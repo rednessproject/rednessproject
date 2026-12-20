@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Species-Enhancing Epiphenomenalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Peter Halligan and David Oakley treat consciousness as an epiphenomenon: inner feelings that evolved from brain physiology but have no causal power over behaviour. Unconscious brain systems produce thoughts and actions, and consciousness reports on them afterward. Much of the mind's architecture evolved to serve social living, and consciousness is said to have evolved to support social communication and guide individual behaviour.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-oakley"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-oakley"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oakley-2015-consciousness-evolved-for-the-greater-good",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oakley-2017-chasing-the-rainbow-the-non-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oakley-2021-giving-up-on-consciousness-as-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/halligan-and-oakley-s-species-enhancing-epiphenomenalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

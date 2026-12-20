@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Structure and Function of the Human Insula",
+  "year": 2017,
+  "venue": "Journal of Clinical Neurophysiology",
+  "doi": "10.1097/wnp.0000000000000377",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason S. Nomi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Hébert-Seropian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jimmy Ghaziri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivier Boucher"
+    }
+  ],
+  "citedByCount": 1503,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

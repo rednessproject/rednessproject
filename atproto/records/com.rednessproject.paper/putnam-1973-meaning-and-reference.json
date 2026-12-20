@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Meaning and Reference",
+  "year": 1973,
+  "doi": "10.2307/2025079",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

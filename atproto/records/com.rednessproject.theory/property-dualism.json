@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Property Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Property dualism holds that there is only physical substance but two kinds of properties, physical and mental, and that phenomenal qualities cannot be reduced to or explained by physical ones. Organisms such as brains bear both, so no immaterial soul is needed, yet dependence on the brain does not make consciousness wholly physical. The view must still explain psychophysical dependence and mental causation, and it differs from physicalism over ontology and from substance dualism over what bears experience."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/property-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

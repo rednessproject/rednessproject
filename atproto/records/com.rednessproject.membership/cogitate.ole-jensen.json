@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ole-jensen",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 11,
+  "role": "PI (MEG site PI, Birmingham)",
+  "section": "General Assembly / site PIs",
+  "institution": "University of Birmingham (team page); University of Oxford (2025 Nature affiliation)",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive Physiological Anticipation Preceding Seemingly Unpredictable Stimuli: A Meta-Analysis",
+  "year": 2012,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2012.00390",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrizio Emmanuele Tressoldi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica M. Utts"
+    }
+  ],
+  "citedByCount": 203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

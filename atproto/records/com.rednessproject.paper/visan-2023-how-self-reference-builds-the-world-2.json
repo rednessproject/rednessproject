@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How Self-Reference Builds the World (Part 2)",
+  "year": 2023,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W7210059234",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cosmin-visan"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

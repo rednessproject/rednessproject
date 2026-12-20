@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Grief, Complicated Grief, and Trauma: The Role of the Search for Meaning, Impaired Self-Reference, and Death Anxiety",
+  "year": 2005,
+  "venue": "Illness Crisis & Loss",
+  "doi": "10.1177/105413730501300402",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katerina Tolstikova"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian M. Chartier"
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

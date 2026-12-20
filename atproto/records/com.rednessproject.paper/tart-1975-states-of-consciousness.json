@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "States of consciousness",
+  "year": 1975,
+  "venue": "E.P. Dutton eBooks",
+  "openalex": "W655046365",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    }
+  ],
+  "citedByCount": 440,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

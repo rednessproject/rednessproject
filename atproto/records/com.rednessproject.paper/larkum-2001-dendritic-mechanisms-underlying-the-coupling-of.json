@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dendritic mechanisms underlying the coupling of the dendritic with the axonal action potential initiation zone of adult rat layer 5 pyramidal neurons",
+  "year": 2001,
+  "venue": "The Journal of Physiology",
+  "doi": "10.1111/j.1469-7793.2001.0447a.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jie Zhu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bert J. Sakmann"
+    }
+  ],
+  "citedByCount": 443,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

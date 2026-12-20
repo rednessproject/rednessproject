@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive and Ocular Factors Jointly Determine Pupil Responses under Equiluminance",
+  "year": 2016,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0155574",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomas H. J. Knapen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Willem de Gee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stijn Adriaan Nuiten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sylco S. Hoppenbrouwers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Theeuwes"
+    }
+  ],
+  "citedByCount": 201,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

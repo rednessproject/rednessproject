@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anthroposophische Menschenerkenntnis und Medizin : elf Vorträge gehalten in verschiedenen Städten zwischen dem 28. August 1923 und dem 29. August 1924",
+  "year": 1982,
+  "venue": "Rudolf Steiner Verlag eBooks",
+  "openalex": "W1544442332",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Werner Belart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans W. Zbinden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hedwig Frey"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

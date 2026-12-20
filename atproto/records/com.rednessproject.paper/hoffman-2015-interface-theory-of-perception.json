@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Interface Theory of Perception",
+  "year": 2015,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-015-0890-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manish Singh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chetan Prakash"
+    }
+  ],
+  "citedByCount": 401,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Empirical support for higher-order theories of conscious awareness",
+  "year": 2011,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.05.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+    }
+  ],
+  "citedByCount": 1142,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

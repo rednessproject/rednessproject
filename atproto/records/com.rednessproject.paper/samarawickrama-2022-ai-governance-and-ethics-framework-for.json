@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI Governance and Ethics Framework for Sustainable AI and Sustainability",
+  "year": 2022,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2210.08984",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neural Syntax and Self-Caused Rhythms",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "György Buzsáki presents the brain as a predicting device that acts on its environment, examines the results and reorganises its internal rhythms accordingly. These self-generated rhythms segment and synchronise cell assemblies into a \"neural syntax\" that supports cognition, so the brain produces patterns internally and matches them to the world instead of passively absorbing information.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tingley-2023-cognition-from-the-body-brain-partnership",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2011-rhythms-of-the-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2019-brain-from-inside-out"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/buzsaki-s-neural-syntax-and-self-caused-rhythms"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

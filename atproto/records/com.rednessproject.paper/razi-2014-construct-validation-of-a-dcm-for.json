@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Construct validation of a DCM for resting state fMRI",
+  "year": 2014,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2014.11.027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adeel-razi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua Kahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geraint E. Rees"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 320,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

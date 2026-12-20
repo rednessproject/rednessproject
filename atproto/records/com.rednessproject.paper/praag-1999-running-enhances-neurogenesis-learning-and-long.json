@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Running enhances neurogenesis, learning, and long-term potentiation in mice",
+  "year": 1999,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.96.23.13427",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henriette van Praag"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian R. Christie"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fred H. Gage"
+    }
+  ],
+  "citedByCount": 3421,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

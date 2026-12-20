@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Jeremy Coller Centre for Animal Sentience",
+  "kind": "institute",
+  "institution": "London School of Economics and Political Science (Department of Philosophy, Logic and Scientific Method)",
+  "institutionRor": [
+    "0090zs177"
+  ],
+  "location": "London, United Kingdom",
+  "url": "https://www.lse.ac.uk/sentience/",
+  "description": {
+    "text": "The Jeremy Coller Centre for Animal Sentience is an interdisciplinary research unit at LSE that develops scientific methods for studying the feelings of other animals and applies that science to policy, law and animal care. It was announced in March 2025 with a multi-year £4 million commitment from the Jeremy Coller Foundation and launched in autumn 2025, with Jonathan Birch as inaugural director. Its planned work includes guidance for policymakers, research on effective animal-advocacy interventions, and a code of practice on the ethical use of AI in relation to animals.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 364,
+          "byteEnd": 378
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2025",
+  "timeline": [
+    {
+      "date": "2025-03-25",
+      "description": {
+        "text": "LSE announces the centre, funded by a £4 million multi-year commitment from the Jeremy Coller Foundation, with Jonathan Birch as inaugural director.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 112,
+              "byteEnd": 126
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.lse.ac.uk/News/Latest-news-from-LSE/2025/c-March/LSE-centre-animal-sentience"
+    },
+    {
+      "date": "2025-09",
+      "description": {
+        "text": "Launch event held at LSE."
+      },
+      "source": "https://www.lse.ac.uk/sentience/about"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

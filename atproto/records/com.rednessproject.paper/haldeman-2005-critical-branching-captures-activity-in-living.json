@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Critical Branching Captures Activity in Living Neural Networks and Maximizes the Number of Metastable States",
+  "year": 2005,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.94.058101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clayton L. Haldeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    }
+  ],
+  "citedByCount": 517,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

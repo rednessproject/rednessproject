@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yujin Nagasawa",
+  "social": {
+    "x": "Yujin_Nagasawa"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9907-7205",
+    "wikidata": "Q11345545",
+    "openalex": "A5000759004",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yujin_Nagasawa"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Oklahoma",
+    "website": "https://www.yujinnagasawa.com/"
+  },
+  "metrics": {
+    "works": 134,
+    "citations": 1850,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alter-2015-consciousness-in-the-physical-world-perspectives",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ludlow-2004-theres-something-about-mary-essays-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagasawa-2016-panpsychism-and-priority-cosmopsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alter-2012-what-is-russellian-monism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagasawa-2017-maximal-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buckareff-2016-alternative-concepts-of-god-essays-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagasawa-2008-new-defence-of-anselmian-theism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2006-grounds-of-worship"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

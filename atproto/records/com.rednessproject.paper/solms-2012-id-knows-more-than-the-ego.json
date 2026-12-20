@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The “Id” Knows More than the “Ego” Admits: Neuropsychoanalytic and Primal Consciousness Perspectives on the Interface Between Affective and Cognitive Neuroscience",
+  "year": 2012,
+  "venue": "Brain Sciences",
+  "doi": "10.3390/brainsci2020147",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "citedByCount": 305,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

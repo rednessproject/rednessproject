@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentience and the origins of consciousness: from cartesian duality to markovian monism",
+  "year": 2020,
+  "doi": "10.3390/e22050516",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl Friston, Wanja Wiese, J. Allan Hobson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

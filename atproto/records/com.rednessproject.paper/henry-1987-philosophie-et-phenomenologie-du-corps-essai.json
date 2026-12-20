@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophie et phénoménologie du corps : essai sur l'ontologie biranienne",
+  "year": 1987,
+  "venue": "Presses Universitaires de France eBooks",
+  "openalex": "W1483534393",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    }
+  ],
+  "citedByCount": 117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contributions to the physiology of vision. Part the first. On some remarkable, and hitherto unobserved, phenomena of binocular vision",
+  "year": 1838,
+  "venue": "Philosophical Transactions of the Royal Society of London",
+  "doi": "10.1098/rstl.1838.0019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-wheatstone"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

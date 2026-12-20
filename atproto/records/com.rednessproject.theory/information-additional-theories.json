@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Information Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "This section lists further information-based views. William Dembski argues that a proper informational realism dissolves the mind-body problem, Jaime Cardenas-Garcia links consciousness to infoautopoiesis, the self-production of information, and Jesse Bettinger proposes a fundamental ontological process driven by information."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/information-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

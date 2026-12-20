@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness, Being, God",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Hart argues that consciousness and being cannot be separated, holding that rational thought and coherent order are two faces of one reality. Mental and material realms do not reduce to each other but share a root in an infinite divine mind, and he contends that only by accepting God as the absolute unity of consciousness and being can this single reality be secured.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-bentley-hart"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bentley-hart"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hart-2021-science-consciousness-information-spiritual-science-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hart-2022-reflections-on-life-and-mind-part",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hart-2022-on-monism-and-becoming-uncreated-in"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bentley-hart-s-consciousness-being-god"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

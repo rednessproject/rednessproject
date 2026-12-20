@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is Consciousness? David Eaglemanhttps://eagleman.com/podcast/what-is-consciousness/Google Scholar",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eagleman, David"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

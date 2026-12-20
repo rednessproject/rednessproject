@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The offline stream of conscious representations",
+  "year": 2018,
+  "doi": "10.1098/rstb.2017.0349",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

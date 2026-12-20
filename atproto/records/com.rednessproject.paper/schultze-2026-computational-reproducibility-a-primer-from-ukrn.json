@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computational Reproducibility: A Primer from UKRN",
+  "year": 2026,
+  "venue": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+  "doi": "10.5281/zenodo.19232890",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Schultze"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louise Saul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Etienne Benoit Roesch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eike Mark Rinke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Osama Mahmoud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark J. Kelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

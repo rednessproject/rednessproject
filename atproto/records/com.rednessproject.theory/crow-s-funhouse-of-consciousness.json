@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Funhouse of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Tim Donahue's work uses CROW, a trickster character, to explore and satirize competing theories of consciousness. CROW grapples with monism, idealism and electromagnetic and quantum proposals, reflecting the general confusion surrounding the hard problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-donahue"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-donahue"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/crow-s-funhouse-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

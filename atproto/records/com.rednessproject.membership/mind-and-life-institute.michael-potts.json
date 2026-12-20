@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/michael-potts",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mind-and-life-institute",
+  "position": 8,
+  "role": "executive director; board member",
+  "source": "https://www.mindandlife.org/about/staff",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

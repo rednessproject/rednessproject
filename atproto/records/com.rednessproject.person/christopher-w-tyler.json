@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher W. Tyler",
+  "identifiers": {
+    "orcid": "0000-0002-1512-4626",
+    "wikidata": "Q5113353",
+    "openalex": "A5078257147",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Tyler"
+  },
+  "external": {
+    "description": "British neuroscientist",
+    "institution": "City St George's, University of London"
+  },
+  "metrics": {
+    "works": 466,
+    "citations": 12843,
+    "hIndex": 63,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kontsevich-1999-bayesian-adaptive-estimation-of-psychometric-slope",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/norcia-1985-spatial-frequency-sweep-vep-visual-acuity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cavanagh-1984-perceived-velocity-of-moving-chromatic-gratings",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sasaki-2005-symmetry-activates-extrastriate-visual-cortex-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tyler-1981-specific-deficits-of-flicker-sensitivity-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/norcia-1990-development-of-contrast-sensitivity-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nakayama-1981-psychophysical-isolation-of-movement-sensitivity-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tyler-1979-rapid-assessment-of-visual-function-an"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

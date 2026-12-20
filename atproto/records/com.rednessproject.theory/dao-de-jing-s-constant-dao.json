@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Constant Dao",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Based on the opening lines of the Dao De Jing, this reading by Joseph Pratt takes the Dao as ultimate reality and the source of consciousness, beyond any name, concept or expression. The Dao, as ultimate awareness, gives rise to Name, or cognition, which unfolds through cosmic stages into all phenomena. Consciousness comes first and last, and Daoist flow states are said to deepen awareness beyond ordinary thought.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 63,
+          "byteEnd": 75
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-pratt"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-pratt"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pratt-2020-time-and-space-within-daoisms-holistic"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dao-de-jing-s-constant-dao"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Free Agents",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Kevin Mitchell argues that free will is real and that people act as purposeful agents rather than machines pushed by physical forces, while also holding that consciousness and behaviour arise entirely from the physical brain. Agency comes from evolved brains that model and simulate possible actions and choose among them, so freedom is compatible with a fully physical account."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mitchell-2023-free-agents"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mitchell-s-free-agents"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

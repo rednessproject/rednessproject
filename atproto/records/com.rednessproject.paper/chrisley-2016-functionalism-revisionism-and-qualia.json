@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functionalism, revisionism, and qualia",
+  "year": 2016,
+  "venue": "Figshare",
+  "openalex": "W2537877455",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ron-chrisley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaron Sloman"
+    }
+  ],
+  "citedByCount": 75,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

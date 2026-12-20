@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Social bonds provide multiple pathways to reproductive success in wild male chimpanzees",
+  "year": 2021,
+  "venue": "iScience",
+  "doi": "10.1016/j.isci.2021.102864",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph T. Feldblum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joel Bray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne E. Pusey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian C. Gilby"
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

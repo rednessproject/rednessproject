@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multimodal Fingerprints of Resting State Networks as assessed by Simultaneous Trimodal MR-PET-EEG Imaging",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-017-05484-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadim Jon Shah"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jorge Arrubla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ravichandran Rajkumar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ezequiel Farrher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jörg Mauler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Rota Kops"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

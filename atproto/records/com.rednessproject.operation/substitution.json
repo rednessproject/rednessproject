@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Substitution",
+  "position": 2,
+  "manipulates": {
+    "text": "Replace one implementation with another."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

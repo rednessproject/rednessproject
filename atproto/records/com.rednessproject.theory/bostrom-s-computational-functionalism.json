@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Computational Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Nick Bostrom holds that consciousness arises from computation regardless of the material carrying it out, since mental states are defined by what they do rather than what they are made of. This fits his view that our world may well be a computer simulation, which would require consciousness to be computable and independent of substrate.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2006-quantity-of-experience-brain-duplication-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2003-are-you-living-in-a-computer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yudkowsky-2011-ethics-of-artificial-intelligence"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bostrom-s-computational-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

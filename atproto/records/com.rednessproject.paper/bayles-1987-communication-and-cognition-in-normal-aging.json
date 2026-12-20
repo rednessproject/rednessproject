@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Communication and cognition in normal aging and dementia",
+  "year": 1987,
+  "venue": "Taylor & Francis eBooks",
+  "openalex": "W1574815099",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathryn A. Bayles"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    }
+  ],
+  "citedByCount": 488,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

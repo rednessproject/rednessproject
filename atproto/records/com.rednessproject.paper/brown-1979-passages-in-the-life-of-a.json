@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Passages in the Life of a White Anthropologist: Max Gluckman in Northern Rhodesia",
+  "year": 1979,
+  "venue": "The Journal of African History",
+  "doi": "10.1017/s0021853700017527",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

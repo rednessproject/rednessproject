@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Understanding Local Economic Development",
+  "year": 2020,
+  "venue": "Routledge eBooks",
+  "doi": "10.4324/9780367815134",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emil E. Malizia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Renski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua M. Drucker"
+    }
+  ],
+  "citedByCount": 160,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

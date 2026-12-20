@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perennial idealism: a mystical solution to the mind-body problem",
+  "year": 2019,
+  "venue": "Philosophers Imprint",
+  "openalex": "W2981151692",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

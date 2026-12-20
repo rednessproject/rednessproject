@@ -1,0 +1,128 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Blue Banana",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Daniel Dennett, 1991",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether someone with complete physical knowledge of colour vision could work out what seeing a colour is like before seeing it."
+  },
+  "scenario": {
+    "text": "When Mary, the colour scientist who has lived in a black-and-white room, is finally released, her captors try to trick her by handing her a banana painted blue. Mary looks at it and says that they have tried to trick her: bananas are yellow and this one is blue. Because she knows everything physical about colour vision, she knew in advance exactly what effects seeing yellow and blue would have on her, and so recognises the colour she is seeing."
+  },
+  "conclusion": {
+    "text": "Daniel Dennett, in Consciousness Explained, argued that the intuition behind Mary's Room depends on underestimating what knowing all the physical facts would involve. If Mary truly has that knowledge, she learns nothing new on release.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 77,
+          "byteEnd": 88
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Defenders of the knowledge argument reply that recognising which colour she sees shows only that Mary can infer which state she is in, not that she already knew what that state is like.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 13,
+            "byteEnd": 35
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-knowledge-argument"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Daniel Dennett developed the reply further in What RoboMary Knows (2005).",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 51,
+            "byteEnd": 59
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/robomary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "Yes: a Mary who really knew all the physical facts could predict and recognise her first colour experiences."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1991-consciousness-explained"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Zombies v. Materialists",
+  "year": 1974,
+  "venue": "Aristotelian Society Supplementary Volume",
+  "doi": "10.1093/aristoteliansupp/48.1.135",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

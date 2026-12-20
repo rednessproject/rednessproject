@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 8,
+  "role": "theory leader (IIT proponent); iEEG site PI (Wisconsin)",
+  "section": "Theory leaders",
+  "institution": "University of Wisconsin-Madison",
+  "source": "https://europepmc.org/article/PMC/PMC12137136",
+  "note": {
+    "text": "Team page lists her as 'Collaborator: IIT'",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 38,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "NEURAL NETWORK DYNAMICS",
+  "year": 2005,
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev.neuro.28.061604.135637",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim P. Vogels"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kanaka-rajan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Larry F. Abbott"
+    }
+  ],
+  "citedByCount": 578,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

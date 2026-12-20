@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Information Theory",
+  "kind": "theory",
+  "abbreviation": "EIT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Daniel Boyd proposes that the brain produces a non-material mind, understood in informational terms, that can affect the body. Hierarchical information patterns built from neuron states exert top-down control over physical brain activity. The theory posits an 'information dimension' where consciousness and other emergent phenomena reside, and is framed as a form of emergent dualism covering both biological and technological information systems.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-boyd"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-boyd"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2024-existing-in-the-information-dimension-an"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/boyd-s-emergent-information-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

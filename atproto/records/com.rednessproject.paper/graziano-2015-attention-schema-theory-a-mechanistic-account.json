@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The attention schema theory: a mechanistic account of subjective awareness",
+  "year": 2015,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2015.00500",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Taylor W. Webb"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

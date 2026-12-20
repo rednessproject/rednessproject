@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Detection of mycobacterial DNA in sarcoidosis and tuberculosis with polymerase chain reaction",
+  "year": 1992,
+  "venue": "The Lancet",
+  "doi": "10.1016/0140-6736(92)90535-b",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Syed Abdul Saboor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Syed Abdul Saboor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. Mci. Johnson"
+    }
+  ],
+  "citedByCount": 293,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

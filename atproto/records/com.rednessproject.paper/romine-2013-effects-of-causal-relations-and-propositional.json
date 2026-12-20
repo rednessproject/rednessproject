@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Effects of Causal Relations and Propositional Density in Texts on Item Difficulty in Reading Comprehension Assessment",
+  "year": 2013,
+  "venue": "University of Minnesota Digital Conservancy (University of Minnesota)",
+  "openalex": "W2150018407",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Swinburne Romine"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emily-russell"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

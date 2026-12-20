@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Solitonic conduction of electrotonic signals in neuronal branchlets with polarized microstructure",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-017-01849-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleuvelyn A. Cacha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Y. M. S. Al-Wesabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mahdi Bahadoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Preecha P. Yupapin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

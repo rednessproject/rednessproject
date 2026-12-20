@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Radical Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "John Starrett offers a mathematically based framework in which experience is a fundamental and ubiquitous aspect of reality. Consciousness is not confined to complex organisms but is held to be present in all entities.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-starrett"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-starrett"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/starrett-2025-radical-panpsychism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/starrett-s-radical-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

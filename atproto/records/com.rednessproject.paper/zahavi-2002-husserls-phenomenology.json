@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Husserl’s Phenomenology",
+  "year": 2002,
+  "venue": "Stanford University Press eBooks",
+  "doi": "10.1515/9781503620292",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dan-zahavi"
+    }
+  ],
+  "citedByCount": 1235,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

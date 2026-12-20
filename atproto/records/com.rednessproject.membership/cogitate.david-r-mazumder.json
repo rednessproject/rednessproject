@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/david-r-mazumder",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 52,
+  "role": "PhD student",
+  "section": "Alumni (iEEG, Harvard)",
+  "institution": "Harvard University",
+  "joined": "2020",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "June 2020 - Sept 2022"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dialectical Consciousness in the Development of Spirit",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "This account treats consciousness as developing through a sequence of forms, from raw feeling and sensation through perception and self-awareness to mutual recognition and rational spirit. These are stages rather than separate faculties, and through them experience gradually comes to grasp its own conceptual, bodily and social conditions."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-wilhelm-friedrich-hegel"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hegel-s-dialectical-consciousness-in-the-development-of-spirit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

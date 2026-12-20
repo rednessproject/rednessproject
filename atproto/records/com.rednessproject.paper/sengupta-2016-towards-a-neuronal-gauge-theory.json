@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a Neuronal Gauge Theory",
+  "year": 2016,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.1002400",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Biswa Sengupta"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gerald Cooray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pamela K. Douglas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/monique-smulders",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/de-lange-lab-donders",
+  "position": 5,
+  "role": "member",
+  "joined": "2021",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

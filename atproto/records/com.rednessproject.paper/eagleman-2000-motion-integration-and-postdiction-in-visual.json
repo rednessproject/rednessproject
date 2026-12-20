@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motion Integration and Postdiction in Visual Awareness",
+  "year": 2000,
+  "venue": "Science",
+  "doi": "10.1126/science.287.5460.2036",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 620,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autopoiesis with or without cognition: defining life at its edge",
+  "year": 2004,
+  "venue": "Journal of The Royal Society Interface",
+  "doi": "10.1098/rsif.2004.0012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pier Luigi Luisi"
+    }
+  ],
+  "citedByCount": 200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

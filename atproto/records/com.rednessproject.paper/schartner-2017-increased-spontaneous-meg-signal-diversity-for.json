@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Increased spontaneous MEG signal diversity for psychoactive doses of ketamine, LSD and psilocybin",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/srep46421",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael M. Schartner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin Lester Carhart-Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-barrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Suresh D Muthukumaraswamy"
+    }
+  ],
+  "citedByCount": 502,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

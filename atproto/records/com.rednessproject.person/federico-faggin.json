@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Federico Faggin",
+  "identifiers": {
+    "orcid": "0000-0001-6604-6325",
+    "wikidata": "Q667095",
+    "openalex": "A5078325825",
+    "wikipedia": "https://en.wikipedia.org/wiki/Federico_Faggin"
+  },
+  "external": {
+    "description": "Italian-American physicist, engineer, inventor and entrepreneur (born 1941)",
+    "institution": "Federico and Elvia Faggin Foundation"
+  },
+  "metrics": {
+    "works": 32,
+    "citations": 585,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig3p5d2zsx4fer7vhxrdawxbxh6ijynrz66llu4vmlvkk5dc5aca4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 36569
+    },
+    "author": "Intel Free Press",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Federico_Faggin_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-1970-silicon-gate-technology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-1996-history-of-the-4004",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dariano-2022-hard-problem-and-free-will-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/platt-1991-networks-for-the-separation-of-sources",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/allen-1988-orientation-selective-vlsi-retina",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-2009-making-of-the-first-microprocessor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-2018-how-we-made-the-microprocessor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faggin-1969-insulated-gate-field-effect-transistor-integrated"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

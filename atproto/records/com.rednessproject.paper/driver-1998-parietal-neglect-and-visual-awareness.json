@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Parietal neglect and visual awareness",
+  "year": 1998,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/217",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon Driver"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-b-mattingley"
+    }
+  ],
+  "citedByCount": 520,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

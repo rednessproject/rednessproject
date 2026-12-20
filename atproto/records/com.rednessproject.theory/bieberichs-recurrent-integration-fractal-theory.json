@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Recurrent Integration Fractal Theory",
+  "kind": "theory",
+  "abbreviation": "RIFT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Erhard Bieberich's theory proposes three steps inside neurons of recurrent networks. Network activity is compressed into a multifractal lattice of ion channels and lipid domains in the cell membrane (the \"sentyon\"), this pattern is unfolded holographically into a unified experiential space (the \"endospace\"), and that space feeds back on its membrane substrate so consciousness can have effects. The process relies only on classical molecular dynamics, not quantum effects.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erhard-bieberich"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erhard-bieberich"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bieberichs-recurrent-integration-fractal-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

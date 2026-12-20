@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Network interactions: non-geniculate input to V1",
+  "year": 2013,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/j.conb.2013.01.020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucy-petro"
+    }
+  ],
+  "citedByCount": 220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

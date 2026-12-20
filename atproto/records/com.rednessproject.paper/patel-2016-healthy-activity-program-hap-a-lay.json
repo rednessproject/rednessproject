@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Healthy Activity Program (HAP), a lay counsellor-delivered brief psychological treatment for severe depression, in primary care in India: a randomised controlled trial",
+  "year": 2016,
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(16)31589-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vikram Patel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benedict Weobong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen Anne Weiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arpita Anand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bhargav Bhat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Basavraj Katti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 487,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Remotely Embodied Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Daniel Dennett, 1978",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether consciousness is located where the brain is or where the subject perceives itself to be."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/spatial-transformation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/where-am-i",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1978-where-am-i"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

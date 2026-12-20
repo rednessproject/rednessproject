@@ -1,0 +1,101 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Allegory of the Cave",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Plato, c. 375 BCE",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plato"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether our perceived reality is merely a projection of something more fundamental."
+  },
+  "scenario": {
+    "text": "Prisoners have been chained since childhood facing the back wall of a cave, with a fire behind them. Objects carried in front of the fire cast shadows on the wall, and the prisoners take the shadows and their echoes to be the whole of reality. One prisoner is freed, is dazzled by the fire and then by the sun outside, and slowly learns to see the real objects. When he returns to tell the others, they cannot follow him and mock him."
+  },
+  "conclusion": {
+    "text": "Plato, in Republic Book VII, meant the shadows to stand for the world of the senses and the outside world for the Forms, which only reason can reach. Read as a question about consciousness, it asks whether experience shows us reality or only its projection.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plato"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Transcendental idealism (Immanuel Kant, Critique of Pure Reason, 1781): we can know things only as they appear to us under the forms of our sensibility, never as they are in themselves, so no one can leave the cave.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 25,
+            "byteEnd": 38
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/immanuel-kant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Direct realism (J. L. Austin, Sense and Sensibilia, 1962): the idea that we perceive intermediaries such as sense-data or images, rather than ordinary objects, rests on a misuse of words like 'illusion' and 'appearance'."
+    },
+    {
+      "text": "Interface theory of perception (Donald Hoffman, Manish Singh and Chetan Prakash 2015): natural selection tunes perception to fitness rather than truth, so experience works like a desktop interface that hides the structure of the world behind it.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 32,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/plato"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plato-republic"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

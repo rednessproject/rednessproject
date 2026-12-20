@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Silas Weir Mitchell",
+  "lifespan": "1829–1914",
+  "title": "Physician and neurologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/S._Weir_Mitchell"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

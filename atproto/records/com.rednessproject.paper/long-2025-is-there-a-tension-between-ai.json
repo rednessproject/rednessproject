@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is there a tension between AI safety and AI welfare?",
+  "year": 2025,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-025-02302-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-long"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/toni-sims"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

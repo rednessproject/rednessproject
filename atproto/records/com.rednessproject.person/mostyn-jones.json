@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mostyn Jones",
+  "identifiers": {
+    "openalex": "A5090505471"
+  },
+  "external": {
+    "institution": "Washington and Jefferson College"
+  },
+  "metrics": {
+    "works": 15,
+    "citations": 218,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2013-electromagnetic-field-theories-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2023-electromagnetic-field-theories-of-qualia-can",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hunt-2023-fields-or-firings-comparing-the-spike",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hunt-2024-editorial-electromagnetic-field-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2016-neuroelectrical-approaches-to-binding-problems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2017-mounting-evidence-that-minds-are-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2019-growing-evidence-that-perceptual-qualia-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-1995-inadequacies-in-current-theories-of-imagination"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

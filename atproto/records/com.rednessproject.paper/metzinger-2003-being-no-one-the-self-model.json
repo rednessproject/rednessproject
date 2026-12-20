@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Being No One: The Self-Model Theory of Subjectivity",
+  "year": 2003,
+  "venue": "MIT Press",
+  "doi": "10.7551/mitpress/1551.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 2121,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Software Engineering for Self-Adaptive Systems: A Research Roadmap",
+  "year": 2009,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/978-3-642-02161-9_1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Betty H. C. Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rogério de Lemos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Holger Giese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paola Inverardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeff Magee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jesper Andersson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1275,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

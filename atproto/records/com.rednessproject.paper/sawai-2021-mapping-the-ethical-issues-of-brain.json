@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mapping the Ethical Issues of Brain Organoid Research and Application",
+  "year": 2021,
+  "venue": "AJOB Neuroscience",
+  "doi": "10.1080/21507740.2021.1896603",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tsutomu Sawai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoshiyuki Hayashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Takuya Niikawa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joshua-shepherd"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Thomas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tsung-Ling Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

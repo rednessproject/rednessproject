@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Integration Without Awareness: Expanding the Limits of Unconscious Processing",
+  "year": 2011,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797611408736",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Assaf Breska"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dominique Lamy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leon Y. Deouell"
+    }
+  ],
+  "citedByCount": 258,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

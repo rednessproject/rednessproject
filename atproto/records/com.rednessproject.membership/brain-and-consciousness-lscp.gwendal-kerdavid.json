@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/gwendal-kerdavid",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/brain-and-consciousness-lscp",
+  "position": 2,
+  "role": "team manager",
+  "source": "https://lscp.dec.ens.fr/en/research/teams-lscp/brain-and-consciousness",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

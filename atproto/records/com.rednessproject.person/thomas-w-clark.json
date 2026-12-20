@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Thomas W. Clark",
+  "identifiers": {
+    "orcid": "0000-0001-6088-669X",
+    "openalex": "A5033164004"
+  },
+  "external": {
+    "institution": "HUN-REN Wigner Research Centre for Physics"
+  },
+  "metrics": {
+    "works": 52,
+    "citations": 2476,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kolodny-2015-prescription-opioid-and-heroin-crisis-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/radwell-2015-spatially-dependent-electromagnetically-induced-transparency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2016-comparison-of-beam-generation-techniques-using",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/castellucci-2021-atomic-compass-detecting-3d-magnetic-field",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patterson-1942-comparison-of-electrocardiographic-changes-observed-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/qiu-2021-visualization-of-magnetic-fields-with-cylindrical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levy-1941-anoxemia-test-as-an-index-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/soldz-2000-tobacco-use-among-massachusetts-youth-is"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

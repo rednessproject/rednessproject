@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Illusionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Daniel Dennett denies that qualia exist as traditionally understood, that is, as private, ineffable, non-physical inner feels. Consciousness is not what it appears to be from the first-person view; the brain generates a \"user illusion\" of experience through many unconscious processes, leaving no inner essence to be explained.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1988-quining-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1991-consciousness-explained",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2017-from-bacteria-to-bach-and-back"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dennett-s-illusionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

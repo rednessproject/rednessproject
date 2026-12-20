@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lee Smolin",
+  "identifiers": {
+    "orcid": "0000-0003-1432-1473",
+    "wikidata": "Q437263",
+    "openalex": "A5033243912",
+    "googleScholar": "-_NhnG4AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lee_Smolin"
+  },
+  "external": {
+    "description": "American theoretical physicist (born 1955)",
+    "institution": "Perimeter Institute",
+    "website": "http://leesmolin.com/"
+  },
+  "metrics": {
+    "works": 411,
+    "citations": 21639,
+    "hIndex": 69,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih2tuaq4fqlwzafcuyme7o6t6msvnnekir4p5wjhzx44shebxtpnu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 14146
+    },
+    "author": "Lumidek at English Wikipedia",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:LeeSmolinAtHarvard.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1995-discreteness-of-area-and-volume-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/magueijo-2002-lorentz-invariance-with-an-invariant-energy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1990-loop-space-representation-of-quantum-general",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1995-spin-networks-and-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/magueijo-2003-generalized-lorentz-invariance-with-an-invariant",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/magueijo-2004-gravitys-rainbow",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smolin-2001-three-roads-to-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1988-knot-theory-and-quantum-gravity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

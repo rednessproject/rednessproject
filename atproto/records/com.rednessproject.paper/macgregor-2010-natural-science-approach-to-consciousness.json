@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A NATURAL SCIENCE APPROACH TO CONSCIOUSNESS",
+  "year": 2010,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20589952/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edwin Lewis, Ronald MacGregor"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

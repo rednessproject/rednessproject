@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ACTING CONTRARY TO OUR PROFESSED BELIEFS OR THE GULF BETWEEN OCCURRENT JUDGMENT AND DISPOSITIONAL BELIEF",
+  "year": 2010,
+  "venue": "Pacific philosophical quarterly",
+  "doi": "10.1111/j.1468-0114.2010.01381.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    }
+  ],
+  "citedByCount": 472,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

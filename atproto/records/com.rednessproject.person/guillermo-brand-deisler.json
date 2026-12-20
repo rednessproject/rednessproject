@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Guillermo Brand Deisler",
+  "identifiers": {
+    "openalex": "A5139037657"
+  },
+  "metrics": {
+    "works": 41,
+    "citations": 13,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-conscious-action-and-the-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-trajectory-of-information-in-evolution-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-when-information-becomes-an-individual-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-en-el-umbral-de-la-caverna",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-when-life-changes-its-substrate",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-initial-orientation-for-an-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-not-yet",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-bottle-did-not-ask-permission"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

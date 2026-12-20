@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Learning Algorithm for Boltzmann Machines*",
+  "year": 1985,
+  "venue": "Cognitive Science",
+  "doi": "10.1207/s15516709cog0901_7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David H. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geoffrey E. Hinton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 5156,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gianfranco Dalla Barba",
+  "identifiers": {
+    "wikidata": "Q1644685",
+    "openalex": "A5105934091",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gianfranco_Dalla_Barba"
+  },
+  "external": {
+    "description": "Italian fencer and neurologist (1957–2024)",
+    "institution": "University of Trieste"
+  },
+  "metrics": {
+    "works": 134,
+    "citations": 4210,
+    "hIndex": 34,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2000-motor-and-cognitive-improvements-in-patients",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barba-1993-confabulation-knowledge-and-recollective-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/naggara-2006-diffusion-tensor-imaging-in-early-alzheimers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barba-1999-confabulation-executive-functions-and-source-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2000-safety-and-tolerability-assessment-of-intrastriatal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barba-1993-different-patterns-of-confabulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bartolomeo-1998-multiple-domain-dissociation-between-impaired-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barba-1995-anosognosia-intrusions-and-frontal-functions-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

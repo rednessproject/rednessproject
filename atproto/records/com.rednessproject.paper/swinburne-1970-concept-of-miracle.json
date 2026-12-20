@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Concept of Miracle",
+  "year": 1970,
+  "venue": "Palgrave Macmillan UK eBooks",
+  "doi": "10.1007/978-1-349-00776-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "citedByCount": 304,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ontological Relativity",
+  "year": 1968,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2024305",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    }
+  ],
+  "citedByCount": 433,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

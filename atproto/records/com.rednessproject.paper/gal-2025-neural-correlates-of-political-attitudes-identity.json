@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of political attitudes identity change: A longitudinal fMRI study",
+  "year": 2025,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.17787679",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Boiman, Gal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Ohad"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yohay-zvi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noa Katabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaara Yeshurun"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Privileged Self-Access Matters for Introspection in AI",
+  "year": 2025,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2508.14802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Siyuan Song"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harvey-lederman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer C. W. Hu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyle Mahowald"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

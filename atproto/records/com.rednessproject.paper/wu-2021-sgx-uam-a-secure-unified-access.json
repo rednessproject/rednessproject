@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "SGX-UAM: A Secure Unified Access Management Scheme With One Time Passwords via Intel SGX",
+  "year": 2021,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2021.3063770",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liangshun Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Han Li"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

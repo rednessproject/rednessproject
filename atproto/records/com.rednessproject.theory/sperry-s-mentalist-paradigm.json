@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mentalist Paradigm",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Roger Sperry, a Nobel laureate for split-brain research, proposes a mentalist paradigm in which consciousness is a causal property that emerges from brain function. His central idea is emergent determinism: higher-level brain systems govern lower-level neural processes, which makes mental causation real. He presents this Mentalist Monism as an alternative to both dualism and reductionism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1965-mind-brain-and-humanist-values",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1978-mentalist-monism-consciousness-as-a-causal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperry-1990-turnabout-on-consciousness-a-mentalist-view"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sperry-s-mentalist-paradigm"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

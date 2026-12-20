@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“Out of Our Heads” Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Alva Noë argues that a workable theory of consciousness must be externalist about mind and mental content. Consciousness is not located in the brain alone but comes from continuous, active engagement between the brain, the body and the wider environment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2010-out-of-our-heads-why-you",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noe-2012-varieties-of-presence"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/noe-s-out-of-our-heads-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

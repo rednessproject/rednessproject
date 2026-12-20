@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "R. L. Carhart-Harris",
+  "social": {
+    "x": "RCarhartHarris",
+    "evidence": {
+      "note": "https://profiles.ucsf.edu/robin.carhart-harris",
+      "confidence": "high"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

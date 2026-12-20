@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Risk Alignment in Agentic AI Systems",
+  "year": 2024,
+  "venue": "RePEc: Research Papers in Economics",
+  "doi": "10.48550/arxiv.2410.01927",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clinton Castro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arvo-munoz-moran"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

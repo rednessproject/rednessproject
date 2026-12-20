@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Blind Spot: Why Science Cannot Ignore Human Experience",
+  "year": 2024,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/13711.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcelo Gleiser"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "citedByCount": 200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

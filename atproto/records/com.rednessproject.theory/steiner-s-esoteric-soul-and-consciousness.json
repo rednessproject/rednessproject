@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Esoteric Soul and Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Rudolf Steiner, who moved from leading Theosophy to opposing it, held that humans have physical, etheric and astral bodies plus the Ego. Consciousness arises where the astral and etheric bodies meet. Within the soul, it comes from two meeting currents: emotions flowing from the future and visualisations from the past.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1909-wisdom-of-the-soul-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steiner-1923-during-sleep-and-after-death-8"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/steiner-s-esoteric-soul-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

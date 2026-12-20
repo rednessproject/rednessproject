@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit learning out of the lab: The case of orthographic regularities.",
+  "year": 2001,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/0096-3445.130.3.401",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sébastien Pacton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Perruchet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Fayol"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    }
+  ],
+  "citedByCount": 518,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

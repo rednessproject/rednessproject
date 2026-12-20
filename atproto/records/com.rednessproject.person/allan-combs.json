@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Allan Combs",
+  "identifiers": {
+    "wikidata": "Q4730535",
+    "wikipedia": "https://en.wikipedia.org/wiki/Allan_Combs"
+  },
+  "external": {
+    "description": "American consciousness theorist"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreie2vnzg5icj4acuiptatux4em3dmeicrlnca2iwy4wytywvr4av7e"
+      },
+      "mimeType": "image/jpeg",
+      "size": 223873
+    },
+    "author": "Allan Combs",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ACombs.png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

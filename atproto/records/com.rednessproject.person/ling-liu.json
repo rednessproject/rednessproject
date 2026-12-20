@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ling Liu",
+  "institution": "Peking University",
+  "identifiers": {
+    "orcid": "0000-0002-4138-3082",
+    "wikidata": "Q29254314",
+    "openalex": "A5100343991",
+    "googleScholar": "VIwtdckAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ling_Liu_(computer_scientist)"
+  },
+  "external": {
+    "description": "Chinese-American computer scientist and university teacher",
+    "institution": "Georgia Institute of Technology",
+    "website": "https://www.cc.gatech.edu/~lingliu/"
+  },
+  "metrics": {
+    "works": 761,
+    "citations": 27061,
+    "hIndex": 77,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tolpegin-2020-data-poisoning-attacks-against-federated-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhang-2019-security-and-privacy-on-blockchain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/usdoe-2018-cepc-conceptual-design-report-volume-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gedik-2007-protecting-location-privacy-with-personalized-k",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gedik-2005-location-privacy-in-mobile-systems-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/truex-2020-ldp-fed-federated-learning-with-local",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/truex-2019-demystifying-membership-inference-attacks-in-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhang-2010-security-models-and-requirements-for-healthcare"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

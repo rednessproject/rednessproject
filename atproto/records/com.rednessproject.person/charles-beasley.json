@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Charles Beasley",
+  "identifiers": {
+    "orcid": "0000-0001-8743-7691",
+    "wikidata": "Q44812337",
+    "openalex": "A5016744088"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Eli Lilly (United States)",
+    "website": "Http://www.beasleypharmabio.com"
+  },
+  "metrics": {
+    "works": 172,
+    "citations": 11779,
+    "hIndex": 55,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tollefson-1997-olanzapine-versus-haloperidol-in-the-treatment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beasley-1996-olanzapine-versus-placebo-and-haloperidol",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tran-1997-double-blind-comparison-of-olanzapine-versus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/callaghan-1999-olanzapine-pharmacokinetic-and-pharmacodynamic-profile",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beasley-1996-olanzapine-versus-placebo-results-of-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beasley-1991-fluoxetine-and-suicide-a-meta-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tollefson-1997-blind-controlled-long-term-study-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beasley-1997-olanzapine-versus-haloperidol-acute-phase-results"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

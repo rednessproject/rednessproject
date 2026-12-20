@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A novel technique for cardiac arrhythmia classification using spectral correlation and support vector machines",
+  "year": 2015,
+  "venue": "Expert Systems with Applications",
+  "doi": "10.1016/j.eswa.2015.06.046",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aya-khalaf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohamed I. Owis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Inas A. Yassine"
+    }
+  ],
+  "citedByCount": 136,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

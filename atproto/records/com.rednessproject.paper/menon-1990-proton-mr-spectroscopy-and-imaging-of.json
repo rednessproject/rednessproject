@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Proton MR Spectroscopy and Imaging of the Brain in AIDS: Evidence of Neuronal Loss in Regions that Appear Normal with Imaging",
+  "year": 1990,
+  "venue": "Journal of Computer Assisted Tomography",
+  "doi": "10.1097/00004728-199011000-00003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-menon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine J. Baudouin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D.R. Tomlinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine F. Hoyle"
+    }
+  ],
+  "citedByCount": 102,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

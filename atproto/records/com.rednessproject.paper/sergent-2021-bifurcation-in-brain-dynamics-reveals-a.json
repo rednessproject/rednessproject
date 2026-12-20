@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bifurcation in brain dynamics reveals a signature of conscious processing independent of report",
+  "year": 2021,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-021-21393-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Corazzol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ghislaine Labouret"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-stockart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Wexler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Rémi King"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 224,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

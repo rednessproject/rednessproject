@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Biological Reductionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Ned Block, aligning with what he sees as most philosophers and scientists, holds that phenomenal consciousness is real and reducible to its neurobiological basis. Electrochemical activity in neurons accounts for conscious states with no need for anything nonphysical, and consciousness is tied more to perception than to cognition, so higher-order thought is not required.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2023-border-between-seeing-and-thinking"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/block-s-biological-reductionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Marc Champagne",
+  "identifiers": {
+    "orcid": "0000-0002-9841-7538",
+    "wikidata": "Q58146597",
+    "openalex": "A5066566824",
+    "googleScholar": "pYy_D2sAAAAJ",
+    "googleScholarSource": "http://www.kpu.ca/arts/philosophy/faculty/marc-champagne"
+  },
+  "external": {
+    "description": "researcher, ORCID id # 0000-0002-9841-7538",
+    "institution": "Kwantlen Polytechnic University",
+    "website": "http://www.kpu.ca/arts/philosophy/faculty/marc-champagne"
+  },
+  "metrics": {
+    "works": 84,
+    "citations": 651,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramirez-2003-inside-out",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2013-bridging-the-responsibility-gap-in-automated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2019-why-images-cannot-be-arguments-but",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2018-consciousness-and-the-philosophy-of-signs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2016-diagrams-of-the-past-how-timelines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2013-necessary-condition-for-proof-of-abiotic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2011-axiomatizing-umwelt-normativity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/champagne-2015-less-simplistic-metaphysics-peirces-layered-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

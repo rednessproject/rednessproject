@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The metaphysics of irreducibility",
+  "year": 1991,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/bf00381684",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilary� Kornblith"
+    }
+  ],
+  "citedByCount": 156,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

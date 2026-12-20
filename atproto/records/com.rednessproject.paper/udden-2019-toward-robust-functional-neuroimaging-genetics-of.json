@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward Robust Functional Neuroimaging Genetics of Cognition",
+  "year": 2019,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0888-19.2019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Uddén"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annika Hultén"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katarina-bendtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachary Mineroff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katerina S. Kucera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arianna Vino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

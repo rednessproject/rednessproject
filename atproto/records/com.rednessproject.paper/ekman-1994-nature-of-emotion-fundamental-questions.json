@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Nature of emotion : fundamental questions",
+  "year": 1994,
+  "venue": "Oxford University Press eBooks",
+  "openalex": "W1575023497",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    }
+  ],
+  "citedByCount": 2679,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

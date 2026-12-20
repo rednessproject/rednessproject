@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autism as a disorder of prediction",
+  "year": 2014,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1416797111",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret Kjelgaard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tapan Kumar Gandhi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kleovoulos Tsourides"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annie L. Cardinaux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dimitrios Pantazis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 664,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Future directions in meditation research: Recommendations for expanding the field of contemplative science",
+  "year": 2018,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0205740",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cassandra Vieten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helané Wahbeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Rael Cahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katherine A. MacLean"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mica Estrada"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Mills"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 149,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

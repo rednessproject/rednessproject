@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthew Owen",
+  "identifiers": {
+    "orcid": "0000-0001-6169-0365",
+    "openalex": "A5007713138"
+  },
+  "external": {
+    "institution": "University of Michigan",
+    "website": "https://www.mkowen.org/"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 176,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2019-physically-sufficient-neural-mechanisms-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2021-measuring-the-immeasurable-mind-where-contemporary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2018-aristotelian-causation-and-neural-correlates-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2024-theoretical-neurobiology-of-consciousness-applied-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2019-exploring-common-ground-between-integrated-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2025-human-brain-organoids-and-the-mereological",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2020-causal-efficacy-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2019-circumnavigating-the-causal-pairing-problem-with"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

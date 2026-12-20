@@ -1,0 +1,77 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Megan Peters",
+  "aliases": [
+    "Megan A. K. Peters"
+  ],
+  "title": "Associate Professor of Cognitive Sciences (UC Irvine); joining UCL Experimental Psychology from summer 2026",
+  "institution": "University of California, Irvine / University College London",
+  "website": "https://www.meganakpeters.org/",
+  "bio": {
+    "text": "Studies how the brain represents uncertainty and how metacognition relates to subjective experience; co-founder and president of Neuromatch. Co-leads FOHO-LO and ETHOS Experiments 1 and 2A.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 150,
+          "byteEnd": 154
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 162,
+          "byteEnd": 167
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:dhx7blbpfsihsvlizwbo7lzz",
+  "social": {
+    "bluesky": "meganakpeters.bsky.social",
+    "x": "meganakpeters",
+    "mastodon": "meganakpeters@mastodon.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0248-0816",
+    "wikidata": "Q90455176",
+    "openalex": "A5057951470",
+    "googleScholar": "ErvkcKcAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "cognitive neuroscientist",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "http://faculty.sites.uci.edu/cnclab"
+  },
+  "metrics": {
+    "works": 141,
+    "citations": 4292,
+    "hIndex": 28,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/castaneda-2020-relative-psychometric-function-a-general-analysis"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2024-tests-for-consciousness-in-humans-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2015-human-observers-have-optimal-introspective-access",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2017-perceptual-confidence-neglects-decision-incongruent-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2017-does-unconscious-perception-really-exist-continuing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2016-heuristic-use-of-perceptual-evidence-leads",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2019-opportunities-and-challenges-for-a-maturing"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

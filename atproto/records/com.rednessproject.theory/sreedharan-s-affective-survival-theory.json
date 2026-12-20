@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Affective Survival Theory",
+  "kind": "theory",
+  "abbreviation": "AST",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Shaji Sreedharan's Affective Survival Theory is a Darwinian account in which consciousness evolved as an adaptive system for prioritizing through feeling, not as a side effect of brain complexity. Felt emotions mark experiences as urgent or meaningful, which shapes memory, attention and behaviour, and this was selected for its benefits to flexibility, memory encoding and social cooperation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/shaji-sreedharan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaji-sreedharan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sreedharan-2025-5000-years-of-science-from-ancient"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sreedharan-s-affective-survival-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,114 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Center for Consciousness Studies",
+  "kind": "institute",
+  "institution": "University of Arizona",
+  "institutionRor": [
+    "03m2x1q45"
+  ],
+  "location": "Tucson, AZ, USA",
+  "url": "https://consciousness.arizona.edu/",
+  "description": {
+    "text": "The Center for Consciousness Studies (CCS) was formed in 1998 with a seed grant from the Fetzer Institute to bring philosophy, cognitive science, neuroscience, medicine, the physical sciences and the humanities together on the study of consciousness. It sponsors and produces The Science of Consciousness (TSC) conference series, which began as 'Toward a Science of Consciousness' in Tucson in 1994 and has since alternated between Tucson and international venues. The center is also associated with Stuart Hameroff's work on the Orch OR theory.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 306,
+          "byteEnd": 309
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 500,
+          "byteEnd": 515
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "1998",
+  "timeline": [
+    {
+      "date": "1994-04-12",
+      "description": {
+        "text": "First 'Toward a Science of Consciousness' conference (TSC 1) held in Tucson, Arizona (12-17 April).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 54,
+              "byteEnd": 57
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-conferences"
+    },
+    {
+      "date": "1998",
+      "description": {
+        "text": "Center for Consciousness Studies formed with a seed grant from the Fetzer Institute."
+      },
+      "source": "https://consciousness.arizona.edu/"
+    },
+    {
+      "date": "2024-04-22",
+      "description": {
+        "text": "TSC 30th annual conference held in Tucson (22-26 April).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 3
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-conferences"
+    },
+    {
+      "date": "2026-10-11",
+      "description": {
+        "text": "TSC 32 scheduled in San Diego, California (11-16 October).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 3
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-conferences"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

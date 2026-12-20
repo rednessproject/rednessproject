@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Is Intelligence?: Lessons from AI About Evolution, Computing, and Minds",
+  "year": 2025,
+  "url": "https://mitpress.mit.edu/9780262049955/what-is-intelligence/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/blaise-aguera-y-arcas"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

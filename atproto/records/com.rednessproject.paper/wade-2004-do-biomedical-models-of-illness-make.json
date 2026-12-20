@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Do biomedical models of illness make for good healthcare systems?",
+  "year": 2004,
+  "venue": "BMJ",
+  "doi": "10.1136/bmj.329.7479.1398",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derick T Wade"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    }
+  ],
+  "citedByCount": 746,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Relational inductive biases, deep learning, and graph networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1806.01261",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Battaglia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica B. Hamrick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Victor Bapst"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Álvaro Sánchez‐González"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vinícius Zambaldi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mateusz Malinowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5041,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A new procedure, free from human assessment that automatically grades some facial skin structural signs. Comparison with assessments by experts, using referential atlases of skin ageing",
+  "year": 2019,
+  "venue": "International Journal of Cosmetic Science",
+  "doi": "10.1111/ics.12512",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruowei Jiang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irina Kezele"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Levinshtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frédéric Flament"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jingyi Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-elmoznino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

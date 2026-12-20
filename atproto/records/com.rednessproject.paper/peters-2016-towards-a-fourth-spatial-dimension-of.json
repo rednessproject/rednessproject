@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a Fourth Spatial Dimension of Brain Activity",
+  "year": 2016,
+  "doi": "10.1007/s11571-015-9362-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Tozzi, J. F. Peters"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

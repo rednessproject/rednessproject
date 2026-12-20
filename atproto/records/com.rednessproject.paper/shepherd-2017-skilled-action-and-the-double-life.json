@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Skilled Action and the Double Life of Intention",
+  "year": 2017,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.1111/phpr.12433",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joshua-shepherd"
+    }
+  ],
+  "citedByCount": 111,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

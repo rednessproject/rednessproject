@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arvo Muñoz Morán",
+  "institution": "Rethink Priorities",
+  "identifiers": {
+    "openalex": "A5110607304"
+  },
+  "external": {
+    "institution": "Universitat de Barcelona"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 69,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2024-risk-alignment-in-agentic-ai-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loomis-1931-relation-between-use-of-different-parts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chandaria-2026-from-cacophony-to-hierarchy-a-principled",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jennings-2002-are-mental-imagery-abilities-related-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2026-moral-parliament-tool-for-allocating-healthcare",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macintyre-2015-motor-imagery-use-during-recovery-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

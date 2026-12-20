@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychiatry and the new dynamics",
+  "year": 1994,
+  "venue": "Biological Psychiatry",
+  "doi": "10.1016/0006-3223(94)90039-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph P. Arpaia"
+    }
+  ],
+  "citedByCount": 95,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

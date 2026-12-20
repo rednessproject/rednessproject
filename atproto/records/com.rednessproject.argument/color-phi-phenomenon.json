@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Color Phi Phenomenon",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Paul Kolers & Michael von Grünau, 1976"
+  },
+  "investigates": {
+    "text": "Whether later sensory information influences the experienced content of earlier intervals."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "tests",
+      "claim": "A later stimulus shapes the experienced content of an earlier moment, so experience is not built up instant by instant."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kolers-1976-shape-and-color-in-apparent-motion"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

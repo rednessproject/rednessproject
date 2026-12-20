@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/yohay-zvi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mudrik-lab",
+  "position": 27,
+  "role": "former lab manager",
+  "former": true,
+  "source": "https://mudriklab.sites.tau.ac.il/team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

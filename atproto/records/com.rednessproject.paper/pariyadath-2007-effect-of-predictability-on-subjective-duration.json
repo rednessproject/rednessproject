@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Effect of Predictability on Subjective Duration",
+  "year": 2007,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0001264",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vani Pariyadath"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    }
+  ],
+  "citedByCount": 330,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

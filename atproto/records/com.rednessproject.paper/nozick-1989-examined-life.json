@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Examined Life",
+  "year": 1989,
+  "openalex": "W2798634351",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 524,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

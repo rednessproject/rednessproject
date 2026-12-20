@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive processing in neuroscience, computational modeling and psychology",
+  "year": 2024,
+  "venue": "Elsevier eBooks",
+  "doi": "10.1016/b978-0-12-820480-1.00201-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Brucklacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulia Moreni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jorge F. Mejías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sander M. Bohté"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Remote and unsupervised digital memory assessments can reliably detect cognitive impairment in Alzheimer’s disease",
+  "year": 2024,
+  "venue": "Alzheimer s & Dementia",
+  "doi": "10.1002/alz.086091",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Berron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emil-olsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Andersson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shorena Janelidze"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pontus Tideman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emrah Düzel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

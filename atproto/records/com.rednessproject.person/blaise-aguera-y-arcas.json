@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Blaise Agüera y Arcas",
+  "social": {
+    "x": "blaiseaguera"
+  },
+  "identifiers": {
+    "wikidata": "Q4924259",
+    "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Ag%C3%BCera_y_Arcas"
+  },
+  "external": {
+    "description": "software engineer"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihupaew6qglxfu3ydzknwo6aue4hy3iijg44fdwyyyynptjzcroga"
+      },
+      "mimeType": "image/jpeg",
+      "size": 18441
+    },
+    "author": "Cmichel67",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Blaise_Ag%C3%BCera_y_Arcas_in_2025_02.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

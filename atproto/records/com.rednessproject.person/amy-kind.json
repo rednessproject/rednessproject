@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Amy Kind",
+  "account": "did:plc:abbwzoryhlga6akdwdht2vzv",
+  "social": {
+    "bluesky": "amylkind.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9513-8704",
+    "openalex": "A5049939252"
+  },
+  "external": {
+    "institution": "Claremont McKenna College"
+  },
+  "metrics": {
+    "works": 142,
+    "citations": 2471,
+    "hIndex": 24,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2001-putting-the-image-back-in-imagination",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2016-knowledge-through-imagination",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2016-imagining-under-constraints",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2003-whats-so-transparent-about-transparency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2011-heterogeneity-of-the-imagination",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2010-puzzle-of-imaginative-desire",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kind-2020-skill-of-imagination",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/badura-2021-epistemic-uses-of-imagination"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

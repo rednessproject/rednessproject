@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Alternative: A Study in Psychology",
+  "year": 1882,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/e-r-clay"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

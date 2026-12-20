@@ -1,0 +1,108 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Self and the Future",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Bernard Williams, 1970",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a person goes where their memories and character go or stays with their body, judged by whose future pain they should fear."
+  },
+  "scenario": {
+    "text": "Two people, A and B, are told that their memories and characters will be exchanged between their bodies, and that afterwards one body will be tortured and the other rewarded. Asked beforehand to choose, A, expecting to wake up with B's body, selfishly asks that the A-body be tortured; afterwards the B-body person, who remembers being A, is glad of the choice. In a second telling, A is told only that he will be tortured tomorrow, but that first his memories will be removed and replaced by B's. Told this way, A's fear of the torture seems entirely reasonable."
+  },
+  "conclusion": {
+    "text": "Bernard Williams argued that the same procedure supports opposite verdicts depending on how it is described. Since the first-person version makes fear of one's own body's future pain reasonable, he concluded that the case for psychological continuity is weaker than the body-swap stories of John Locke and later philosophers suggested.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 291,
+          "byteEnd": 301
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Derek Parfit, in Reasons and Persons (1984), argued that such cases show identity is not what matters: what matters is psychological continuity, whether or not the person survives in a strict sense.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 12
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "Bodily continuity: told from the first person, the case makes it reasonable to fear pain that will happen to one's own body even after one's memories are replaced."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-prince-and-the-cobbler",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/williams-1970-the-self-and-the-future"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

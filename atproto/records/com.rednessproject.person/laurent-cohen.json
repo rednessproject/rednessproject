@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Laurent Cohen",
+  "identifiers": {
+    "orcid": "0000-0002-5010-9085",
+    "wikidata": "Q16653277",
+    "openalex": "A5015984322"
+  },
+  "external": {
+    "description": "French neurologist",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 480,
+    "citations": 47816,
+    "hIndex": 91,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2003-three-parietal-circuits-for-number-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2000-visual-word-form-area-spatial-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccandliss-2003-visual-word-form-area-expertise-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2011-unique-role-of-the-visual-word",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2007-cultural-recycling-of-cortical-maps",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2010-how-learning-to-read-changes-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2001-cerebral-mechanisms-of-word-masking-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2002-language-specific-tuning-of-visual-cortex"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

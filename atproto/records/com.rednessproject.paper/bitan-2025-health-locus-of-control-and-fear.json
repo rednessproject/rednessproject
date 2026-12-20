@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Health locus of control and fear of cancer recurrence: the moderating role of emotion regulation in cross-sectional and longitudinal analyses",
+  "year": 2025,
+  "venue": "Psychology and Health",
+  "doi": "10.1080/08870446.2025.2550745",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shahaf-bitan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilanit Hasson‐Ohayon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimrit Daches"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

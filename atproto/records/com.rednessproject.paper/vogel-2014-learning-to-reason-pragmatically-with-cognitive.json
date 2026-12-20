@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Learning to Reason Pragmatically with Cognitive Limitations",
+  "year": 2014,
+  "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+  "openalex": "W2399230125",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam P. Vogel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael C. Frank"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Jurafsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher E. Potts"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

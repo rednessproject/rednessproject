@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum nonlocality without entanglement",
+  "year": 1999,
+  "venue": "Physical Review A",
+  "doi": "10.1103/physreva.59.1070",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles H. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Peter Divincenzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Mor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric M. Rains"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter W. Shor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1340,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

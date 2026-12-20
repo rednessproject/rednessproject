@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arnold Zuboff",
+  "identifiers": {
+    "openalex": "A5052481529"
+  },
+  "external": {
+    "institution": "University College London"
+  },
+  "metrics": {
+    "works": 27,
+    "citations": 99,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1990-one-self-the-logic-of-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1973-nietzsche-and-eternal-recurrence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1978-ix-moment-universals-and-personal-identity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1994-what-is-a-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1981-story-of-a-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-2008-thoughts-about-a-solution-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-2025-finding-myself-beyond-the-false-boundaries",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-2002-morality-and-hot-mud"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

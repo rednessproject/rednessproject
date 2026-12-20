@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Einleitungen zu Goethes naturwissenschaftlichen Schriften : zugleich eine Grundlegung der Geisteswissenschaft (Anthroposophie)",
+  "year": 1987,
+  "venue": "Rudolf Steiner Verlag eBooks",
+  "openalex": "W1561848793",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Gerhard Bellmann"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

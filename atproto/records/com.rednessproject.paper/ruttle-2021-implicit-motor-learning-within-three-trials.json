@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit motor learning within three trials",
+  "year": 2021,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-021-81031-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer E. Ruttle"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denise Y. P. Henriques"
+    }
+  ],
+  "citedByCount": 64,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

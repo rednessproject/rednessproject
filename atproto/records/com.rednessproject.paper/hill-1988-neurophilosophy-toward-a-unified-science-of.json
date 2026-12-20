@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neurophilosophy: Toward a Unified Science of the Mind/Brain.",
+  "year": 1988,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2185418",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia Smith Churchland"
+    }
+  ],
+  "citedByCount": 150,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

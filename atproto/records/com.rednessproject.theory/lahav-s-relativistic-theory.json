@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Relativistic Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Physicist Nir Lahav treats consciousness as a physical phenomenon that is relative to the measurements made within a cognitive frame of reference, by analogy with how physical quantities depend on a frame of reference. The entry gives no further detail on the mechanism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nir-lahav"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nir-lahav"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2022-relativistic-theory-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lahav-s-relativistic-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

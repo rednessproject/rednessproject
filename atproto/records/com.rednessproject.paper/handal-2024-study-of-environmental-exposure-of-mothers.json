@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Study of Environmental Exposure of Mothers and Infants Impacted by Large-Scale Agriculture (SEMILLA): Description of the Aims and Methods of a Community-Based Birth Cohort Study",
+  "year": 2024,
+  "venue": "Children",
+  "doi": "10.3390/children11091045",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexis Jeannine Handal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fadya Orozco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-montenegro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nataly Cadena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabián Muñoz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eileen Ramírez del Rio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

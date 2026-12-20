@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pawan Sinha",
+  "title": "Professor of Vision and Computational Neuroscience",
+  "institution": "MIT",
+  "bio": {
+    "text": "Leads Project Prakash, which tested Molyneux's question in newly sighted children."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8259-7079",
+    "wikidata": "Q7156113",
+    "openalex": "A5057633538",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pawan_Sinha"
+  },
+  "external": {
+    "description": "Indian scientist; winner of the 2012 Presidential Early Career Award for Scientists and Engineers",
+    "institution": "Massachusetts Institute of Technology"
+  },
+  "metrics": {
+    "works": 322,
+    "citations": 10005,
+    "hIndex": 45,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/held-2011-newly-sighted-fail-to-match-seen"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sinha-2006-face-recognition-by-humans-nineteen-results",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pollak-2002-effects-of-early-experience-on-childrens",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oren-2002-pedestrian-detection-using-wavelet-templates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sinha-2014-autism-as-a-disorder-of-prediction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vaina-2001-functional-neuroanatomy-of-biological-motion-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sadr-2003-role-of-eyebrows-in-face-recognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/held-2011-newly-sighted-fail-to-match-seen",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yip-2002-contribution-of-color-to-face-recognition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

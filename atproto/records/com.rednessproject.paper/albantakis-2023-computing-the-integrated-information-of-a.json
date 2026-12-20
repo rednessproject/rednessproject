@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computing the Integrated Information of a Quantum Mechanism",
+  "year": 2023,
+  "venue": "Entropy",
+  "doi": "10.3390/e25030449",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-prentner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian T. Durham"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

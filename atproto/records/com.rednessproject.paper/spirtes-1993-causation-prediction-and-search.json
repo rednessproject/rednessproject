@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Causation, Prediction, and Search",
+  "year": 1993,
+  "venue": "Lecture notes in statistics",
+  "doi": "10.1007/978-1-4612-2748-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Spirtes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Scheines"
+    }
+  ],
+  "citedByCount": 2603,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

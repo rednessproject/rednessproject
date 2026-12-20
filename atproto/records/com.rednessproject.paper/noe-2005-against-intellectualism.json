@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Against intellectualism",
+  "year": 2005,
+  "venue": "Analysis",
+  "doi": "10.1093/analys/65.4.278",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 334,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

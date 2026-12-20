@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Marcelo Armendariz",
+  "institution": "Harvard University / Boston Children's Hospital",
+  "identifiers": {
+    "orcid": "0000-0002-7905-1104",
+    "openalex": "A5020652889",
+    "googleScholar": "pCBLRl0AAAAJ",
+    "googleScholarSource": "web search (high confidence): Harvard Medical School / Boston Children's Hospital; neurophysiology, human intracranial recordings; lists 2025 Nature adversarial testing of consciousness theories (COGITATE)"
+  },
+  "external": {
+    "institution": "Boston Children's Hospital"
+  },
+  "metrics": {
+    "works": 28,
+    "citations": 970,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/romero-2019-neural-effects-of-transcranial-magnetic-stimulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/iturza-2019-autism-and-schizophrenia-associated-protein-cyfip1",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/erb-2018-homology-and-specificity-of-natural-sound",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhang-2022-look-twice-a-generalist-computational-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arnould-2011-transport-based-clearing-system-for-dynamic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/armendariz-2011-carpooling-a-multi-agent-simulation-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

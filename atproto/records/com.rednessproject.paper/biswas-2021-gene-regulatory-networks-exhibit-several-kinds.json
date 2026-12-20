@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gene regulatory networks exhibit several kinds of memory: Quantification of memory in biological and random transcriptional networks",
+  "year": 2021,
+  "venue": "iScience",
+  "doi": "10.1016/j.isci.2021.102131",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Surama Biswas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Santosh Manicka"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

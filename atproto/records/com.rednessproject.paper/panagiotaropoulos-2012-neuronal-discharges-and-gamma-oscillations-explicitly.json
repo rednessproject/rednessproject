@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuronal Discharges and Gamma Oscillations Explicitly Reflect Visual Consciousness in the Lateral Prefrontal Cortex",
+  "year": 2012,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2012.04.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gustavo Deco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vishal Kapoor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikos K. Logothetis"
+    }
+  ],
+  "citedByCount": 229,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

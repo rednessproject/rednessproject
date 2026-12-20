@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Breakdown of The Bicameral Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "In his 1976 book, Julian Jaynes argues that consciousness, especially introspection, is learned behaviour based on language, culture and metaphor rather than something innate. Ancient people obeyed hallucinated voices they took to be gods, and introspective consciousness arose as those voices faded, making it a cultural rather than biological development.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaynes-1976-origin-of-consciousness-in-the-breakdown",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaynes-1987-consciousness-and-the-voices-of-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/jaynes-s-breakdown-of-the-bicameral-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

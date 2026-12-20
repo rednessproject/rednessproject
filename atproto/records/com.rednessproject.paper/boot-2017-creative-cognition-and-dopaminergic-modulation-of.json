@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Creative cognition and dopaminergic modulation of fronto-striatal networks: Integrative review and research agenda",
+  "year": 2017,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2017.04.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathalie C. Boot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthijs Baas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roshan Cools"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carsten K. W. De Dreu"
+    }
+  ],
+  "citedByCount": 213,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

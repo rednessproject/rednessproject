@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Gravity's role in Quantum State Reduction",
+  "year": 1996,
+  "venue": "General Relativity and Gravitation",
+  "doi": "10.1007/bf02105068",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 2458,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

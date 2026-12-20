@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sarah Sawyer",
+  "identifiers": {
+    "orcid": "0000-0002-5919-3367",
+    "wikidata": "Q131621004",
+    "openalex": "A5009212274",
+    "googleScholar": "9pFN7LEAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sarah_Sawyer"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Cambridge"
+  },
+  "metrics": {
+    "works": 52,
+    "citations": 870,
+    "hIndex": 13,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-1998-privileged-access-to-the-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2018-vi-the-importance-of-concepts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2020-truth-and-objectivity-in-conceptual-engineering",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2020-talk-and-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2001-epistemic-divide",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/majors-2005-epistemological-argument-for-content-externalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2010-modified-predicate-theory-of-proper-names",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawyer-2020-role-of-concepts-in-fixing-language"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

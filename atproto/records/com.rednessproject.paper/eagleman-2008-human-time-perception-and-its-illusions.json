@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human time perception and its illusions",
+  "year": 2008,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/j.conb.2008.06.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    }
+  ],
+  "citedByCount": 593,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

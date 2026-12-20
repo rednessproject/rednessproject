@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Interactionism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Tart's dualist theory, drawn from his work on altered states, transpersonal psychology and parapsychology, holds that consciousness emerges from ongoing interaction between brain and body systems and separate mental or life systems. Auto-psi processes read and influence one's own body, while allo-psi extends such effects beyond the self, and he takes psi as evidence that mind can operate outside ordinary space and time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1978-emergent-interactionist-understanding-of-human-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tart-1978-space-time-and-mind-research-in"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tart-s-emergent-interactionism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

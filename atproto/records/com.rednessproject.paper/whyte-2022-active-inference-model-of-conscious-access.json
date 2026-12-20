@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An active inference model of conscious access: How cognitive action selection reconciles the results of report and no-report paradigms",
+  "year": 2022,
+  "venue": "Current Research in Neurobiology",
+  "doi": "10.1016/j.crneur.2022.100036",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan S. Smith"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

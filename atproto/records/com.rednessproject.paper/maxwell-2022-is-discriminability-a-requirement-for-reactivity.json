@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is discriminability a requirement for reactivity? Comparing the effects of mixed vs. pure list presentations on judgment of learning reactivity",
+  "year": 2022,
+  "venue": "Memory & Cognition",
+  "doi": "10.3758/s13421-022-01381-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark J. Huff"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

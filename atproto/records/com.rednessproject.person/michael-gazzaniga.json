@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Gazzaniga",
+  "aliases": [
+    "Michael S. Gazzaniga"
+  ],
+  "lifespan": "b. 1939",
+  "title": "Professor of Psychology",
+  "institution": "University of California, Santa Barbara",
+  "bio": {
+    "text": "Pioneer of split-brain research and cognitive neuroscience."
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5902-8647",
+    "openalex": "A5111406253"
+  },
+  "external": {
+    "institution": "University of California, Santa Barbara"
+  },
+  "metrics": {
+    "works": 525,
+    "citations": 32362,
+    "hIndex": 94,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1962-some-functional-effects-of-sectioning-the"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-2000-cerebral-specialization-and-interhemispheric-communication-does",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heinze-1994-combined-spatial-and-temporal-imaging-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/greely-2008-towards-responsible-use-of-cognitive-enhancing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1978-integrated-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1998-minds-past",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bassett-2011-understanding-complexity-in-the-human-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1998-cognitive-neuroscience-the-biology-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1967-language-after-section-of-the-cerebral"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

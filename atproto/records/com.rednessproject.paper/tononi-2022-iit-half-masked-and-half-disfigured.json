@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "IIT, half masked and half disfigured",
+  "year": 2022,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x21001990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Grasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremiah Hendren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bjørn Erik Juel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William G. P. Mayner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

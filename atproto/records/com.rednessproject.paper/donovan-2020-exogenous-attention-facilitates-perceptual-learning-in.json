@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Exogenous attention facilitates perceptual learning in visual acuity to untrained stimulus locations and features",
+  "year": 2020,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.20.4.18",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Donovan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/angela-shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cristina Tortarolo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Barbot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

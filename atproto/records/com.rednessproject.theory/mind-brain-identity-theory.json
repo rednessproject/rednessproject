@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Brain Identity Theory—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "This section covers mind-brain identity theory, which holds that mental states and processes are the same things as brain states and processes. On this view every mental state is identical to some state of the brain, and the theory is presented as the model case of materialism."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/mind-brain-identity-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

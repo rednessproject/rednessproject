@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration",
+  "year": 2020,
+  "venue": "Journal of Machine Learning Research",
+  "doi": "10.48550/arxiv.2004.02551",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guillaume Tauzin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Umberto Lupo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lewis Tunstall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julián Burella Pérez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Caorsi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wojciech Reise"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 328,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

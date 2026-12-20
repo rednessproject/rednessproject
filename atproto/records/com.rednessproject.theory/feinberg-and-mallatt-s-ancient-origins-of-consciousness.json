@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ancient Origins of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Todd Feinberg and Jon Mallatt propose that consciousness arose far earlier in evolution than usually assumed, more than 500 million years ago with the first complex brains. Sensory processing, internal signalling and the distinction between self and non-self developed into subjective experience. Because of shared neural features, all vertebrates and possibly some invertebrates may be conscious.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jon-mallatt"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jon-mallatt"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2016-ancient-origins-of-consciousness-how-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/feinberg-and-mallatt-s-ancient-origins-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

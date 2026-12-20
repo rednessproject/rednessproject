@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Plato",
+  "lifespan": "c. 428–348 BCE",
+  "title": "Philosopher",
+  "bio": {
+    "text": "His allegory of the cave contrasts perceived appearances with underlying reality.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/allegory-of-the-cave"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q859",
+    "wikipedia": "https://en.wikipedia.org/wiki/Plato"
+  },
+  "external": {
+    "description": "4th-century BCE Greek philosopher"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih4pom4db426u6e273kggiztqkomkycj3xir25tkmo6xypo46cw5m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 44696
+    },
+    "author": "Marie-Lan Nguyen",
+    "license": "CC BY 2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plato-republic"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

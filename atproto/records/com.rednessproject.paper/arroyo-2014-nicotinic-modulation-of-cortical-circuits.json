@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nicotinic modulation of cortical circuits",
+  "year": 2014,
+  "venue": "Frontiers in Neural Circuits",
+  "doi": "10.3389/fncir.2014.00030",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Arroyo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/corbett-bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaul Hestrin"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

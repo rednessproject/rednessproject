@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Convergent Sentience Beyond Materialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Conway Morris holds that consciousness is real, irreducible and not produced by matter. Convergent evolution repeatedly produces senses, brains, cognition and sentience, and human reflective consciousness crosses a further threshold through language, abstraction and imagination. In his anti-materialist view, brains filter or access a mind belonging to a wider reality; the account is openly speculative, proposes no mechanism and rests on theistic metaphysics."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-conway-morris"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/conway-morris-convergent-sentience-beyond-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Axel Constant",
+  "identifiers": {
+    "orcid": "0000-0002-1547-8803",
+    "wikidata": "Q59551838",
+    "openalex": "A5007807828"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-1547-8803",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 72,
+    "citations": 3930,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/veissiere-2019-thinking-through-other-minds-a-variational",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/constant-2018-variational-approach-to-niche-construction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/constant-2019-regimes-of-expectations-an-active-inference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramstead-2019-multiscale-integration-beyond-internalism-and-externalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramstead-2019-variational-ecology-and-the-physics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vasil-2020-world-unto-itself-human-communication-as"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

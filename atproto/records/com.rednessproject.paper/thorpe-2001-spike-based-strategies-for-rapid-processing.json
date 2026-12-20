@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spike-based strategies for rapid processing",
+  "year": 2001,
+  "venue": "Neural Networks",
+  "doi": "10.1016/s0893-6080(01)00083-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon J. Thorpe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnaud Delorme"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    }
+  ],
+  "citedByCount": 981,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

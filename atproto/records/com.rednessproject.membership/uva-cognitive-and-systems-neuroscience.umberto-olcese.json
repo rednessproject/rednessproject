@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/uva-cognitive-and-systems-neuroscience",
+  "position": 2,
+  "role": "member",
+  "source": "https://sils.uva.nl/content/research-groups/cognitive-and-systems-neuroscience/intrepid.html",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

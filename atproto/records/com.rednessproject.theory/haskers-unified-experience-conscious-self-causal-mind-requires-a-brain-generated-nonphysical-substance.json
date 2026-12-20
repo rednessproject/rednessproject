@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Unified Experience, Conscious Self, Causal Mind Requires a Brain-Generated Nonphysical Substance",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "William Hasker argues that a unified experience cannot be spread across the parts of a composite object, so the subject of experience cannot be the brain. Suitably organised brains therefore generate a new individual, a nonphysical conscious self, during development rather than just emergent properties. This self depends closely on its brain but has downward causal power, including purposeful agency and libertarian free will; how matter produces it remains unexplained, and the view leaves room for survival after death through divine sustaining.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/haskers-unified-experience-conscious-self-causal-mind-requires-a-brain-generated-nonphysical-substance"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

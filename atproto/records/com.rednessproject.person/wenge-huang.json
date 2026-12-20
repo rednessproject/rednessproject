@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wenge Huang",
+  "identifiers": {
+    "openalex": "A5003252594"
+  },
+  "external": {
+    "institution": "Universal Scientific Education and Research Network"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 2,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2019-altered-states-of-consciousness-a-story",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2024-non-duality-in-advaita-vedanta-versus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2024-from-non-self-to-emptiness-rediscovering",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2023-research-on-non-self-in-buddhism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2021-ajahn-brahms-insightful-fruit-salad-simile",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2021-altered-states-of-consciousness-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2019-psychological-perspective-on-extrasensory-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2019-universal-model-for-hallucinations-and-its"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

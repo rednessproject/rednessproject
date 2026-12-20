@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Extracellular current flow and potential during quantal transmission from varicosities in a smooth muscle syncytium",
+  "year": 1993,
+  "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rstb.1993.0140",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell R. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W.G. Gibson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

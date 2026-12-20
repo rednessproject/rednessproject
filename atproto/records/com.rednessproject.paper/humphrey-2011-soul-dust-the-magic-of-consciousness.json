@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Soul Dust: The Magic of Consciousness",
+  "year": 2011,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.2307/j.ctt7s7s8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "citedByCount": 226,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

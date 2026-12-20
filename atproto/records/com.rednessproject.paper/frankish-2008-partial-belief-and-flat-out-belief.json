@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Partial Belief and Flat-Out Belief",
+  "year": 2008,
+  "venue": "Synthese Library/Synthese library",
+  "doi": "10.1007/978-1-4020-9198-8_4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "citedByCount": 139,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

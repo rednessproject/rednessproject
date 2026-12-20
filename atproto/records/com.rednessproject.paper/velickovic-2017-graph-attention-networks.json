@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Graph Attention Networks",
+  "year": 2017,
+  "venue": "arXiv",
+  "doi": "10.17863/cam.48429",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petar Veličković"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arantxa Casanova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Píetro Lió"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guillem Cucurull"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adriana Romero"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    }
+  ],
+  "citedByCount": 25185,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

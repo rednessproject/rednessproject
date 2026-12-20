@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Scientific Eliminativism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Elizabeth Irvine's scientific eliminativism holds that consciousness may not exist as a single phenomenon and that the concept may need to be dropped from science. She treats it as probably a cluster of capacities rather than one natural kind, regards introspective reports as unreliable, and favours measurable, operational definitions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/elizabeth-irvine"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elizabeth-irvine"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2012-consciousness-as-a-scientific-concept",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2013-measures-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sprevak-2020-eliminativism-about-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/irvine-s-scientific-eliminativism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

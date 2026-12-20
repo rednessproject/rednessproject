@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Defense of the Rights of Artificial Intelligences",
+  "year": 2015,
+  "venue": "Midwest Studies in Philosophy",
+  "doi": "10.1111/misp.12032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mara Garza"
+    }
+  ],
+  "citedByCount": 279,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

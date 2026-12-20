@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Non-interactive zero-knowledge and its applications",
+  "year": 1988,
+  "venue": "ACM Symposium on Theory of Computing (STOC)",
+  "doi": "10.1145/62212.62222",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Feldman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvio M. Micali"
+    }
+  ],
+  "citedByCount": 1228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

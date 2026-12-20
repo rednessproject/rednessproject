@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Representationalism and the Knowledge Argument",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Frank Jackson develops a representationalist account of perceptual experience built on the idea that experience is transparent, or diaphanous. The properties that make an experience the kind it is belong to the object experienced, so we reach the experience itself only by attending to the properties of what we perceive.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1982-epiphenomenal-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-2007-knowledge-argument-diaphanousness-representationalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/jackson-s-representationalism-and-the-knowledge-argument"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

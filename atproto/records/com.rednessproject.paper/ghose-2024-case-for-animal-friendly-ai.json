@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Case for Animal-Friendly AI",
+  "year": 2024,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2403.01199",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sankalpa Ghose"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yip Fai Tse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kasra Rasaee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Singer"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

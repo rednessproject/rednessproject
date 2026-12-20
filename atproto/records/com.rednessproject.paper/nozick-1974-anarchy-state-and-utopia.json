@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anarchy, State, and Utopia",
+  "year": 1974,
+  "venue": "Basic Books",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

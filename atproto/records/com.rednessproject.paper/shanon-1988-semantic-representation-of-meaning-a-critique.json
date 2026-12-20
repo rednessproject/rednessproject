@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Semantic representation of meaning: A critique.",
+  "year": 1988,
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/0033-2909.104.1.70",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

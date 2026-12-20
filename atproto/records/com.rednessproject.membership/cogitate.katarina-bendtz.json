@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/katarina-bendtz",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 45,
+  "role": "postdoc",
+  "section": "Alumni (iEEG, Harvard)",
+  "institution": "Harvard University",
+  "joined": "2019",
+  "left": "2020",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Sept 2019 - May 2020"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

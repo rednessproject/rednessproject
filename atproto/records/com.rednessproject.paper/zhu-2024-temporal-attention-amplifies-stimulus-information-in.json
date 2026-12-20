@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Temporal attention amplifies stimulus information in fronto-cingulate cortex at an intermediate processing stage",
+  "year": 2024,
+  "venue": "PNAS Nexus",
+  "doi": "10.1093/pnasnexus/pgae535",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiating Zhu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karen-tian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

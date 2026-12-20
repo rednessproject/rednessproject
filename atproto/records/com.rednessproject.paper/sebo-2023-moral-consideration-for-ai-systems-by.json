@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Moral consideration for AI systems by 2030",
+  "year": 2023,
+  "venue": "AI and Ethics",
+  "doi": "10.1007/s43681-023-00379-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-long"
+    }
+  ],
+  "citedByCount": 179,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

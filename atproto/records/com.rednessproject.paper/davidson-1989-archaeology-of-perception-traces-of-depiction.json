@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Archaeology of Perception: Traces of Depiction and Language [and Comments and Reply]",
+  "year": 1989,
+  "venue": "Current Anthropology",
+  "doi": "10.1086/203723",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iain M. T. Davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William G. Noble"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Armstrong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. T. Black"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Whitney M. Davis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 320,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

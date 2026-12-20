@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Primitive Felt Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Daniel Freeman proposes that experience is assembled from a limited set of basic felt states, such as thirst, pain and fear but also familiarity, confidence and urgency, which reside in conserved midline structures of the diencephalon and upper brainstem. The cortex computes thought content unconsciously, and its outputs are felt as shifting combinations of these primitives. The unity of experience is linked to the compactness of this subcortical substrate.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/d-freemans-primitive-felt-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

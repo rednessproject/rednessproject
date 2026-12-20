@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Giorgio Marchetti",
+  "identifiers": {
+    "orcid": "0000-0002-5533-9904",
+    "wikidata": "Q61156926",
+    "openalex": "A5046341470"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-5533-9904",
+    "institution": "University of Urbino",
+    "website": "http://www.mind-consciousness-language.com/"
+  },
+  "metrics": {
+    "works": 73,
+    "citations": 409,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2014-attention-and-working-memory-two-basic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2018-consciousness-a-unique-way-of-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2012-against-the-view-that-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2006-presentation-of-attentional-semantics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2008-studies-on-time-a-proposal-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benedetti-2010-mind-operational-semantics-and-brain-operational",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2011-consciousness-attention-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2024-self-and-conscious-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

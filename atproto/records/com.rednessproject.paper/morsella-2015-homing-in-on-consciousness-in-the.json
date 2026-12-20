@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Homing in on consciousness in the nervous system: An action-based synthesis",
+  "year": 2015,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x15000643",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine A. Godwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiffany K. Jantz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen C. Krieger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam H. Gazzaley"
+    }
+  ],
+  "citedByCount": 119,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

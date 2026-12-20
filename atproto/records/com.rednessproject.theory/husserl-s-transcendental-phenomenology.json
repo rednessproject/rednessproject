@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Transcendental Phenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Husserl developed a strict descriptive inquiry into how anything can show up in experience as meaningful, objective, temporal, embodied and shared with others. On this view, neural correlates, behavioral reports, functional access or lists of introspected contents do not fully capture consciousness, which is the field in which objects, worlds, other people, selves and meanings come to appear.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/edmund-husserl"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edmund-husserl"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/husserl-s-transcendental-phenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Olympia and Klara",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Tim Maudlin, 1989",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether consciousness depends on counterfactual computational capacities that are never actually exercised."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "If consciousness needs unexercised counterfactual capacities, a physically idle machine could be conscious, which counts against computationalism."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/replay"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-1989-computation-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

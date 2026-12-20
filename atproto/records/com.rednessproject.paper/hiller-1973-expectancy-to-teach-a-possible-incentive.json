@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Expectancy to Teach: A Possible Incentive for Learning",
+  "year": 1973,
+  "venue": "The Journal of Experimental Education",
+  "doi": "10.1080/00220973.1973.11011440",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John W. Deichmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John K. Pirkle"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

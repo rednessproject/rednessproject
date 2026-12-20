@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Luo lab, School of Psychological and Cognitive Sciences",
+  "kind": "lab",
+  "institution": "Peking University",
+  "institutionRor": [
+    "02v51f717"
+  ],
+  "location": "Beijing, China",
+  "description": {
+    "text": "M-EEG data collection site."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

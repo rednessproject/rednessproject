@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural dynamics of perceptual inference and its reversal during imagery",
+  "year": 2020,
+  "venue": "eLife",
+  "doi": "10.7554/elife.53588",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luca Ambrogioni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego Vidaurre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcel A. J. van Gerven"
+    }
+  ],
+  "citedByCount": 105,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

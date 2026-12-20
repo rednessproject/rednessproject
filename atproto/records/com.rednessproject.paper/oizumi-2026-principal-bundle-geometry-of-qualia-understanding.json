@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Principal bundle geometry of qualia: Understanding the quality of consciousness from symmetry",
+  "year": 2026,
+  "venue": "PNAS Nexus",
+  "doi": "10.1093/pnasnexus/pgag261",
+  "openalex": "W7211957127",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chanseok Lim"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ryota-kanai"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shahaf Bitan",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Studies developmental changes in susceptibility to unconscious processing in childhood and adolescence."
+  },
+  "identifiers": {
+    "orcid": "0009-0009-2687-8755",
+    "openalex": "A5118761697"
+  },
+  "external": {
+    "institution": "Bar-Ilan University"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 23,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitan-2025-somatosensory-amplification-and-psychological-distress-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitan-2025-relationship-between-self-compassion-and-psychological",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pato-2024-obsessive-compulsive-disorder",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pato-2023-obsessive-compulsive-and-related-disorders",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/daches-2026-somatosensory-amplification-and-fear-of-cancer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bitan-2025-health-locus-of-control-and-fear"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

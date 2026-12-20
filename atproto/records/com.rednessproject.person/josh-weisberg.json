@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Josh Weisberg",
+  "identifiers": {
+    "orcid": "0009-0007-0857-8666",
+    "openalex": "A5076675835"
+  },
+  "external": {
+    "institution": "University of Houston"
+  },
+  "metrics": {
+    "works": 39,
+    "citations": 606,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2019-opportunities-and-challenges-for-a-maturing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2011-abusing-the-notion-of-what-its",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2010-misrepresenting-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/concerned-2025-what-makes-a-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-2008-higher-order-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-2009-concepts-and-definitions-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2006-same-old-same-old-the-same",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2023-explanatory-optimism-about-the-hard-problem"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

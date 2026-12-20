@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Future Progress in Artificial Intelligence: A Survey of Expert Opinion",
+  "year": 2016,
+  "venue": "Synthese Library/Synthese library",
+  "doi": "10.1007/978-3-319-26485-1_33",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent C. Müller"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "citedByCount": 872,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

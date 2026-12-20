@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reaching for the unknown: Multiple target encoding and real-time decision-making in a rapid reach task",
+  "year": 2010,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2010.04.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason P. Gallivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel K. Wood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer L. Milne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jody C. Culham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melvyn Alan Goodale"
+    }
+  ],
+  "citedByCount": 216,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

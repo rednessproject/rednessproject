@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Benny Shanon",
+  "identifiers": {
+    "wikidata": "Q2452239",
+    "openalex": "A5036536506",
+    "wikipedia": "https://en.wikipedia.org/wiki/Benny_Shanon"
+  },
+  "external": {
+    "description": "Israeli psychologist",
+    "institution": "Hebrew University of Jerusalem"
+  },
+  "metrics": {
+    "works": 128,
+    "citations": 2108,
+    "hIndex": 24,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-2002-antipodes-of-the-mind-charting-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-1976-on-the-two-kinds-of-presuppositions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-1976-aristotelianism-newtonianism-and-the-physics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-1988-semantic-representation-of-meaning-a-critique",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-2003-os-conteudos-das-visoes-da-ayahuasca",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-2010-epistemics-of-ayahuasca-visions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-1991-faulty-language-selection-in-polyglots",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shanon-2008-biblical-entheogens-a-speculative-hypothesis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

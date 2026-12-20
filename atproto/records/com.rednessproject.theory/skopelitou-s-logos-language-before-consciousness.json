@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Logos: Language Before Consciousness?",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Stella Skopelitou's theory of Logos treats everything, including time, space, selfhood and the universe, as first of all a word, so consciousness is a word as well. Language is not just a tool for communication but the basic structure through which consciousness appears and the world becomes meaningful. Consciousness therefore does not come before language; it becomes possible through it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stella-skopelitou"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stella-skopelitou"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/skopelitou-2025-logos"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/skopelitou-s-logos-language-before-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

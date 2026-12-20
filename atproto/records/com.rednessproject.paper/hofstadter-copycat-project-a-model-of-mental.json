@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The copycat project: A model of mental fluidity and analogy-making",
+  "openalex": "W1588334983",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melanie Mitchell"
+    }
+  ],
+  "citedByCount": 205,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The physics of symbols: bridging the epistemic cut",
+  "year": 2001,
+  "venue": "Biosystems",
+  "doi": "10.1016/s0303-2647(01)00104-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 257,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

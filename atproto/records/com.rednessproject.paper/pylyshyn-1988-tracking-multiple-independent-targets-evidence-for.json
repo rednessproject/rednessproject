@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tracking multiple independent targets: Evidence for a parallel tracking mechanism*",
+  "year": 1988,
+  "venue": "Spatial Vision",
+  "doi": "10.1163/156856888x00122",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zenon-pylyshyn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ron W. Storm"
+    }
+  ],
+  "citedByCount": 2142,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

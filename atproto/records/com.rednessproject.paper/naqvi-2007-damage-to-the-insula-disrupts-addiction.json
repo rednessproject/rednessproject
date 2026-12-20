@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Damage to the Insula Disrupts Addiction to Cigarette Smoking",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1135926",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nasir H. Naqvi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damásio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoine Bechara"
+    }
+  ],
+  "citedByCount": 1353,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

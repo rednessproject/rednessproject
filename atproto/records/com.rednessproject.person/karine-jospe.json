@@ -1,0 +1,59 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Karine Jospe",
+  "title": "Former associate researcher, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Classified papers added to ConTraSt after the 2022 publication and was a founding board member of the ConTraSt hub.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 27,
+          "byteEnd": 35
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 102,
+          "byteEnd": 110
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4419-6549",
+    "openalex": "A5022511717"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 9,
+    "citations": 192,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jospe-2020-contribution-of-linguistic-and-visual-cues",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jospe-2018-interaction-between-embodiment-and-empathy-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jospe-2020-interactive-effect-of-empathy-and-motor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pan-2023-mood-congruency-affects-physiological-synchrony-but",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jospe-2017-role-of-embodiment-and-individual-empathy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jospe-2022-impaired-empathic-accuracy-following-damage-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mashal-2014-language-effects-on-the-conceptualization-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ong-2023-people-optimally-and-flexibly-process-emotional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

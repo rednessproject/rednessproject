@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lawrence M. Ward",
+  "identifiers": {
+    "orcid": "0000-0003-4431-5015",
+    "wikidata": "Q6504714",
+    "openalex": "A5011464648",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_M._Ward"
+  },
+  "external": {
+    "description": "neuroscientist",
+    "institution": "University of British Columbia"
+  },
+  "metrics": {
+    "works": 231,
+    "citations": 13794,
+    "hIndex": 60,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2003-synchronous-neural-oscillations-and-cognitive-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moss-2003-stochastic-resonance-and-sensory-information-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcdonnell-2011-benefits-of-noise-in-neural-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/russell-1981-affective-quality-attributed-to-environments-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/russell-1982-environmental-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wright-2008-orienting-of-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-1968-pattern-of-performance-and-ability-attribution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doesburg-2007-large-scale-gamma-band-phase-synchronization"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

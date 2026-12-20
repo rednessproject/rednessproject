@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dynamic Link Exchange Protocol (DLEP) Diffserv Aware Credit Window Extension",
+  "year": 2026,
+  "doi": "10.17487/rfc9894",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bow-Nan Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. Berger"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum aspects of the brain-mind relationship: a hypothesis with supporting evidence",
+  "year": 2020,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stuart Kauffman, Dean Radin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

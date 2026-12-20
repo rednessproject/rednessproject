@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Strong adjuvant properties of cholera toxin on gut mucosal immune responses to orally presented antigens.",
+  "year": 1986,
+  "venue": "PubMed Central",
+  "openalex": "W34640704",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nils Yngve Lycke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    }
+  ],
+  "citedByCount": 450,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Utopics: The Unification of Human Science",
+  "year": 2020,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Pretel-Wilson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

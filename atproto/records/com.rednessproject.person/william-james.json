@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William James",
+  "lifespan": "1842–1910",
+  "title": "Philosopher and psychologist",
+  "institution": "Harvard University",
+  "bio": {
+    "text": "Described the stream of consciousness and posed the combination problem in his 'hundred feelings' passage.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 80,
+          "byteEnd": 96
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-hundred-feelings"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q125249",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_James"
+  },
+  "external": {
+    "description": "American philosopher, psychologist, and pragmatist (1842–1910)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiahbvjdne6bl4f5b3s34zhikwof6qwhxnbaernapvmcdukamhlqj4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26799
+    },
+    "author": "Alice Boughton",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:William_James_by_Alice_M._Boughton,_c._1907,_platinum_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_87_37James-000001_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-1890-principles-of-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

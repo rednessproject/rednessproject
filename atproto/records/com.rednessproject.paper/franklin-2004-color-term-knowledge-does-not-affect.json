@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Color term knowledge does not affect categorical perception of color in toddlers",
+  "year": 2004,
+  "venue": "Journal of Experimental Child Psychology",
+  "doi": "10.1016/j.jecp.2004.10.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ally Clifford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emma Williamson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian R. L. Davies"
+    }
+  ],
+  "citedByCount": 166,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

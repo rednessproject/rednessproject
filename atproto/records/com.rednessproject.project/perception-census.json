@@ -1,0 +1,106 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Perception Census",
+  "fullName": "The Perception Census",
+  "url": "https://perceptioncensus.dreamachine.world/",
+  "description": {
+    "text": "The Perception Census is a large online citizen-science study of individual differences in perception, run as part of the Dreamachine programme. Participants complete interactive tasks on colour and illusions, time, sound and music, and beliefs about the world. It was led by Anil Seth (University of Sussex) and Fiona Macpherson (University of Glasgow), and produced and managed by Collective Act. The project site reports that 33,780 people from 133 countries completed 102,689 sections, that data collection has finished, and that findings will be released over three years.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 122,
+          "byteEnd": 133
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 276,
+          "byteEnd": 285
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 313,
+          "byteEnd": 329
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Commissioned by UNBOXED: Creativity in the UK (funded by the four UK governments); analysis supported by the Leverhulme Trust, the University of Sussex and the University of Glasgow"
+  },
+  "program": {
+    "text": "Dreamachine",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2022-07-06",
+  "status": "data collection complete; analysis ongoing",
+  "timeline": [
+    {
+      "date": "2022-07-06",
+      "description": {
+        "text": "Perception Census launched online as part of Dreamachine.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 45,
+              "byteEnd": 56
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/news?id=58280"
+    },
+    {
+      "date": "2022-12",
+      "description": {
+        "text": "Nearly 20,000 people aged 18 to 80 from over 100 countries had taken part; the Census was to stay open into 2023, with findings assessed over 2023 to 2025 and two PhD students analysing the data."
+      },
+      "source": "https://www.gla.ac.uk/news/archiveofnews/2022/december/headline_904051_en.html"
+    },
+    {
+      "description": {
+        "text": "Project site reports data collection finished: 33,780 participants from 133 countries completed 102,689 sections."
+      },
+      "source": "https://perceptioncensus.dreamachine.world/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Self-referential processing in our brain—A meta-analysis of imaging studies on the self",
+  "year": 2006,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2005.12.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Heinzel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moritz de Greck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Bermpohl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henrik Dobrowolny"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "citedByCount": 3130,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep-like cortical OFF-periods disrupt causality and complexity in the brain of unresponsive wakefulness syndrome patients",
+  "year": 2018,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-018-06871-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosanova M, Fecchio M, Casarotto S, Sarasso S, Casali AG, Pigorini A, Comanducci A, Seregni F, Devalle G, Citerio G, Bodart O, Boly M, Gosseries O, Laureys S, Massimini M"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

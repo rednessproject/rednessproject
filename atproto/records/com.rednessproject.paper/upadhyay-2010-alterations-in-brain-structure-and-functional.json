@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Alterations in brain structure and functional connectivity in prescription opioid-dependent patients",
+  "year": 2010,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awq138",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jaymin Upadhyay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nasim Maleki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer Sharpe Potter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Igor Elman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julie Knudsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

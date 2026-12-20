@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attentional Stimulus Selection through Selective Synchronization between Monkey Visual Areas",
+  "year": 2012,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2012.06.037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan‐Mathijs Schoffelen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas M. Brunet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Oostenveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "André M. Bastos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thilo Womelsdorf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 793,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

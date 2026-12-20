@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "MACHINE CONSCIOUSNESS: A MANIFESTO FOR ROBOTICS",
+  "year": 2009,
+  "venue": "International Journal of Machine Consciousness",
+  "doi": "10.1142/s1793843009000062",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Chella"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

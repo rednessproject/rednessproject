@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Impaired recognition of emotion in facial expressions following bilateral damage to the human amygdala",
+  "year": 1994,
+  "venue": "Nature",
+  "doi": "10.1038/372669a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph Adolphs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Tranel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Damásio"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    }
+  ],
+  "citedByCount": 2786,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

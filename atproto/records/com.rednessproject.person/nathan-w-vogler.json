@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nathan W. Vogler",
+  "institution": "University of Pennsylvania",
+  "identifiers": {
+    "orcid": "0000-0002-1526-3079",
+    "wikidata": "Q60329383",
+    "openalex": "A5051730509",
+    "googleScholar": "hjemAtoAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Visiting Assistant Professor, Ursinus College (not UPenn); neurobiology, olfactory and auditory cortex circuits"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-1526-3079",
+    "institution": "University of Pennsylvania"
+  },
+  "metrics": {
+    "works": 13,
+    "citations": 236,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldberg-2018-photoactivatable-sensors-for-detecting-mobile-zinc",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/large-2016-balanced-feedforward-inhibition-and-dominant-recurrent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vogler-2020-mechanisms-underlying-long-term-synaptic-zinc",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/large-2018-differential-inhibition-of-pyramidal-cells-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vogler-2024-direct-piriform-to-auditory-cortical-projections",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ding-2026-role-of-inhibitory-neurons-in-deviance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/martinez-2026-thalamic-reticular-neurons-provide-cell-type"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

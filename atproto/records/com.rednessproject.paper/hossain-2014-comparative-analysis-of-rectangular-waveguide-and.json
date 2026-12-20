@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparative Analysis of Rectangular Waveguide and Coaxial Cable Using H.F.S.S",
+  "year": 2014,
+  "venue": "International Journal of Engineering Trends and Technology",
+  "doi": "10.14445/22315381/ijett-v8p250",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "SK Masud Hossain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Syed Mahammad Ashif"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Subhajit Ghosh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/diptyajit-das"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samsur Rahaman"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

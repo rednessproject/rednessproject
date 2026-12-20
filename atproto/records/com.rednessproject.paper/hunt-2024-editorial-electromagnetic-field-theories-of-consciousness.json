@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Editorial: Electromagnetic field theories of consciousness: opportunities and obstacles",
+  "year": 2024,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2023.1342634",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tam Hunt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mostyn-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnaud Delorme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin G. Hales"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marissa Ericson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Studies on Different CNN Algorithms for Face Skin Disease Classification Based on Clinical Images",
+  "year": 2019,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2019.2918221",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhe Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shuang Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonghong Peng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaoyu He"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xinyu Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kai Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

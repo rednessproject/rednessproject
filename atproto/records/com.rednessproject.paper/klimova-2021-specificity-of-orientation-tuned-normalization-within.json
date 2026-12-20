@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The specificity of orientation-tuned normalization within human early visual cortex",
+  "year": 2021,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00203.2021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilona M. Bloem"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam Ling"
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

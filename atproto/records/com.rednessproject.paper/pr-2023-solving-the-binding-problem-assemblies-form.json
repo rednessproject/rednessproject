@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Solving the binding problem: Assemblies form when neurons enhance their firing rate - they don't need to oscillate or synchronize",
+  "year": 2023,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2023.03.016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roelfsema PR"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

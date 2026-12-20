@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panpsychism as Fundamental Field",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Writer Annaka Harris suggests treating consciousness like spacetime, as a fundamental field present everywhere. Consciousness is intrinsic to matter, and complex arrangements give rise to subjective points of view. Because she holds that consciousness is not centred on a self, she sees no literal merging of minds and so removes the self from the combination problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 7,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/annaka-harris"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/annaka-harris"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2019-conscious-a-brief-guide-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2020-consciousness-isnt-self-centered-think-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/a-harris-s-panpsychism-as-fundamental-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Fundamental Tension in Integrated Information Theory 4.0’s Realist Idealism",
+  "year": 2023,
+  "venue": "Entropy",
+  "doi": "10.3390/e25101453",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ignacio Cea"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-negro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Camilo Miguel Signorelli"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

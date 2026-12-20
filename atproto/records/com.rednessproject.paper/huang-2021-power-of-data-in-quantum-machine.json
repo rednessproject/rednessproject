@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Power of data in quantum machine learning",
+  "year": 2021,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-021-22539-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hsin-Yuan Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Broughton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Masoud Mohseni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan Babbush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Boixo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hartmut-neven"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1544,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

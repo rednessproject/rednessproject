@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Terrence Deacon",
+  "identifiers": {
+    "wikidata": "Q7703450",
+    "wikipedia": "https://en.wikipedia.org/wiki/Terrence_Deacon"
+  },
+  "external": {
+    "description": "American anthropologist"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiezovua2yavkdoiexqu3hvucju3nj2panateyutgxxs6zdmgky6yy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37385
+    },
+    "author": "Kk",
+    "license": "GFDL",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:TerryDeacon.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

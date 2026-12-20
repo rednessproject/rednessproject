@@ -1,0 +1,137 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Swampman",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Donald Davidson, 1987",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Would a spontaneously created physical duplicate possess your thoughts, memories and meaningful experiences despite lacking your history?"
+  },
+  "scenario": {
+    "text": "Donald Davidson (1987) is standing next to a swamp when lightning strikes a dead tree; his body is destroyed, and by coincidence the tree is rearranged into an exact physical replica of him. The replica, Swampman, walks out of the swamp, goes to Davidson's house, greets his friends and writes articles on radical interpretation. Nobody can tell the difference.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 246,
+          "byteEnd": 254
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Davidson held that Swampman would at first lack thoughts and meanings, because content depends on causal history: Swampman never met Davidson's friends, so his word for them refers to no one. The case asks whether mental content, and perhaps experience, depends on history as well as present physical state.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 133,
+          "byteEnd": 141
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Accept the conclusion for content (Ruth Millikan, 'On Swampkinds', 1996): on teleosemantics, content depends on biological function, which depends on history, so Swampman lacks content and this is no objection."
+    },
+    {
+      "text": "Swampman lacks experience (Fred Dretske, Naturalizing the Mind, 1995): if the qualities of experience are representational properties fixed by function, Swampman has no experiences at first.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 27,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 41,
+            "byteEnd": 62
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1995-naturalizing-the-mind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Swampcow (Karen Neander 1996): teleosemantics is an account of what content actually is, not of the concept of content, so its verdict on Swampman need not match our intuitions."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1987-knowing-ones-own-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

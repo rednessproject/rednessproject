@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Landscape of Consciousness",
+  "fullName": "Landscape of Consciousness (Closer To Truth)",
+  "url": "https://loc.closertotruth.com/",
+  "description": {
+    "text": "The Landscape of Consciousness is a Closer To Truth project that classifies theories of consciousness and their implications. It began as Robert Lawrence Kuhn's article 'A landscape of consciousness: Toward a taxonomy of explanations and implications', published in Progress in Biophysics and Molecular Biology in 2024, and grew into a website with interactive maps. The site groups theories into 11 categories, from Materialism through Non-Reductive Physicalism, Quantum and Dimensions, Information, Panpsychisms, Neutral Monism, Dualisms, Idealisms, Phenomenology and Anomalous and Altered States to Challenge, and discusses implications for AI consciousness, free will, life after death, meaning and virtual immortality. In December 2026 the site listed 509 theories.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 138,
+          "byteEnd": 158
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2024",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2024-01-26",
+      "description": {
+        "text": "Kuhn's article published online in Progress in Biophysics and Molecular Biology (vol. 190, pp. 28-169, August 2024 issue).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38281544/"
+    },
+    {
+      "date": "2024-10-24",
+      "description": {
+        "text": "FQxI announces the Landscape of Consciousness."
+      },
+      "source": "https://qspace.fqxi.org/news/165289/a-landscape-of-consciousness"
+    },
+    {
+      "date": "2026-12",
+      "description": {
+        "text": "Website lists 509 theories in 11 category groups."
+      },
+      "source": "https://loc.closertotruth.com/llms.txt"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kuhn-2024-landscape-of-consciousness-toward-a-taxonomy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

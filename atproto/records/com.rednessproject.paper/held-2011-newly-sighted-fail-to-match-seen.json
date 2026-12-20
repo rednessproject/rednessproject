@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Newly Sighted Fail to Match Seen with Felt",
+  "year": 2011,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.2795",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Held"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuri Ostrovsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beatrice de Gelder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tapan Gandhi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Suma Ganesh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Umang Mathur"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    }
+  ],
+  "citedByCount": 330,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

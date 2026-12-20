@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clusters and Economic Development Outcomes: An Analysis of the Link Between Clustering and Industry Growth",
+  "year": 2008,
+  "venue": "Economic Development Quarterly",
+  "doi": "10.1177/0891242408325419",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry Renski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harvey Goldstein"
+    }
+  ],
+  "citedByCount": 177,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

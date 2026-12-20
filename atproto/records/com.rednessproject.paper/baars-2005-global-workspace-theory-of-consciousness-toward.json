@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Global workspace theory of consciousness: toward a cognitive neuroscience of human experience",
+  "year": 2005,
+  "venue": "Progress in brain research",
+  "doi": "10.1016/s0079-6123(05)50004-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "citedByCount": 1168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Introspective manipulation",
+  "position": 15,
+  "manipulates": {
+    "text": "Change awareness of experience without necessarily changing experience itself."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

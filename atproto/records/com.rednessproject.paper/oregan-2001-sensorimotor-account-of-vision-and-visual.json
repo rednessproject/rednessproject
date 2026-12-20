@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A sensorimotor account of vision and visual consciousness",
+  "year": 2001,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x01000115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Kevin O'Regan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 3841,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

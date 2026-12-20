@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The “quantum soul”: A scientific hypothesis.",
+  "year": 2012,
+  "doi": "10.1007/978-1-4614-0647-1_5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stuart Hameroff, Deepak Chopra"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

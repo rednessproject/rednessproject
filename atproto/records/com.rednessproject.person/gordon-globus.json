@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gordon Globus",
+  "identifiers": {
+    "openalex": "A5020448307"
+  },
+  "external": {
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 1503,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friedmann-1977-performance-and-mood-during-and-after",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1994-psychiatry-and-the-new-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1992-toward-a-noncomputational-cognitive-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mullaney-1977-sleep-during-and-after-gradual-sleep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1995-postmodern-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1970-quantification-of-the-rem-sleep-cycle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1987-dream-life-wake-life-the-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-1968-appraisal-of-telepathic-communication-in-dreams"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

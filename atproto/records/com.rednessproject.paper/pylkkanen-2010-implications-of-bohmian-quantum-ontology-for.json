@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implications of Bohmian Quantum Ontology for Psychopathology",
+  "year": 2010,
+  "venue": "NeuroQuantology",
+  "doi": "10.14704/nq.2010.8.1.265",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

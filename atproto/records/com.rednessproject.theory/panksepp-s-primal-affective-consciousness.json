@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Primal Affective Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Jaak Panksepp held that the most basic form of experience is raw feeling, not perception, reflection or cortical access. This affect is produced by ancient subcortical action systems shared across mammals, so consciousness builds upward from a bodily, emotional core rather than downward from higher cognition in the neocortex.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/panksepp-s-primal-affective-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

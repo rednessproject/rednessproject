@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inspired by Distraction: Mind Wandering Facilitates Creative Incubation",
+  "year": 2012,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797612446024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Smallwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael D. Mrazek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia W. Y. Kam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael S. Franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 1262,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

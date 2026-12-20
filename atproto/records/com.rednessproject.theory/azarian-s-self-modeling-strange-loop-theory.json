@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Modeling Strange Loop Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Bobby Azarian proposes that consciousness arises when a predictive world model, built to resist entropy, models itself as the agent doing the modelling, which creates a subject and a first-person view. Integrated information is necessary but not sufficient. Qualia are positions in a relational information geometry, with valence set by distance from equilibrium. He treats consciousness as a causally effective natural process, rules out zombies, and holds that machine consciousness needs recurrent physical substrates rather than simulation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 439,
+          "byteEnd": 446
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/azarian-s-self-modeling-strange-loop-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

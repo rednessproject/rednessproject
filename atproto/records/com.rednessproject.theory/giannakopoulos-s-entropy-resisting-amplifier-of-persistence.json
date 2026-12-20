@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Entropy-Resisting Amplifier of Persistence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Bill Giannakopoulos describes consciousness as a recursive information structure that resists entropy and amplifies persistence at the edge of collapse. It shields fragile patterns using fractal, self-bootstrapping, reversible computation, and qualia are the structural traces of this stabilised coherence holding out against disorder.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bill-giannakopoulos"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bill-giannakopoulos"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/giannakopoulos-2025-reframing-the-hard-problem-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/giannakopoulos-2025-theory-of-consciousness-that-is-600",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/giannakopoulos-2025-resolving-the-hard-problem-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/giannakopoulos-s-entropy-resisting-amplifier-of-persistence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

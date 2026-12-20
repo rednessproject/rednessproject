@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Three-Facet Ontological Phenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Smith analyzes consciousness through three facets that can be distinguished but not separated: intentional form, phenomenal appearance and natural substrate. Consciousness cannot be reduced to neural or computational mechanisms, yet it is part of nature. Its subjectivity, intentionality, qualitative character, embodiment and grounding in biological and cultural life call for an ontology wide enough to include all of them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-woodruff-smith"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-woodruff-smith"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/d-w-smith-s-three-facet-ontological-phenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

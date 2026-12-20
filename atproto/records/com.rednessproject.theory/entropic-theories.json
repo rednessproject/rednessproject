@@ -1,0 +1,58 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Entropic Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "This section covers theories that tie consciousness to the second law of thermodynamics, holding that entropy explains why consciousness seems nonphysical. Consciousness arises from dynamics in which local drops in entropy must be balanced as physical law requires, and qualia are treated as intrinsic structural features, either stabilised coherence patterns (van Hamme) or hidden computational histories (Lugten).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 365,
+          "byteEnd": 370
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/carlos-van-hamme"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 407,
+          "byteEnd": 413
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-lugten"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-lugten"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carlos-van-hamme"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yifeng-chen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sanders-2025-consciousness-as-entropy-reduction-short-version",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hamme-2025-consciousness-from-entropy-coherence-a-threshold",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lugten-2024-how-entropy-explains-the-emergence-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/entropic-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

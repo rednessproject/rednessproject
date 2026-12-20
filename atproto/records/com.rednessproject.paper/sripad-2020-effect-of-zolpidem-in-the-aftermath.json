@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of Zolpidem in the Aftermath of Traumatic Brain Injury: An MEG Study",
+  "year": 2020,
+  "venue": "Case Reports in Neurological Medicine",
+  "doi": "10.1155/2020/8597062",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/praveen-sripad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica Rosenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Boers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Filß"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Norbert Galldiks"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl‐Josef Langen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

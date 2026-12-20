@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Cohen",
+  "institution": "Amherst College",
+  "identifiers": {
+    "orcid": "0000-0003-0280-4056",
+    "openalex": "A5041234235"
+  },
+  "external": {
+    "institution": "Tilburg University"
+  },
+  "metrics": {
+    "works": 30,
+    "citations": 217,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franco-1994-context-dependent-connectionist-probability-estimation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murveit-1989-sris-decipher-system",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morgan-1993-hybrid-neural-network-hidden-markov-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-1992-context-dependent-multiple-distribution-phonetic-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2021-de-re-updates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/backus-2023-minds-big-questions-for-linguistics-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2020-opaque-updates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2021-inexact-knowledge-and-dynamic-introspection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

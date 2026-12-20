@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Past-future Information Bottleneck for linear feedback systems",
+  "year": 2015,
+  "venue": "IEEE Conference on Decision and Control (CDC)",
+  "doi": "10.1109/cdc.2015.7403120",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stas Tiomkin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naftali Tishby"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

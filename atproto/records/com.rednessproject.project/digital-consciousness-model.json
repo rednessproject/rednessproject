@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Digital Consciousness Model",
+  "fullName": "Digital Consciousness Model (Rethink Priorities AI Cognition Initiative)",
+  "url": "https://rpresearchdigest.substack.com/p/ai-consciousness-benchmark",
+  "description": {
+    "text": "The Digital Consciousness Model is a probabilistic framework from Rethink Priorities' AI Cognition Initiative for assessing the evidence for consciousness in AI systems and biological organisms. Rather than committing to one theory, it evaluates evidence through 13 stances on consciousness using over 200 indicator properties in a hierarchical Bayesian model. Its initial results assessed 2024 large language models, humans, chickens and ELIZA. The authors found that the evidence weighs against 2024 LLMs being conscious, though not decisively, and considerably less strongly than against simpler AI systems; they state that they do not endorse the resulting probabilities themselves."
+  },
+  "program": {
+    "text": "Rethink Priorities AI Cognition Initiative"
+  },
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2026-01-22",
+      "description": {
+        "text": "'Initial results of the Digital Consciousness Model' posted on arXiv (2601.17060).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 1,
+              "byteEnd": 51
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arxiv.org/abs/2601.17060"
+    },
+    {
+      "date": "2026-01-23",
+      "description": {
+        "text": "Launch post published by Rethink Priorities."
+      },
+      "source": "https://rpresearchdigest.substack.com/p/ai-consciousness-benchmark"
+    },
+    {
+      "date": "2026-09-25",
+      "description": {
+        "text": "Version 3 of the arXiv paper posted."
+      },
+      "source": "https://arxiv.org/abs/2601.17060"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

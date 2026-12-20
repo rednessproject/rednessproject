@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Seizure anticipation: Are neurophenomenological approaches able to detect preictal symptoms?",
+  "year": 2006,
+  "venue": "Epilepsy & Behavior",
+  "doi": "10.1016/j.yebeh.2006.05.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Baulac"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Navarro"
+    }
+  ],
+  "citedByCount": 142,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

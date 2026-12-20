@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Carlo Rovelli",
+  "account": "did:plc:xyq2ownu5p6cbgtzxbt5uwxj",
+  "social": {
+    "bluesky": "rovelli.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/rovelli.bsky.social (display name Carlo Rovelli, bio 'Physicist.', ~2.8k followers)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1724-9737",
+    "wikidata": "Q1042470",
+    "openalex": "A5050105545",
+    "googleScholar": "1Pf4OmIAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carlo_Rovelli"
+  },
+  "external": {
+    "description": "Italian physicist",
+    "institution": "Western University",
+    "website": "http://www.cpt.univ-mrs.fr/~rovelli/"
+  },
+  "metrics": {
+    "works": 635,
+    "citations": 38333,
+    "hIndex": 92,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigrt47ufuqag4xvw57oxiy2jls26zvm5agky3mjomvs3rt7c5swt4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33171
+    },
+    "author": "Fronteiras do Pensamento",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Carlo_Rovelli_no_Fronteiras_do_Pensamento_S%C3%A3o_Paulo_2017_(34781380545).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-2004-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1996-relational-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1995-discreteness-of-area-and-volume-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-2014-covariant-loop-quantum-gravity-an-elementary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1998-loop-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1990-loop-space-representation-of-quantum-general",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1995-spin-networks-and-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-1996-black-hole-entropy-from-loop-quantum"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

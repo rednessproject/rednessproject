@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Grace Lindsay",
+  "social": {
+    "x": "neurograce",
+    "mastodon": "neurograce@mastodon.online"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9904-7471",
+    "wikidata": "Q57066154",
+    "openalex": "A5006191787",
+    "googleScholar": "4kETHY4AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "neuroscientist",
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 60,
+    "citations": 4989,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richards-2019-deep-learning-framework-for-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lindsay-2021-convolutional-neural-networks-as-a-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lindsay-2020-attention-in-psychology-neuroscience-and-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kuchibhotla-2016-parallel-processing-by-cortical-inhibition-enables",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2023-neuroconnectionist-research-programme",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lindsay-2018-how-biological-attention-mechanisms-improve-task"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

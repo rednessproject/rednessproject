@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sequence and characteristics or IS900, an insertion element identified in a human Crohn's disease isolate or Mycobacterium paratuberculosis",
+  "year": 1989,
+  "venue": "Nucleic Acids Research",
+  "doi": "10.1093/nar/17.22.9063",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E P Green"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark L. Tizard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael T. Moss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jamie Louise Thompson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Winterbourne"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 584,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

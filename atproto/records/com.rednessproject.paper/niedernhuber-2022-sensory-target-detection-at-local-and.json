@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory Target Detection at Local and Global Timescales Reveals a Hierarchy of Supramodal Dynamics in the Human Cortex",
+  "year": 2022,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0658-22.2022",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-niedernhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Federico Raimondo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Diego Sitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

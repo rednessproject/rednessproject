@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Blindsight and insight in visuo-spatial neglect",
+  "year": 1988,
+  "venue": "Nature",
+  "doi": "10.1038/336766a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-halligan"
+    }
+  ],
+  "citedByCount": 491,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

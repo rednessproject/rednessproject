@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Practical privacy: the SuLQ framework",
+  "year": 2005,
+  "venue": "ACM SIGACT-SIGMOD-SIGART Symposium on Principles of Database Systems (PODS)",
+  "doi": "10.1145/1065167.1065184",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cynthia Dwork"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank McSherry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kobbi Nissim"
+    }
+  ],
+  "citedByCount": 935,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cosmogenesis",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Swimme describes a creative universe whose evolution toward greater complexity and consciousness is its ultimate aim. Matter inherently gives rise to life, and human awareness is part of the universe's creative process. Consciousness is built into the cosmos, which in turn faces us as we become aware of it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/brian-swimme"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-swimme"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swimme-2022-cosmogenesis-an-unveiling-of-the-expanding"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/swimme-s-cosmogenesis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

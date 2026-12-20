@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effect of disrupting the human magnocellular pathway on global motion perception",
+  "year": 2004,
+  "venue": "Vision Research",
+  "doi": "10.1016/j.visres.2004.06.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan A. Hoag"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deborah Giaschi"
+    }
+  ],
+  "citedByCount": 81,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Depth and deference: When and why we attribute understanding",
+  "year": 2015,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-015-0497-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel A. Wilkenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tania Lombrozo"
+    }
+  ],
+  "citedByCount": 52,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

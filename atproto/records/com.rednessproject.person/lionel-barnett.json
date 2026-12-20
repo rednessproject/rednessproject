@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lionel Barnett",
+  "identifiers": {
+    "orcid": "0000-0003-2329-9351",
+    "openalex": "A5028773395"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 67,
+    "citations": 6812,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2009-granger-causality-and-transfer-entropy-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2013-mvgc-multivariate-granger-causality-toolbox-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2015-granger-causality-analysis-in-neuroscience-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bossomaier-2016-introduction-to-transfer-entropy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2010-multivariate-granger-causality-and-generalized-variance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2015-granger-causality-for-state-space-models",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2012-granger-causality-analysis-of-fmri-bold",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2011-behaviour-of-granger-causality-under-filtering"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

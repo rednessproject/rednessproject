@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spiking Neural Networks for Predictive Coding with a Feedforward Gist Pathway",
+  "year": 2022,
+  "venue": "Conference on Cognitive Computational Neuroscience (CCN)",
+  "doi": "10.32470/ccn.2022.1179-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kwangjun-lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shirin Dora"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jorge F. Mejías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sander M. Bohté"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

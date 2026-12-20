@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Elizabeth Warrington",
+  "title": "Neuropsychologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Warrington"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

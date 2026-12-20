@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+  "year": 2014,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.3115/v1/d14-1179",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyunghyun Cho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bart van Merriënboer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Çağlar Gülçehre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dzmitry Bahdanau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fethi Bougares"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Holger Schwenk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 28220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

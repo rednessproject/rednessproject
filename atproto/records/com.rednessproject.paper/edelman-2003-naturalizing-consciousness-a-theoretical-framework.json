@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Naturalizing consciousness: a theoretical framework",
+  "year": 2003,
+  "doi": "10.1073/pnas.0931349100",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerald-edelman"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

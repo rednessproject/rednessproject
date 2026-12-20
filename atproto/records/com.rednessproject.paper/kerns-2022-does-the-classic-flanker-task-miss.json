@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size.",
+  "year": 2022,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.22.14.4453",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Horan Kerns"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tugral-bek-awrang-zeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy Bennet Wilmer"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

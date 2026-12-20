@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/xueyi-huang",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/subjectivity-lab",
+  "position": 3,
+  "role": "PhD student",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "English semantic feature production norms: An extended database of 4436 concepts",
+  "year": 2019,
+  "venue": "Behavior Research Methods",
+  "doi": "10.3758/s13428-019-01243-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin Michelle Buchanan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. D. Valentine"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    }
+  ],
+  "citedByCount": 109,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

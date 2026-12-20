@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synaesthesia: The Prevalence of Atypical Cross-Modal Experiences",
+  "year": 2006,
+  "venue": "Perception",
+  "doi": "10.1068/p5469",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine M. Mulvenna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noam Sagiv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elias Tsakanikos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah A Witherby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine M. Fraser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 740,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

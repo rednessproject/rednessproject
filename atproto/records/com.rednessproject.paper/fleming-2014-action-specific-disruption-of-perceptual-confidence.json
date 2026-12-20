@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Action-Specific Disruption of Perceptual Confidence",
+  "year": 2014,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797614557697",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoshiaki Ko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Namema Amendi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Ro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 192,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

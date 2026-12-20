@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Champalimaud Research",
+  "kind": "institute",
+  "institution": "Champalimaud Foundation",
+  "institutionRor": [
+    "007rd1x46",
+    "03g001n57"
+  ],
+  "location": "Lisbon, Portugal",
+  "description": {
+    "text": "Partner for data architecture and the data release."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tunneling and Tunneling Switching Dynamics in Phenol and Its Isotopomers from High‐Resolution FTIR Spectroscopy with Synchrotron Radiation",
+  "year": 2012,
+  "venue": "Angewandte Chemie International Edition",
+  "doi": "10.1002/anie.201205990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sieghard Albert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Lerch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-prentner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Qüack"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Phenomenal, Dispositional Account of Belief",
+  "year": 2002,
+  "venue": "Noûs",
+  "doi": "10.1111/1468-0068.00370",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    }
+  ],
+  "citedByCount": 655,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

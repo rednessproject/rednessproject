@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Integrated World Modeling Theory (IWMT) of Consciousness: Combining Integrated Information and Global Neuronal Workspace Theories With the Free Energy Principle and Active Inference Framework; Toward Solving the Hard Problem and Characterizing Agentic Causation",
+  "year": 2020,
+  "venue": "Frontiers in Artificial Intelligence",
+  "doi": "10.3389/frai.2020.00030",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Safron"
+    }
+  ],
+  "citedByCount": 164,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

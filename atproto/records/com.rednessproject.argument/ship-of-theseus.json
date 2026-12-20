@@ -1,0 +1,129 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Ship of Theseus",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Plutarch, Life of Theseus; Thomas Hobbes, 1655",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plutarch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 27,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an entity remains identical after all its components have been replaced."
+  },
+  "scenario": {
+    "text": "The Athenians preserved the ship of Theseus, replacing each plank as it decayed until no original plank remained; Plutarch reports that philosophers disputed whether it was still the same ship. Thomas Hobbes (De Corpore, 1655) added a twist: suppose someone collected the discarded planks and reassembled them into a ship. Which of the two ships is the ship of Theseus?",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 114,
+          "byteEnd": 122
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plutarch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 194,
+          "byteEnd": 207
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Continuity of form and continuity of material give different answers, so it is unclear what makes an object, or a person whose matter is constantly replaced, the same over time."
+  },
+  "responses": [
+    {
+      "text": "Mereological essentialism (Roderick Chisholm, Person and Object, 1976): strictly, an object cannot change its parts; the ship survives only in a 'loose and popular' sense defined by our conventions."
+    },
+    {
+      "text": "Perdurantism (David Lewis 1986; Theodore Sider, Four-Dimensionalism, 2001): objects are extended in time and have temporal parts; the two ships are two four-dimensional objects that may share earlier parts, and 'the same ship' picks out one of them by convention.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 14,
+            "byteEnd": 25
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Sortal-relative continuity (David Wiggins, Sameness and Substance, 1980): identity over time is fixed by the kind of thing in question, and for an artefact like a ship continuity of use and form usually wins over the reassembled planks.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 28,
+            "byteEnd": 41
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Relative identity (Peter Geach, 'Identity', 1967): identity is always relative to a sortal, so the reassembled ship can be the same planks without being the same ship."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/plutarch",
+    "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobbes-1655-de-corpore"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

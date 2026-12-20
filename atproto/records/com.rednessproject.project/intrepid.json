@@ -1,0 +1,387 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "INTREPID",
+  "fullName": "Accelerating research on consciousness: An adversarial collaboration to test contrasting predictions of the Integrated Information Theory and Predictive Processing accounts of consciousness",
+  "url": "https://arc-intrepid.com/",
+  "description": {
+    "text": "INTREPID is a structured adversarial collaboration that pits Integrated Information Theory against two predictive-processing accounts of consciousness, Active Inference and Neurorepresentationalism. The theory leads agreed on three experiments whose outcomes the theories predict differently, and each experiment is replicated in an independent lab. Experiment 1 uses patterned optogenetics in mouse visual cortex to test whether silent neurons contribute to experience. Experiment 2 studies how space is experienced across the retinal blind spot and stroke-related scotomas, and Experiment 3 uses motion-induced blindness with eye tracking and neuroimaging to test whether active looking matters for awareness. The project is coordinated from the University of Amsterdam with partners in the US, UK, Canada, Australia and Germany.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 61,
+          "byteEnd": 90
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 598,
+          "byteEnd": 622
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/motion-induced-blindness"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2022-03",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/active-inference",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/neurorepresentationalism",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing"
+  ],
+  "timeline": [
+    {
+      "date": "2022-02-24",
+      "description": {
+        "text": "University of Amsterdam announces a $3.6M TWCF grant for the three-year INTREPID project, with Pennartz as director and Olcese as co-director.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 42,
+              "byteEnd": 46
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 95,
+              "byteEnd": 103
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 120,
+              "byteEnd": 126
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://sils.uva.nl/content/news/2022/02/grant-pits-major-theories-of-consciousness-against-each-other.html"
+    },
+    {
+      "date": "2022-03-01",
+      "description": {
+        "text": "TWCF grant 0646 period begins ($3,854,199 awarded).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/projects-database/0646"
+    },
+    {
+      "date": "2022-09-16",
+      "description": {
+        "text": "Consortium meeting on San Servolo island, Venice, marking the start of the experimental phase (news item titled 'Second physical meeting'; dated as posted)."
+      },
+      "source": "https://arc-intrepid.com/news/"
+    },
+    {
+      "date": "2022-11-01",
+      "description": {
+        "text": "First physical consortium meeting in Amsterdam: project kickoff, piloting and methodology (date as posted on the news page; it conflicts with the 'second meeting' date above)."
+      },
+      "source": "https://arc-intrepid.com/news/"
+    },
+    {
+      "date": "2023-11-15",
+      "description": {
+        "text": "Corcoran, Hohwy and Friston publish a Bayesian adversarial collaboration framework in Neuron, listed among consortium outputs.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 8
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 10,
+              "byteEnd": 15
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 20,
+              "byteEnd": 27
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arc-intrepid.com/publications/"
+    },
+    {
+      "date": "2024-02-22",
+      "description": {
+        "text": "Preregistration version 2 published on OSF Registries."
+      },
+      "source": "https://doi.org/10.17605/OSF.IO/4RN85"
+    },
+    {
+      "date": "2024-09-16",
+      "description": {
+        "text": "Third physical consortium meeting at Loch Lomond near Glasgow; first results presented."
+      },
+      "source": "https://arc-intrepid.com/news/"
+    },
+    {
+      "date": "2025-02-10",
+      "description": {
+        "text": "TWCF publishes a blog series describing INTREPID and its three experiments.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/integrated-information-theory-iit-and-predictive-processing-accounts-of-consciousness"
+    },
+    {
+      "date": "2025-02-27",
+      "description": {
+        "text": "First Experiment 1 paper (patterned optogenetics, spontaneous activity) published in PLoS One."
+      },
+      "source": "https://doi.org/10.1371/journal.pone.0318863"
+    },
+    {
+      "date": "2025-02-28",
+      "description": {
+        "text": "Original TWCF grant period ends; consortium activity and publications continue afterwards.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 9,
+              "byteEnd": 13
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/projects-database/0646"
+    },
+    {
+      "date": "2025-07-10",
+      "description": {
+        "text": "INTREPID symposium in Crete as an ASSC satellite event, presenting current results, with David Chalmers, Anil Seth and Lucia Melloni.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 34,
+              "byteEnd": 38
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 89,
+              "byteEnd": 103
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 105,
+              "byteEnd": 114
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 119,
+              "byteEnd": 132
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arc-intrepid.com/news/"
+    },
+    {
+      "date": "2025-09",
+      "description": {
+        "text": "Adversarial collaborative review of IIT and predictive processing posted to arXiv.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 36,
+              "byteEnd": 39
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.48550/arXiv.2509.00555"
+    },
+    {
+      "date": "2025-12",
+      "description": {
+        "text": "Experiment 3 paper 'The role of active inference in conscious awareness' published in PLoS One.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 20,
+              "byteEnd": 71
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2025-role-of-active-inference-in-conscious"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1371/journal.pone.0328836"
+    },
+    {
+      "date": "2026-01-29",
+      "description": {
+        "text": "Experiment 2a protocol on spatial experience across the blind spot published in PLoS One."
+      },
+      "source": "https://doi.org/10.1371/journal.pone.0340593"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abbatecola-2026-protocol-for-investigating-the-warping-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2025-role-of-active-inference-in-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-protocol-for-synthesizing-implanting-and-using",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-polymeric-pdms-based-large-scale-skull",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2025-predictive-processing-neurorepresentationalism-and-the-trouble",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2025-integrated-information-and-predictive-processing-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2024-on-the-minimal-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/storm-2024-integrative-multiscale-view-on-neural-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olcese-2024-accelerating-research-on-consciousness-an-adversarial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2023-accelerating-scientific-progress-through-bayesian-adversarial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

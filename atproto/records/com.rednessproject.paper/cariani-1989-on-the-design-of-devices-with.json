@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the design of devices with emergent semantic functions",
+  "year": 1989,
+  "openalex": "W189181490",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Cariani"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 104,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

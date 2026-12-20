@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophy of Physics: Quantum Theory",
+  "year": 2019,
+  "venue": "CERN Document Server (European Organization for Nuclear Research)",
+  "openalex": "W2886683360",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+    }
+  ],
+  "citedByCount": 161,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

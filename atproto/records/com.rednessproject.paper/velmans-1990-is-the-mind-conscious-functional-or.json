@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is the mind conscious, functional, or both?",
+  "year": 1990,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00080626",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+    }
+  ],
+  "citedByCount": 110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

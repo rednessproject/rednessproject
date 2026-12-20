@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Noninvasive Brain-Actuated Control of a Mobile Robot by Human EEG",
+  "year": 2004,
+  "venue": "IEEE Transactions on Biomedical Engineering",
+  "doi": "10.1109/tbme.2004.827086",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "José del R. Millán"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frédéric Renkens B"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josep Mouriño"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    }
+  ],
+  "citedByCount": 856,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

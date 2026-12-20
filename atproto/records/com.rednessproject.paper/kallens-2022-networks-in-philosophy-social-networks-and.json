@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Networks in philosophy: Social networks and employment in academic philosophy",
+  "year": 2022,
+  "venue": "Metaphilosophy",
+  "doi": "10.1111/meta.12591",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pablo Contreras Kallens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Hicks"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carolyn-dicey-jennings"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

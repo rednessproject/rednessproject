@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neuroanatomy of asomatognosia and somatoparaphrenia",
+  "year": 2009,
+  "venue": "Journal of Neurology Neurosurgery & Psychiatry",
+  "doi": "10.1136/jnnp.2009.188946",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annalena Venneri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Maria Simone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yan Fan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

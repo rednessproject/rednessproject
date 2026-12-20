@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit and explicit learning: Individual differences and IQ.",
+  "year": 1991,
+  "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+  "doi": "10.1037/0278-7393.17.5.888",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Faye F. Walkenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth Hernstadt"
+    }
+  ],
+  "citedByCount": 477,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

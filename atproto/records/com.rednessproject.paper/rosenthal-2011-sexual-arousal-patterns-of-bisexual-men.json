@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sexual arousal patterns of bisexual men revisited",
+  "year": 2011,
+  "venue": "Biological Psychology",
+  "doi": "10.1016/j.biopsycho.2011.06.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allen M. Rosenthal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Sylva"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Michael Bailey"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

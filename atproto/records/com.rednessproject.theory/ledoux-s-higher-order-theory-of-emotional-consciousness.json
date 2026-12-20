@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher-Order Theory of Emotional Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Joseph LeDoux applies higher-order representationalism to emotion, holding that conscious feelings arise from brain mechanisms not fundamentally different from those behind conscious perception. Emotional experience occurs when cortical systems re-represent lower-order inputs together with self-related content. Fear and other emotions therefore require more than subcortical reactions; they need higher-order self-modelling.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2017-higher-order-theory-of-emotional-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-deep-history-of-ourselves-the-four",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-four-realms-of-existence-a-new"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ledoux-s-higher-order-theory-of-emotional-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

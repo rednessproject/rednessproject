@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Essa Yacoub",
+  "institution": "University of Minnesota Medical School",
+  "identifiers": {
+    "orcid": "0009-0000-1007-9056",
+    "openalex": "A5034283066",
+    "googleScholar": "i2yK988AAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Minnesota (umn.edu verified); MRI methods, Human Connectome Project"
+  },
+  "external": {
+    "institution": "University of Minnesota"
+  },
+  "metrics": {
+    "works": 271,
+    "citations": 46386,
+    "hIndex": 81,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/essen-2013-wu-minn-human-connectome-project-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glasser-2016-multi-modal-parcellation-of-human-cerebral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/essen-2012-human-connectome-project-a-data-acquisition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2016-multimodal-population-brain-imaging-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moeller-2010-multiband-multislice-ge-epi-at-7",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smith-2013-resting-state-fmri-in-the-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/griffanti-2014-ica-based-artefact-removal-and-accelerated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2010-multiplexed-echo-planar-imaging-for-sub"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

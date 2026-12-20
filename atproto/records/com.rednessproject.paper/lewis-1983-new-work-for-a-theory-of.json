@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "New work for a theory of universals",
+  "year": 1983,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048408312341131",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+    }
+  ],
+  "citedByCount": 3460,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

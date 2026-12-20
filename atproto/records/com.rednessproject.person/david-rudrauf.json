@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Rudrauf",
+  "identifiers": {
+    "orcid": "0000-0002-9621-1800",
+    "openalex": "A5071051159"
+  },
+  "external": {
+    "institution": "Université Paris-Saclay"
+  },
+  "metrics": {
+    "works": 114,
+    "citations": 9461,
+    "hIndex": 41,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/naqvi-2007-damage-to-the-insula-disrupts-addiction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glascher-2012-lesion-mapping-of-cognitive-control-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalsa-2009-pathways-of-interoceptive-awareness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/upadhyay-2010-alterations-in-brain-structure-and-functional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lachaux-2002-estimating-the-time-course-of-coherence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lachaux-2003-intracranial-eeg-and-human-brain-mapping",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalsa-2008-interoceptive-awareness-in-experienced-meditators",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/glascher-2010-distributed-neural-system-for-general-intelligence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

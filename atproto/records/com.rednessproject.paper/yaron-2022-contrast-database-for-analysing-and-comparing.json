@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The ConTraSt database for analysing and comparing empirical studies of consciousness theories",
+  "year": 2022,
+  "venue": "Nature Human Behaviour 6:593-604",
+  "doi": "10.1038/s41562-021-01284-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    }
+  ],
+  "citedByCount": 203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

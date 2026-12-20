@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Natural language and natural selection",
+  "year": 1990,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00081061",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Bloom"
+    }
+  ],
+  "citedByCount": 2725,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

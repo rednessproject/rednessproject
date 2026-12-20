@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Superpixel-Guided Discriminative Low-Rank Representation of Hyperspectral Images for Classification",
+  "year": 2021,
+  "venue": "IEEE Transactions on Image Processing",
+  "doi": "10.1109/tip.2021.3120675",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Junhui Hou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuheng Jia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaohui Mei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qian Du"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

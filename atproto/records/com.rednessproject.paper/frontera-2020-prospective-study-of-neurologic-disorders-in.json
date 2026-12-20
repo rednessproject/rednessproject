@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Prospective Study of Neurologic Disorders in Hospitalized Patients With COVID-19 in New York City",
+  "year": 2020,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.0000000000010979",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer Ann Frontera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sakinah B. Sabadia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca Lalchan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Taolin Fang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brent Flusty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricio Millar Vernetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 313,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

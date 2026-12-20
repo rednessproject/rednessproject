@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is my “red” your “red”?: Evaluating structural correspondences between color similarity judgments using unsupervised alignment",
+  "year": 2025,
+  "venue": "iScience",
+  "doi": "10.1016/j.isci.2025.112029",
+  "openalex": "W4407596779",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Genji Kawakita"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ariel Zeleznikow-Johnston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ken Takeda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi"
+    }
+  ],
+  "citedByCount": 73,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

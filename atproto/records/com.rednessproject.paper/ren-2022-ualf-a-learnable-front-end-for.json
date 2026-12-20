@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "UALF: A learnable front-end for intelligent underwater acoustic classification system",
+  "year": 2022,
+  "venue": "Ocean Engineering",
+  "doi": "10.1016/j.oceaneng.2022.112394",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiawei Ren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuan Xie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaowei Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

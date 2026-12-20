@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Trevor Hewitt",
+  "institution": "University of Sussex",
+  "account": "did:plc:zklhnylpmgwmzafy2uq3zb7a",
+  "social": {
+    "bluesky": "trevvybrainzz.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8961-1347",
+    "openalex": "A5039000503"
+  },
+  "external": {
+    "institution": "University of Sussex",
+    "website": "http://trevorhewitt.com"
+  },
+  "metrics": {
+    "works": 12,
+    "citations": 46,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amaya-2023-effect-of-frequency-and-rhythmicity-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hewitt-2025-stroboscopically-induced-visual-hallucinations-historical-phenomenol",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grove-2026-large-scale-computer-vision-mapping-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwartzman-2026-stroboscopic-light-stimulation-safety-within-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hewitt-2026-measuring-the-contents-of-hallucinations-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hewitt-2026-image-recreation-methods-enable-quantitative-characterization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ma-2026-attribution-of-consciousness-and-moral-status",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hewitt-2026-electronic-supplementary-materials-for-the-6"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

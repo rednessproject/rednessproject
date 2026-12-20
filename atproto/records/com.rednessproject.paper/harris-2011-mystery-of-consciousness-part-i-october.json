@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The mystery of consciousness. Part I, October 11, 2011; Part II, October 19, 2011",
+  "year": 2011,
+  "url": "https://www.samharris.org/blog/the-mystery-of-consciousness",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

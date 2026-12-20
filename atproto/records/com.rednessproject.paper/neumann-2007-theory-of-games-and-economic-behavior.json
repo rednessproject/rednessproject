@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory of Games and Economic Behavior (60th Anniversary Commemorative Edition)",
+  "year": 2007,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.1515/9781400829460",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oskar Morgenstern"
+    }
+  ],
+  "citedByCount": 1579,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

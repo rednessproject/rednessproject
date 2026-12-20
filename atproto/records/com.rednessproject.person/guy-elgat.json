@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Guy Elgat",
+  "identifiers": {
+    "orcid": "0000-0002-0650-8070",
+    "openalex": "A5085670247"
+  },
+  "external": {
+    "institution": "Northwestern University"
+  },
+  "metrics": {
+    "works": 40,
+    "citations": 108,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2017-nietzsches-psychology-of-ressentiment-revenge-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2016-amor-fati-as-practice-how-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2016-how-smart-and-just-is-ressentiment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2015-slave-revolt-deflated-self-deception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2013-nietzsches-critique-of-pure-altruism-developing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2021-being-guilty-freedom-responsibility-and-conscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2020-heidegger-on-guilt-reconstructing-the-transcendental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elgat-2018-aphorisms-and-fragments"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

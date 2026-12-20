@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Modal Nature of Structures in Ontic Structural Realism",
+  "year": 2009,
+  "venue": "International Studies in the Philosophy of Science",
+  "doi": "10.1080/02698590903006917",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld"
+    }
+  ],
+  "citedByCount": 132,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

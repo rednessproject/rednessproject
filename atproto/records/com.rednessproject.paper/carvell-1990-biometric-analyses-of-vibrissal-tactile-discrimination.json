@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Biometric analyses of vibrissal tactile discrimination in the rat",
+  "year": 1990,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.10-08-02638.1990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George E. Carvell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    }
+  ],
+  "citedByCount": 895,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

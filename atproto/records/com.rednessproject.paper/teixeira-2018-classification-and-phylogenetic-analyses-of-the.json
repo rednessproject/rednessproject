@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Classification and phylogenetic analyses of the Arabidopsis and tomato G-type lectin receptor kinases",
+  "year": 2018,
+  "venue": "BMC Genomics",
+  "doi": "10.1186/s12864-018-4606-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcella Teixeira"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex C. Rajewski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiangman He"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/olenka-graham-castaneda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy Litt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isgouhi Kaloshian"
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

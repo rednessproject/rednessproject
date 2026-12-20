@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Modified Predicate Theory of Proper Names",
+  "year": 2010,
+  "venue": "Palgrave Macmillan UK eBooks",
+  "doi": "10.1057/9780230248588_11",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

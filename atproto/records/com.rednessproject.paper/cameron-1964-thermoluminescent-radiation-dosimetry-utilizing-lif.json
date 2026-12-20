@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thermoluminescent Radiation Dosimetry Utilizing LiF",
+  "year": 1964,
+  "venue": "Health Physics",
+  "doi": "10.1097/00004032-196401000-00003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John R. Cameron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gordon N. Kenney"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Buch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger W. Bland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roderick Grant"
+    }
+  ],
+  "citedByCount": 180,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

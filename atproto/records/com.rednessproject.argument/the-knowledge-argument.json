@@ -1,0 +1,235 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Knowledge Argument",
+  "kind": "argument",
+  "origin": {
+    "text": "Frank Jackson, 1982; earlier forms in C. D. Broad (1925) and Thomas Nagel (1974)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 38,
+          "byteEnd": 49
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 61,
+          "byteEnd": 73
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether there are truths about consciousness that cannot be deduced from the complete physical truth."
+  },
+  "scenario": {
+    "text": "Frank Jackson (1982, 1986) gave the argument through Mary's Room: a scientist who knows every physical fact about colour vision learns something when she first sees red. David Chalmers (2003) states it in general form. (1) There are truths about consciousness that are not deducible from the physical truths. (2) If there are such truths, materialism is false. (3) So materialism is false. What Is It Like to Be a Bat? makes the same point from the other side: no amount of physical knowledge about echolocation tells us what it is like for the bat.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 53,
+          "byteEnd": 64
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 170,
+          "byteEnd": 184
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 390,
+          "byteEnd": 417
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/what-is-it-like-to-be-a-bat"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Complete physical knowledge leaves out what experiences are like, so there are truths that are not physical, and materialism is false."
+  },
+  "responses": [
+    {
+      "text": "Ability hypothesis (Laurence Nemirow 1980; David Lewis 1988): what Mary gains is know-how, the abilities to recognise, remember and imagine red, not knowledge of a new truth, so premise 1 fails.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 43,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Acquaintance hypothesis (Earl Conee 1994): Mary becomes acquainted with a property she already knew about, and acquaintance is not knowledge of a truth."
+    },
+    {
+      "text": "Old fact, new guise (Brian Loar 1990; Michael Tye 1995; David Papineau 2002): Mary comes to know an old physical fact under a new phenomenal concept. What she cannot deduce is a new way of thinking about a physical property, so premise 2 fails. This is the type-B response.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 38,
+            "byteEnd": 49
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 56,
+            "byteEnd": 70
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Equivocation (Paul Churchland 1985): Mary knew all the facts by description but not by acquaintance, so the argument shows a difference in how facts are known, not a difference in the facts."
+    },
+    {
+      "text": "Mary would learn nothing (Daniel Dennett 1991): if she really knew all the physical facts she could work out what red looks like, so the intuition comes from failing to imagine complete physical knowledge.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 26,
+            "byteEnd": 40
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Jackson's own reversal (Frank Jackson 1998, 2003): Jackson came to hold that experience is representational and that the intuition is mistaken, so Mary learns nothing beyond the physical.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 7
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 24,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 51,
+            "byteEnd": 58
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: some truths about experience cannot be deduced from the complete physical truth, so physical knowledge is incomplete."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson",
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1982-epiphenomenal-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1986-what-mary-didnt-know",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2003-consciousness-and-its-place-in-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1974-what-is-it-like-to-be"
+  ],
+  "createdAt": "2026-12-20T00:00:00.000Z"
+}

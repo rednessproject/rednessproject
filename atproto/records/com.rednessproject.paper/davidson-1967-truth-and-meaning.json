@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Truth and meaning",
+  "year": 1967,
+  "venue": "Synthese",
+  "doi": "10.1007/bf00485035",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson"
+    }
+  ],
+  "citedByCount": 1436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

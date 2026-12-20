@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Conscious Universe: Parts and Wholes in Physical Reality",
+  "year": 2000,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Kafatos, R. Nadeau"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

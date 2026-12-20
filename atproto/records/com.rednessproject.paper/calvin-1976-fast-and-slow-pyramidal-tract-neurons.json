@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fast and slow pyramidal tract neurons: an intracellular analysis of their contrasting repetitive firing properties in the cat",
+  "year": 1976,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.1976.39.2.420",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George W. Sypert"
+    }
+  ],
+  "citedByCount": 157,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

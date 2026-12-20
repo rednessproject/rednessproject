@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adam Frank",
+  "social": {
+    "x": "AdamFrank4"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4948-7820",
+    "wikidata": "Q4679069",
+    "openalex": "A5011035455",
+    "googleScholar": "71Z6Q98AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adam_Frank"
+  },
+  "external": {
+    "description": "American physicist, astronomer and writer (born 1962)",
+    "institution": "University of Rochester",
+    "website": "http://www.adamfrankscience.com/"
+  },
+  "metrics": {
+    "works": 514,
+    "citations": 12483,
+    "hIndex": 63,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/balick-2002-shapes-and-shaping-of-planetary-nebulae",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ryu-1998-divergence-free-upwind-code-for-multidimensional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albertazzi-2014-laboratory-formation-of-a-scaled-protostellar",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bagnoud-2009-commissioning-and-early-experiments-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lebedev-2002-laboratory-astrophysics-and-collimated-stellar-outflows",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frank-2014-jets-and-outflows-from-star-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frank-2024-blind-spot-why-science-cannot-ignore",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackman-2001-dynamos-in-asymptotic-giant-branch-stars"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

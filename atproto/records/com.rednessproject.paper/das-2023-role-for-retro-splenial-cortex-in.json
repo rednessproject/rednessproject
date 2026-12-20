@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A role for retro-splenial cortex in the task-related P3 network",
+  "year": 2023,
+  "venue": "Clinical Neurophysiology",
+  "doi": "10.1016/j.clinph.2023.11.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/diptyajit-das"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marnie Evelyn Shaw"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matti Hämäläinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew R. Dykstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Doll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Gutschalk"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

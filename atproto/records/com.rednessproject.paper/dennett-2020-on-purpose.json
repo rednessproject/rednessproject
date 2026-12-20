@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Purpose",
+  "year": 2020,
+  "url": "https://www.collate.org/discover/letters_to_someone",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Rosenberg, Daniel Dennett"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

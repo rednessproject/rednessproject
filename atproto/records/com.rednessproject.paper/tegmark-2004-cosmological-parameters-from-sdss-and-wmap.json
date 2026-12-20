@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cosmological parameters from SDSS and WMAP",
+  "year": 2004,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.69.103501",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Strauss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Rogers Blanton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevork N. Abazajian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Dodelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Håvard Bunes Sandvik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4264,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The EU-AIMS Longitudinal European Autism Project (LEAP): clinical characterisation",
+  "year": 2017,
+  "venue": "Molecular Autism",
+  "doi": "10.1186/s13229-017-0145-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Charman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eva Loth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julian Tillmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daisy Crawley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Wooldridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Goyard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 197,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

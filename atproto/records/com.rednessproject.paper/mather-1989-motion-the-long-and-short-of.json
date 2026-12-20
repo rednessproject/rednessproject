@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motion: The long and short of it",
+  "year": 1989,
+  "venue": "Spatial Vision",
+  "doi": "10.1163/156856889x00077",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George W Mather"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    }
+  ],
+  "citedByCount": 690,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

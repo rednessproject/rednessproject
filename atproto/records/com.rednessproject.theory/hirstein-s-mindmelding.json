@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mindmelding",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "William Hirstein argues that the assumed privacy of experience, the idea that no one can ever have another person's conscious states, has pushed thinkers toward dualism, panpsychism, eliminativism or claims that the problem cannot be solved. He proposes that \"mindmelding\", linking one brain's control network to another's sensory processing, could in principle let experiences be shared, and that this would show consciousness can be explained physically.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2012-mindmelding-consciousness-neuroscience-and-the-minds"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hirstein-s-mindmelding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

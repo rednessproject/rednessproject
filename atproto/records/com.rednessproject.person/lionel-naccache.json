@@ -1,0 +1,89 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lionel Naccache",
+  "title": "Theory Leader (GNWT)",
+  "institution": "Paris Brain Institute, Sorbonne University",
+  "bio": {
+    "text": "Neurologist and co-developer of Global Neuronal Workspace theory. Theory leader for GNWT in Primates & Mice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 32,
+          "byteEnd": 64
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 84,
+          "byteEnd": 88
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 92,
+          "byteEnd": 107
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2874-1009",
+    "wikidata": "Q3241917",
+    "openalex": "A5010339174",
+    "googleScholar": "yfXow7cAAAAJ",
+    "googleScholarSource": "web search (high confidence): Sorbonne University, APHP, INSERM, ICM; cognitive neuroscience of consciousness",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Naccache"
+  },
+  "external": {
+    "description": "French neurologist & scholar",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 406,
+    "citations": 26794,
+    "hIndex": 72,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibu4tg67t6wqb7anbo6s4gp7uf75naabvwztbcyipnrhl6qrpmemy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 40964
+    },
+    "author": "Photo Claude TRUONG-NGOC",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lionel_Naccache_par_Claude_Truong-Ngoc_janvier_2014.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2006-conscious-preconscious-and-subliminal-processing-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cohen-2000-visual-word-form-area-spatial-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2001-cerebral-mechanisms-of-word-masking-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-1998-imaging-unconscious-semantic-priming",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kondziella-2020-european-academy-of-neurology-guideline-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bekinschtein-2009-neural-signature-of-the-conscious-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sitt-2014-large-scale-screening-of-neural-signatures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wacongne-2011-evidence-for-a-hierarchy-of-predictions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A theta rhythm in macaque visual cortex and its attentional modulation",
+  "year": 2018,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1719433115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Georgios Spyropoulos"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Fries"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Single neurons in prefrontal cortex encode abstract rules",
+  "year": 2001,
+  "venue": "Nature",
+  "doi": "10.1038/35082081",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joni D. Wallis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathleen C. Anderson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    }
+  ],
+  "citedByCount": 1220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

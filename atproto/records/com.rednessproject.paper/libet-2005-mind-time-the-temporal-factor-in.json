@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind Time: The Temporal Factor in Consciousness",
+  "year": 2005,
+  "venue": "Harvard University Press eBooks",
+  "doi": "10.4159/9780674040168",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    }
+  ],
+  "citedByCount": 629,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

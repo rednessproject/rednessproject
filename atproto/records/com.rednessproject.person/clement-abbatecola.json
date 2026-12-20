@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Clement Abbatecola",
+  "institution": "University of Glasgow",
+  "identifiers": {
+    "orcid": "0000-0003-2120-0856",
+    "openalex": "A5031288807"
+  },
+  "external": {
+    "institution": "Queen Elizabeth University Hospital"
+  },
+  "metrics": {
+    "works": 23,
+    "citations": 175,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergmann-2024-cortical-depth-profiles-in-primary-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cruz-2024-decoding-sound-content-in-the-early",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gerardin-2018-neural-circuits-for-long-range-color",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muckli-2023-cortical-microcircuitry-of-predictions-and-context",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abbatecola-2021-role-of-unimodal-feedback-pathways-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petro-2023-spatial-precision-of-contextual-feedback-signals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/li-2021-numerosity-perception-in-peripheral-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2024-retinotopic-biases-in-contextual-feedback-signals"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

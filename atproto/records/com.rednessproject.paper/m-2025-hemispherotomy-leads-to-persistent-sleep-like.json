@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hemispherotomy leads to persistent sleep-like slow waves in the isolated cortex of awake humans",
+  "year": 2025,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3003060",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colombo MA, Favaro J, Mikulan E, Pigorini A, Zauli FM, Sartori I, d'Orio P, Castana L, Toldo I, Sartori S, Sarasso S, Bayne T, Seth AK, Massimini M"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/vasili-marshev",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 11,
+  "role": "postdoc (with Jan Brascamp)",
+  "section": "FOHO-HO",
+  "institution": "Michigan State University",
+  "source": "https://www.arc-foho.org/foho-ho",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

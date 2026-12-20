@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deep Learning",
+  "year": 2016,
+  "venue": "The MIT Press eBooks",
+  "openalex": "W2557283755",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Goodfellow"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaron C. Courville"
+    }
+  ],
+  "citedByCount": 22044,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

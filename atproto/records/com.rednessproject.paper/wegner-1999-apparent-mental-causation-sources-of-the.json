@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Apparent mental causation: Sources of the experience of will",
+  "year": 1999,
+  "venue": "American Psychologist",
+  "doi": "10.1037/0003-066x.54.7.480",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-wegner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thalia Wheatley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

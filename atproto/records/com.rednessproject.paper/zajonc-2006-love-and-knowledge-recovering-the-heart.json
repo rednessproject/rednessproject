@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Love and Knowledge: Recovering the Heart of Learning through Contemplation",
+  "year": 2006,
+  "venue": "Teachers College Record The Voice of Scholarship in Education",
+  "doi": "10.1177/016146810610800907",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc"
+    }
+  ],
+  "citedByCount": 176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

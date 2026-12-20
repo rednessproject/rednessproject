@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind and cognition : a reader",
+  "year": 1990,
+  "venue": "Blackwell Publishing Ltd eBooks",
+  "openalex": "W590227592",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+    }
+  ],
+  "citedByCount": 290,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

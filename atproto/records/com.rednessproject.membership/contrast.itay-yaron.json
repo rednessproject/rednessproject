@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 1,
+  "role": "creator of the database; first author; website manager; steering committee",
+  "section": "Mudrik Lab",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "joined": "2021",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

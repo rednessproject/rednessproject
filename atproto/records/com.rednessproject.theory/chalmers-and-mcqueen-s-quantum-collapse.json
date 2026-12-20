@@ -1,0 +1,65 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Collapse",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "David Chalmers and Kelvin McQueen link two hard problems, what underlies quantum mechanics and how mind relates to body. They explore the idea that consciousness triggers wave function collapse, combining Integrated Information Theory with collapse dynamics so that conscious states correspond to collapse events. Collapse is treated as a causal gap through which consciousness could affect the physical world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 205,
+          "byteEnd": 234
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2003-consciousness-and-its-place-in-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2022-consciousness-and-the-collapse-of-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chalmers-and-mcqueen-s-quantum-collapse"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

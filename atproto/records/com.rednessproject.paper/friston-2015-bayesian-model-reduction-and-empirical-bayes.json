@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Bayesian model reduction and empirical Bayes for group (DCM) studies",
+  "year": 2015,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2015.11.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladimir Litvak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ashwini Oswal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adeel-razi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Klaas Enno Stephan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernadette C.M. van Wijk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 628,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

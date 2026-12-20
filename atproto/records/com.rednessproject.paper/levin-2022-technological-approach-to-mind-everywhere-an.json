@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds",
+  "year": 2022,
+  "doi": "10.3389/fnsys.2022.768201",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

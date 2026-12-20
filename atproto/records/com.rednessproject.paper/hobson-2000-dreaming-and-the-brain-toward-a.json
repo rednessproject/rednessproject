@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dreaming and the brain: Toward a cognitive neuroscience of conscious states",
+  "year": 2000,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00003976",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward Franz Pace-Schott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Stickgold"
+    }
+  ],
+  "citedByCount": 1125,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Depersonalization",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Dissociation between ordinary perceptual contents and the experienced sense of self."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "tests",
+      "claim": "The sense of being a self can be disrupted while ordinary perception continues, so selfhood and experience come apart."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

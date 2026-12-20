@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Catalyzing next-generation Artificial Intelligence through NeuroAI",
+  "year": 2023,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-023-37180-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony M. Zador"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Sean Escola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Blake A. Richards"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bence P. Ölveczky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kwabena A. Boahen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 535,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

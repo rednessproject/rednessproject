@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Collective Description of Electron Interactions. I. Magnetic Interactions",
+  "year": 1951,
+  "venue": "Physical Review",
+  "doi": "10.1103/physrev.82.625",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Pines"
+    }
+  ],
+  "citedByCount": 970,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

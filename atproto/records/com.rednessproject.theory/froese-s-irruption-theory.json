@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Irruption Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Tom Froese's Irruption Theory treats subjective experience as causally effective but not reducible in thermodynamic terms, a black box that makes measurable differences in the living body. Mind interacts with matter through particular entropy exchanges: intentions irrupt into bodily dynamics as deviations that start actions, and experience absorbs physiological variation into perceptual awareness, so subjective states are not epiphenomenal.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/froese-s-irruption-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

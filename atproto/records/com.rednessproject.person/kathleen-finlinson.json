@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kathleen Finlinson",
+  "identifiers": {
+    "openalex": "A5020670425"
+  },
+  "external": {
+    "institution": "University of Colorado Boulder"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 417,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finlinson-2020-optimal-control-of-excitable-systems-near",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finlinson-2014-volume-bound-for-montesinos-links"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

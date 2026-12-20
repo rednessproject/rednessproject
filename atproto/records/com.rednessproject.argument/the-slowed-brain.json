@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Slowed Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "If all cognitive processes operate a million times slower, does consciousness remain qualitatively identical?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/temporal-transformation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

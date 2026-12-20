@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Umberto Olcese",
+  "title": "INTREPID project co-director and Experiment 1 lead",
+  "institution": "University of Amsterdam",
+  "bio": {
+    "text": "Neuroscientist at the University of Amsterdam who leads INTREPID's mouse optogenetics experiment on whether inactive neurons contribute to perception.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 56,
+          "byteEnd": 64
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6968-2503",
+    "wikidata": "Q29997882",
+    "openalex": "A5082899920",
+    "googleScholar": "9p78ZSkAAAAJ",
+    "googleScholarSource": "web search (high confidence): Associate professor, University of Amsterdam; neuroscience (sleep, multisensory cortex)"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 93,
+    "citations": 4098,
+    "hIndex": 24,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vyazovskiy-2011-local-sleep-in-awake-rats",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vyazovskiy-2009-cortical-firing-and-sleep-homeostasis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/iurilli-2012-sound-driven-synaptic-inhibition-in-primary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petrini-2014-synaptic-recruitment-of-gephyrin-regulates-surface",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olcese-2013-cellular-and-synaptic-architecture-of-multisensory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leemburg-2010-sleep-homeostasis-in-the-rat-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/storm-2017-consciousness-regained-disentangling-mechanisms-brain-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olcese-2010-sleep-and-synaptic-renormalization-a-computational"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

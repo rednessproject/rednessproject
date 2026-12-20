@@ -1,0 +1,225 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "CIFAR Brain, Mind & Consciousness",
+  "fullName": "CIFAR Brain, Mind & Consciousness program",
+  "url": "https://cifar.ca/research-programs/brain-mind-consciousness/",
+  "description": {
+    "text": "Brain, Mind & Consciousness is a research program of the Canadian Institute for Advanced Research (CIFAR) that brings together neuroscientists, philosophers and psychologists to study the origins and mechanisms of consciousness. CIFAR lists the program as founded in 2014 and renewed in 2020. It is co-directed by Tim Bayne, Liad Mudrik and Anil Seth, with fellows including Axel Cleeremans, Stephen Fleming, Marcello Massimini, Lucia Melloni, Adrian Owen and Megan Peters, and advisors including Stanislas Dehaene and Melvyn Goodale (advisory committee chair). CIFAR highlights the ConTraSt database among the program's outputs and acknowledges CIFAR funding on the UnconTrust database paper.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 314,
+          "byteEnd": 323
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 325,
+          "byteEnd": 336
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 341,
+          "byteEnd": 350
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 375,
+          "byteEnd": 390
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 392,
+          "byteEnd": 407
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 409,
+          "byteEnd": 427
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 429,
+          "byteEnd": 442
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 444,
+          "byteEnd": 455
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrian-owen"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 460,
+          "byteEnd": 472
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 497,
+          "byteEnd": 514
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 519,
+          "byteEnd": 533
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/melvyn-goodale"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 583,
+          "byteEnd": 591
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 667,
+          "byteEnd": 677
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Canadian Institute for Advanced Research (CIFAR)"
+  },
+  "program": {
+    "text": "CIFAR Global Research Programs"
+  },
+  "start": "2014",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2014",
+      "description": {
+        "text": "Program founded (per CIFAR program page)."
+      },
+      "source": "https://cifar.ca/research-programs/brain-mind-consciousness/"
+    },
+    {
+      "date": "2020",
+      "description": {
+        "text": "Program renewed (per CIFAR program page)."
+      },
+      "source": "https://cifar.ca/research-programs/brain-mind-consciousness/"
+    },
+    {
+      "date": "2025-01-27",
+      "description": {
+        "text": "UnconTrust database paper published, acknowledging CIFAR funding (CF-0431 - CP24-072) to the Mudrik lab.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 10
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 93,
+              "byteEnd": 99
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://europepmc.org/article/PMC/PMC11772575"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

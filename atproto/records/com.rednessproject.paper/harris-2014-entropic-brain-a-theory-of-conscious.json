@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The entropic brain: a theory of conscious states informed by neuroimaging research with psychedelic drugs",
+  "year": 2014,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2014.00020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin Lester Carhart-Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Leech"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter John Hellyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amanda Feilding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Enzo Tagliazucchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1556,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

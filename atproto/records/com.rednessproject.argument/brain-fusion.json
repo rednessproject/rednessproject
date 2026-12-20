@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain Fusion",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "If two conscious brains become increasingly interconnected, do their consciousnesses eventually merge?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

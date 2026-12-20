@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jacques Derrida",
+  "identifiers": {
+    "wikidata": "Q130631",
+    "googleScholar": "0A_lO2UAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jacques_Derrida"
+  },
+  "external": {
+    "description": "French philosopher (1930–2004)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreia6ty4etcr43juwrnrwhbskdsstnaz7jtxc45thxrln5rffr2j7km"
+      },
+      "mimeType": "image/jpeg",
+      "size": 261660
+    },
+    "author": "Auto-épreuve",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Derrida_EHESS_(cropped).png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

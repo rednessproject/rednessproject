@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Transparency Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Transparency theory argues that sensory experience represents external objects and their apparent properties and has no further properties that would trouble materialism. We see through perceptual states to the objects, and the properties we notice belong to those objects. If experience had additional mental features, introspection would reveal them, but it shows only features of the world."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/transparency-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

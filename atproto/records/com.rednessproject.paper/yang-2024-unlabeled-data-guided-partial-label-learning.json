@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unlabeled Data Guided Partial Label Learning for Hyperspectral Image Classification",
+  "year": 2024,
+  "venue": "IEEE Geoscience and Remote Sensing Letters",
+  "doi": "10.1109/lgrs.2024.3367114",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuheng Jia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yao Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xin Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danfeng Hong"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

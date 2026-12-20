@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-haun",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/wisconsin-institute-for-sleep-and-consciousness",
+  "position": 9,
+  "role": "research faculty",
+  "source": "https://sleep-and-consciousness.wisc.edu/?p=60",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

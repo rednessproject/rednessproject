@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distinct neural representations of different linguistic components following sign language learning",
+  "year": 2025,
+  "venue": "Communications Biology",
+  "doi": "10.1038/s42003-025-07793-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yael Coldham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neta Haluts"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eden-elbaz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Ben-David"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nell Racabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shachar Gal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

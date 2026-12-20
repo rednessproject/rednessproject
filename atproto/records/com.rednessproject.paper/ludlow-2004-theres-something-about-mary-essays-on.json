@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "There's something about Mary : essays on phenomenal consciousness and Frank Jackson's knowledge argument",
+  "year": 2004,
+  "openalex": "W1562772747",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Ludlow"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

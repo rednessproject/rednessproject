@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Jets and Outflows from Star to Cloud: Observations Confront Theory",
+  "year": 2014,
+  "venue": "University of Arizona Press eBooks",
+  "doi": "10.2458/azu_uapress_9780816531240-ch020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. P. Ray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Cabrit"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick M. Hartigan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Héctor G. Arce"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Bacciotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 211,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

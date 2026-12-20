@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "QNLP in Practice: Running Compositional Models of Meaning on a Quantum Computer",
+  "year": 2023,
+  "venue": "Journal of Artificial Intelligence Research",
+  "doi": "10.1613/jair.1.14329",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robin-lorenz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Pearson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Konstantinos Meichanetzidis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dimitri Kartsaklis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bob Coecke"
+    }
+  ],
+  "citedByCount": 225,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

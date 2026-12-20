@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human Nature: The Categorial Framework",
+  "year": 2007,
+  "venue": "Wiley eBooks",
+  "doi": "10.1002/9780470692165",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    }
+  ],
+  "citedByCount": 333,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

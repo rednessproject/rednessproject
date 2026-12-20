@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Cognitive and Systems Neuroscience group",
+  "kind": "lab",
+  "institution": "University of Amsterdam, Swammerdam Institute for Life Sciences",
+  "institutionRor": [
+    "04dkp9463"
+  ],
+  "location": "Amsterdam, Netherlands",
+  "url": "https://sils.uva.nl/content/research-groups/cognitive-and-systems-neuroscience/intrepid.html",
+  "description": {
+    "text": "Research group at the Swammerdam Institute for Life Sciences that leads and coordinates the INTREPID consortium.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 92,
+          "byteEnd": 111
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/intrepid-consortium"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

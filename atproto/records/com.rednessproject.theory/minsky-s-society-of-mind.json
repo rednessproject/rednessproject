@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Society of Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Marvin Minsky described the mind as a society of many simple, mindless \"agents\" whose nonconscious interactions, layered into semi-independent modules tied to brain regions, build up cognition step by step. On this model there is no central self or control centre, only a decentralised network of specialised components.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marvin-minsky"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marvin-minsky"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/minsky-1986-society-of-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/minsky-s-society-of-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

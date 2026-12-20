@@ -1,0 +1,7 @@
+{
+  "$type": "com.rednessproject.theoryCategory",
+  "name": "Language Relationships",
+  "position": 11,
+  "parent": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural basis of the spontaneous optokinetic response produced by visual inversion.",
+  "year": 1950,
+  "venue": "Journal of Comparative and Physiological Psychology",
+  "doi": "10.1037/h0055479",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "citedByCount": 2021,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

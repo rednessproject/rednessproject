@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stable phase retrieval in function spaces",
+  "year": 2023,
+  "venue": "Mathematische Annalen",
+  "doi": "10.1007/s00208-023-02758-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timur Oikhberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Pineau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mitchell A. Taylor"
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

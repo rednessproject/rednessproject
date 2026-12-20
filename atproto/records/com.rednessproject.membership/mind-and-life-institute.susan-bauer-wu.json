@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/susan-bauer-wu",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mind-and-life-institute",
+  "position": 7,
+  "role": "president",
+  "joined": "2015",
+  "left": "2023",
+  "former": true,
+  "source": "https://www.mindandlife.org/about/board-of-directors-and-founders",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

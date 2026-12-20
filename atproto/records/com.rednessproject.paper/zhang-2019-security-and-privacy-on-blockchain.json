@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Security and Privacy on Blockchain",
+  "year": 2019,
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3316481",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rui Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rui Xue"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    }
+  ],
+  "citedByCount": 1331,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

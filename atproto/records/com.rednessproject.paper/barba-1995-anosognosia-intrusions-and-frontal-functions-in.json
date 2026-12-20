@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anosognosia, intrusions and ‘frontal’ functions in Alzheimer's disease and depression",
+  "year": 1995,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/0028-3932(94)00091-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincenzo Parlato"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandro Iavarone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "François Boller"
+    }
+  ],
+  "citedByCount": 154,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

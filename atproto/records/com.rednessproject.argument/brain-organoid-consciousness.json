@@ -1,0 +1,119 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain Organoid Consciousness",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Andrea Lavazza and Marcello Massimini, 2018",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 37
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a lab-grown brain organoid, with no body and no sensory input, could become conscious, and how anyone could tell."
+  },
+  "scenario": {
+    "text": "Stem cells are grown into three-dimensional cerebral organoids that develop layered neural tissue and spontaneous electrical activity. As organoids grow larger and more complex, ask whether one could have experiences, even though it has no body, no senses and produces no behaviour from which consciousness could be inferred."
+  },
+  "conclusion": {
+    "text": "Andrea Lavazza and Marcello Massimini argued that behavioural tests are useless here and proposed using theory-based measures such as the perturbational complexity index to assess whether organoids could be conscious, with ethical limits on research if they might be.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 37
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 138,
+          "byteEnd": 169
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/perturbational-complexity-index"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Jonathan Birch and Heather Browning (2020) argued for a precautionary approach: some organoid research should be treated as risking sentience before there is proof, with proportionate safeguards.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 19,
+            "byteEnd": 35
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-disembodied-brain",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lavazza-2018-cerebral-organoids-ethical-issues-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-neural-organoids-and-the-precautionary-principle"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

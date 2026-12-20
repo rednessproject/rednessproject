@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time Slices: What Is the Duration of a Percept?",
+  "year": 2016,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.1002433",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Kammer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Scharnowski"
+    }
+  ],
+  "citedByCount": 172,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

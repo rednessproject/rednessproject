@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuroscience and Philosophy: Brain, Mind, and Language",
+  "year": 2007,
+  "openalex": "W1569597167",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell R. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Clement Dennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Rogers Searle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel N. Robinson"
+    }
+  ],
+  "citedByCount": 230,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

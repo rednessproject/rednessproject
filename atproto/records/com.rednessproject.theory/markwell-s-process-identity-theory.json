@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Process Identity Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Kevin Markwell's Process Identity Theory identifies experience with the brain's ongoing, recursive, time-integrated and embodied self-modelling dynamics. It extends classical mind-brain identity theory by equating consciousness with activity unfolding over time rather than with static neural states, in the way weather consists of atmospheric dynamics."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-kevin-markwell"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/markwell-s-process-identity-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

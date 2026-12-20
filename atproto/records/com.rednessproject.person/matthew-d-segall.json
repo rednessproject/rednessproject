@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthew D. Segall",
+  "social": {
+    "x": "ThouArtThat",
+    "evidence": {
+      "note": "https://footnotes2plato.com/about-me/ (own site social link to twitter.com/ThouArtThat)",
+      "confidence": "high"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

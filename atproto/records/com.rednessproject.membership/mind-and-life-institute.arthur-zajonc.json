@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-zajonc",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/mind-and-life-institute",
+  "position": 5,
+  "role": "president",
+  "joined": "2012",
+  "left": "2015",
+  "former": true,
+  "source": "https://www.mindandlife.org/about/board-of-directors-and-founders",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

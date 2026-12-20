@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Marshall Devor",
+  "identifiers": {
+    "orcid": "0000-0001-8206-3301",
+    "wikidata": "Q47599547",
+    "openalex": "A5089751343"
+  },
+  "external": {
+    "description": "neurologist",
+    "institution": "Hebrew University of Jerusalem",
+    "website": "https://www.marshalldevor.com/"
+  },
+  "metrics": {
+    "works": 365,
+    "citations": 25976,
+    "hIndex": 84,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lu-2006-putative-flip-flop-switch-for-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mclachlan-1993-peripheral-nerve-injury-triggers-noradrenergic-sprouting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wall-1979-autotomy-following-peripheral-nerve-lesions-experimental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mogil-1999-heritability-of-nociception-i-responses-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wall-1983-sensory-afferent-impulses-originate-from-dorsal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/guan-2015-injured-sensory-neuron-derived-csf1-induces",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/devor-2002-pathophysiology-of-trigeminal-neuralgia-the-ignition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1984-intraneuronal-substance-p-contributes-to-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

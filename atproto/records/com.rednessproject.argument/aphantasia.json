@@ -1,0 +1,150 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Aphantasia",
+  "kind": "experiment",
+  "origin": {
+    "text": "Adam Zeman and colleagues, 2015",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-zeman"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether some people lack visual imagery entirely, and how they could have gone unaware that their inner experience differs from others'."
+  },
+  "scenario": {
+    "text": "Adam Zeman, Michaela Dewar and Sergio Della Sala surveyed 21 people who reported that since birth they had been unable to form visual images in their mind's eye, although most dreamt visually. Many had learned only as adults that other people mean 'picture it' literally.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-zeman"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "The authors named the condition congenital aphantasia and proposed it as a variant of human experience. Later work estimated that a few per cent of people report absent or very weak visual imagery."
+  },
+  "responses": [
+    {
+      "text": "Rebecca Keogh and Joel Pearson (2018) found that imagery did not bias later binocular rivalry in people with aphantasia, an objective sign that the sensory imagery is absent, not just unreported.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 76,
+            "byteEnd": 93
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/binocular-rivalry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Matthias Michel, Jorge Morales, Ned Block and Hakwan Lau (2024) proposed that aphantasia may instead be imagery blindsight: imagery that is present but not consciously accessed.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 15
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-michel"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 30
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 32,
+            "byteEnd": 41
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 46,
+            "byteEnd": 56
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 112,
+            "byteEnd": 122
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/blindsight"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "tests",
+      "claim": "People can use the same words about imagery for decades without discovering that their experiences differ radically."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "People with aphantasia report no imagery yet can perform some imagery tasks, leaving open whether imagery is absent or not accessed."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/adam-zeman"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zeman-2015-lives-without-imagery-congenital-aphantasia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dance-2021-prevalence-of-aphantasia-imagery-weakness-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2024-aphantasia-as-imagery-blindsight"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

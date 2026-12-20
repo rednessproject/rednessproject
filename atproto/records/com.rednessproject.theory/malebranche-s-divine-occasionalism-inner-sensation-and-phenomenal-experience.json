@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Divine Occasionalism: Inner Sensation and Phenomenal Experience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Malebranche joins Cartesian substance dualism to occasionalism, the doctrine that God is the only true cause. Sensations, emotions, pleasures, pains and thoughts are real modifications of an immaterial soul, known directly through inner sensation. Bodily events do not cause them; they are occasions on which God produces the matching experiences according to general laws of mind-body union.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nicolas-malebranche"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicolas-malebranche"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/malebranche-s-divine-occasionalism-inner-sensation-and-phenomenal-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

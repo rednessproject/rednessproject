@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wolfgang Metzger",
+  "lifespan": "1899–1979",
+  "title": "Gestalt psychologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Metzger"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

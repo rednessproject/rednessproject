@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Heterogeneity of the Imagination",
+  "year": 2011,
+  "venue": "Erkenntnis",
+  "doi": "10.1007/s10670-011-9313-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+    }
+  ],
+  "citedByCount": 163,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

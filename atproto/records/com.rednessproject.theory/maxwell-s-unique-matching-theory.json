@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Unique-Matching Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Nicholas Maxwell's Unique-Matching Theory brings scientific, personal and metaphysical understanding together without merging them into one framework. It proposes a one-to-one, structure-preserving mapping between a multidimensional space of all possible sensations and a space of functionally described brain processes. This mapping is structurally necessary and explains particular mind-brain correlations without reducing mind to matter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-maxwell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maxwell-2003-three-philosophical-problems-about-consciousness-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/maxwell-s-unique-matching-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

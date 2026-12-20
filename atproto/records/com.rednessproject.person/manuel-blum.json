@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Manuel Blum",
+  "identifiers": {
+    "orcid": "0000-0002-0982-4845",
+    "wikidata": "Q92626",
+    "openalex": "A5102766796",
+    "wikipedia": "https://en.wikipedia.org/wiki/Manuel_Blum"
+  },
+  "external": {
+    "description": "Venezuelan computer scientist",
+    "institution": "Carnegie Mellon University",
+    "website": "http://www.cs.cmu.edu/~mblum/"
+  },
+  "metrics": {
+    "works": 149,
+    "citations": 20362,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigjsyi6jhh6j4mjnuhc53ndamu34rt3xp26m4k6etcjn5vp775jvm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 34615
+    },
+    "author": "George Bergman",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manuel_Blum_1973_(re-scanned,_portioned).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ahn-2003-captcha-using-hard-ai-problems-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1973-time-bounds-for-selection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1984-how-to-generate-cryptographically-strong-sequences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ahn-2008-recaptcha-human-based-character-recognition-via",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1988-non-interactive-zero-knowledge-and-its",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1986-simple-unpredictable-pseudo-random-number-generator",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ahn-2004-telling-humans-and-computers-apart-automatically",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1967-machine-independent-theory-of-the-complexity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

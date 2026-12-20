@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuronal Dynamics Regulating Brain and Behavioral State Transitions",
+  "year": 2019,
+  "venue": "Cell",
+  "doi": "10.1016/j.cell.2019.02.037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaron S. Andalman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vanessa M. Burns"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew Lovett-Barron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Joseph Broxton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Poole"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 259,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

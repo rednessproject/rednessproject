@@ -1,0 +1,65 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Johns Hopkins Center for Psychedelic and Consciousness Research",
+  "kind": "institute",
+  "institution": "Johns Hopkins University School of Medicine",
+  "institutionRor": [
+    "00za53h95"
+  ],
+  "location": "Baltimore, MD, USA",
+  "url": "https://hopkinspsychedelic.org/",
+  "description": {
+    "text": "The Center for Psychedelic and Consciousness Research (CPCR) runs clinical trials and basic research on psychedelics and provides clinical education. It was established in 2019, building on psychedelic research at Hopkins that began in 2000, when its researchers were the first in the US to receive regulatory approval to resume psychedelic studies in psychedelic-naive healthy volunteers. Roland Griffiths was its founding director; Frederick Barrett is the current director.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 390,
+          "byteEnd": 406
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roland-griffiths"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 434,
+          "byteEnd": 451
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frederick-barrett"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2019",
+  "timeline": [
+    {
+      "date": "2000",
+      "description": {
+        "text": "Hopkins researchers receive regulatory approval to resume psychedelic research in healthy volunteers with no prior psychedelic experience, the first in the US to do so."
+      },
+      "source": "https://hopkinspsychedelic.org/history"
+    },
+    {
+      "date": "2019",
+      "description": {
+        "text": "Johns Hopkins University establishes the Center for Psychedelic and Consciousness Research."
+      },
+      "source": "https://hopkinspsychedelic.org/history"
+    },
+    {
+      "date": "2021",
+      "description": {
+        "text": "NIH awards $4 million for a multi-site trial of psilocybin for tobacco use disorder, led from Hopkins."
+      },
+      "source": "https://hopkinspsychedelic.org/history"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

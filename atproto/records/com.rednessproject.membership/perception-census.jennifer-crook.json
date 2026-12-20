@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jennifer-crook",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/perception-census",
+  "position": 7,
+  "role": "Director, Collective Act (producer)",
+  "section": "Collective Act",
+  "joined": "2022",
+  "source": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/news?id=58280",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hedda Hassel Mørch",
+  "account": "did:plc:6cjorngrc4nnxcbemnt46u5q",
+  "social": {
+    "bluesky": "heddamorch.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4703-6014",
+    "wikidata": "Q141736983",
+    "openalex": "A5001433254",
+    "googleScholar": "hxxchcgAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hedda_Hassel_M%C3%B8rch"
+  },
+  "external": {
+    "description": "Norwegian philosopher",
+    "institution": "University of Inland Norway",
+    "website": "https://heddahasselmorch.com/"
+  },
+  "metrics": {
+    "works": 28,
+    "citations": 524,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2017-evolutionary-argument-for-phenomenal-powers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2018-is-the-integrated-information-theory-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2019-argument-for-panpsychism-from-experience-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2014-panpsychism-and-causation-a-new-argument",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2018-does-dispositionalism-entail-panpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2023-non-physicalist-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2019-is-consciousness-intrinsic-a-problem-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2020-phenomenal-powers-view-and-the-meta"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

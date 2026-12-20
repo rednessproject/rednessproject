@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Only consciousness truly exists? Two problems for IIT 4.0’s ontology",
+  "year": 2024,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2024.1485433",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ignacio Cea"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-negro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Camilo Miguel Signorelli"
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

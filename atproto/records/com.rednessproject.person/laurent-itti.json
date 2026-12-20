@@ -1,0 +1,71 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Laurent Itti",
+  "title": "Professor of Computer Science, Psychology and Neuroscience",
+  "institution": "University of Southern California",
+  "website": "http://ilab.usc.edu/itti/",
+  "bio": {
+    "text": "Computational neuroscientist who directs USC's iLab. With Christof Koch, his PhD advisor at Caltech, and Ernst Niebur he built the saliency-map model of bottom-up visual attention, which became a standard benchmark for predicting where people look. With Pierre Baldi he later defined 'Bayesian surprise' and showed that it predicts gaze shifts better than saliency alone.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 58,
+          "byteEnd": 71
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0168-2977",
+    "wikidata": "Q6501146",
+    "openalex": "A5054494771",
+    "wikipedia": "https://en.wikipedia.org/wiki/Laurent_Itti"
+  },
+  "external": {
+    "description": "Computational neuroscientist",
+    "institution": "University of Southern California"
+  },
+  "metrics": {
+    "works": 366,
+    "citations": 50586,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiaakhsb3akr2y4akhoer4nckzxyuwucr6g22t5gdchphzqaokviwe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 18555
+    },
+    "author": "Rancarmi at English Wikipedia",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Laurent_Itti.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-1998-model-of-saliency-based-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2000-saliency-based-search-mechanism-for-overt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2001-computational-modelling-of-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2005-neurobiology-of-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2009-bayesian-surprise-attracts-human-attention"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-1998-model-of-saliency-based-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2001-computational-modelling-of-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2000-saliency-based-search-mechanism-for-overt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/borji-2012-state-of-the-art-in-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oneill-2024-open-x-embodiment-robotic-learning-datasets",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2009-bayesian-surprise-attracts-human-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/collaboration-2023-open-x-embodiment-robotic-learning-datasets",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/furlanello-2018-born-again-neural-networks"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

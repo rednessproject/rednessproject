@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Instantaneous Conscious Snapshot",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether a single instantaneous physical configuration could support an experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/temporal-transformation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

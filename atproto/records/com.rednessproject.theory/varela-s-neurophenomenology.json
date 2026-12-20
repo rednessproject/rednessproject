@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neurophenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Varela proposed neurophenomenology, which studies consciousness through lived experience and neuroscience equally and together. It looks for mutual constraints between what appears in first-person experience, examined in the style of phenomenology, and the related findings of cognitive science. Experience is treated as a rigorous field of scientific inquiry in its own right rather than a byproduct.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-1996-neurophenomenology-a-methodological-remedy-for-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/varela-s-neurophenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

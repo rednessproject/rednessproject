@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/hao-zhou",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 58,
+  "role": "member",
+  "section": "Alumni",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Also an author of the 2023 PLOS One protocol paper"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

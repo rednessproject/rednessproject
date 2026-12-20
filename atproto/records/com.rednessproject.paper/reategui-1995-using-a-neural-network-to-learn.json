@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Using a neural network to learn general knowledge in a case-based system",
+  "year": 1995,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/3-540-60598-3_49",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eliseo Berní Reategui"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shirley Borghetti"
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

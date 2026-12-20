@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An improved index of phase-synchronization for electrophysiological data in the presence of volume-conduction, noise and sample-size bias",
+  "year": 2011,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2011.01.055",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin A. Vinck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Oostenveld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marijn van Wingerden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Paolo Battaglia"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 2006,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A No-Go Theorem for the Mind–Body Problem: An Informal Proof that No Purely Physical System Can Exhibit All the Properties of Human Consciousness.",
+  "year": 2019,
+  "venue": "The Journal of mind and behavior",
+  "openalex": "W2996770900",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. M. Reason"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

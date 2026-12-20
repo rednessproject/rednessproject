@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Monadički panpsihizam i problem kombinacije",
+  "year": 2022,
+  "venue": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+  "openalex": "W7245251320",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

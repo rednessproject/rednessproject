@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Epistemological Argument for Content Externalism*",
+  "year": 2005,
+  "venue": "Philosophical Perspectives",
+  "doi": "10.1111/j.1520-8583.2005.00062.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brad Majors"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 58,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

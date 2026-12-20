@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/urszula-gorska-klimowska",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 24,
+  "role": "postdoc",
+  "section": "Researchers (iEEG, Wisconsin)",
+  "institution": "University of Wisconsin-Madison",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Listed as Urszula Gorska on team page and PLOS One paper"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sarah Kalwarowsky",
+  "institution": "University College London",
+  "identifiers": {
+    "orcid": "0009-0009-3817-0244",
+    "openalex": "A5071406936",
+    "googleScholar": "i_m34dwAAAAJ",
+    "googleScholarSource": "web search (high confidence): University College London / University of Hertfordshire; infant vision, visual search"
+  },
+  "external": {
+    "institution": "University College London"
+  },
+  "metrics": {
+    "works": 34,
+    "citations": 409,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/piccardi-2021-behavioural-and-neural-markers-of-tactile",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2014-automated-measurement-of-resolution-acuity-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leno-2022-infant-excitation-inhibition-balance-interacts-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shen-2010-beneficial-effects-of-the-nmda-antagonist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/walters-2025-clinical-and-cost-effectiveness-of-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blanco-2023-cortical-responses-to-social-stimuli-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jones-2015-optimizing-the-rapid-measurement-of-detection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hendry-2025-simple-executive-function-as-an-endophenotype"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

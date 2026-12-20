@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Free-Energy Principle and Active Inference",
+  "kind": "theory",
+  "abbreviation": "PP-AI",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Karl Friston frames consciousness as following from his free-energy principle, under which organisms work to minimise the gap between expected and actual sensory input in order to stay in homeostasis. The brain builds internal models that infer the causes of sensations and reduce prediction error, so consciousness is an ongoing inferential process rather than a thing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobson-2020-sentience-and-the-origins-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-2005-theory-of-cortical-responses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-2017-active-interference-a-process-theory"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/friston-s-free-energy-principle-and-active-inference",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/intrepid"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

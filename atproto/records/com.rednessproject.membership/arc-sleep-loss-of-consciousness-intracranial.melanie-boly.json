@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+  "position": 1,
+  "role": "Director",
+  "institution": "University of Wisconsin",
+  "joined": "2023",
+  "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30258",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

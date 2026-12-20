@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Event related potentials elicited by violations of auditory regularities in patients with impaired consciousness",
+  "year": 2012,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2011.12.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frdric Faugeras"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-rohaut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas Weiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Damien Galanaud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis Puybasset"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 200,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

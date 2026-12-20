@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mathematica: a system for doing mathematics by computer (2nd ed.)",
+  "year": 1991,
+  "openalex": "W2982723241",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "citedByCount": 826,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Galen Strawson",
+  "identifiers": {
+    "orcid": "0000-0003-0899-5906",
+    "wikidata": "Q1491810",
+    "openalex": "A5086463556",
+    "wikipedia": "https://en.wikipedia.org/wiki/Galen_Strawson"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Reading"
+  },
+  "metrics": {
+    "works": 278,
+    "citations": 8030,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2004-against-narrativity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-1994-impossibility-of-moral-responsibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-1994-mental-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2008-realistic-monism-why-physicalism-entails-panpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2008-real-materialism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2009-selves",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2010-freedom-and-belief",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strawson-2008-identity-of-the-categorical-and-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

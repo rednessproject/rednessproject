@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "High-level visual representations in the human brain are aligned with large language models",
+  "year": 2025,
+  "venue": "Nature Machine Intelligence",
+  "doi": "10.1038/s42256-025-01072-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Christian Kietzmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yihan Wu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Naselaris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kendrick Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 174,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

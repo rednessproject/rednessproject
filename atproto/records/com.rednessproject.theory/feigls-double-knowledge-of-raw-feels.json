@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Double Knowledge of Raw Feels",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Herbert Feigl identified the \"raw feels\" of colour, sound, pain, emotion and thought with neural processes, as a matter of empirical fact. Phenomenal and neurophysiological terms are not synonyms; they offer two ways of knowing one event, which the subject knows by direct acquaintance and scientists know through behaviour, causal theory and brain description. He called this arrangement \"double knowledge\".",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/feigls-double-knowledge-of-raw-feels"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Theoretically Based Index of Consciousness Independent of Sensory Processing and Behavior",
+  "year": 2013,
+  "venue": "Science Translational Medicine",
+  "doi": "10.1126/scitranslmed.3006294",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adenauer G. Casali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivia Gosseries"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Rosanova"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Sarasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karina R. Casali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvia Casarotto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie-Aurélie Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Laureys"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    }
+  ],
+  "citedByCount": 1532,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

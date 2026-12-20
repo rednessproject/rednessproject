@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hebbian learning and spiking neurons",
+  "year": 1999,
+  "venue": "Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",
+  "doi": "10.1103/physreve.59.4498",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Kempter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Leo van Hemmen"
+    }
+  ],
+  "citedByCount": 767,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Richter",
+  "institution": "Donders Institute",
+  "account": "did:plc:g5yitj2dppe7zws4n4sdqzaz",
+  "social": {
+    "bluesky": "davidrichter.bsky.social",
+    "x": "D__Richter",
+    "evidence": {
+      "note": "https://www.richter-neuroscience.com/ (links both; Bluesky bio: Donders Institute)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3404-8374",
+    "openalex": "A5076056357",
+    "googleScholar": "t-YnknAAAAAJ",
+    "googleScholarSource": "orcid"
+  },
+  "external": {
+    "institution": "Radboud University Nijmegen",
+    "website": "http://www.richter-neuroscience.com"
+  },
+  "metrics": {
+    "works": 34,
+    "citations": 1159,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2018-suppressed-sensory-response-to-predictable-object",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2019-statistical-learning-attenuates-visual-activity-only",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heilbron-2020-word-contexts-enhance-the-neural-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2024-high-level-visual-prediction-errors-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richter-2022-dampened-sensory-representations-for-expected-input"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

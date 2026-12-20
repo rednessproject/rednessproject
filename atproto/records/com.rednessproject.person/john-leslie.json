@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Leslie",
+  "identifiers": {
+    "openalex": "A5042576873"
+  },
+  "external": {
+    "institution": "Cambridge University Press"
+  },
+  "metrics": {
+    "works": 81,
+    "citations": 553,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1990-physical-cosmology-and-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1982-anthropic-principle-world-ensemble-design",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1992-time-and-the-anthropic-principle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-2016-way-of-picturing-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-2007-immortality-defended",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1988-no-inverse-gamblers-fallacy-in-cosmology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1998-modern-cosmology-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leslie-1990-is-the-end-of-the-world"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

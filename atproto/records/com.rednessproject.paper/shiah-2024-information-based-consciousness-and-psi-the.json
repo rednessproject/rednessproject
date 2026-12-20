@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Information-based consciousness and psi: The Cryptochrome Theory",
+  "year": 2024,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yung-jong-shiah"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

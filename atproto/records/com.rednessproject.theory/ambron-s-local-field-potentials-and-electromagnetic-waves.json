@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Local Field Potentials and Electromagnetic Waves",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Richard Ambron uses pain as a way into consciousness generally. He suggests that pain signals pass from action potentials into electromagnetic waves arising from local field potentials around neurons, which can affect nearby circuits. Such waves might unify varied sensory inputs and so address the binding problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/richard-ambron"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-ambron"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ambron-2023-toward-the-unknown-consciousness-and-pain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ambron-2022-brain-and-pain-breakthroughs-in-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ambron-2023-how-we-experience-pain-may-unlock"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ambron-s-local-field-potentials-and-electromagnetic-waves"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A mechanism for glucocorticoid toxicity in the hippocampus: increased neuronal vulnerability to metabolic insults",
+  "year": 1985,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.05-05-01228.1985",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "citedByCount": 444,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Perceptual Control Theory",
+  "kind": "theory",
+  "abbreviation": "PCT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Warren Mansell's Perceptual Control Theory links consciousness to reorganization, the adaptive adjustment of control systems so they reduce error in intrinsic systems that regulate essential, mostly physiological, variables. Feedback loops tune perception and action to keep the organism stable as conditions change. On this view consciousness has phenomenal, access and self-awareness layers, all resting on goal-directed control.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mansell-2022-integrative-control-theory-perspective-on-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mansell-s-perceptual-control-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

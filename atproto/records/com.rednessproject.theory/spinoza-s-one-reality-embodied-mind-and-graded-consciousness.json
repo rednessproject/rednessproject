@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "One Reality: Embodied Mind and Graded Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Spinoza's account follows from his monism of a single substance, God or Nature, of which thought and extension are the two known attributes. A human mind is the idea of an actually existing human body, and a body and its idea are one thing expressed in two ways. Mind and body therefore neither interact nor merely correlate, which removes the Cartesian interaction problem but makes the mental as widespread as the physical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/spinoza-s-one-reality-embodied-mind-and-graded-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

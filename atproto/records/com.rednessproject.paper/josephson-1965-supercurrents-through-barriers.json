@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Supercurrents through barriers",
+  "year": 1965,
+  "venue": "Advances In Physics",
+  "doi": "10.1080/00018736500101091",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "citedByCount": 1183,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,62 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "ASENT",
+  "fullName": "Foundations of Animal Sentience",
+  "url": "https://www.lse.ac.uk/cpnss/archived-research-project-and-grants/foundations-of-animal-sentience-asent",
+  "description": {
+    "text": "ASENT was a European Research Council Starting Grant project led by Jonathan Birch at the Centre for Philosophy of Natural and Social Science, London School of Economics. It aimed to build a conceptual framework treating sentience as an evolved, multidimensional phenomenon, relate those dimensions to measurable behavioural and neural features, and connect sentience to animal welfare and ethical status, with a focus on contested cases such as fish, cephalopods and arthropods. Bees were used as an experimental test case. Outputs include the 2021 Defra-commissioned review of sentience in cephalopod molluscs and decapod crustaceans and papers on the dimensions of animal consciousness and unlimited associative learning. CORDIS lists the project as running from January 2020 to June 2025.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 68,
+          "byteEnd": 82
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "European Research Council (grant agreement 851145, EUR 1,499,864)"
+  },
+  "program": {
+    "text": "Horizon 2020, ERC-2019-STG"
+  },
+  "start": "2020-01-01",
+  "end": "2025-06-30",
+  "status": "completed",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/birch-s-comparative-sentience-consciousness-profiles-across-diverse-minds"
+  ],
+  "timeline": [
+    {
+      "date": "2020-01-01",
+      "description": {
+        "text": "Project starts (ERC Starting Grant 851145, host LSE)."
+      },
+      "source": "https://cordis.europa.eu/project/id/851145"
+    },
+    {
+      "date": "2021",
+      "description": {
+        "text": "Review of the evidence of sentience in cephalopod molluscs and decapod crustaceans, commissioned by Defra, published."
+      },
+      "source": "https://www.lse.ac.uk/cpnss/archived-research-project-and-grants/foundations-of-animal-sentience-asent"
+    },
+    {
+      "date": "2025-06-30",
+      "description": {
+        "text": "Project ends."
+      },
+      "source": "https://cordis.europa.eu/project/id/851145"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-dimensions-of-animal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a neuroethological approach to consciousness",
+  "year": 2025,
+  "doi": "10.31234/osf.io/wyrhu",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Y. Cabral-Calderin, J. Hechavarria, L. Melloni"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Being Critical of Criticality in the Brain",
+  "year": 2012,
+  "venue": "Frontiers in Physiology",
+  "doi": "10.3389/fphys.2012.00163",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas M. Timme"
+    }
+  ],
+  "citedByCount": 586,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

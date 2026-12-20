@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rule-Following and Meaning",
+  "year": 2002,
+  "venue": "McGill-Queen's University Press eBooks",
+  "doi": "10.1515/9780773583467",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Graeme R. Forbes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon Blackburn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Henry McDowell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Warren Goldfarb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 209,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

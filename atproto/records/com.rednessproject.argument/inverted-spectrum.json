@@ -1,0 +1,174 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Inverted Spectrum",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "John Locke, 1690; Sydney Shoemaker, 1982",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether two behaviorally identical people could experience colors differently."
+  },
+  "scenario": {
+    "text": "Suppose that when you and I both look at a ripe tomato, I have the experience you have when you look at grass, and vice versa, with the whole colour spectrum inverted in the same way. We both learned to call tomatoes 'red' and sort colours identically, so nothing in our behaviour would reveal the difference. John Locke described the case in 1690, and Sydney Shoemaker (1982) and others discussed it as a challenge to functionalism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 310,
+          "byteEnd": 320
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-locke"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 353,
+          "byteEnd": 369
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "If such inversion is possible, the qualitative character of experience is not fixed by behaviour or functional role."
+  },
+  "responses": [
+    {
+      "text": "Functional definition of qualitative similarity (Sydney Shoemaker, 'The Inverted Spectrum', 1982): inversion may be possible, but qualitative similarities and differences between experiences can still be defined functionally, so functionalism survives in a restricted form.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 49,
+            "byteEnd": 65
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 68,
+            "byteEnd": 89
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1982-inverted-spectrum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Asymmetries of colour space (C. L. Hardin, Color for Philosophers, 1988): human colour space is not symmetric (there are more discriminable shades on one side of the hue circle, and some hues look warm or bright), so any inversion would show up in behaviour."
+    },
+    {
+      "text": "Isomorphism constraint (Stephen Palmer 1999): behavioural tests can only determine experience up to an isomorphism of colour relations; inversions that preserve the structure remain undetectable, and the question is which mappings colour space allows."
+    },
+    {
+      "text": "Inverted Earth (Ned Block 1990): a person moved to a planet where colours are swapped, wearing inverting lenses, could keep the same experiences while their colour representations change, which Block uses against representationalism.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 14
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-earth"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 25
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 194,
+            "byteEnd": 199
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: functionally and behaviourally identical people could differ in colour experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/inversion"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-locke",
+    "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1982-inverted-spectrum"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

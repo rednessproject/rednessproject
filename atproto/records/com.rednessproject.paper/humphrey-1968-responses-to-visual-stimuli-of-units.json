@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Responses to visual stimuli of units in the superior colliculus of rats and monkeys",
+  "year": 1968,
+  "venue": "Experimental Neurology",
+  "doi": "10.1016/0014-4886(68)90076-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "citedByCount": 192,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

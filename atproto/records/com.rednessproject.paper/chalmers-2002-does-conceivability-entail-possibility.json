@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Does Conceivability Entail Possibility?",
+  "year": 2002,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780198250890.003.0004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "citedByCount": 1146,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A gene atlas of the mouse and human protein-encoding transcriptomes",
+  "year": 2004,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0400782101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew I. Su"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Wiltshire"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Serge Batalov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilmar Lapp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith A. Ching"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Block"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3825,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

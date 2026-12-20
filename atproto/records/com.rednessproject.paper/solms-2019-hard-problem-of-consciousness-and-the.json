@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Hard Problem of Consciousness and the Free Energy Principle",
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2018.02714",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+    }
+  ],
+  "citedByCount": 297,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

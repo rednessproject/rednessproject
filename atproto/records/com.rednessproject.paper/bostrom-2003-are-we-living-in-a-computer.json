@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are We Living in a Computer Simulation?",
+  "year": 2003,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1111/1467-9213.00309",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "citedByCount": 1482,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Catherine Tallon-Baudry",
+  "institution": "École normale supérieure",
+  "identifiers": {
+    "orcid": "0000-0001-8480-5831",
+    "wikidata": "Q39452434",
+    "googleScholar": "l9CGMu0AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Tallon-Baudry"
+  },
+  "external": {
+    "description": "French neuroscientist"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

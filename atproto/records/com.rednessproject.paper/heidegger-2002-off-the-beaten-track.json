@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Off the beaten track",
+  "year": 2002,
+  "venue": "Cambridge University Press eBooks",
+  "openalex": "W380799198",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julian Young"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth Haynes"
+    }
+  ],
+  "citedByCount": 624,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

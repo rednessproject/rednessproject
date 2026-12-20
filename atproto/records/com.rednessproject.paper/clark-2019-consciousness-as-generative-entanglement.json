@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness as generative entanglement",
+  "year": 2019,
+  "venue": "The Journal of Philosophy",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

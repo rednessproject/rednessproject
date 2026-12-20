@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fast Computation of Born-Approximated Multistatic Scattering",
+  "year": 2021,
+  "venue": "IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control",
+  "doi": "10.1109/tuffc.2021.3096064",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eden-elbaz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaniv Brick"
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

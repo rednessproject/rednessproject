@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Linguistically Attributed Biographical Self and Conscious Action",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Guillermo Brand Deisler proposes that the human biographical self forms when other people's descriptions of a child create a lasting referent, which becomes linked to the organism's history and later serves as the entity to which actions are unconsciously attributed. The theory does not explain why experience exists, but it may explain how human consciousness is organized around a self, giving experiences ownership, temporal extension and autobiographical meaning.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 23
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/guillermo-brand-deisler"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillermo-brand-deisler"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deisler-2026-conscious-action-and-the-self-how"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/brand-deisler-s-linguistically-attributed-biographical-self-and-conscious-action"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

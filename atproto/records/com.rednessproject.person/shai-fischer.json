@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shai Fischer",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Interested in levels of unconscious processing, methodology and the perception of humour."
+  },
+  "identifiers": {
+    "googleScholar": "jEFLqbgAAAAJ",
+    "googleScholarSource": "web search (high confidence): PhD candidate, verified Tel Aviv University email; consciousness, the unconscious; unconscious response priming paper"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

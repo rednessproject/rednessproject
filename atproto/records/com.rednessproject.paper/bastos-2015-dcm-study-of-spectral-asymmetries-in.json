@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A DCM study of spectral asymmetries in feedforward and feedback connections between visual areas V1 and V4 in the monkey",
+  "year": 2015,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2014.12.081",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "André M. Bastos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladimir Litvak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosalyn Moran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Fries"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 159,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

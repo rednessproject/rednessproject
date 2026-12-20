@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Bentley Hart",
+  "identifiers": {
+    "wikidata": "Q1173718",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Bentley_Hart"
+  },
+  "external": {
+    "description": "American author, Orthodox theologian, and philosopher"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid4hjafbxxrggc44zdelhdmbshx3c4icet34bhdf3ldlnfrqhbjlu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 137575
+    },
+    "author": "Jjhake",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:David_Bentley_Hart_3_Nov_2022_Interview.png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

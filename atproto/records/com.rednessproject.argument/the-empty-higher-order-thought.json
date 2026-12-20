@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Empty Higher-Order Thought",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Alex Byrne, 1997; Karen Neander, 1998"
+  },
+  "investigates": {
+    "text": "Whether representing oneself as having an experience is sufficient even if the represented first-order state is absent."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/removal"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/byrne-1997-some-like-it-hot-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/neander-1998-division-of-phenomenal-labor-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

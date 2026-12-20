@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields",
+  "year": 1976,
+  "venue": "Physical review. B, Solid state",
+  "doi": "10.1103/physrevb.14.2239",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "citedByCount": 4131,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

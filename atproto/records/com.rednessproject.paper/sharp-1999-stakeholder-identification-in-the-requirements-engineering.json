@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stakeholder identification in the requirements engineering process",
+  "year": 1999,
+  "venue": "International Workshop on Database and Expert Systems Applications (DEXA)",
+  "doi": "10.1109/dexa.1999.795198",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen Sharp"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Galal H. Galal‐Edeen"
+    }
+  ],
+  "citedByCount": 407,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

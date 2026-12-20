@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Sperling",
+  "title": "Professor of Cognitive Sciences",
+  "institution": "University of California, Irvine",
+  "bio": {
+    "text": "Introduced the partial-report paradigm for iconic memory."
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4521-8217",
+    "wikidata": "Q1483591",
+    "openalex": "A5061239137",
+    "wikipedia": "https://en.wikipedia.org/wiki/George_Sperling"
+  },
+  "external": {
+    "description": "American cognitive scientist",
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 243,
+    "citations": 17837,
+    "hIndex": 51,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperling-1960-information-available-in-brief-visual-presentations"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperling-1960-information-available-in-brief-visual-presentations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperling-1963-model-for-visual-memory-tasks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/santen-1985-elaborated-reichardt-detectors",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chubb-1988-drift-balanced-random-stimuli-a-general",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperling-1967-successive-approximations-to-a-model-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/santen-1984-temporal-covariance-model-of-human-motion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lu-1995-functional-architecture-of-human-visual-motion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reeves-1986-attention-gating-in-short-term-visual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Christian Soul",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "J. P. Moreland defends a substance dualism in which a wholly immaterial soul exists, is not identical to the body and grounds personal identity. The soul animates and unifies the body, while the body enables the soul's natural, complete state. He argues that unified awareness of a whole experiential field cannot come from the brain's separate parts and needs the soul to explain it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-p-moreland"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-p-moreland"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moreland-2018-in-defense-of-a-thomistic-like",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moreland-2014-soul-how-we-know-its-real",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moreland-2023-responding-to-a-potpourri-of-objections"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/moreland-s-christian-soul"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

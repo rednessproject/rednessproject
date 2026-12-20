@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "In defence of the self-location uncertainty account of probability in the many-worlds interpretation",
+  "year": 2018,
+  "venue": "Studies in History and Philosophy of Science Part B Studies in History and Philosophy of Modern Physics",
+  "doi": "10.1016/j.shpsb.2018.10.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lev Vaidman"
+    }
+  ],
+  "citedByCount": 86,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

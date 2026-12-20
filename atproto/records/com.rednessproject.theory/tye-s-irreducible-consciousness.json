@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Irreducible Consciousness*",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Michael Tye argues that phenomenal consciousness has no borderline cases while every physical or functional candidate is vague, so consciousness cannot be reduced and its brute emergence is implausible. He posits consciousness*, a sharp, contentless feature at the base of reality that transfers to complex states occupying a global workspace, with each experience's character fixed by its representational content. He claims this avoids the combination problem without making rocks conscious, though critics question the transfer.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tye-2024-how-i-learned-to-stop-worrying"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tye-s-irreducible-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

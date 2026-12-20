@@ -1,0 +1,193 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Brain Activity Replay",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Jaan Aru et al., 2022",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Record every neuronal spike during an experience and artificially replay the activity. Does the experience recur?"
+  },
+  "scenario": {
+    "text": "Albert Gidon, Jaan Aru and Matthew Larkum (2022) imagine recording every action potential in a person's brain during an experience. Using future voltage-clamp and optogenetic tools, they then force each neuron to reproduce exactly its recorded activity, so that the neurons no longer interact causally with each other. Step by step, more neurons are driven from the recording instead of by their inputs.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 22
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 27,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "If consciousness is caused by neural activity, the replay should reproduce the experience; if replay seems not to, then activity alone is not sufficient and the causal interactions between neurons must matter. The authors present this as a dilemma for theories that identify consciousness with patterns of activity."
+  },
+  "responses": [
+    {
+      "text": "Counterfactual objection (Tim Maudlin, 'Computation and Consciousness', 1989): Maudlin's earlier 'Olympia' machine reproduces the actual sequence of states of a computation while lacking its counterfactual structure, and he argued this forces computationalists to say that inactive, unused machinery matters for consciousness.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 26,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 40,
+            "byteEnd": 69
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-1989-computation-and-consciousness"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 79,
+            "byteEnd": 86
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dispositional implementation (Colin Klein 2008): Klein replies to Maudlin that computations are implemented by dispositions, so a system whose states are forced from a recording does not implement the original computation, and computationalism need not attribute the original experience to it.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 41
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 49,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Causal structure theories (integrated information theory, Giulio Tononi 2004 onward): consciousness depends on the cause-effect power of the system's parts on each other, so a brain whose neurons are each driven from outside would lose its integrated structure and its consciousness, even with identical activity.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 27,
+            "byteEnd": 56
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 58,
+            "byteEnd": 71
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/replay"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon",
+    "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru",
+    "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2022-does-brain-activity-cause-consciousness-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

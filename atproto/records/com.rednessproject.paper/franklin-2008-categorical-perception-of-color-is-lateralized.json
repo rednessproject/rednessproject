@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Categorical perception of color is lateralized to the right hemisphere in infants, but to the left hemisphere in adults",
+  "year": 2008,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0712286105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. V. Drivonikou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Bevis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian R. L. Davies"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terry Regier"
+    }
+  ],
+  "citedByCount": 255,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

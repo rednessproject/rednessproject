@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Qualiaphobic artificial neural networks (and why to build them)",
+  "year": 2026,
+  "venue": "arXiv preprint 2611.12809",
+  "url": "https://arxiv.org/abs/2611.12809",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

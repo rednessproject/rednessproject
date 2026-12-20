@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Is Its Content",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Krishnamurti held that ordinary consciousness is the same as its content, the conditioned accumulation of memory, belief and fear, and that the observer who seems apart from it is itself produced by thought. Choiceless awareness can reveal this split and allow perception without a separate psychological center, ending the conflict driven by self-centered thinking. His later dialogues also propose an unconditioned universal mind, not produced by the brain, that can act through a quiet brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jiddu-krishnamurti"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jiddu-krishnamurti"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/krishnamurtis-consciousness-is-its-content"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

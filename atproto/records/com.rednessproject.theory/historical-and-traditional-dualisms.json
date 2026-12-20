@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Historical and Traditional Dualisms",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This section covers dualism as the oldest and most widespread approach to consciousness. For millennia, pre-modern cultures appear to have assumed that the world and mind have nonphysical aspects, as seen in practices such as animism and ancestor worship."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1995-dualism-and-materialism-athens-and-jerusalem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/historical-and-traditional-dualisms"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "S²GFormer: A Transformer and Graph Convolution Combining Framework for Hyperspectral Image Classification",
+  "year": 2024,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "doi": "10.1109/tgrs.2024.3488202",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shiqi Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yao Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhili Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aitao Yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaoming Cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

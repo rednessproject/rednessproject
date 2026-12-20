@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Virtual Responsive Neurostimulation Implantation: From Intracranial Connectivity to Optimized Lead Placement",
+  "year": 2026,
+  "venue": "medRxiv",
+  "doi": "10.64898/2026.06.17.26355892",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Odile Feys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katherine G. Walsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kerry C. Nix"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariam Josyula"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nishant Sinha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah B. Lavelle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

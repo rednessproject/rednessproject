@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Signs of All Times: Entoptic Phenomena in Upper Palaeolithic Art [and Comments and Reply]",
+  "year": 1988,
+  "venue": "Current Anthropology",
+  "doi": "10.1086/203629",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. D. Lewis‐Williams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas A. Dowson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul G. Bahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert G. Bednarik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Clegg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mario Consens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 665,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

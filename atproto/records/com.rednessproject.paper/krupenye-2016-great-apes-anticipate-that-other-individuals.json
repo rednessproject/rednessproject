@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Great apes anticipate that other individuals will act according to false beliefs",
+  "year": 2016,
+  "venue": "Science",
+  "doi": "10.1126/science.aaf8110",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fumihiro Kano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satoshi Hirata"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josep Call"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Tomasello"
+    }
+  ],
+  "citedByCount": 961,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

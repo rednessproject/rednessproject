@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ad hoc networking with directional antennas: a complete system solution",
+  "year": 2005,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "doi": "10.1109/jsac.2004.842556",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ram Ramanathan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason Redi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "César A. Santiváñez"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wiggins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen Polit"
+    }
+  ],
+  "citedByCount": 474,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

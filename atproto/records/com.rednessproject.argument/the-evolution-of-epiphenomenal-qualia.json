@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Evolution of Epiphenomenal Qualia",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "William James, 1879",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If experience has no causal effects, how could natural selection explain its existence or particular qualities?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "argues",
+      "claim": "Yes: if experience had no effects, natural selection could not explain it."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/causal-decoupling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-epiphenomenal-consciousness",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-1879-are-we-automata"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Oscar Ferrante",
+  "institution": "University of Birmingham",
+  "identifiers": {
+    "orcid": "0000-0001-6869-7041",
+    "openalex": "A5073601363",
+    "googleScholar": "p_D77I0AAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Surrey (moved from Birmingham); consciousness, MEG; lists 2025 Nature COGITATE adversarial testing paper"
+  },
+  "external": {
+    "institution": "University of Surrey"
+  },
+  "metrics": {
+    "works": 50,
+    "citations": 1154,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2017-altering-spatial-priority-maps-via-statistical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-statistical-learning-of-distractor-suppression-downregulates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2022-flux-a-pipeline-for-meg-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lega-2019-probing-the-neural-mechanisms-for-distractor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spaccasassi-2021-body-space-interactions-same-spatial-encoding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

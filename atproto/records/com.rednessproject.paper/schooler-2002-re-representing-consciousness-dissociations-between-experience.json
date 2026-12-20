@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Re-representing consciousness: dissociations between experience and meta-consciousness",
+  "year": 2002,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

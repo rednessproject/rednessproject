@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A common role of insula in feelings, empathy and uncertainty",
+  "year": 2009,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2009.05.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tania Singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kerstin Preuschoff"
+    }
+  ],
+  "citedByCount": 1468,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

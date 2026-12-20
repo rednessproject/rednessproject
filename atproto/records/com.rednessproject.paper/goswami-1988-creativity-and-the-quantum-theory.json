@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Creativity and the Quantum Theory",
+  "year": 1988,
+  "venue": "The Journal of Creative Behavior",
+  "doi": "10.1002/j.2162-6057.1988.tb01339.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

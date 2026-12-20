@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jonathan Robinson",
+  "institution": "Monash University",
+  "identifiers": {
+    "orcid": "0000-0002-4886-8234",
+    "openalex": "A5071495146",
+    "googleScholar": "IKS8zpAAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name Jonathan E Robinson, Monash University; cognitive neuroscience, visual perception, EEG/MEG, predictive coding"
+  },
+  "external": {
+    "institution": "Queensland University of Technology"
+  },
+  "metrics": {
+    "works": 33,
+    "citations": 491,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aristizabal-2020-identification-of-children-at-risk-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2003-combining-support-vector-machine-learning-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnston-2017-temporal-and-spatial-localization-of-prediction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnston-2016-expectations-about-person-identity-modulate-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2018-dose-dependent-modulation-of-the-visually",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/whyte-2026-on-the-minimal-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2023-body-as-first-teacher-the-role",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2019-prediction-error-signals-to-violated-expectations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

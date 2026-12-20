@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ECA: An enactivist cognitive architecture based on sensorimotor modeling",
+  "year": 2013,
+  "venue": "Biologically Inspired Cognitive Architectures",
+  "doi": "10.1016/j.bica.2013.05.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivier L. Georgeon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James B. Marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

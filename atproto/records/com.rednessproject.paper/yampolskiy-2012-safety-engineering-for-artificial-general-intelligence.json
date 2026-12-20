@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Safety Engineering for Artificial General Intelligence",
+  "year": 2012,
+  "venue": "Topoi",
+  "doi": "10.1007/s11245-012-9128-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-v-yampolskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua Fox"
+    }
+  ],
+  "citedByCount": 114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

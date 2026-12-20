@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neurobiological—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "This overview explains how the Neurobiological subcategory is ordered: framing and method first, then the mainstream cortical view, then two entries that rethink what a neurobiological answer can be, then mechanisms ranging from function and memory down to the brainstem and single dendrites, and finally implications for privacy and free will. The sequence is meant to map where disagreements lie rather than follow chronology or prominence."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/neurobiological-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

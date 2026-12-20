@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Change-blindness as a result of ‘mudsplashes’",
+  "year": 1999,
+  "venue": "Nature",
+  "doi": "10.1038/17953",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Kevin O'Regan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James J. Clark"
+    }
+  ],
+  "citedByCount": 816,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mesmer's error: Beliefs reverse the rubber hand illusion (a Registered Report)",
+  "year": 2026,
+  "venue": "Peer Community In Registered Reports",
+  "url": "https://www.arc-ethos.org/s/Beliefs-reverse-the-RHI_stage_2_v5_preprint.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-lush"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zoltan-dienes"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

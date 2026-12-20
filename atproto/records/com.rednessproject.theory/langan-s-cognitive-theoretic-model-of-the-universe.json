@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cognitive-Theoretic Model of the Universe",
+  "kind": "theory",
+  "abbreviation": "CTMU",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Christopher Langan presents his CTMU as the logical framework for a theory of everything, claiming it links mind and reality and proves the existence of God, the soul and an afterlife as he defines them. Reality is a self-contained, self-processing system in which mind, matter and meaning form one reflexive whole, generated and modelled from within by a self-simulation language he calls telesis. Consciousness is a general property of reality, with all minds nested in the mind of God.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-langan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-langan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/langan-2002-cognitive-theoretic-model-of-the-universe"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/langan-s-cognitive-theoretic-model-of-the-universe"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

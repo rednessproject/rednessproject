@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Keith Ward",
+  "identifiers": {
+    "wikidata": "Q1384649",
+    "wikipedia": "https://en.wikipedia.org/wiki/Keith_Ward"
+  },
+  "external": {
+    "description": "British philosopher, theologian, priest and scholar",
+    "website": "https://keithward.org.uk"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreie6qbmh4we2mr7ducocaghllhhe734xshjf4er4y5eannlhccopke"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22548
+    },
+    "author": "Portland Seminary from Portland, OR, USA",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Prof_Keith_Ward,_former_Regius_Professor_of_Divinity,_Oxford,_speaks_on_%22Oxford_Theologians_in_the_20th_Century%22_to_dminlgp_at_Christ_Church,_Oxford_(30043044275).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

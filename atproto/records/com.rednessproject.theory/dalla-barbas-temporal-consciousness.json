@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Temporal Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Gianfranco Dalla Barba separates two basic ways things appear in consciousness: knowing consciousness, which presents them through general knowledge, and temporal consciousness, which places them uniquely in one's own past, present or future. He argues that remembering episodes, being oriented to the present and projecting into the future are all forms of this one first-person temporal mode, not distinct memory operations.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 22
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dalla-barbas-temporal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,122 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Dancing Qualia",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "David Chalmers, 1995",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience could change radically when switching between functionally equivalent neural implementations without the subject noticing."
+  },
+  "scenario": {
+    "text": "Suppose a functionally identical silicon circuit could replace part of your visual cortex while giving you different experiences, say blue where you used to see red. David Chalmers (1995) imagines installing the circuit next to the original tissue and flipping a switch back and forth between them. Each flip would make your colour experience jump between red and blue, but because the system is functionally the same, you would never notice or report any change.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 166,
+          "byteEnd": 180
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "It is implausible that experience could swap like this without a rational subject noticing, so functionally identical systems have the same experiences. Chalmers calls this the principle of organisational invariance.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 153,
+          "byteEnd": 161
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Equivocation objection (Bram van Heuveln, Eric Dietrich and Michiharu Oshima 1998): the argument slides between two senses of 'noticing', and once they are separated it does not establish that qualia are organisational invariants."
+    },
+    {
+      "text": "Begging the question against biological views (John Searle, The Rediscovery of the Mind, 1992): if consciousness depends on biological causal powers rather than function, a subject's reports and beliefs can come apart from their experience, so 'not noticing' carries no weight.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 47,
+            "byteEnd": 58
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 60,
+            "byteEnd": 87
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1992-rediscovery-of-the-mind"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Yes, organisation: experience that changes without being noticed is implausible, so functionally equivalent systems have the same experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/inversion",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-absent-qualia-fading-qualia-dancing-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

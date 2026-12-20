@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Descarte's error : emotion, reason, and the human brain",
+  "year": 1994,
+  "venue": "DigitalGeorgetown (Georgetown University Library)",
+  "openalex": "W1581387623",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    }
+  ],
+  "citedByCount": 3696,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

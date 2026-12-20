@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Learning and limbic lesions",
+  "year": 1966,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/0028-3932(66)90028-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert J. Douglas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    }
+  ],
+  "citedByCount": 404,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

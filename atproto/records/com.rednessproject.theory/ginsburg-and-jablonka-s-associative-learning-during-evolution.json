@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Associative Learning During Evolution",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Simona Ginsburg and Eva Jablonka propose that learning drove the evolutionary transition to minimal consciousness. The marker is unlimited associative learning, which lets organisms assign meaning to complex and novel stimuli, and consciousness emerged as this capacity evolved.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ginsburg-2019-evolution-of-the-sensitive-soul-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-2022-picturing-the-mind-consciousness-through-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ginsburg-and-jablonka-s-associative-learning-during-evolution"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

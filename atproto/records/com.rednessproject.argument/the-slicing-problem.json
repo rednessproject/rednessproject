@@ -1,0 +1,61 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Slicing Problem",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Andrés Gómez-Emilsson & Chris Percy, 2022",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 23
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 26,
+          "byteEnd": 37
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether spatially dividing or rearranging a computational system alters the consciousness it implements."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "If slicing a computer in half doubles the minds it implements, computational functionalism has an absurd consequence."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/division",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/spatial-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson",
+    "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2022-slicing-problem-for-computational-theories-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuronal Avalanches Are Diverse and Precise Activity Patterns That Are Stable for Many Hours in Cortical Slice Cultures",
+  "year": 2004,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0540-04.2004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-beggs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dietmar Plenz"
+    }
+  ],
+  "citedByCount": 647,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

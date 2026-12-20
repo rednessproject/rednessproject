@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Oscillatory and Aperiodic Neural Activity Jointly Predict Language Learning",
+  "year": 2022,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_01878",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachariah R. Cross"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Schlesewsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark J Kohler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ina Bornkessel‐Schlesewsky"
+    }
+  ],
+  "citedByCount": 56,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

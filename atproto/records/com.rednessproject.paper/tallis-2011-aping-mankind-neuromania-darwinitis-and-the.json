@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity",
+  "year": 2011,
+  "doi": "10.1017/upo9781844652747",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 376,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

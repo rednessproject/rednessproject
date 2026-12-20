@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Entangled Minds: Extrasensory Experiences in a Quantum Reality",
+  "year": 2006,
+  "openalex": "W648797537",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "citedByCount": 368,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

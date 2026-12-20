@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epigenetic Inheritance and Evolution: The Lamarckian Dimension",
+  "year": 1995,
+  "doi": "10.1093/oso/9780198540625.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marion J. Lamb"
+    }
+  ],
+  "citedByCount": 866,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Views into the Chinese Room: New Essays on Searle and Artificial Intelligence",
+  "year": 2002,
+  "doi": "10.1093/oso/9780198250579.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Preston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop"
+    }
+  ],
+  "citedByCount": 151,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

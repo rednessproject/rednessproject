@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Schrödinger’s Philosophy of Quantum Mechanics",
+  "year": 1996,
+  "venue": "Boston studies in the philosophy of science",
+  "doi": "10.1007/978-94-009-1772-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

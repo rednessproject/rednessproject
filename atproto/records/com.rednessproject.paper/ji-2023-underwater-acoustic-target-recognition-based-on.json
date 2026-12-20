@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Underwater acoustic target recognition based on smoothness-inducing regularization and spectrogram-based data augmentation",
+  "year": 2023,
+  "venue": "Ocean Engineering",
+  "doi": "10.1016/j.oceaneng.2023.114926",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuan Xie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wenchao Wang"
+    }
+  ],
+  "citedByCount": 60,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

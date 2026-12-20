@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Parsing silhouettes: The short-cut rule",
+  "year": 1999,
+  "venue": "Perception & Psychophysics",
+  "doi": "10.3758/bf03205536",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manish Singh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gregory D. Seyranian"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

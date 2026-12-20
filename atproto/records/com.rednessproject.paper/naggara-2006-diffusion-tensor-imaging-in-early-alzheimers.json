@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Diffusion tensor imaging in early Alzheimer's disease",
+  "year": 2006,
+  "venue": "Psychiatry Research Neuroimaging",
+  "doi": "10.1016/j.pscychresns.2006.01.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivier N. Naggara"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Oppenheim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorothée Rieu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadine Raoux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sébastian Rodrigo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 232,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pharmacologic effects of CI-581, a new dissociative anesthetic, in man",
+  "year": 1965,
+  "venue": "Clinical Pharmacology & Therapeutics",
+  "doi": "10.1002/cpt196563279",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward F. Domino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Chodoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guenter Corssen"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

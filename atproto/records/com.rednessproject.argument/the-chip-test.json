@@ -1,0 +1,128 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Chip Test",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Susan Schneider, 2019",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether replacing parts of a person's brain with chips that perform the same function shows whether that kind of chip can support consciousness."
+  },
+  "scenario": {
+    "text": "A part of a person's brain responsible for some aspect of conscious experience is replaced by a chip that does the same computational work. The person is then asked whether that aspect of experience has changed or disappeared. If the experience stays, chips of that type are shown to be able to support consciousness; if it fades, they are not."
+  },
+  "conclusion": {
+    "text": "Susan Schneider, in Artificial You, proposed the chip test as a way to find out whether a given AI substrate could support consciousness, complementing the behavioural AI Consciousness Test.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 168,
+          "byteEnd": 189
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-ai-consciousness-test"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "David Udell and Eric Schwitzgebel, in Susan Schneider's Proposed Tests for AI Consciousness: Promising but Flawed (2021), criticised the chip test alongside the AI Consciousness Test.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 38,
+            "byteEnd": 53
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 157,
+            "byteEnd": 182
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-ai-consciousness-test"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Whether a substrate supports consciousness can be tested by putting it in a conscious brain and checking whether the person notices a loss of experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-2019-artificial-you-ai-and-the-future"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

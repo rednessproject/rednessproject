@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Unfolding Argument: Why IIT and Other Causal Structure Theories Cannot Explain Consciousness",
+  "year": 2019,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2019.04.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    }
+  ],
+  "citedByCount": 240,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

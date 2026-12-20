@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Grain Problem",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Wilfrid Sellars, 1962; Michael Lockwood, 1993",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 23,
+          "byteEnd": 39
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-lockwood"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "How discrete physical or experiential components could generate apparently continuous phenomenal space."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars",
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-lockwood"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sellars-1962-philosophy-and-the-scientific-image-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lockwood-1993-grain-problem"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

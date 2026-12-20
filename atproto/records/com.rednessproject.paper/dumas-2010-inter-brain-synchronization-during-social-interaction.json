@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inter-Brain Synchronization during Social Interaction",
+  "year": 2010,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0012166",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillaume-dumas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacqueline Nadel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Soussignan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques M. Martinerie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Line Garnero"
+    }
+  ],
+  "citedByCount": 1116,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

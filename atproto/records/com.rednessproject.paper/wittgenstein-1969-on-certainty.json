@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Certainty",
+  "year": 1969,
+  "openalex": "W2798609486",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+    }
+  ],
+  "citedByCount": 3652,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

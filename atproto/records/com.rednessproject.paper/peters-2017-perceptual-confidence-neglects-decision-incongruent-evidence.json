@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual confidence neglects decision-incongruent evidence in the brain",
+  "year": 2017,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-017-0139",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Thesen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoshiaki Ko"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chad Carlson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew Davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 188,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

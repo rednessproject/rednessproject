@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Aware Universe",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Goswami proposes that consciousness rather than matter is the primary reality and that it creates the material world. A single universal consciousness selects outcomes from quantum possibilities, producing both mental and physical objects. The individual ego is a narrowed form of this consciousness, and expanded states show our participation in the one cosmic subject.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1993-self-aware-universe"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/goswami-s-self-aware-universe"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

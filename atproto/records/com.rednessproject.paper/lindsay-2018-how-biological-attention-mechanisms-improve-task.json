@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How biological attention mechanisms improve task performance in a large-scale visual system model",
+  "year": 2018,
+  "venue": "eLife",
+  "doi": "10.7554/elife.38105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/grace-lindsay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth D. Miller"
+    }
+  ],
+  "citedByCount": 90,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

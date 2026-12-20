@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interhemispheric functional connectivity and its relationships with creative problem solving",
+  "year": 2019,
+  "venue": "Neuroreport",
+  "doi": "10.1097/wnr.0000000000001217",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiabao Lin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiushu Xie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yanhui Xiang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xuan-cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaoying Dai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiejie Liao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

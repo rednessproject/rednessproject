@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "J. Mark Bishop",
+  "aliases": [
+    "Mark Bishop"
+  ],
+  "title": "Professor of Cognitive Computing",
+  "institution": "Goldsmiths, University of London",
+  "bio": {
+    "text": "Cognitive scientist who argued that computationalism implies panpsychism ('dancing with pixies').",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 75,
+          "byteEnd": 94
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-with-pixies"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "openalex": "A5034287061"
+  },
+  "metrics": {
+    "works": 8,
+    "citations": 155,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bishop-2002-dancing-with-pixies-strong-artificial-intelligence"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/preston-2002-views-into-the-chinese-room-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rifaie-2012-swarms-search-for-cancerous-lesions-artificial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bishop-2014-fear-artificial-stupidity-not-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freee-2009-peckham-experiment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bacon-2002-ansorge-ulrich-528-arnel-trevena-judy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

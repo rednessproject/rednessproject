@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Synaesthesia",
+  "kind": "experiment",
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Whether some people have additional experiences, such as colours for letters or sounds, that are consistent, involuntary and perceptual."
+  },
+  "scenario": {
+    "text": "In grapheme-colour synaesthesia, black letters or digits are experienced with specific colours, and in other forms sounds, words or tastes trigger colours or other sensations. Simon Baron-Cohen and colleagues (1987) retested a synaesthete's colour descriptions for words after a long interval, without warning, and compared her consistency with controls. V. S. Ramachandran and Edward Hubbard (2001) tested whether synaesthetic colours make shapes made of digits stand out as real colours would.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 355,
+          "byteEnd": 373
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Synaesthetes' pairings were far more consistent than those of controls who memorised pairings, and some synaesthetes found hidden shapes faster, suggesting the colours are perceptual and not just associations. Julia Simner and colleagues (2006) estimated that about 4 per cent of people have some form.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 210,
+          "byteEnd": 222
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "tests",
+      "claim": "Private experiences can be checked objectively: synaesthetes' colour pairings are highly consistent over time and affect performance on perceptual tasks."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Experienced colour can be produced by letters or sounds with no corresponding colour in the world."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baron-cohen-1987-hearing-words-and-seeing-colours-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramachandran-2001-psychophysical-investigations-into-the-neural-basis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2006-synaesthesia-the-prevalence-of-atypical-cross"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

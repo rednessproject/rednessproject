@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ray Jackendoff",
+  "identifiers": {
+    "orcid": "0000-0002-1358-9200",
+    "wikidata": "Q1392229",
+    "openalex": "A5029057336",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ray_Jackendoff"
+  },
+  "external": {
+    "description": "American linguist and philosophy professor",
+    "institution": "Tufts University"
+  },
+  "metrics": {
+    "works": 281,
+    "citations": 48306,
+    "hIndex": 80,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihngec4d4ycx5qvarn3quf6pgcmaqs6bx7uwepsshtstrrzvgekty"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31988
+    },
+    "author": "The original uploader was Mitchoyoshitaka at English Wikipedia.",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ray_Jackendoff.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackendoff-2002-foundations-of-language-brain-meaning-grammar",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackendoff-1977-x-syntax-a-study-of-phrase",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinker-2005-faculty-of-language-whats-special-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackendoff-1987-consciousness-and-the-computational-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/landau-1993-what-and-where-in-spatial-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackendoff-1975-morphological-and-semantic-regularities-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/culicover-2005-simpler-syntax",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldberg-2004-english-resultative-as-a-family-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is cognition?",
+  "year": 2019,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2019.05.044",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David H. Brainard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard W. Byrne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lars Chıttka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicola Susan Clayton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cecilia M. Heyes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 305,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

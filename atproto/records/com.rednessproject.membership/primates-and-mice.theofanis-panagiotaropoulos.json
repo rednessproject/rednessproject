@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+  "position": 2,
+  "role": "Experiment Lead (PI)",
+  "section": "Participating labs",
+  "institution": "National and Kapodistrian University of Athens (ARC project page lists NeuroSpin)",
+  "source": "https://www.acceleratingresearch.org/animal-models/team-saalmann",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

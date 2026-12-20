@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Forgotten Experience",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Could someone have a rich experience but immediately forget everything about it?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

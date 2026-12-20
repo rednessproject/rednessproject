@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Holonomic Brain Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Karl Pribram linked experience to distributed activity in synaptic and dendritic networks, described with holographic mathematics and Gabor analysis. Wave-like relationships encode perceptual and memory information, sensorimotor transformations shape it into experienced objects, and awareness is tied to delayed matching of new input against established responses. The framework offers hypotheses about neural organisation without explaining why such processing is felt."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pribram-s-holonomic-brain-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

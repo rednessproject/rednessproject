@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious Mind, Resonant Brain: How Each Brain Makes a Mind",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hemisphere deconnection and unity in conscious awareness.",
+  "year": 1968,
+  "venue": "American Psychologist",
+  "doi": "10.1037/h0026839",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "citedByCount": 1046,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

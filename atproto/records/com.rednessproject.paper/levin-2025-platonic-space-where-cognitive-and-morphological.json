@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Platonic space: where cognitive and morphological patterns come from (besides genetics and environment)- Copied from thoughtforms.life",
+  "year": 2025,
+  "url": "https://thoughtforms.life/platonic-space-where-cognitive-and-morphological-patterns-come-from-besides-genetics-and-environment/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

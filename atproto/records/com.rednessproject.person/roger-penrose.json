@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Roger Penrose",
+  "social": {
+    "x": "RogerPenrosePhy"
+  },
+  "identifiers": {
+    "wikidata": "Q193803",
+    "openalex": "A5014894861",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roger_Penrose"
+  },
+  "external": {
+    "description": "English mathematical physicist, recreational mathematician and philosopher",
+    "institution": "University of Oxford"
+  },
+  "metrics": {
+    "works": 412,
+    "citations": 58439,
+    "hIndex": 85,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihqwzzmpycx3mb3djzmmmrerfgzeyhkea2lo4mer3qugwg4hkzuzm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 43048
+    },
+    "author": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Roger_Penrose_9560.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/penrose-1955-generalized-inverse-for-matrices",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/penrose-1965-gravitational-collapse-and-space-time-singularities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/newman-1962-approach-to-gravitational-radiation-by-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawking-1970-singularities-of-gravitational-collapse-and-cosmology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/penrose-1989-emperors-new-mind-concerning-computers-minds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/penrose-1996-on-gravitys-role-in-quantum-state",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hameroff-2013-consciousness-in-the-universe-a-review",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/penrose-1984-spinors-and-space-time"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

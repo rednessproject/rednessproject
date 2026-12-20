@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for a hierarchy of predictions and prediction errors in human cortex",
+  "year": 2011,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1117807108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Wacongne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Étienne Labyt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Virginie van Wassenhove"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 636,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

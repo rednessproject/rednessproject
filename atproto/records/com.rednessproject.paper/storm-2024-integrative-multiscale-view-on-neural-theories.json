@@ -1,0 +1,59 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An integrative, multiscale view on neural theories of consciousness",
+  "year": 2024,
+  "venue": "Neuron 112(10): 1531-1552",
+  "doi": "10.1016/j.neuron.2024.02.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. F. Storm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. C. Klink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W. Senn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Goebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Pigorini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Avanzini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W. Vanduffel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. R. Roelfsema"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. E. Larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 179,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

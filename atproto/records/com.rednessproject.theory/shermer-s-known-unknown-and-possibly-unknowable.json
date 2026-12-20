@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Known Unknown…and Possibly Unknowable",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Shermer classes the hard problem of consciousness as a known unknown that may never be knowable. He argues it asks what it is like to be a particular neural wiring, and by the logic of identity one could only know another being's inner life by being that being, so the question cannot be answered.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-shermer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-shermer"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drabkin-2025-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shermer-s-known-unknown-and-possibly-unknowable"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

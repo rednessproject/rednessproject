@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems",
+  "year": 2025,
+  "venue": "Enlighten: Publications (University of Glasgow)",
+  "doi": "10.48550/arxiv.2508.07407",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinyuan Fang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yanwen Peng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xi Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xinhao Yi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guibin Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 327,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

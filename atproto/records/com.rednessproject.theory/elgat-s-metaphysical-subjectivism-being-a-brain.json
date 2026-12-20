@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Metaphysical Subjectivism: Being a Brain",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Guy Elgat holds that consciousness is what it is to be certain physical things; for humans, being a brain is undergoing conscious states. Reading Nagel's 'what it is like to be a bat', he treats 'to be' as expressing subjective being, a concept distinct from predication, existence and identity. Experience is fixed by physical constitution but is neither identical to, caused by nor a property of the physical, which makes the hard problem unsolvable in principle.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/guy-elgat"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-elgat"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/elgat-s-metaphysical-subjectivism-being-a-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

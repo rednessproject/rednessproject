@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paolo Bartolomeo",
+  "identifiers": {
+    "orcid": "0000-0002-2640-6426",
+    "wikidata": "Q37828835",
+    "openalex": "A5002162337"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Centre National de la Recherche Scientifique",
+    "website": "http://paolobartolomeo.eu"
+  },
+  "metrics": {
+    "works": 392,
+    "citations": 15337,
+    "hIndex": 68,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schotten-2005-direct-evidence-for-a-parietal-frontal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-2000-motor-and-cognitive-improvements-in-patients",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bartolomeo-2007-left-unilateral-neglect-as-a-disconnection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chica-2012-two-cognitive-and-neural-systems-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schotten-2012-damage-to-white-matter-pathways-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doricchi-2008-white-matter-dis-connections-and-gray",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bartolomeo-2002-orienting-of-attention-in-left-unilateral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bartolomeo-2002-relationship-between-visual-perception-and-visual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

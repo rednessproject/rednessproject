@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The prevalence of aphantasia (imagery weakness) in the general population",
+  "year": 2021,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2021.103243",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carla Dance"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberta Ipser"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    }
+  ],
+  "citedByCount": 227,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

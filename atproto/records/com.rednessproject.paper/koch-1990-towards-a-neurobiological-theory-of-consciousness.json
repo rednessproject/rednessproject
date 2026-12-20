@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a neurobiological theory of consciousness",
+  "year": 1990,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francis Crick, Christof Koch"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shit Happens",
+  "year": 2007,
+  "venue": "Episteme",
+  "doi": "10.3366/epi.2007.4.2.205",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+    }
+  ],
+  "citedByCount": 53,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

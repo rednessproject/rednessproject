@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is consciousness, and could machines have it?",
+  "year": 2017,
+  "venue": "Science",
+  "doi": "10.1126/science.aan8871",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+    }
+  ],
+  "citedByCount": 1107,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

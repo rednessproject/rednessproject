@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hippocampal contribution to early and later stages of implicit motor sequence learning",
+  "year": 2010,
+  "venue": "Experimental Brain Research",
+  "doi": "10.1007/s00221-010-2186-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Freja Gheysen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chantal Roggeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilde Van Waelvelde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Fias"
+    }
+  ],
+  "citedByCount": 138,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

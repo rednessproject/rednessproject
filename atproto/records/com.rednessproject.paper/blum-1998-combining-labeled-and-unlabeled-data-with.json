@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Combining labeled and unlabeled data with co-training",
+  "year": 1998,
+  "venue": "Conference on Learning Theory",
+  "doi": "10.1145/279943.279962",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom M. Mitchell"
+    }
+  ],
+  "citedByCount": 6370,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

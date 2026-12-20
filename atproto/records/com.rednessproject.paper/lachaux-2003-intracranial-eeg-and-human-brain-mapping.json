@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intracranial EEG and human brain mapping",
+  "year": 2003,
+  "venue": "Journal of Physiology-Paris",
+  "doi": "10.1016/j.jphysparis.2004.01.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-P. Lachaux"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Kahane"
+    }
+  ],
+  "citedByCount": 405,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

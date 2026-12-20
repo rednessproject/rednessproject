@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Strong Emergence and Top-Down Causation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "George F. R. Ellis explains consciousness through strong emergence, in which higher-level properties have causal powers that cannot be reduced to lower levels. Through top-down causation, higher levels of a system shape lower ones and actualize options from possibility spaces, which contain all potential conscious states such as thoughts and qualia, realized through the brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-f-r-ellis"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-f-r-ellis"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellis-2023-efficient-formal-material-and-final-causes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellis-2015-possibility-spaces-their-nature-and-implications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ellis-2017-what-exists-part-3"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ellis-s-strong-emergence-and-top-down-causation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

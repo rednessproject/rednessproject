@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distress vocalization sequences broadcasted by bats carry redundant information",
+  "year": 2016,
+  "venue": "Journal of Comparative Physiology A",
+  "doi": "10.1007/s00359-016-1099-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Jerome Beetz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Silvio Macías"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred Kössl"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

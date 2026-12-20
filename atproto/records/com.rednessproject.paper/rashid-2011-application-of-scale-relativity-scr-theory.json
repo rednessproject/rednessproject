@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Application of Scale Relativity (ScR) Theory to the Problem of a Particle in a Finite One-Dimensional Square Well (FODSW) Potential",
+  "year": 2011,
+  "venue": "Journal of Quantum Information Science",
+  "doi": "10.4236/jqis.2011.11002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saeed Naif Turki Al-Rashid"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Khalid A. Ahmad"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

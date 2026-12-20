@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is consciousness? Some new perspectives from our physics project",
+  "year": 2021,
+  "url": "https://writings.stephenwolfram.com/2021/03/what-is-consciousness-some-new-perspectives-from-our-physics-project./",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

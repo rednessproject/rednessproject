@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Predictive Processing Based Theories",
+  "kind": "theory",
+  "abbreviation": "PP",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "A family of theories that treat perception as inference about the hidden causes of sensory input: the brain continually generates predictions and corrects them using prediction errors. On these views, the content of conscious experience is the brain’s current best guess about what is causing its inputs. Active Inference and Neurorepresentationalism are two variants."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "sources": [
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/intrepid"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,118 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christof Koch",
+  "title": "Theory Leader (IIT)",
+  "institution": "Allen Institute",
+  "bio": {
+    "text": "Neuroscientist and IIT proponent who hosted the 2018 and 2019 ARC workshops at the Allen Institute. Theory leader for IIT in Primates & Mice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 22
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 62,
+          "byteEnd": 65
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 83,
+          "byteEnd": 98
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 118,
+          "byteEnd": 121
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 125,
+          "byteEnd": 140
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6482-8067",
+    "wikidata": "Q1084303",
+    "openalex": "A5084822308",
+    "googleScholar": "JYt9T_sAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christof_Koch"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Humboldt-Universität zu Berlin",
+    "website": "http://www.alleninstitute.org/what-we-do/brain-science/about/team/staff-profiles/christof-koch/"
+  },
+  "metrics": {
+    "works": 1110,
+    "citations": 142838,
+    "hIndex": 161,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihfrc7wpvequdcmtesrmp6x4yded3kn7id547joejlajqyjwwqzde"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29808
+    },
+    "author": "Romanpoet",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ChristofKoch.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2016-neural-correlates-of-consciousness-progress-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-1998-model-of-saliency-based-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2001-computational-modelling-of-visual-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buzsaki-2012-origin-of-extracellular-fields-and-currents",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/itti-2000-saliency-based-search-mechanism-for-overt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harel-2007-graph-based-visual-saliency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawrylycz-2012-anatomically-comprehensive-atlas-of-the-adult",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oh-2014-mesoscale-connectome-of-the-mouse-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-1987-shifts-in-selective-visual-attention-towards"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical activity is more stable when sensory stimuli are consciously perceived",
+  "year": 2015,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1418730112",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ioannis Sarigiannidis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Diego Sitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

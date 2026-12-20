@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Epistemic View and Non-Standard Physicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Daniel Stoljar's largely deflationary position is that consciousness is physical, and that the apparent gap between the physical and the experiential comes from our ignorance of some physical facts. Arguments against physicalism, on this view, rest on the mistaken assumption that we already know all the relevant physical truths.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2023-what-is-consciousness-little-debates-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2010-physicalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/stoljar-s-epistemic-view-and-non-standard-physicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

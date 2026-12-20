@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ConCISe: a compiler-driven CPLD-based instruction set accelerator",
+  "year": 2003,
+  "venue": "IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)",
+  "doi": "10.1109/fpga.1999.803671",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernardo-kastrup"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arjan Bink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Hoogerbrugge"
+    }
+  ],
+  "citedByCount": 85,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

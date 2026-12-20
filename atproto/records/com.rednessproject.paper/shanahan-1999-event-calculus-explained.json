@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Event Calculus Explained",
+  "year": 1999,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/3-540-48317-9_17",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    }
+  ],
+  "citedByCount": 517,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

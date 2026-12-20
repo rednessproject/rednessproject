@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "year": 1977,
+  "venue": "American Journal of Psychiatry",
+  "doi": "10.1176/ajp.134.12.1335",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert W. McCarley"
+    }
+  ],
+  "citedByCount": 1156,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

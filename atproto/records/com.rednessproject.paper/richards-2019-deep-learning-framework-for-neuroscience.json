@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A deep learning framework for neuroscience",
+  "year": 2019,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-019-0520-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Blake A. Richards"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Beaudoin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rafał Bogacz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amelia J. Christensen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1351,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

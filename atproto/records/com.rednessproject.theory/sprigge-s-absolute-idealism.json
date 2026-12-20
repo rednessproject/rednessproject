@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Absolute Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Sprigge's view makes phenomenal experience the only concrete reality, with the physical world described by science being an abstract relational structure that needs an experiential basis. Nature consists of countless momentary centers of experience, and these, along with finite minds, are perspectival and value-laden parts of one all-inclusive cosmic consciousness, the Absolute.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/timothy-l-s-sprigge"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timothy-l-s-sprigge"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sprigge-s-absolute-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

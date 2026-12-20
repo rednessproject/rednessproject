@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intersubject Synchronization of Cortical Activity During Natural Vision",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1089506",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Hasson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Nir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ifat Levy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Galit Fuhrmann Alpert"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 2112,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

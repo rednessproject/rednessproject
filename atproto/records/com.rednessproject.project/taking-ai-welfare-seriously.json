@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Taking AI Welfare Seriously",
+  "fullName": "Taking AI Welfare Seriously (report)",
+  "url": "https://eleosai.org/research/taking-ai-welfare-seriously/",
+  "description": {
+    "text": "A November 2024 report arguing that there is a realistic possibility that some AI systems will be conscious and/or robustly agentic in the near future, which makes AI welfare and moral patienthood a near-term issue. It recommends that AI companies and others take three first steps: acknowledge that AI welfare is an important and difficult issue, start assessing AI systems for evidence of consciousness and robust agency, and prepare policies for treating AI systems with an appropriate level of moral concern. The authors state that they do not claim AI systems are or will be conscious, only that there is substantial uncertainty. It is listed among the outputs of the NYU Center for Mind, Ethics, and Policy, with Eleos AI Research as co-sponsor, and is also published on the Eleos AI website.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 673,
+          "byteEnd": 712
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-ethics-and-policy"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 719,
+          "byteEnd": 736
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/eleos-ai-research"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2024",
+  "end": "2024",
+  "status": "completed",
+  "timeline": [
+    {
+      "date": "2024-11-04",
+      "description": {
+        "text": "Report posted on arXiv (2411.00986) and on the Eleos AI website."
+      },
+      "source": "https://arxiv.org/abs/2411.00986"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

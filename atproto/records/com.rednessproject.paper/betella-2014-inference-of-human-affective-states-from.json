@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inference of human affective states from psychophysiological measurements extracted under ecologically valid conditions",
+  "year": 2014,
+  "venue": "Frontiers in Neuroscience",
+  "doi": "10.3389/fnins.2014.00286",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberto Betella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Riccardo Zucca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryszard Cetnarski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberto Greco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Lanatà"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniele Mazzei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

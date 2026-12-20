@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ken Wilber",
+  "social": {
+    "x": "TheKenWilber",
+    "evidence": {
+      "note": "https://kenwilber.com/ (official site links x.com/TheKenWilber)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q309829",
+    "openalex": "A5041634284",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ken_Wilber"
+  },
+  "external": {
+    "description": "American writer and public speaker",
+    "institution": "Re:Vision",
+    "website": "https://integrallife.com/"
+  },
+  "metrics": {
+    "works": 100,
+    "citations": 4978,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifdsmlsba4kl3ywa2gqd2nbc7eciaibfox536nibl4m224dtm4niq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 44751
+    },
+    "author": "Kanzeon Zen Center",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ken_Wilber_10.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-2001-theory-of-everything-an-integral-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1999-marriage-of-sense-and-soul-integrating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-2004-integral-psychology-consciousness-spirit-psychology-therapy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1997-integral-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1980-atman-project-a-transpersonal-view-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1997-eye-of-spirit-an-integral-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1996-up-from-eden-a-transpersonal-view",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilber-1986-transformations-of-consciousness-conventional-and-contemplative"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

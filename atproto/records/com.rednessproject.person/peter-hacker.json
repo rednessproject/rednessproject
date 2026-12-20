@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Hacker",
+  "identifiers": {
+    "wikidata": "Q712696",
+    "openalex": "A5011030456",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Hacker"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Oxford",
+    "website": "https://www.pmshacker.co.uk/"
+  },
+  "metrics": {
+    "works": 315,
+    "citations": 6077,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibbwuhauam5i4ix5inae5c6rjg5tnyronnfidxtnsor77qkm7pzsm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33052
+    },
+    "author": "Prof4321",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Peter_hacker_bw(1884).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2005-philosophical-foundations-of-neuroscience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-1986-insight-and-illusion-themes-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1953-philosophische-untersuchungen-philosophical-investigations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-2007-human-nature-the-categorial-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2007-neuroscience-and-philosophy-brain-mind-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baker-1980-wittgenstein-understanding-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-2001-wittgenstein-connections-and-controversies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hacker-1982-events-and-objects-in-space-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

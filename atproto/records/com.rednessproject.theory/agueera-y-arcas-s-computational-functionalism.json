@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Computational Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Blaise Agüera y Arcas represents the view common in AI research that consciousness emerges from the right kinds of computation as a natural function of life and intelligence. He treats life as a self-building computational process in which brains construct predictive models, use sensory input to correct errors, and come to model both themselves and others.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 17,
+          "byteEnd": 22
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/blaise-aguera-y-arcas"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/blaise-aguera-y-arcas"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arcas-2025-what-is-intelligence-lessons-from-ai"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/agueera-y-arcas-s-computational-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

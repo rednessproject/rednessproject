@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Aspect Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Christopher W. Tyler holds that energy is the only fundamental reality, organized into emergent levels, and that consciousness is an emergent process of brain activity. It is special because we are that process and know it from inside; this privacy, not a second substance, is the dualism, with mind and brain as two parallel aspects of one process. He also proposes a neural substrate in the brain's central column of interstitial nuclei.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tyler-s-emergent-aspect-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

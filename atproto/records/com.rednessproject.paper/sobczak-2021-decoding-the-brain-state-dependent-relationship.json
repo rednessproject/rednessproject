@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decoding the brain state-dependent relationship between pupil dynamics and resting state fMRI signal fluctuation",
+  "year": 2021,
+  "venue": "eLife",
+  "doi": "10.7554/elife.68980",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Filip Sobczak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia Pais‐Roldán"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xin Yu"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The holism of cosmology and consciousness",
+  "year": 2023,
+  "doi": "10.1016/j.pbiomolbio.2022.12.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-torday"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

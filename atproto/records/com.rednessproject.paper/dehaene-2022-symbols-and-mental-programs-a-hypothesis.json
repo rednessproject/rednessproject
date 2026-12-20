@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Symbols and mental programs: a hypothesis about human singularity",
+  "year": 2022,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2022.06.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yair Lakretz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Planton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathias Sablé-Meyer"
+    }
+  ],
+  "citedByCount": 264,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

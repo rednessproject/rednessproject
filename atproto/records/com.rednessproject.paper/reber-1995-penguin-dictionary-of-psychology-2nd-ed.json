@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Penguin dictionary of psychology, 2nd ed.",
+  "year": 1995,
+  "openalex": "W3013460072",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "citedByCount": 522,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

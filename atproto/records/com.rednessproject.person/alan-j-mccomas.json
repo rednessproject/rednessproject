@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alan J. McComas",
+  "identifiers": {
+    "openalex": "A5112800304"
+  },
+  "metrics": {
+    "works": 8,
+    "citations": 61,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2022-summary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2022-journey-that-led-to-the-book",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2011-excitation-and-inhibition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2011-catching-up",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2011-postscript",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2011-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccomas-2011-messengers"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

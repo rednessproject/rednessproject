@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Extended Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Andy Clark and David Chalmers defend active externalism, in which the environment takes part in driving cognition. When a person and an external object or tool interact in a two-way, closely linked way, they form a coupled system that counts as a cognitive system in its own right. Mind is therefore not confined to the brain but spread across brain, body and world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 15,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1998-extended-mind-analysis-58-1-1998google"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/a-clark-s-extended-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

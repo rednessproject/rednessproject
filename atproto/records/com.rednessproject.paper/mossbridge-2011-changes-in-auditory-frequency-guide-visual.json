@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in auditory frequency guide visual–spatial attention",
+  "year": 2011,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2011.06.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcia Grabowecky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satoru Suzuki"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

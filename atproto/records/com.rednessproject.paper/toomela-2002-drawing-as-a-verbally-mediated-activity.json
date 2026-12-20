@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Drawing as a verbally mediated activity: A study of relationships between verbal, motor, and visuospatial skills and drawing in children",
+  "year": 2002,
+  "venue": "International Journal of Behavioral Development",
+  "doi": "10.1080/01650250143000021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    }
+  ],
+  "citedByCount": 126,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Nonexistence of Character Traits",
+  "year": 2000,
+  "venue": "Proceedings of the Aristotelian Society (Hardback)",
+  "doi": "10.1111/j.0066-7372.2003.00013.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+    }
+  ],
+  "citedByCount": 423,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

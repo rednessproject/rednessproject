@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "New evidence for infant colour categories",
+  "year": 2004,
+  "venue": "British Journal of Developmental Psychology",
+  "doi": "10.1348/0261510041552738",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian R. L. Davies"
+    }
+  ],
+  "citedByCount": 185,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

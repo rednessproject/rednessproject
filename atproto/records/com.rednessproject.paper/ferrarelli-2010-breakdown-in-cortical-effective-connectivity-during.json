@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Breakdown in cortical effective connectivity during midazolam-induced loss of consciousness",
+  "year": 2010,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0913008107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabio Ferrarelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Sarasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adenauer Girardi Casali"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giuditta Angelini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 604,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

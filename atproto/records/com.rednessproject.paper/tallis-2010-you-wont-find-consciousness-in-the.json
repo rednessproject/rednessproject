@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "You won't find consciousness in the brain",
+  "year": 2010,
+  "url": "https://www.newscientist.com/article/mg20527427-100-you-wont-find-consciousness-in-the-brain/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

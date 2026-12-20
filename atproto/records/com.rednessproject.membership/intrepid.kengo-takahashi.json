@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 18,
+  "role": "postdoc (Experiment 1)",
+  "section": "Researchers",
+  "institution": "University of Amsterdam",
+  "source": "https://arc-intrepid.com/team/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

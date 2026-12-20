@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Large-Scale Thalamocortical Triple Network Dysconnectivities in Patients With First-Episode Psychosis and Individuals at Risk for Psychosis",
+  "year": 2022,
+  "venue": "Schizophrenia Bulletin",
+  "doi": "10.1093/schbul/sbac174",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minah Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Taekwan Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minji Ha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harin-oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sun‐Young Moon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jun Soo Kwon"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

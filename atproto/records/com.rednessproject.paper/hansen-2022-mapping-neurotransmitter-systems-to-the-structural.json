@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mapping neurotransmitter systems to the structural and functional organization of the human neocortex",
+  "year": 2022,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-022-01186-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justine Y. Hansen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Golia Shafiei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ross D. Markello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly A. Smart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sylvia M. L. Cox"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Nørgaard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 984,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

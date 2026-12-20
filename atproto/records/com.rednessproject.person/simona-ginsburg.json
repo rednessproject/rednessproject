@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Simona Ginsburg",
+  "institution": "London School of Economics and Political Science",
+  "identifiers": {
+    "orcid": "0000-0002-0352-2678",
+    "openalex": "A5068595428"
+  },
+  "external": {
+    "institution": "Open University of Israel"
+  },
+  "metrics": {
+    "works": 66,
+    "citations": 2790,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ginsburg-2019-evolution-of-the-sensitive-soul-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/meir-1999-ion-channels-in-presynaptic-nerve-terminals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shapira-1987-activation-of-protein-kinase-c-augments",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ginsburg-2010-evolution-of-associative-learning-a-factor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/birch-2020-unlimited-associative-learning-and-the-origins",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bronfman-2016-transition-to-minimal-consciousness-through-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-2012-co-evolution-of-language-and-emotions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ginsburg-2021-evolutionary-transitions-in-learning-and-cognition"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

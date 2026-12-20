@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention flexibly trades off across points in time",
+  "year": 2017,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-016-1216-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Heeger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    }
+  ],
+  "citedByCount": 77,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

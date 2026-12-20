@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evolution of Integrated Causal Structures in Animats Exposed to Environments of Increasing Complexity",
+  "year": 2014,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1003966",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arend Hintze"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christoph Adami"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 130,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

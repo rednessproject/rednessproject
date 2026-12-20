@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andrew E. Budson",
+  "social": {
+    "x": "abudson",
+    "evidence": {
+      "note": "https://www.health.harvard.edu/authors/andrew-e-budson-md",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2913-0015",
+    "wikidata": "Q112174362",
+    "openalex": "A5037914760",
+    "googleScholar": "nYKg3w8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Budson"
+  },
+  "external": {
+    "description": "American neurologist",
+    "institution": "Boston University"
+  },
+  "metrics": {
+    "works": 519,
+    "citations": 29407,
+    "hIndex": 78,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiefik4q5lfaldd3ofhmhhtyefmogc2wpeze2ficadm3ldvzcq3w3m"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26806
+    },
+    "author": "Andrew Budson",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Andrew_Budson.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mckee-2009-chronic-traumatic-encephalopathy-in-athletes-progressive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mckee-2012-spectrum-of-disease-in-chronic-traumatic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medina-2016-early-role-of-vascular-dysregulation-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weller-2018-current-understanding-of-alzheimers-disease-diagnosis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldstein-2012-chronic-traumatic-encephalopathy-in-blast-exposed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/young-2018-uncovering-the-heterogeneity-and-temporal-complexity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mckee-2010-tdp-43-proteinopathy-and-motor-neuron",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stern-2013-clinical-presentation-of-chronic-traumatic-encephalopathy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

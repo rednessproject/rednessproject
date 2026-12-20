@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher-Order Thought",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "David Rosenthal's higher-order thought theory holds that a sensation, thought or other mental state is conscious only when the subject has a further thought that they are in that state. Consciousness therefore depends on awareness of a mental state through a second-level thought, not on the state alone.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-2021-extra-ingredient-commentary-on-jonathan-birch",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1997-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-2005-consciousness-and-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/rosenthal-s-higher-order-thought"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

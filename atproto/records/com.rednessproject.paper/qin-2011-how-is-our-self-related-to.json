@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How is our self related to midline regions and the default-mode network?",
+  "year": 2011,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2011.05.028",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pengmin Qin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "citedByCount": 1037,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

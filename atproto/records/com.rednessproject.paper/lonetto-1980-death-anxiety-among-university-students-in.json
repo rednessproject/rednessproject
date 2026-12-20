@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Death Anxiety Among University Students in Northern Ireland and Canada",
+  "year": 1980,
+  "venue": "The Journal of Psychology",
+  "doi": "10.1080/00223980.1980.12062951",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Lonetto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. William Mercer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brendan P. Bunting"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Clare"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

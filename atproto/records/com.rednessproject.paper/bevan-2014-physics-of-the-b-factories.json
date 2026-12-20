@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Physics of the B Factories",
+  "year": 2014,
+  "venue": "The European Physical Journal C",
+  "doi": "10.1140/epjc/s10052-014-3026-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian John Bevan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Golob"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Mannel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Prell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Yabsley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Aihara"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 744,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

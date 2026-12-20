@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Severe loss of positional information when detecting deviations in multiple trajectories",
+  "year": 2004,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/4.12.4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brendan T. Barrett"
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

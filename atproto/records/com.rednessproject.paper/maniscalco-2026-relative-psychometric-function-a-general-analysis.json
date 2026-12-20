@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The relative psychometric function: A general analysis framework for relating psychological processes.",
+  "year": 2026,
+  "venue": "Psychological Review",
+  "doi": "10.1037/rev0000625",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/olenka-graham-castaneda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian Odegaard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sivananda Rajananda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

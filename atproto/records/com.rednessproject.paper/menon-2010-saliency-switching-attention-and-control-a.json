@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Saliency, switching, attention and control: a network model of insula function",
+  "year": 2010,
+  "venue": "Brain Structure and Function",
+  "doi": "10.1007/s00429-010-0262-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vinod Menon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    }
+  ],
+  "citedByCount": 6396,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,84 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael H. Herzog",
+  "aliases": [
+    "Michael Herzog"
+  ],
+  "title": "Professor, Laboratory of Psychophysics",
+  "institution": "EPFL",
+  "bio": {
+    "text": "Psychophysicist who co-authored the small network argument and the unfolding argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 58
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/small-network-argument"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 67,
+          "byteEnd": 85
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5433-1030",
+    "wikidata": "Q1927803",
+    "openalex": "A5007585090",
+    "googleScholar": "2ZOV3rIAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Herzog_(neuroscientist)"
+  },
+  "external": {
+    "description": "German psychologist, professor of psychophysics in Switzerland",
+    "institution": "École Polytechnique Fédérale de Lausanne",
+    "website": "https://lpsy.epfl.ch/people/herzog/"
+  },
+  "metrics": {
+    "works": 746,
+    "citations": 10733,
+    "hIndex": 57,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiaaxu33wjcfyrfmnh4dt4r7liu27esklhnzolkwpk5pqatfxhlh64"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38249
+    },
+    "author": "EPFL-MEDIACOM",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:EPFL_2020_Michael_Herzog_Portrait_2.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herzog-2007-consciousness-the-small-network-argument"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herzog-1997-role-of-feedback-in-learning-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cruz-2020-eeg-microstates-are-a-candidate-endophenotype",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2021-hard-criteria-for-empirical-theories-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-unfolding-argument-why-iit-and-other",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manassi-2012-grouping-pooling-and-when-bigger-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kohnen-2017-visual-performance-of-a-quadrifocal-trifocal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herzog-2016-time-slices-what-is-the-duration",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/malania-2007-grouping-of-contextual-elements-that-affect"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

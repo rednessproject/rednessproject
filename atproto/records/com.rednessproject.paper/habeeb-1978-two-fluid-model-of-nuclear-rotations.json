@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A two-fluid model of nuclear rotations and surface vibrations",
+  "year": 1978,
+  "venue": "Journal of Physics G Nuclear Physics",
+  "doi": "10.1088/0305-4616/4/6/016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. F. Bishop"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J M Irvine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael R. Strayer"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

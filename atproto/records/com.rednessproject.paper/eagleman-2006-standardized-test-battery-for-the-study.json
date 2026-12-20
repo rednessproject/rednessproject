@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A standardized test battery for the study of synesthesia",
+  "year": 2006,
+  "venue": "Journal of Neuroscience Methods",
+  "doi": "10.1016/j.jneumeth.2006.07.012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arielle D. Kagan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephanie S. Nelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deepak Sagaram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anand Karthik Sarma"
+    }
+  ],
+  "citedByCount": 459,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

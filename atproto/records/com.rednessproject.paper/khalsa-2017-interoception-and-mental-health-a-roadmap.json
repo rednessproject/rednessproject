@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interoception and Mental Health: A Roadmap",
+  "year": 2017,
+  "venue": "Biological Psychiatry Cognitive Neuroscience and Neuroimaging",
+  "doi": "10.1016/j.bpsc.2017.12.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sahib S. Khalsa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph Adolphs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oliver G. Cameron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Wesley Davenport"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin S. Feinstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1915,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

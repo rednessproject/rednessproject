@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On quantum neural computing",
+  "year": 1995,
+  "venue": "Information Sciences",
+  "doi": "10.1016/0020-0255(94)00095-s",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "citedByCount": 236,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

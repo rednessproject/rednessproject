@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Micro-Phenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Petitmengin's contribution is mainly a method. Micro-phenomenology is a disciplined first-person and second-person interview technique that brings the fine-grained, usually unnoticed structure of lived experience into view so it can be described, analyzed and used in science.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/petitmengin-s-micro-phenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

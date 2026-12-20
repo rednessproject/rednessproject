@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Heritability of nociception I: Responses of 11 inbred mouse strains on 12 measures of nociception",
+  "year": 1999,
+  "venue": "Pain",
+  "doi": "10.1016/s0304-3959(98)00197-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey S. Mogil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonya G. Wilson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karine Bon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seo Eun Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyungsoon Chung"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pnina Raber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 724,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Machine-learning approaches to substance-abuse research: emerging trends and their implications",
+  "year": 2020,
+  "venue": "Current Opinion in Psychiatry",
+  "doi": "10.1097/yco.0000000000000611",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicole D. Fitzgerald"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William Edward Hahn"
+    }
+  ],
+  "citedByCount": 74,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

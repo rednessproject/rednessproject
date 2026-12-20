@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE HUMAN VISUAL CORTEX",
+  "year": 2004,
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev.neuro.27.070203.144220",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kalanit Grill-Spector"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 1497,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

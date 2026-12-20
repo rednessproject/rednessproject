@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A pressure vessel model for nerve compression",
+  "year": 1975,
+  "venue": "Journal of the Neurological Sciences",
+  "doi": "10.1016/0022-510x(75)90249-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seth K. Sharpless"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marvin W. Luttges"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

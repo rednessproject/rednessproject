@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tensor Renormalization Group Approach to Two-Dimensional Classical Lattice Models",
+  "year": 2007,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.99.120601",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cody P. Nave"
+    }
+  ],
+  "citedByCount": 793,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

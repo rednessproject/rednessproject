@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness doesn’t depend on language. Nautilus. (excerpted from Koch, Christof, 2019. The Feeling of Life Itself: Why Consciousness is Widespread but Can’t Be Computed",
+  "year": 2019,
+  "url": "https://nautil.us/consciousness-doesnt-depend-on-language-237555/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

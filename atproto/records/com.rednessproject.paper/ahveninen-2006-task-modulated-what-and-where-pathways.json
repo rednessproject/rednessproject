@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Task-modulated “what” and “where” pathways in human auditory cortex",
+  "year": 2006,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0510480103",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jyrki Ahveninen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iiro P. Jääskeläinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tommi Raij"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giorgio Bonmassar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sasha-devore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matti Hämäläinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 410,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

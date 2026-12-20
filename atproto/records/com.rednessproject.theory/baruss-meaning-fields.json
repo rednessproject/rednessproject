@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Meaning Fields",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Barušs offers a transcendent theory of consciousness that takes account of anomalous phenomena, altered states and quantum field theories. Meaning fields have a central role: they organize events and set boundaries, and human intention can tune or alter them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/imants-baruss"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/imants-baruss"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baruss-1987-metanalysis-of-definitions-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baruss-2008-beliefs-about-consciousness-and-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baruss-2010-beyond-scientific-materialism-toward-a-transcendent"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/baruss-meaning-fields"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

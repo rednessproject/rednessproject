@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "V. S. Ramachandran",
+  "identifiers": {
+    "wikidata": "Q380221",
+    "wikipedia": "https://en.wikipedia.org/wiki/V._S._Ramachandran"
+  },
+  "external": {
+    "description": "Indian-American neuroscientist",
+    "website": "http://cbc.ucsd.edu/ramabio.html"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibkugsuztnbhvsp66pd3km67zc35aegpfakmjnvwrf5bxywdfwpoa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26552
+    },
+    "author": "David Shankbone",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Vilayanur_S_Ramachandran_2011_Shankbone.JPG"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

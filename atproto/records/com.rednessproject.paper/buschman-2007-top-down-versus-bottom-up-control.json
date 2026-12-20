@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Top-Down Versus Bottom-Up Control of Attention in the Prefrontal and Posterior Parietal Cortices",
+  "year": 2007,
+  "venue": "Science",
+  "doi": "10.1126/science.1138071",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy J. Buschman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    }
+  ],
+  "citedByCount": 2785,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

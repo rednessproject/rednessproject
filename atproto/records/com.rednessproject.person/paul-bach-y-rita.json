@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paul Bach-y-Rita",
+  "lifespan": "1934–2006",
+  "title": "Neuroscientist",
+  "institution": "University of Wisconsin–Madison",
+  "bio": {
+    "text": "Pioneer of sensory substitution.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 11,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sensory-substitution"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q2058768",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paul_Bach-y-Rita"
+  },
+  "external": {
+    "description": "American neuroscientist (1934–2006)"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rita-1969-vision-substitution-by-tactile-image-projection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Detecting Topological Order in a Ground State Wave Function",
+  "year": 2006,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.96.110405",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiao-Gang Wen"
+    }
+  ],
+  "citedByCount": 2580,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

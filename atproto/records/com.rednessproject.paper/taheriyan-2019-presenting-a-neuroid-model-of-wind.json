@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Presenting a Neuroid model of wind-up based on dynamic synapse",
+  "year": 2019,
+  "venue": "Journal of Theoretical Biology",
+  "doi": "10.1016/j.jtbi.2019.01.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fatemeh-taheriyan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Teshnehlab"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shahriar Gharibzadeh"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

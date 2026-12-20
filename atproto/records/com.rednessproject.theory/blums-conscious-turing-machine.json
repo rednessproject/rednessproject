@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Conscious Turing Machine",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Lenore Blum, Manuel Blum and Avrim Blum hold that a machine with sensors and actuators that builds internal models of its world, and treats those models as the world itself, has the basis for both access and phenomenal consciousness. Awareness occurs when all its processors attend to globally broadcast information. They frame the hard problem as a matter of showing that subjective experience is computational.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 39
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2022-theory-of-consciousness-from-a-theoretical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2025-ai-consciousness-is-inevitable-a-theoretical"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/blums-conscious-turing-machine"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

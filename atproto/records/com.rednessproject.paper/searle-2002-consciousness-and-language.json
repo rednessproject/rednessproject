@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and Language",
+  "year": 2002,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

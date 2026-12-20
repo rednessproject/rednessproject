@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Patrick Butlin",
+  "institution": "University of Oxford",
+  "identifiers": {
+    "orcid": "0000-0001-5837-5057",
+    "openalex": "A5082533134"
+  },
+  "external": {
+    "institution": "University of Oxford",
+    "website": "https://kclpure.kcl.ac.uk/portal/en/persons/a12a1b96-2b46-4261-aa75-6fe5555a5210"
+  },
+  "metrics": {
+    "works": 35,
+    "citations": 2055,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2025-principles-for-responsible-ai-consciousness-research",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-reinforcement-learning-and-artificial-agency",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2021-sharing-our-concepts-with-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2025-ai-assertion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2022-sentience-criteria-to-persuade-the-reasonable"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

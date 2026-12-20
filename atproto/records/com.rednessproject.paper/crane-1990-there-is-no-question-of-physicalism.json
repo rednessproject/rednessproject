@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "There is No Question of Physicalism",
+  "year": 1990,
+  "venue": "Mind",
+  "doi": "10.1093/mind/xcix.394.185",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-crane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. H. Mellor"
+    }
+  ],
+  "citedByCount": 640,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

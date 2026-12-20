@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Neural Correlates of Moral Sensitivity: A Functional Magnetic Resonance Imaging Investigation of Basic and Moral Emotions",
+  "year": 2002,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.22-07-02730.2002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo de Oliveira‐Souza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Eslinger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivanei Edson Bramati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janaína Mourão-Miranda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro Ângelo Andreiuolo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 851,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

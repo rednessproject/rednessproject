@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Turing Test",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Alan Turing, 1950",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alan-turing"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether behavioral indistinguishability is an adequate criterion for intelligence, and by extension evidence relevant to consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Behavioural indistinguishability is a fair criterion for attributing thought."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/alan-turing"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/turing-1950-computing-machinery-and-intelligence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophical Progress",
+  "year": 2017,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780198802099.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

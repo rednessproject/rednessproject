@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Predictive Coding Account of Psychosis",
+  "year": 2018,
+  "venue": "Biological Psychiatry",
+  "doi": "10.1016/j.biopsych.2018.05.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rick A. Adams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Charles Fletcher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen M. Lawrie"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 995,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

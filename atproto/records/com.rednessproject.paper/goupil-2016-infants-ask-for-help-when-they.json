@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Infants ask for help when they know they don’t know",
+  "year": 2016,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1515129113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louise Goupil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaux Romand-Monnier"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+    }
+  ],
+  "citedByCount": 280,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

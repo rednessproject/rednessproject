@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Explanatory Optimism via Automated Compression Theory",
+  "kind": "theory",
+  "abbreviation": "ACT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Josh Weisberg holds that a physicalist explanation of consciousness is still viable and that the hard problem seems hard because first-person appearances mislead. His Automated Compression Theory says we access experience automatically through compressed sensory information, which makes experiences seem direct, simple, indescribable and only contingently tied to the physical, even though they lack such special properties.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/josh-weisberg"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/josh-weisberg"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2023-explanatory-optimism-about-the-hard-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weisberg-2025-precis-of-explanatory-optimism-about-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/weisberg-s-explanatory-optimism-via-automated-compression-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

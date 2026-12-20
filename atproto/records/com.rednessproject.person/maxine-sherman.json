@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maxine Sherman",
+  "account": "did:plc:bs3mwfag77ubjjwklnn3w46h",
+  "social": {
+    "bluesky": "maxinesherman.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0954-7040",
+    "wikidata": "Q57977515",
+    "openalex": "A5025744567"
+  },
+  "external": {
+    "description": "researcher, ORCID id # 0000-0002-0954-7040",
+    "institution": "University of Sussex",
+    "website": "http://maxinetsherman.weebly.com/"
+  },
+  "metrics": {
+    "works": 31,
+    "citations": 893,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-2019-domain-general-enhancements-of-metacognitive-ability",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2020-confidence-database",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sherman-2016-rhythmic-influence-of-top-down-perceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sherman-2015-prior-expectations-facilitate-metacognition-for-perceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2022-consensus-goals-in-the-field-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sherman-2016-predictions-shape-confidence-in-right-inferior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sherman-2022-trial-by-trial-predictions-of-subjective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sherman-2022-cardiac-timing-toolbox-catt-testing-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

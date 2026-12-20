@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Somatosensory evoked potentials to finger stimulation in healthy octogenarians and in young adults: Wave forms, scalp topography and transit times of pariental and frontal components",
+  "year": 1980,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(80)90007-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John E. Desmedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    }
+  ],
+  "citedByCount": 244,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

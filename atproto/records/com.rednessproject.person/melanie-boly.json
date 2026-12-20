@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Melanie Boly",
+  "title": "Experiment 2b lead",
+  "institution": "University of Wisconsin-Madison",
+  "bio": {
+    "text": "Neurologist and IIT proponent in COGITATE; also iEEG site PI for Wisconsin and methodological advisor.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 33,
+          "byteEnd": 41
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9584-0907",
+    "wikidata": "Q30423326",
+    "openalex": "A5087178525",
+    "googleScholar": "ZHeBtagAAAAJ",
+    "googleScholarSource": "web search (high confidence): Neurology and Psychiatry, University of Wisconsin-Madison; consciousness, integrated information theory with Tononi"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 319,
+    "citations": 40801,
+    "hIndex": 93,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/owen-2006-detecting-awareness-in-the-vegetative-state",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schnakers-2009-diagnostic-accuracy-of-the-vegetative-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/monti-2010-willful-modulation-of-brain-activity-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2016-neural-correlates-of-consciousness-progress-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/casali-2013-theoretically-based-index-of-consciousness-independent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vanhaudenhuyse-2009-default-network-connectivity-reflects-the-level",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/siclari-2017-neural-correlates-of-dreaming"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Face Recognition by Humans: Nineteen Results All Computer Vision Researchers Should Know About",
+  "year": 2006,
+  "venue": "Proceedings of the IEEE",
+  "doi": "10.1109/jproc.2006.884093",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pawan-sinha"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Balas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuri Ostrovsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard P. Russell"
+    }
+  ],
+  "citedByCount": 794,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

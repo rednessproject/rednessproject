@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reality is your brain's best guess",
+  "year": 2023,
+  "url": "https://nautil.us/reality-is-your-brains-best-guess-312269/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-musser"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

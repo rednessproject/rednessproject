@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical tracking of hierarchical linguistic structures in connected speech",
+  "year": 2015,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4186",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nai Ding"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hang Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xing Tian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Poeppel"
+    }
+  ],
+  "citedByCount": 1180,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

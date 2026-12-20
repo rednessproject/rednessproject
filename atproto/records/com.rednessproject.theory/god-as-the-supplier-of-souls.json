@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "God as the Supplier of Souls",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry describes the belief, common across Judaism, Christianity and Islam, that God actively creates and gives each person a soul. When this happens, whether at conception, birth or another point, is treated as beside the point."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-segal"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/segal-2023-do-we-have-a-soul-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/god-as-the-supplier-of-souls"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

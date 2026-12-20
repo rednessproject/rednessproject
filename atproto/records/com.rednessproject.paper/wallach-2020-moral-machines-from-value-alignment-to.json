@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Moral Machines: From Value Alignment to Embodied Virtue",
+  "year": 2020,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780190905033.003.0014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shannon Vallor"
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

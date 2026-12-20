@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "One Self: The Logic of Experience",
+  "year": 1990,
+  "venue": "Inquiry",
+  "doi": "10.1080/00201749008602210",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+    }
+  ],
+  "citedByCount": 52,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

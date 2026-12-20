@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the Minimal Theory of Consciousness Implicit in Active Inference",
+  "year": 2024,
+  "venue": "arXiv (preprint)",
+  "doi": "10.48550/arxiv.2410.06633",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/r-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. J. Moran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. Parr"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

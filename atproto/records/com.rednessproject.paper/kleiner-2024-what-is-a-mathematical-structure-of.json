@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is a mathematical structure of conscious experience?",
+  "year": 2024,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-024-04503-4",
+  "openalex": "W4392458727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-ludwig"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

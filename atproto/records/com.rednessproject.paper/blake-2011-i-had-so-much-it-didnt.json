@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "“I had so much it didn’t seem fair”: Eight-year-olds reject two forms of inequity",
+  "year": 2011,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2011.04.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter R. Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    }
+  ],
+  "citedByCount": 573,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

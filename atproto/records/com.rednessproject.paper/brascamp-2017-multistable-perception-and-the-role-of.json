@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multistable Perception and the Role of the Frontoparietal Cortex in Perceptual Inference",
+  "year": 2017,
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-010417-085944",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Randolph Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomas H. J. Knapen"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+  "position": 21,
+  "role": "co-author (Trends in Cognitive Sciences follow-up)",
+  "joined": "2025",
+  "source": "https://researchonline.lse.ac.uk/id/eprint/130322",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

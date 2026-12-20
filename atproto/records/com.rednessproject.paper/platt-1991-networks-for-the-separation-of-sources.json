@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Networks for the Separation of Sources that are Superimposed and Delayed",
+  "year": 1991,
+  "venue": "neural information processing systems",
+  "openalex": "W2100804100",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Platt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/federico-faggin"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

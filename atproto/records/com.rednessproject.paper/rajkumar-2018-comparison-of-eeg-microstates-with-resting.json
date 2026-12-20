@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparison of EEG microstates with resting state fMRI and FDG‐PET measures in the default mode network via simultaneously recorded trimodal (PET/MR/EEG) data",
+  "year": 2018,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.24429",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ravichandran Rajkumar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ezequiel Farrher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jörg Mauler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/praveen-sripad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cláudia Régio Brambilla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Rota Kops"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 52,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

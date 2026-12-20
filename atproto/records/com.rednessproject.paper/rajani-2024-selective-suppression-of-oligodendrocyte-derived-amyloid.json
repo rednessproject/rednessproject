@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Selective suppression of oligodendrocyte-derived amyloid beta rescues neuronal dysfunction in Alzheimer’s disease",
+  "year": 2024,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3002727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rikesh M. Rajani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert A. Ellingford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariam Hellmuth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Orjona Stella Taso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David R. Graykowski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 71,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

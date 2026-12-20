@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Wall That Implements a Computer",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "John Searle, 1992",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether computational descriptions are so observer-dependent that even a wall could be described as implementing a program."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: computation is observer-relative, so it cannot be what makes a system conscious."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/referential-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1992-rediscovery-of-the-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

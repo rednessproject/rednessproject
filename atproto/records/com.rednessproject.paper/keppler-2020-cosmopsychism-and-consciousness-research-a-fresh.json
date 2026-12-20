@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cosmopsychism and Consciousness Research: A Fresh View on the Causal Mechanisms Underlying Phenomenal States",
+  "year": 2020,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2020.00371",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itay Shani"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

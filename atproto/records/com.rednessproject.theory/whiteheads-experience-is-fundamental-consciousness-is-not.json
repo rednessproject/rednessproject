@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Experience is Fundamental, Consciousness is Not",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "In Whitehead's process metaphysics the ultimate realities are momentary actual occasions of experience, formed by prehension, the feeling and inheriting of earlier occasions and unrealised possibilities. Experience is therefore as widespread as actuality, but consciousness is a rare, late form: the subjective form of a feeling that contrasts what is given with what might have been. This panexperientialism, applied only to genuine individuals, reframes the hard problem, though the entry notes it lacks a precise mechanism or test.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 3,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-north-whitehead"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-north-whitehead"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/whiteheads-experience-is-fundamental-consciousness-is-not"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

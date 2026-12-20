@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/oizumi-lab-tokyo",
+  "position": 1,
+  "role": "head",
+  "source": "https://oizumi-lab-website.vercel.app/members",
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

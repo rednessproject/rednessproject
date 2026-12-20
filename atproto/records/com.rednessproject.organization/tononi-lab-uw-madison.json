@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Tononi lab, Department of Psychiatry",
+  "kind": "lab",
+  "institution": "University of Wisconsin-Madison",
+  "institutionRor": [
+    "01y2jtd41"
+  ],
+  "location": "Madison, WI, USA",
+  "description": {
+    "text": "Home of the IIT proponents and one of three iEEG data collection sites.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

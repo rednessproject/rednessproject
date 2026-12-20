@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Balance Disability After Stroke",
+  "year": 2006,
+  "venue": "Physical Therapy",
+  "doi": "10.1093/ptj/86.1.30",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah F. Tyson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Hanley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay Chillala"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea B. Selley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 726,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Content Hypothesis",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Thomas W. Clark identifies phenomenal consciousness with the representational content of a cognitive system's suitably structured representational processing. Experience exists only for the system that has it, so it is subjective in kind and its basic elements are irreducibly qualitative. It is not part of the world that the system represents.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1994-death-nothingness-and-subjectivityhttps-wwwnaturalismorg-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2019-locating-consciousness-why-experience-cant-be",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2024-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/t-w-clark-s-content-hypothesis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Multiple Drafts Model",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Daniel Dennett's Multiple Drafts Model, rooted in his question of how physical systems can have states with meaning, denies a single stream of consciousness or an inner observer watching a central stage. Parallel brain processes produce competing interpretations, and one becomes \"famous\" by winning attention and shaping the moment, so the narrative is continually edited by distributed processes.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1992-consciousness-explained",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2023-ive-been-thinking",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2020-on-purpose"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dennett-s-multiple-drafts-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

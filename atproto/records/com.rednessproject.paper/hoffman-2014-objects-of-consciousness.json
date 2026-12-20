@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Objects of consciousness",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2014.00577",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chetan Prakash"
+    }
+  ],
+  "citedByCount": 143,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

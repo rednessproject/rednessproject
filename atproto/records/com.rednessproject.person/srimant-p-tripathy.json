@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Srimant P. Tripathy",
+  "identifiers": {
+    "orcid": "0000-0002-2988-6840",
+    "wikidata": "Q57015177",
+    "openalex": "A5005603893"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Bradford"
+  },
+  "metrics": {
+    "works": 66,
+    "citations": 1518,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levi-1994-effect-of-similarity-and-duration-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tripathy-2002-extent-of-crowding-in-peripheral-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barlow-1997-correspondence-noise-and-signal-pooling-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/durgin-1995-on-the-filling-in-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tripathy-1994-long-range-dichoptic-interactions-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tripathy-2004-severe-loss-of-positional-information-when",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tripathy-2014-large-crowding-zones-in-peripheral-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shooner-2010-high-capacity-transient-retention-of-direction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

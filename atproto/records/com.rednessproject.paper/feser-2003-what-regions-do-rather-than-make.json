@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Regions Do Rather than Make: A Proposed Set of Knowledge-based Occupation Clusters",
+  "year": 2003,
+  "venue": "Urban Studies",
+  "doi": "10.1080/0042098032000116059",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    }
+  ],
+  "citedByCount": 225,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

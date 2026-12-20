@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Higher Dispersion Efficacy of Functionalized Carbon Nanotubes in Chemical and Biological Environments",
+  "year": 2010,
+  "venue": "ACS Nano",
+  "doi": "10.1021/nn100069k",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Heister"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Constanze Lamprecht"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vera Neves"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carmen Tîlmaciu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucien Datas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emmanuel Flahaut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 241,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

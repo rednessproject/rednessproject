@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Voxel-Based Morphometric Study of Ageing in 465 Normal Adult Human Brains",
+  "year": 2001,
+  "venue": "NeuroImage",
+  "doi": "10.1006/nimg.2001.0786",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catriona D. Good"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ingrid S. Johnsrude"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard N. Henson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    }
+  ],
+  "citedByCount": 5010,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

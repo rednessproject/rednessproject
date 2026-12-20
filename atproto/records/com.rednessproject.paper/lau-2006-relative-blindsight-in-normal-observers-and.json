@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Relative blindsight in normal observers and the neural correlate of visual consciousness",
+  "year": 2006,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0607716103",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Edward Passingham"
+    }
+  ],
+  "citedByCount": 610,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

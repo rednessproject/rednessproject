@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effect of C1 inhibitor on intestinal ischaemia and reperfusion injury",
+  "year": 2008,
+  "venue": "Molecular Immunology",
+  "doi": "10.1016/j.molimm.2008.08.181",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fengxin Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anil Kumar Chauhan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stacey M. Fernandes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/meghan-walsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denisa D. Wagner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denisa D. Wagner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The principles of logic. 2^d edition. Vols. 1-2",
+  "year": 1922,
+  "venue": "zbMATH Open",
+  "openalex": "W7248036211",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-herbert-f-h-bradley"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

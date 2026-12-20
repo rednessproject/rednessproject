@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Susan Blackmore",
+  "identifiers": {
+    "orcid": "0000-0003-0845-2223",
+    "wikidata": "Q155199",
+    "openalex": "A5004712402",
+    "googleScholar": "MdxHaLwAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Susan_Blackmore"
+  },
+  "external": {
+    "description": "British writer and academic",
+    "institution": "University of Plymouth",
+    "website": "http://www.susanblackmore.co.uk"
+  },
+  "metrics": {
+    "works": 210,
+    "citations": 3450,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih53cl3ol4t54wyn6qdexoq46k7mhi6nrqsajzvjeh5faq4ekvf4i"
+      },
+      "mimeType": "image/jpeg",
+      "size": 43410
+    },
+    "author": "StagiaireMGIMO",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Susan_Blackmore_(2014).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-1999-meme-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-1995-is-the-richness-of-our-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-2000-power-of-memes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-2003-consciousness-an-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-2005-consciousness-a-very-short-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-1985-belief-in-the-paranormal-probability-judgements",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-2001-evolution-and-memes-the-human-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-1984-psychological-theory-of-the-out-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

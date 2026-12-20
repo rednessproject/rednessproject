@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human encounters in the social world",
+  "year": 1979,
+  "openalex": "W571160062",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandre Métraux"
+    }
+  ],
+  "citedByCount": 161,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

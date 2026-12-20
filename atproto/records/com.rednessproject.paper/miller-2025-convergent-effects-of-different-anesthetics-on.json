@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Convergent effects of different anesthetics on changes in phase alignment of cortical oscillations",
+  "year": 2025,
+  "url": "https://www.sciencedirect.com/science/article/pii/S2211124725004565",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra Bardon, Jesus Ballesteros, Scott Brincat, Earl K. Miller"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

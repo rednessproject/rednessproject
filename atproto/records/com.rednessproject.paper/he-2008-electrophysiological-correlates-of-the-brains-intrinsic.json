@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electrophysiological correlates of the brain's intrinsic large-scale functional architecture",
+  "year": 2008,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0807010105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abraham Z. Snyder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Martin Zempel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew D. Smyth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcus E. Raichle"
+    }
+  ],
+  "citedByCount": 723,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jonathan Simon",
+  "identifiers": {
+    "orcid": "0000-0002-3622-3842",
+    "wikidata": "Q1703307",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Simon"
+  },
+  "external": {
+    "description": "legal academic",
+    "website": "https://linktr.ee/jssimon"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

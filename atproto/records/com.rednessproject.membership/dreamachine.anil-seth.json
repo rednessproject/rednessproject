@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine",
+  "position": 2,
+  "role": "lead scientist",
+  "section": "Sussex Centre for Consciousness Science",
+  "institution": "University of Sussex",
+  "source": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/news?id=58280",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

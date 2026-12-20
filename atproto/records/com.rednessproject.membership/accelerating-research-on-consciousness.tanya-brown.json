@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/tanya-brown",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness",
+  "position": 2,
+  "role": "platform strategy, development and maintenance (Research Philanthropy Advisors)",
+  "source": "https://www.acceleratingresearch.org/contact",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

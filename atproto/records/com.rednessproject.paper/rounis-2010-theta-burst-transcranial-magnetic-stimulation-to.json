@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theta-burst transcranial magnetic stimulation to the prefrontal cortex impairs metacognitive visual awareness",
+  "year": 2010,
+  "venue": "Cognitive Neuroscience",
+  "doi": "10.1080/17588921003632529",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisabeth Rounis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Rothwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Edward Passingham"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 462,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

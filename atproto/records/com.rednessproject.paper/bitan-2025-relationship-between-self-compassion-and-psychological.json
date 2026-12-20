@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The relationship between self-compassion and psychological distress in cancer patients and survivors: A systematic review and meta-analysis",
+  "year": 2025,
+  "venue": "Journal of Psychosocial Oncology",
+  "doi": "10.1080/07347332.2025.2570787",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shahaf-bitan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilanit Hasson‐Ohayon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Lavidor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimrit Daches"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Julia Simner",
+  "identifiers": {
+    "orcid": "0000-0003-4789-0138",
+    "wikidata": "Q61116849",
+    "openalex": "A5049914689",
+    "wikipedia": "https://en.wikipedia.org/wiki/Julia_Simner"
+  },
+  "external": {
+    "description": "British psychologist and professor",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 208,
+    "citations": 7846,
+    "hIndex": 46,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2006-synaesthesia-the-prevalence-of-atypical-cross",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swedo-2022-consensus-definition-of-misophonia-a-delphi",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2005-non-random-associations-of-graphemes-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2011-defining-synaesthesia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2003-lexical-gustatory-synaesthesia-linguistic-and-conceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dance-2021-prevalence-of-aphantasia-imagery-weakness-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2006-beyond-perception-synaesthesia-as-a-psycholinguistic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2013-oxford-handbook-of-synesthesia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

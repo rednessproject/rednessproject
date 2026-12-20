@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Continuous flash suppression responses in mouse visual cortex: Stimulus laterality and anesthesia effects",
+  "year": 2026,
+  "venue": "iScience",
+  "doi": "10.1016/j.isci.2026.116628",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathis Bassler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lilian Emming"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mototaka Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

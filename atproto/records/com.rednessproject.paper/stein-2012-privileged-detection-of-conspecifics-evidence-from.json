@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Privileged detection of conspecifics: Evidence from inversion effects during continuous flash suppression",
+  "year": 2012,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2012.06.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marius V. Peelen"
+    }
+  ],
+  "citedByCount": 160,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

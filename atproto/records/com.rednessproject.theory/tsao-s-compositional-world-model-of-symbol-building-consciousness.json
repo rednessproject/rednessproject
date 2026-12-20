@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Compositional World Model of Symbol-Building Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Doris Tsao proposes that consciousness is the brain's process of building symbols, stable representations of world and self that are composed into an internal model of reality, which implies experience could be engineered by writing symbols into the brain. Work with Hesse and colleagues found inferotemporal and prefrontal neurons switching about fifteen times a second between seen and suppressed images, suggesting conscious access involves selection over time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tsao-s-compositional-world-model-of-symbol-building-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

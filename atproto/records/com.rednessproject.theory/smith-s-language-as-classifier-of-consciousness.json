@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language as Classifier of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Barry Smith notes that consciousness is usually thought of as moments of experience, but that language is how we capture what is similar or different across experiences over time. By labelling and categorizing, language lets us group, compare and communicate experiences and structures how we organize the world.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/smith-s-language-as-classifier-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

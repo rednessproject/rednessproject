@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conservation Laws and the Philosophy of Mind: Opening the Black Box, Finding a Mirror",
+  "year": 2020,
+  "doi": "10.1007/s11406-019-00102-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-brian-pitts"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

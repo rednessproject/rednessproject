@@ -1,0 +1,58 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Johannes Kleiner",
+  "title": "Mathematician and philosopher of consciousness science",
+  "bio": {
+    "text": "Works on mathematical models of consciousness and the falsifiability of consciousness theories."
+  },
+  "account": "did:plc:wep4ag5dklbfdm66qhmajoid",
+  "social": {
+    "bluesky": "johanneskleiner.bsky.social",
+    "x": "JohannesKleiner",
+    "evidence": {
+      "note": "https://jkleiner.de/ (X link); Bluesky bio names MCMP/LMU",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2197-8898",
+    "openalex": "A5018651147",
+    "googleScholar": "Q-DoRhMAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user"
+  },
+  "external": {
+    "institution": "Ludwig-Maximilians-Universität München",
+    "website": "https://jkleiner.de/"
+  },
+  "metrics": {
+    "works": 35,
+    "citations": 696,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihxf4kwksftj3ga3jxdcythiw2dwfouuvygmvi7wntjuecrwa6ga4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29564
+    }
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2020-mathematical-models-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-falsification-and-consciousness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-falsification-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finster-2015-causal-fermion-systems-as-a-candidate",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2020-mathematical-models-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-mathematical-structure-of-integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2024-towards-a-structural-turn-in-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finster-2017-hamiltonian-formulation-of-causal-variational-principles",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/finster-2016-noether-like-theorems-for-causal-variational",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2020-brain-states-matter-a-reply-to"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

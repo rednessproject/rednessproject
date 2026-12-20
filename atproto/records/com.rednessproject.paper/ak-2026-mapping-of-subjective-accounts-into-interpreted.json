@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mapping of Subjective Accounts into Interpreted Clusters (MOSAIC): Topic Modelling and LLM applied to Stroboscopic Phenomenology",
+  "year": 2026,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niag008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beauté R, Schwartzman DJ, Dumas G, Crook J, Macpherson F, Barrett AB, Seth AK"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neo-Thomistic, Neo-Aristotelian, Common-Sense Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Edward Feser combines a neo-Thomistic claim that the intellect is immaterial with a neo-Aristotelian direct realism about perception. Thought involves determinate, universal concepts that cannot be reduced to sensation or imagination, so it cannot in principle be material. Rejecting Descartes's mechanistic picture of matter, he treats colours, sounds and meanings as objective features of the world, as real as size and shape.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2012-think-mcfly-thinkhttps-edwardfeserblogspotcom-2012-08",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2012-aristotle-call-your-office",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2022-problems-for-goffs-panpsychismhttps-edwardfeserblogspotcom-2022"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/feser-s-neo-thomistic-neo-aristotelian-common-sense-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

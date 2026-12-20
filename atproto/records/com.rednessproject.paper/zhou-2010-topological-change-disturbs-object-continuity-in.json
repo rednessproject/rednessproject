@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Topological change disturbs object continuity in attentive tracking",
+  "year": 2010,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1010919108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ke Zhou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/huan-luo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiangang Zhou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yan Zhuo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lin Chen"
+    }
+  ],
+  "citedByCount": 103,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

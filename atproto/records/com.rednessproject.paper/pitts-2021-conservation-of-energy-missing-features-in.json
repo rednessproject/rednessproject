@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conservation of Energy: Missing Features in Its Nature and Justification and Why They Matter",
+  "year": 2021,
+  "doi": "10.1007/s10699-020-09657-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-brian-pitts"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The cognitive functions of language",
+  "year": 2002,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x02000122",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    }
+  ],
+  "citedByCount": 738,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

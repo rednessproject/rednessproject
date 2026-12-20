@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural representation of extensively trained ordered sequences",
+  "year": 2009,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2009.04.035",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Fias"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Peigneux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Verguts"
+    }
+  ],
+  "citedByCount": 84,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kristin Andrews",
+  "institution": "York University",
+  "account": "did:plc:4ilzk2ackkz6sszuws7hdd6h",
+  "social": {
+    "bluesky": "kristinandrews.bsky.social",
+    "x": "KristieAndrews3",
+    "evidence": {
+      "note": "https://www.yorku.ca/positivechange/2018/04/25/kristin-andrews/",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3482-0173",
+    "openalex": "A5026407379",
+    "googleScholar": "p0mTA1cAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile 'Kristin Andrews', York University, animal minds; matches the theory summary"
+  },
+  "external": {
+    "institution": "Canadian Institute for Advanced Research"
+  },
+  "metrics": {
+    "works": 119,
+    "citations": 2468,
+    "hIndex": 27,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2012-do-apes-read-minds-toward-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2014-animal-mind-an-introduction-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2014-anthropomorphism-anthropectomy-and-the-null-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2020-how-to-study-animal-minds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/andrews-2020-naive-normativity-the-social-foundation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/russon-2010-orangutan-pantomime-elaborating-the-message",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-consciousness-beyond-the-human-case",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/westra-2022-pluralistic-framework-for-the-psychology-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

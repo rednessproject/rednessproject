@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Philosopher David Chalmers, credited with part of panpsychism's revival, has long treated it as a possibly workable theory. He considers that consciousness may be built into the most basic physical entities, extending physical ontology with phenomenal or protophenomenal properties at the fundamental level. He presents panpsychism as a synthesis of materialism and dualism whose success depends on solving the combination problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 26
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2003-consciousness-and-its-place-in-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2013-panpsychism-and-panprotopsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2020-idealism-and-the-mind-body-problem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chalmers-s-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

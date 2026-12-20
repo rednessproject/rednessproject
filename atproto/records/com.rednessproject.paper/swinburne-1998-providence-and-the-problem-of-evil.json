@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Providence and the Problem of Evil",
+  "year": 1998,
+  "doi": "10.1093/0198237987.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "citedByCount": 614,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

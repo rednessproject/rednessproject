@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inferring causation from time series in Earth system sciences",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-019-10105-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jakob Runge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sebastian Bathiany"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erik M. Bollt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gustau Camps‐Valls"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dim Coumou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ethan R. Deyle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1424,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

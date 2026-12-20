@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Behavioural and neural markers of tactile sensory processing in infants at elevated likelihood of autism spectrum disorder and/or attention deficit hyperactivity disorder",
+  "year": 2021,
+  "venue": "Journal of Neurodevelopmental Disorders",
+  "doi": "10.1186/s11689-020-09334-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Serena Piccardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jannath Begum Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily J. H. Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luke Mason"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tony Charman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Henry Johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 85,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Recurrent Processing Theory",
+  "kind": "theory",
+  "abbreviation": "RPT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Victor Lamme's Recurrent Processing Theory holds that feedback processing within interconnected sensory areas is necessary and sufficient for consciousness. In vision, feedforward signals from V1 to higher areas are not enough; conscious perception arises when recurrent loops form within visual circuits, which he calls Stage 3. Awareness therefore does not require global broadcasting across the brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2006-towards-a-true-neural-stance-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamme-2010-how-neuroscience-will-change-our-view"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lamme-s-recurrent-processing-theory",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/first-order-higher-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind the step: complementary effects of an implicit task on eye and head movements in real-life gaze allocation",
+  "year": 2012,
+  "venue": "Experimental Brain Research",
+  "doi": "10.1007/s00221-012-3254-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wolfgang Einhäuser"
+    }
+  ],
+  "citedByCount": 97,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

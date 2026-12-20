@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Hemispatial Neglect",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Whether information is absent from consciousness despite preserved sensory capacities."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Information from the neglected side is processed and can influence choices without reaching awareness."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

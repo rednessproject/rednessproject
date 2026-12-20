@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maor Schreiber",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Studies unconscious processing and its methodology; first author of the UnconTrust database paper.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 82
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:fnw3q7yd7udelez67ueurzuh",
+  "social": {
+    "bluesky": "maorschreiber.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0009-0005-5731-6748",
+    "openalex": "A5111816265"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 66,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2025-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2024-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/martinez-2026-replicating-the-unconscious-working-memory-effect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2026-prediction-maps-as-a-gateway-to"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

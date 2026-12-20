@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain Substrates of Infant–Mother Attachment: Contributions of Opioids, Oxytocin, and Norepinephrine",
+  "year": 1998,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/s0149-7634(97)00052-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric E. Nelson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "citedByCount": 781,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

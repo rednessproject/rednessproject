@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Julian Jaynes",
+  "identifiers": {
+    "wikidata": "Q712924",
+    "openalex": "A5049189684",
+    "wikipedia": "https://en.wikipedia.org/wiki/Julian_Jaynes"
+  },
+  "external": {
+    "description": "American psychologist (1920–1997)",
+    "institution": "Princeton University"
+  },
+  "metrics": {
+    "works": 49,
+    "citations": 3707,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaynes-1990-origin-of-consciousness-in-the-breakdown",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beach-1954-effects-of-early-experience-upon-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harnad-1977-lateralization-in-the-nervous-system",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beach-1956-studies-of-maternal-retrieving-in-rats",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/campbell-1966-reinstatement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beach-1956-studies-of-maternal-retrieving-in-rats-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaynes-1957-imprinting-the-interaction-of-learned-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaynes-1956-imprinting-the-interaction-of-learned-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

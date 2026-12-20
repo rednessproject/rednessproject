@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yarden Shir",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Studies consciousness in voluntary action, semantic relations and top-down effects on perception."
+  },
+  "identifiers": {
+    "openalex": "A5046387768"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 23,
+    "citations": 245,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruggeri-2022-globalizability-of-temporal-discounting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2022-free-will-without-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2020-b-or-13-unconscious-top-down",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shir-2021-you-wont-believe-what-this-guy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruggeri-2021-globalizability-of-temporal-discounting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yovel-2020-supervised-learning-enables-generalization-across-dissimilar",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tavera-2026-globalizability-of-temporal-discounting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2020-congruent-and-incongruent-object-scene-relations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

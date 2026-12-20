@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cryptochrome Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Yung-Jong Shiah argues that consciousness can act directly on the physical world through quantum processes involving cryptochrome, a flavoprotein present in all living things. Cryptochrome is cast as a biological transducer that turns consciousness-driven information into physical effects via radical-pair reactions. The theory is distinctive in naming a specific molecule and mechanism to connect mind, biology and reported psi phenomena.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/yung-jong-shiah"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yung-jong-shiah"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiah-2024-information-based-consciousness-and-psi-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shiah-s-cryptochrome-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

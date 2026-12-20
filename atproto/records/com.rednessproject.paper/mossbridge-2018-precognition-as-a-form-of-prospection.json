@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Precognition as a form of prospection: A review of the evidence.",
+  "year": 2018,
+  "venue": "Psychology of Consciousness Theory Research and Practice",
+  "doi": "10.1037/cns0000121",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "citedByCount": 73,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

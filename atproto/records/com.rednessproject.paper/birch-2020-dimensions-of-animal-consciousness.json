@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dimensions of Animal Consciousness",
+  "year": 2020,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2020.07.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alexandra-schnell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicky-clayton"
+    }
+  ],
+  "citedByCount": 559,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

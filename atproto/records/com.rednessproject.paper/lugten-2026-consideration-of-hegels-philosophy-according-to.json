@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Consideration of Hegel's Philosophy According to Popper and to the Neo-Popperian Inversion Theory of Truth",
+  "year": 2026,
+  "venue": "مجله پژوهش های فلسفی دانشگاه تبریز",
+  "doi": "10.22034/jpiut.2026.21264",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-lugten"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

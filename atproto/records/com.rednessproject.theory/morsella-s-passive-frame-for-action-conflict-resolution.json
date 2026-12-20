@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Passive Frame for Action Conflict Resolution",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Ezequiel Morsella's Passive Frame Theory gives consciousness a narrow evolutionary role: a shared field in which otherwise separate systems can jointly constrain skeletal-muscle action when their action tendencies conflict. Unconscious mechanisms do the actual work and consciousness issues no commands; its contribution is making incompatible action-relevant contents available at the same time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/morsella-s-passive-frame-for-action-conflict-resolution"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

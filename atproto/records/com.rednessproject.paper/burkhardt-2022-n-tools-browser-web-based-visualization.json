@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "N-Tools-Browser: Web-Based Visualization of Electrocorticography Data for Epilepsy Surgery",
+  "year": 2022,
+  "venue": "Frontiers in Bioinformatics",
+  "doi": "10.3389/fbinf.2022.857577",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay Burkhardt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aaryaman Sharma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jack Wei Chieh Tan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Loraine Franke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jahnavi Leburu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-jeschke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

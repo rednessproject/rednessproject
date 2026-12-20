@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Philosophical History of Materialism",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "This entry traces materialist thinking from its origins in ancient Greece and India through later centuries, where it often developed as a reply to religious, idealist and dualist views. It notes that the scientific revolution, and more recently the cognitive sciences and neuroscience, sped up its development."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/philosophical-history-of-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

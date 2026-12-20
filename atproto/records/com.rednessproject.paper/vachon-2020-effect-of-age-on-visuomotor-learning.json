@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effect of age on visuomotor learning processes",
+  "year": 2020,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0239032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chad Michael Vachon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shanaathanan Modchalingam"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denise Y. P. Henriques"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Global Workspace (Dynamics) Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Bernard Baars models consciousness as a limited-capacity workspace whose contents are broadcast to many specialised unconscious processors. Processors compete for entry, and the winning content recruits interpretation, memory and action, which explains why experience is narrow and serial while the brain is vast and parallel. Baars equates broadcast information with phenomenal consciousness, and later versions locate the workspace in cortico-thalamic binding without a privileged region.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 327,
+          "byteEnd": 332
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/baars-s-global-workspace-dynamics-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

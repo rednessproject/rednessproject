@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Slow and fast cortical cholinergic arousal is reduced in a mouse model of focal seizures with impaired consciousness",
+  "year": 2024,
+  "venue": "Cell Reports",
+  "doi": "10.1016/j.celrep.2024.115012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lim‐Anna Sieu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shobhit Singla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiayang Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xinyuan Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ganesh Chandrasekaran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

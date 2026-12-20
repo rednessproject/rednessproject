@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Causal Emergence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Erik Hoel builds his view on causal emergence, the idea that large-scale brain structures can have stronger causal power than their microscopic parts. Consciousness occurs where this macro-level causal structure peaks, with higher-scale patterns maximising 'effective information'. He describes consciousness as what it is like for information to be causally emergent, often taking the form of a narrative mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2017-when-the-map-is-better-than",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2023-world-behind-the-world-consciousness-free"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hoel-s-causal-emergence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

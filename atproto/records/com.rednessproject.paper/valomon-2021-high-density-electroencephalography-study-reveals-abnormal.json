@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A high-density electroencephalography study reveals abnormal sleep homeostasis in patients with rapid eye movement sleep behavior disorder",
+  "year": 2021,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-021-83980-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amandine Valomon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith Nakamura"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Thomas Plante"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 45,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

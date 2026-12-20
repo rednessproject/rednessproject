@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Angst vor der Wahrheit : ein Plädoyer gegen Relativismus und Konstruktivismus",
+  "year": 2013,
+  "openalex": "W410718924",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Artin Boghossian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jens Rometsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/markus-gabriel"
+    }
+  ],
+  "citedByCount": 61,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Adaptive recruitment of cortex-wide recurrence for visual object recognition",
+  "year": 2025,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.1101/2025.10.17.682937",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes Singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kohitij Kar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego Vidaurre"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Radoslaw Martin Cichy"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

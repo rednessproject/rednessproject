@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Combined MEG and EEG suggest a limbic source network for the P3",
+  "year": 2026,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhag183",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/diptyajit-das"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matti Hämäläinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew R. Dykstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "André Rupp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Gutschalk"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

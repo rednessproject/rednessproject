@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Cortical Region Consisting Entirely of Face-Selective Cells",
+  "year": 2006,
+  "venue": "Science",
+  "doi": "10.1126/science.1119983",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winrich A. Freiwald"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger B. H. Tootell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret S. Livingstone"
+    }
+  ],
+  "citedByCount": 1316,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

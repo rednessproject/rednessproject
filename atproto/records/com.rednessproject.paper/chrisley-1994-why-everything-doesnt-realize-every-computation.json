@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why everything doesn't realize every computation",
+  "year": 1994,
+  "venue": "Minds and Machines",
+  "doi": "10.1007/bf00974167",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ron-chrisley"
+    }
+  ],
+  "citedByCount": 142,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

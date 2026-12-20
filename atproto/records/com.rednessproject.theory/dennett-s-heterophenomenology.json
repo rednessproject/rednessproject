@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Heterophenomenology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Heterophenomenology is a third-person method set deliberately against phenomenology. It studies what subjects say, believe, judge and remember about their conscious lives, treating their reports as essential data but not as privileged insight into an inner qualitative reality. Consciousness is to be approached with the same evidential standards used elsewhere in science, not through supposedly infallible first-person access."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dennett-s-heterophenomenology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

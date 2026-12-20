@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mechanisms of Gamma Oscillations",
+  "year": 2012,
+  "venue": "Annual Review of Neuroscience",
+  "doi": "10.1146/annurev-neuro-062111-150444",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiao‐Jing Wang"
+    }
+  ],
+  "citedByCount": 3248,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

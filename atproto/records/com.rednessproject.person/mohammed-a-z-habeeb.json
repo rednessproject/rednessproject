@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mohammed A. Z. Habeeb",
+  "identifiers": {
+    "openalex": "A5062529308"
+  },
+  "external": {
+    "institution": "Nahrain University"
+  },
+  "metrics": {
+    "works": 63,
+    "citations": 47,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rashid-2011-application-of-scale-relativity-scr-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-1987-evaluation-of-the-bloch-density-matrix",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-1987-coherent-states-for-the-cranked-harmonic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-1976-two-fluid-model-for-nuclear-rotations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-1978-two-fluid-model-of-nuclear-rotations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muhi-2013-modeling-and-simulation-of-sierpinski-pentagon",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/habeeb-1982-single-particle-currents-in-the-cranked",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rashid-2020-riccati-equations-as-a-scale-relativistic"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

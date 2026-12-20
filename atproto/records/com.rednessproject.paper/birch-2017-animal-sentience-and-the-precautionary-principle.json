@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Animal sentience and the precautionary principle",
+  "year": 2017,
+  "venue": "Animal Sentience",
+  "doi": "10.51291/2377-7478.1200",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    }
+  ],
+  "citedByCount": 482,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

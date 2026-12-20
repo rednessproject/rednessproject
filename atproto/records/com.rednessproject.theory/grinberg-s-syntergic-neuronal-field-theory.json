@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Syntergic/Neuronal Field Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Grinberg's syntergic theory holds that the activity of all the brain's neurons creates a hypercomplex field of interactions, the neuronal field, which unifies neural activity and distorts space-time. This field interacts with an undifferentiated energetic matrix and turns it into perceptual experience, and he proposes it permits non-local communication between brains and can account for some gravitational and communicative effects.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jacobo-grinberg"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacobo-grinberg"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zylberbaum-1981-transformation-of-neuronal-activity-into-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zylberbaum-1982-psychophysiological-correlates-of-communication-gravitation-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-1994-einstein-podolsky-rosen-paradox-in-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/grinberg-s-syntergic-neuronal-field-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The explanatory gap in Neuroscience",
+  "year": 2011,
+  "url": "https://www.pas.va/content/dam/casinapioiv/pas/pdf-volumi/acta/acta-21-pdf-papers/acta21-singer.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucia Melloni, Wolf Singer"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

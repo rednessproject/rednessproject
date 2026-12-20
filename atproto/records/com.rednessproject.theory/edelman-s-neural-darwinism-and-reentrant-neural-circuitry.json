@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neural Darwinism and Reentrant Neural Circuitry",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Gerald Edelman offered a purely biological account based on natural selection and brain structure. Neural systems underlying consciousness evolved to make fine discriminations across many signal dimensions, qualia are those discriminations, and the brain selects and synchronises neural groups through recursive reentrant signalling. Consciousness is selected from highly variable neural patterns, somewhat like an immune response, rather than computed.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gerald-edelman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerald-edelman"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/edelman-2003-naturalizing-consciousness-a-theoretical-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baars-2011-biology-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/edelman-1987-neural-darwinism-the-theory-of-neuronal"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/edelman-s-neural-darwinism-and-reentrant-neural-circuitry"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

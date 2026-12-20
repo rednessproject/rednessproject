@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Postsynaptic control of the induction of long-term changes in efficacy of transmission at neocortical synapses in slices of rat brain",
+  "year": 1988,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.1988.60.3.1053",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lynn J. Bindman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. P. Murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    }
+  ],
+  "citedByCount": 186,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

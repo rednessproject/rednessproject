@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Materialism/Philosophical—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "This section introduces materialism, the position that consciousness is wholly physical and produced by biological brains, so that every mental state can in principle be explained by physical states down to the level of fundamental physics. Its Philosophical subcategory gathers theories central to materialism along with methodological stances that sit within a broadly naturalistic outlook."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/materialism-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

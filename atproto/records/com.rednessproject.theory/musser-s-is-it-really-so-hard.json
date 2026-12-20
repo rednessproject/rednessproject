@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“Is It Really So Hard?”",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Musser examines a two-way relationship between physics and consciousness: besides using science to explain consciousness, he looks at why physicists study human consciousness and AI to understand the universe. He rejects strict mysterianism, arguing there is no evidence that science has hit a wall it cannot pass.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-musser"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-musser"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/musser-2023-reality-is-your-brains-best-guess",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/musser-2023-putting-ourselves-back-in-the-equation"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/musser-s-is-it-really-so-hard"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

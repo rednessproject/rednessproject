@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Stroboscopically induced visual hallucinations: historical, phenomenological, and neurobiological perspectives",
+  "year": 2025,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niaf020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/trevor-hewitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ioanna Alicia Amaya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Romy Beauté"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timo Torsten Schmidt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

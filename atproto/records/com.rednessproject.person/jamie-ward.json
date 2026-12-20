@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jamie Ward",
+  "account": "did:plc:tcar7lqrclygwqm2c4gfaenv",
+  "social": {
+    "bluesky": "jamieward.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7007-1902",
+    "wikidata": "Q60669039",
+    "openalex": "A5071993180"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 466,
+    "citations": 12599,
+    "hIndex": 57,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2006-synaesthesia-the-prevalence-of-atypical-cross",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blakemore-2005-somatosensory-activations-during-the-observation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2006-sound-colour-synaesthesia-to-what-extent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simner-2005-non-random-associations-of-graphemes-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2012-synesthesia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2009-visual-experiences-in-the-blind-induced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2003-lexical-gustatory-synaesthesia-linguistic-and-conceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/banissy-2007-mirror-touch-synesthesia-is-linked-with"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

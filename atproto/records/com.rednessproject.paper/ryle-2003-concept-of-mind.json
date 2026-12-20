@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Concept of Mind",
+  "year": 2003,
+  "venue": "University of Chicago Press eBooks",
+  "doi": "10.7208/chicago/9780226922652.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Clement Dennett"
+    }
+  ],
+  "citedByCount": 485,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

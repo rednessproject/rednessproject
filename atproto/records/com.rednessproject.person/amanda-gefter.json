@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Amanda Gefter",
+  "identifiers": {
+    "wikidata": "Q39669095",
+    "wikipedia": "https://en.wikipedia.org/wiki/Amanda_Gefter"
+  },
+  "external": {
+    "description": "American science writer"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifntg4w7yjyhozonc4ttcknhehtfxuryd7523gx2my6wquygjpz6a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 14388
+    },
+    "author": "Harvard STS program",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Amanda_Gefter.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

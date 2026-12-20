@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Miniaturized integration of a fluorescence microscope",
+  "year": 2011,
+  "venue": "Nature Methods",
+  "doi": "10.1038/nmeth.1694",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kunal K Ghosh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurie D. Burns"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric D. Cocker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Axel Nimmerjahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abbas El Gamal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1246,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

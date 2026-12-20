@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Embodied artificial intelligence through distributed adaptive control: An integrated framework",
+  "year": 2017,
+  "venue": "IEEE International Conference on Development and Learning (ICDL)",
+  "doi": "10.1109/devlrn.2017.8329825",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clément Moulin-Frier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordi-Ysard Puigbò"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xerxes-d-arsiwalla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martí Sánchez-Fibla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul F. M. J. Verschure"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Matter and Memory, 1990 (Matière et Mémoire, 1896)",
+  "year": 1896,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henri Bergson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

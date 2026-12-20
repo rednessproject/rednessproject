@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Claire Petitmengin",
+  "identifiers": {
+    "orcid": "0000-0002-0115-4058",
+    "openalex": "A5049589460"
+  },
+  "external": {
+    "institution": "Institut Mines-Télécom"
+  },
+  "metrics": {
+    "works": 103,
+    "citations": 4318,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2006-describing-ones-subjective-experience-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2018-discovering-the-structures-of-lived-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2013-gap-in-nisbett-and-wilsons-findings",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2007-towards-the-source-of-thoughts-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2018-studying-the-experience-of-meditation-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2009-validity-of-first-person-descriptions-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2007-anticipating-seizure-pre-reflective-experience-at",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/petitmengin-2006-seizure-anticipation-are-neurophenomenological-approaches-able"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

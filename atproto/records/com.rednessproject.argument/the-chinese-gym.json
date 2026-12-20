@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Chinese Gym",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "John Searle, 1990",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "A gym full of people collectively simulates a brain. Does understanding emerge at the system level?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "No: spreading the program across many people adds no understanding."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1990-is-the-brains-mind-a-computer"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

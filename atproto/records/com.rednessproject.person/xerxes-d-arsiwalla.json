@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Xerxes D. Arsiwalla",
+  "identifiers": {
+    "orcid": "0000-0003-1485-1853",
+    "wikidata": "Q59691293",
+    "openalex": "A5046288820"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Wolfram Institute for Computational Foundations of Science"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 1282,
+    "hIndex": 21,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arsiwalla-2011-degenerate-stars-and-gravitational-collapse-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arsiwalla-2015-network-dynamics-with-brainx3-a-large",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacheco-2021-volitional-learning-promotes-theta-phase-coding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arsiwalla-2006-phase-transitions-in-q-deformed-2d",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arsiwalla-2018-measuring-the-complexity-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/betella-2014-inference-of-human-affective-states-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frier-2017-embodied-artificial-intelligence-through-distributed-adaptive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arsiwalla-2024-pregeometric-spaces-from-wolfram-model-rewriting"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

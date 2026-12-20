@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Cyriel Pennartz",
+  "title": "Professor of Cognitive and Systems Neuroscience; INTREPID project director and Neurorepresentationalism theory lead",
+  "institution": "University of Amsterdam",
+  "bio": {
+    "text": "Systems neuroscientist who developed Neurorepresentationalism, which treats conscious experience as a multimodal, inferential world model built by the brain. He directs INTREPID.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 169,
+          "byteEnd": 177
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8328-1175",
+    "wikidata": "Q59549944",
+    "openalex": "A5051130900",
+    "googleScholar": "9YosOMoAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cyriel_Pennartz"
+  },
+  "external": {
+    "description": "Dutch neuroscientist",
+    "institution": "University of Amsterdam",
+    "website": "https://www.uva.nl/en/profile/p/e/c.m.a.pennartz/c.m.a.pennartz.html?cb"
+  },
+  "metrics": {
+    "works": 312,
+    "citations": 18113,
+    "hIndex": 71,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennartz-2015-brains-representational-power-on-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennartz-2022-what-is-neurorepresentationalism-from-neural-activity"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vinck-2011-improved-index-of-phase-synchronization-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/voorn-2004-putting-a-spin-on-the-dorsal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennartz-1994-nucleus-accumbens-as-a-complex-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vinck-2010-pairwise-phase-consistency-a-bias-free",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lansink-2009-hippocampus-leads-ventral-striatum-in-replay",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/battaglia-2011-hippocampus-hub-of-brain-network-communication",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennartz-2004-ventral-striatum-in-off-line-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pennartz-2011-hippocampal-striatal-axis-in-learning-prediction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

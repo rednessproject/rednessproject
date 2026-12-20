@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How I Learned to Stop Worrying and Love Panpsychism",
+  "year": 2024,
+  "url": "https://www.ingentaconnect.com/content/imp/jcs/2024/00000031/f0020009/art00002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

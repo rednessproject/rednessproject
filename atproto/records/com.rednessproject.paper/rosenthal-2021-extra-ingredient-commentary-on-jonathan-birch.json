@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "“The Extra Ingredient.” Commentary on Jonathan Birch, Simona Ginsburg, and Eva Jablonka, “Unlimited Associative Learning and the Origins of Consciousness: A Primer and Some Predictions”",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Brown, Joseph LeDoux, David Rosenthal"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Conscious Mind",
+  "year": 1996,
+  "venue": "Oxford University Press",
+  "openalex": "W2978315572",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "citedByCount": 3531,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electrophysiological alterations of the Purkinje cells and deep cerebellar neurons in a mouse model of Alzheimer disease (electrophysiology on cerebellum of AD mice)",
+  "year": 2022,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.15621",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dominique-ristori"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Javier Márquez‐Ruiz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Maria Cebolla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurence Ris"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Referential decoupling",
+  "position": 12,
+  "manipulates": {
+    "text": "Separate a description from what it describes."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

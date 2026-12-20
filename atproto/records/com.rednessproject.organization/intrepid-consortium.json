@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "INTREPID consortium",
+  "kind": "organization",
+  "institution": "University of Amsterdam (lead)",
+  "institutionRor": [
+    "04dkp9463"
+  ],
+  "location": "Amsterdam, Netherlands",
+  "url": "https://arc-intrepid.com/",
+  "description": {
+    "text": "Multi-site consortium of theorists, experimenters and replication labs running the INTREPID adversarial collaboration.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 83,
+          "byteEnd": 91
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2022",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

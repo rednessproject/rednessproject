@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Qualia as an Embodied Meaning Interface",
+  "year": 2025,
+  "url": "https://philpapers.org/archive/CAIQAA-4.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hengjin Cai, Cai Tianqi"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

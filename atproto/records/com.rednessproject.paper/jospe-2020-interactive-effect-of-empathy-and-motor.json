@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The interactive effect of empathy and motor cortex stimulation on hand gesture comprehension",
+  "year": 2020,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2020.107412",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Agnes Flöel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Lavidor"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

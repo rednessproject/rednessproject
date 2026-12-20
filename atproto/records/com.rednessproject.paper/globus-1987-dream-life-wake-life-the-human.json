@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dream life, wake life : the human condition through dreams",
+  "year": 1987,
+  "openalex": "W1678015984",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    }
+  ],
+  "citedByCount": 62,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

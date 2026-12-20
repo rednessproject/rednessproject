@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dual-Aspect Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Physicist and Anglican priest John Polkinghorne treats mind and matter as complementary aspects of a single being, avoiding both dualism and reductionism. Complexity theory is used to explain top-down causation, with consciousness as an irreducible aspect of embodied beings. The soul is reconceived as an information-bearing pattern that God preserves for resurrection.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 30,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-polkinghorne"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-polkinghorne"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/polkinghorne-2009-mind-and-matter-a-physicists-view",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/polkinghorne-2001-faith-science-and-understanding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/polkinghorne-2003-god-of-hope-and-the-end"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/polkinghorne-s-dual-aspect-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

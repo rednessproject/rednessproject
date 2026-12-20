@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fast planning through planning graph analysis",
+  "year": 1997,
+  "venue": "Artificial Intelligence",
+  "doi": "10.1016/s0004-3702(96)00047-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Merrick L. Furst"
+    }
+  ],
+  "citedByCount": 1762,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

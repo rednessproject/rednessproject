@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Martin Heidegger",
+  "identifiers": {
+    "wikidata": "Q48301",
+    "openalex": "A5101074400",
+    "wikipedia": "https://en.wikipedia.org/wiki/Martin_Heidegger"
+  },
+  "external": {
+    "description": "German philosopher (1889–1976)",
+    "institution": "University of Freiburg"
+  },
+  "metrics": {
+    "works": 844,
+    "citations": 40209,
+    "hIndex": 84,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiglhvks7dgokfhbor5uqaqbr6avw3csepn5zbzksexcnka7dlw7ea"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22410
+    },
+    "author": "Willy Pragher",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Heidegger_2_(1960).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1977-question-concerning-technology-and-other-essays",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1975-poetry-language-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-2010-being-and-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1927-sein-und-zeit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1998-pathmarks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1996-fundamental-concepts-of-metaphysics-world-finitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-1977-age-of-the-world-picture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heidegger-2002-off-the-beaten-track"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

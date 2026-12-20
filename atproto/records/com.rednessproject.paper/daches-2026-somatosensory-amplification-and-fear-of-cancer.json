@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Somatosensory amplification and fear of cancer recurrence: Moderating effects of emotion regulation difficulties",
+  "year": 2026,
+  "venue": "Supportive Care in Cancer",
+  "doi": "10.1007/s00520-026-10914-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimrit Daches"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ohad Zohar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shahaf-bitan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilanit Hasson‐Ohayon"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

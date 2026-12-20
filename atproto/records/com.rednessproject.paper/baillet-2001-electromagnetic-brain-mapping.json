@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electromagnetic brain mapping",
+  "year": 2001,
+  "venue": "IEEE Signal Processing Magazine",
+  "doi": "10.1109/79.962275",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sylvain-baillet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Mosher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard M. Leahy"
+    }
+  ],
+  "citedByCount": 2057,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

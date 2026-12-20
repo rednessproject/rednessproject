@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "SRI's DECIPHER system",
+  "year": 1989,
+  "venue": "DARPA Workshop on Speech and Natural Language (HLT)",
+  "doi": "10.3115/100964.100990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hy Murveit"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patti J. Price"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gay Baldwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mitchel Weintraub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jared Bernstein"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

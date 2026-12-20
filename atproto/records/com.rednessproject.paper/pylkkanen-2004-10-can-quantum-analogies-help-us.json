@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "10. Can quantum analogies help us to understand the process of thought?",
+  "year": 2004,
+  "venue": "Advances in consciousness research",
+  "doi": "10.1075/aicr.58.11pyl",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

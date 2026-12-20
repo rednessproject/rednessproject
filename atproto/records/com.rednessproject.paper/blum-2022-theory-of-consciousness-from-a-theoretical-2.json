@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A theory of consciousness from a theoretical computer science perspective: Insights from the Conscious Turing Machine",
+  "year": 2022,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2115934119",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    }
+  ],
+  "citedByCount": 119,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

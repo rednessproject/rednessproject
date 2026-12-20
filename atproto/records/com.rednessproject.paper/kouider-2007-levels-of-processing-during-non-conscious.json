@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Levels of processing during non-conscious perception: a critical review of visual masking",
+  "year": 2007,
+  "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rstb.2007.2093",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 979,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

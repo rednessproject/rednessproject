@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Role play with large language models",
+  "year": 2023,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-023-06647-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyle McDonell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laria Reynolds"
+    }
+  ],
+  "citedByCount": 1382,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

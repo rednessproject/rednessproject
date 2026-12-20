@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Infants’ Selectively Pay Attention to the Information They Receive from a Native Speaker of Their Language",
+  "year": 2016,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2016.01150",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Marno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bahia Guellaï"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yamil-vidal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Franzoi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marina Nespor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques Mehler"
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

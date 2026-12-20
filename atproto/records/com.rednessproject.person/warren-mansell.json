@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Warren Mansell",
+  "account": "did:plc:3jlqwws2uvdob6cbxhuo3b5e",
+  "social": {
+    "bluesky": "warrenmansell.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5697-1784",
+    "wikidata": "Q39971687",
+    "openalex": "A5042961189"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Duke University",
+    "website": "https://pureprojects.ppad.man.ac.uk/portal/en/researchers/warren-mansell(fcc6ecc5-b061-4bb7-82f8-b0f05d2174fc).html"
+  },
+  "metrics": {
+    "works": 395,
+    "citations": 14674,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shafran-2001-perfectionism-and-psychopathology-a-review-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harvey-2004-cognitive-behavioural-processes-across-psychological-disorders",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmes-2004-are-there-two-qualitatively-distinct-forms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bogels-2004-attention-processes-in-the-maintenance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/porter-2019-childhood-adversity-and-borderline-personality-disorder",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mansell-1999-social-anxiety-and-attention-away-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mansell-2009-conceptual-foundations-of-the-transdiagnostic-approach",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harvey-2004-cognitive-behavioural-processes-across-psychological-disorders-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

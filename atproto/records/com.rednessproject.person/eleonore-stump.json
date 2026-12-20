@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eleonore Stump",
+  "identifiers": {
+    "orcid": "0000-0002-6983-5562",
+    "wikidata": "Q1267587",
+    "openalex": "A5074858159",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eleonore_Stump"
+  },
+  "external": {
+    "description": "American philosopher, philosophy teacher",
+    "institution": "Saint Louis University"
+  },
+  "metrics": {
+    "works": 354,
+    "citations": 6580,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihosjpecwntjepduziyyprlcecvm7t4ry7lohteo6yfi7tdeau5ea"
+      },
+      "mimeType": "image/jpeg",
+      "size": 57843
+    },
+    "author": "Stumpep",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Estump.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kretzmann-1982-cambridge-history-of-later-medieval-philosophy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-2010-wandering-in-darkness-narrative-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1981-eternity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1985-absolute-simplicity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-2018-atonement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1995-non-cartesian-substance-dualism-and-materialism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1985-problem-of-evil",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stump-1988-sanctification-hardening-of-the-heart-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

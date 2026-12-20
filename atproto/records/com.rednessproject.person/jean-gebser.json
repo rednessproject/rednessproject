@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jean Gebser",
+  "identifiers": {
+    "wikidata": "Q87292",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jean_Gebser"
+  },
+  "external": {
+    "description": "philosopher, linguist (1905-1973)",
+    "website": "http://www.gebser.org/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiebynmxmnw4go7iaf53z6xqdz64j3nkxhku6mg7yybv4zalx4pxom"
+      },
+      "mimeType": "image/jpeg",
+      "size": 39645
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jean_Gebser_Portrait.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

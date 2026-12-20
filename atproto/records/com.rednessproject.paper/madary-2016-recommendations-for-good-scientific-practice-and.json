@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Recommendations for Good Scientific Practice and the Consumers of VR-Technology",
+  "year": 2016,
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2016.00003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Madary"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 635,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

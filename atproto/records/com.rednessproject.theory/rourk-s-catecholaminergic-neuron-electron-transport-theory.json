@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Catecholaminergic Neuron Electron Transport Theory",
+  "kind": "theory",
+  "abbreviation": "CNET",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Christopher Rourk's CNET theory is presented as a quantum-biological account of a neural correlate of consciousness rather than a general quantum metaphysics. It aims to explain experience that is integrated, selected, salient and action-guiding. The theory proposes electron transport through ferritin and neuromelanin in catecholaminergic neurons as a physical binding and selection mechanism tying together global availability, action selection, prefrontal organisation and catecholamine modulation."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-j-rourk"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/rourk-s-catecholaminergic-neuron-electron-transport-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

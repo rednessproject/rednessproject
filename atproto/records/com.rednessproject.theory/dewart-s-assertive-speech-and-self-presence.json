@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Assertive Speech and Self-Presence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Leslie Dewart holds that consciousness is self-present experience, in which the experiencer is present to their own act of experiencing without introspection. Animals experience, but self-presence is a historically acquired skill produced by assertive speech, which joins efficient and final causality in the speaker and is internalized as thought. Consciousness can develop defectively as 'ontic' consciousness, where one's assertiveness operates unnoticed, a pattern he traces to Indo-European and Sumerian traditions."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/leslie-sutherland-dewart"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dewart-s-assertive-speech-and-self-presence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

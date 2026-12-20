@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Functional Value",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Axel Cleeremans and Catherine Tallon-Baudry propose that subjective experience carries intrinsic value, and that the value agents attach to experiences explains why they pursue some actions and avoid others. Consciousness evolved because this value-based weighting makes behaviour more flexible than information processing alone.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-tallon-baudry"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-tallon-baudry"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baudry-2022-consciousness-matters-phenomenal-experience-has-functional"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cleeremans-and-tallon-baudry-s-functional-value"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

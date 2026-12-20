@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Reny Baykova",
+  "institution": "University of Sussex",
+  "identifiers": {
+    "orcid": "0000-0001-5355-2675",
+    "openalex": "A5045096347"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 52,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metin-2019-validation-of-the-procrastination-at-work",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ward-2021-distinct-electrophysiological-signature-for-synaesthesia-that",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mariola-2019-clear-evidence-for-electrophysiological-signatures-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metin-2015-giving-work-a-rain-check-relationship",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2026-what-shape-is-the-perception-box",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baykova-2026-open-methods",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schultze-2026-computational-reproducibility-a-primer-from-ukrn",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/booth-2023-total-quality-management-in-academia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

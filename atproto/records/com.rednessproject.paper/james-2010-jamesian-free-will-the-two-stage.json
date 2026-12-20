@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "JAMESIAN FREE WILL, THE TWO-STAGE MODEL OF WILLIAM",
+  "year": 2010,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W2302623523",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James James"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bob-doyle"
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

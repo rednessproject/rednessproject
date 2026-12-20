@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dissociable stages of human memory consolidation and reconsolidation",
+  "year": 2003,
+  "venue": "Nature",
+  "doi": "10.1038/nature01930",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew P. Walker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiffany Brakefield"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Stickgold"
+    }
+  ],
+  "citedByCount": 1203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

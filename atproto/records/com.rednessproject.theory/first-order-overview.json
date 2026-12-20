@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "First-Order—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "This overview introduces first-order representationalism, which explains consciousness through mental states directed at the external world rather than at other mental states. On these views, conscious experience is accounted for by how the directedness of mental states toward objects and situations is produced directly by those objects and situations."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/first-order-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

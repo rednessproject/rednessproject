@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“Language” as Fundamental Expression",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Daniel Drabkin holds that conscious experience is a property of human behavioural immersion in an environment, as opposed to mere functioning, made possible by understanding language as the basic expression or self-manifestation of reality. He places the key to conscious self-manifestation in early language acquisition rather than in mature cognition.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-drabkin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-drabkin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drabkin-2025-ai-and-the-footnotes-to-semantic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drabkin-2025-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/drabkin-s-language-as-fundamental-expression"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Constructive Naturalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Owen Flanagan argues that consciousness is natural and grounded in the brain, yet its subjective side deserves full recognition and it plays a real causal role. He holds that it arises from complex neural processes and should be investigated at several levels at once, and he rejects both reductionism and epiphenomenalism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/owen-flanagan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/owen-flanagan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-1993-consciousness-reconsidered-bradford-booksgoogle-scholar",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-2007-really-hard-problem-meaning-in-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/caruso-2018-neuroexistentialism-third-wave-existentialism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/flanagan-s-constructive-naturalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spatial registration and normalization of images",
+  "year": 1995,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.460030303",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-B. Poline"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon D. Heather"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    }
+  ],
+  "citedByCount": 4028,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,66 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Guy Cheron",
+  "title": "Professor, NeuroMove Laboratory",
+  "institution": "Université Libre de Bruxelles",
+  "bio": {
+    "text": "Neurophysiologist at ULB's Neurophysiology of Movement Laboratory. PI on ETHOS Experiment 3 (EEG).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 27,
+          "byteEnd": 65
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/neuromove-ulb"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 73,
+          "byteEnd": 78
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0734-583X",
+    "wikidata": "Q63992072",
+    "openalex": "A5063406085",
+    "wikipedia": "https://en.wikipedia.org/wiki/Guy_Cheron"
+  },
+  "external": {
+    "description": "Belgian neuroscientist",
+    "institution": "University of Mons",
+    "website": "http://www.cheron.be/"
+  },
+  "metrics": {
+    "works": 279,
+    "citations": 10084,
+    "hIndex": 53,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2026-performance-of-mind-from-movement-mental"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/desmedt-1980-central-somatosensory-conduction-in-man-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/duvinage-2013-performance-of-the-emotiv-epoc-headset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2014-design-and-control-of-the-mindwalker",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/desmedt-1981-non-cephalic-reference-recording-of-early",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/groote-1997-chest-wall-motion-during-tidal-breathing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/desmedt-1981-prevertebral-oesophageal-recording-of-subcortical-somatosensory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cheron-2016-brain-oscillations-in-sport-toward-eeg",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/desmedt-1980-somatosensory-evoked-potentials-to-finger-stimulation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Anton Syndrome",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Gabriel Anton, 1899",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-anton"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Denial of blindness despite profound visual impairment."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Patients sincerely report seeing when they are blind, so reports about one's own experience can be badly wrong."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-anton"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/anton-1899-ueber-die-selbstwahrnehmung-der-herderkrankungen"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

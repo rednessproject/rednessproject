@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenology of Perception.",
+  "year": 1964,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2183671",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Smith"
+    }
+  ],
+  "citedByCount": 92,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

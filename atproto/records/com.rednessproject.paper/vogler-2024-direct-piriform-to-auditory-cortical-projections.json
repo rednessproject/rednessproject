@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Direct Piriform-to-Auditory Cortical Projections Shape Auditory–Olfactory Integration",
+  "year": 2024,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1140-24.2024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nathan-w-vogler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruoyi Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alister Virkler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Violet Y. Tu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay A. Gottfried"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria Neimark Geffen"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

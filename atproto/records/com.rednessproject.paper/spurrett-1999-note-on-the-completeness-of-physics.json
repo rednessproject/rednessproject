@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A note on the completeness of 'physics'",
+  "year": 1999,
+  "venue": "Analysis",
+  "doi": "10.1093/analys/59.1.25",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Spurrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+    }
+  ],
+  "citedByCount": 194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

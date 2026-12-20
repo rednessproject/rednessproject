@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Freedom and Belief",
+  "year": 2010,
+  "doi": "10.1093/acprof:oso/9780199247493.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/galen-strawson"
+    }
+  ],
+  "citedByCount": 166,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

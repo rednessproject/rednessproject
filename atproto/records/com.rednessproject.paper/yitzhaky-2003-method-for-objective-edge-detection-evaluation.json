@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A method for objective edge detection evaluation and detector parameter selection",
+  "year": 2003,
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "doi": "10.1109/tpami.2003.1217608",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yitzhak Yitzhaky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli"
+    }
+  ],
+  "citedByCount": 217,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

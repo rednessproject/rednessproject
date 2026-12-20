@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Simple Executive Function as an endophenotype of autism-ADHD, and differing associations between simple versus complex Executive Functions and autism/ADHD traits",
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-025-87863-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra J Hendry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachael Bedford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mary Agyapong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jannath Begum Ali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tessel Bazelmans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mutluhan Ersoy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

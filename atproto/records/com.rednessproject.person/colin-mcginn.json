@@ -1,0 +1,59 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Colin McGinn",
+  "aliases": [
+    "McGinn"
+  ],
+  "lifespan": "b. 1950",
+  "title": "Philosopher; former Professor of Philosophy",
+  "institution": "University of Miami",
+  "website": "https://colinmcginn.net",
+  "bio": {
+    "text": "British philosopher best known for 'new mysterianism': the view that consciousness arises naturally from the brain, but that the property linking them is closed to human concept formation ('cognitive closure'), so the mind–body problem is real yet unsolvable by us. He taught at University College London, held the Wilde Readership in Mental Philosophy at Oxford, then moved to Rutgers and the University of Miami, which he left in 2013. He has also written on colour, mental imagery, language, logic and ethics."
+  },
+  "identifiers": {
+    "wikidata": "Q742827",
+    "openalex": "A5104022380",
+    "wikipedia": "https://en.wikipedia.org/wiki/Colin_McGinn"
+  },
+  "external": {
+    "description": "British philosopher (born 1950)",
+    "institution": "University of Miami"
+  },
+  "metrics": {
+    "works": 343,
+    "citations": 5899,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibjrniadsqeo6q3tvnzden3ouygg5fvxq2ftjrf7sxdcedn27kqem"
+      },
+      "mimeType": "image/jpeg",
+      "size": 10338
+    }
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1989-can-we-solve-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1983-subjective-view",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1991-problem-of-consciousness-essays-towards-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1995-consciousness-and-space",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1999-mysterious-flame-conscious-minds-in-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2004-mindsight-image-dream-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2004-consciousness-and-its-objects"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1989-can-we-solve-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1982-character-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1991-problem-of-consciousness-essays-towards-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1996-another-look-at-color",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2000-logical-properties-identity-existence-predication-necessity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1983-subjective-view",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-2002-rule-following-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-1977-charity-interpretation-and-belief"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

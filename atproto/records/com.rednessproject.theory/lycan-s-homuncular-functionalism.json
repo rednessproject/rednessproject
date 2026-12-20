@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Homuncular Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "William Lycan's homuncular functionalism treats humans as functionally organized information-processing systems with no non-physical parts, while still granting that mental states have subjective phenomenal qualities. Mental states are built from simpler nested sub-agents, or homunculi, that represent and monitor other states, and consciousness arises from this hierarchical representational organization.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-1987-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-1996-consciousness-and-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2004-plurality-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lycan-s-homuncular-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

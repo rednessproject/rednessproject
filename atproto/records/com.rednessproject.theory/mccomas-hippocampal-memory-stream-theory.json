@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hippocampal Memory-Stream Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Alan McComas identifies experience with a constantly changing series of short-term memories produced by patterned electrical firing in hippocampal neurons. On this account the hippocampus, rather than the cerebral cortex, is the main generator of consciousness, and qualia are in principle a product of neural impulse activity, not some unusual or non-physical property."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alan-j-mccomas"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mccomas-hippocampal-memory-stream-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

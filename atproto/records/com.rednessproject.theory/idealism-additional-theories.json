@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Idealism Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "This section gathers idealist proposals sent to Robert Lawrence Kuhn, host of Closer To Truth, by viewers around the world. They are often elaborate unsolicited papers, mostly about consciousness or cosmology, which he reads with an open but skeptical eye and responds to where he can.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 48,
+          "byteEnd": 68
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/idealism-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

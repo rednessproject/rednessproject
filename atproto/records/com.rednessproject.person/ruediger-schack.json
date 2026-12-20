@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ruediger Schack",
+  "identifiers": {
+    "openalex": "A5110619487"
+  },
+  "external": {
+    "institution": "Royal Holloway University of London"
+  },
+  "metrics": {
+    "works": 14,
+    "citations": 115,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-2004-unknown-quantum-states-and-operations-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/paterson-2004-quantum-cryptography-a-practical-information-security",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jensen-2000-quantum-authentication-and-key-distribution-using",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-2014-quantum-measurement-and-the-paulian-idea",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fuchs-2015-reading-qbism-a-reply-to-nauenberg",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schack-2023-qbism-quantum-mechanics-is-not-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schack-2019-why-qbism-is-immune-to-no",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brun-2001-simulating-the-quantum-bakers-map-on"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

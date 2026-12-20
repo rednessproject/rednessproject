@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Disabled scientists’ networks call for more support",
+  "year": 2021,
+  "venue": "Nature",
+  "doi": "10.1038/d41586-021-00544-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-niedernhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hamied A. Haroon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicole Brown"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

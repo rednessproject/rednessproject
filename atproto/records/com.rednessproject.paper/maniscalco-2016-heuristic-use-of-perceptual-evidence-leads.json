@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Heuristic use of perceptual evidence leads to dissociation between performance and metacognitive sensitivity",
+  "year": 2016,
+  "venue": "Attention Perception & Psychophysics",
+  "doi": "10.3758/s13414-016-1059-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-maniscalco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

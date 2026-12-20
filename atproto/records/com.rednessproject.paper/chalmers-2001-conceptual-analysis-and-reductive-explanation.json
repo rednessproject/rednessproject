@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conceptual Analysis and Reductive Explanation",
+  "year": 2001,
+  "venue": "The Philosophical Review",
+  "doi": "10.1215/00318108-110-3-315",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    }
+  ],
+  "citedByCount": 867,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

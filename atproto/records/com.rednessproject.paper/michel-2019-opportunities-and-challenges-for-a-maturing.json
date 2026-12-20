@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Opportunities and challenges for a maturing science of consciousness",
+  "year": 2019,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-019-0531-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-michel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diane M. Beck"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Carmel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 154,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

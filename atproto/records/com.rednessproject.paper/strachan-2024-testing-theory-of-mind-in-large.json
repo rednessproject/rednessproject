@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Testing theory of mind in large language models and humans",
+  "year": 2024,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-024-01882-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James W. A. Strachan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dalila Albergo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulia Borghini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oriana Pansardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugenio Scaliti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saurabh Gupta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 762,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

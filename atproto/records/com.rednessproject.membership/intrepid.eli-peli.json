@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 13,
+  "role": "replication lead (Experiment 2b)",
+  "section": "Experiment leads",
+  "institution": "Schepens Eye Research Institute, Harvard Medical School",
+  "source": "https://sils.uva.nl/content/research-groups/cognitive-and-systems-neuroscience/intrepid.html",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

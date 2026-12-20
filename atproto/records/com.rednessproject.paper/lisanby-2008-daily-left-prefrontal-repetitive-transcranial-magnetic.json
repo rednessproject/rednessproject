@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Daily Left Prefrontal Repetitive Transcranial Magnetic Stimulation in the Acute Treatment of Major Depression: Clinical Predictors of Outcome in a Multisite, Randomized Controlled Clinical Trial",
+  "year": 2008,
+  "venue": "Neuropsychopharmacology",
+  "doi": "10.1038/npp.2008.118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Hollingsworth Lisanby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mustafa M. Husain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter B. Rosenquist"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel F. Maixner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosben Gutierrez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew D. Krystal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 362,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

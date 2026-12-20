@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ego Before Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Acharya Prashant argues that consciousness is not fundamental but an embodied relation between the ego and its objects, and since every claim about consciousness assumes a conscious 'I', the ego comes first. The ego is a mistaken sense of self arising from a natural organism and ending with it. Reading Advaita and Madhyamaka as practices of negation, he denies Brahman is an entity and treats self-inquiry as dissolving this false center rather than explaining experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/acharya-prashant"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/acharya-prashant"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/prashant-s-ego-before-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

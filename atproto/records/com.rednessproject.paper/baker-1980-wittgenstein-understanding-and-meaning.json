@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wittgenstein : understanding and meaning",
+  "year": 1980,
+  "openalex": "W1533138667",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gordon Baker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    }
+  ],
+  "citedByCount": 208,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

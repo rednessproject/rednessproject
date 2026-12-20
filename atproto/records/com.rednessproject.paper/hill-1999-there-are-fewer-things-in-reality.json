@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "There are Fewer Things in Reality Than are Dreamt of in Chalmers's Philosophy",
+  "year": 1999,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2653682",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "citedByCount": 370,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

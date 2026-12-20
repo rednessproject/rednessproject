@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-blackiston",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/levin-lab-tufts",
+  "position": 3,
+  "role": "former postdoc",
+  "source": "https://drmichaellevin.org/people/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

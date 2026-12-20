@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A dynamic normalization model of temporal attention",
+  "year": 2021,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-021-01129-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marisa Carrasco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Heeger"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

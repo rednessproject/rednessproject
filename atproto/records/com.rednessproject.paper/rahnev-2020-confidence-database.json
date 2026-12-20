@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Confidence Database",
+  "year": 2020,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-019-0813-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dobromir Rahnev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kobe Desender"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alan Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William T. Adler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Aguilar‐Lleyda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Başak Akdoğan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 184,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

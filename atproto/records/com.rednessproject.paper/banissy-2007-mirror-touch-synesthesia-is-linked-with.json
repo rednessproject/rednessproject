@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mirror-touch synesthesia is linked with empathy",
+  "year": 2007,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn1926",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J. Banissy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    }
+  ],
+  "citedByCount": 278,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

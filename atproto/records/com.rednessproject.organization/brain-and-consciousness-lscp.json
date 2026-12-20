@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Brain and Consciousness team (LSCP)",
+  "kind": "lab",
+  "institution": "École normale supérieure – PSL, CNRS (Laboratoire de Sciences Cognitives et Psycholinguistique)",
+  "institutionRor": [
+    "05fvhm231",
+    "05a0dhs15",
+    "02feahw73"
+  ],
+  "location": "Paris, France",
+  "url": "https://lscp.dec.ens.fr/en/research/teams-lscp/brain-and-consciousness",
+  "description": {
+    "text": "The Brain and Consciousness team at the LSCP studies the neurobiological and psychological basis of consciousness by comparing conscious and unconscious processing with behavioural methods and brain imaging. Its four research axes are unconscious perception, perceptual awareness, consciousness in infants, and introspection. Sid Kouider is the team's faculty member.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 326,
+          "byteEnd": 337
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

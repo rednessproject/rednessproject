@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Individual differences in visual science: What can be learned and what is good experimental practice?",
+  "year": 2017,
+  "venue": "Vision Research",
+  "doi": "10.1016/j.visres.2017.11.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Dixon Mollon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenny-bosten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Henry Peterzell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Webster"
+    }
+  ],
+  "citedByCount": 170,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

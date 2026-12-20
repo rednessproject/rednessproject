@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measurement of outward translocation of phospholipids across human erythrocyte membrane.",
+  "year": 1988,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.85.18.6783",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe F. Devaux"
+    }
+  ],
+  "citedByCount": 135,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

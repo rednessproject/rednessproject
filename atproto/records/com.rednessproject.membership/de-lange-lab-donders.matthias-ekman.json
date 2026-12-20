@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-ekman",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/de-lange-lab-donders",
+  "position": 3,
+  "role": "member",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Propofol Anesthesia and Sleep: A High-Density EEG Study",
+  "year": 2011,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/34.3.283",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Aurélie Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Boveroux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Quentin Noirhomme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric C. Landsness"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 457,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

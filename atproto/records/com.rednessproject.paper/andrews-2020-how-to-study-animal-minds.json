@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How to Study Animal Minds",
+  "year": 2020,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/9781108616522",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    }
+  ],
+  "citedByCount": 127,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

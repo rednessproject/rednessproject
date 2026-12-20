@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Free will : the scandal in philosophy",
+  "year": 2011,
+  "openalex": "W585154950",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bob-doyle"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

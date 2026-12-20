@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "DISJUNCTIVISM AND NON-DISJUNCTIVISM: MAKING SENSE OF THE DEBATE",
+  "year": 2005,
+  "venue": "Proceedings of the Aristotelian Society (Hardback)",
+  "doi": "10.1111/j.0066-7373.2004.00105.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

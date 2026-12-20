@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A population study of binocular function",
+  "year": 2015,
+  "venue": "Vision Research",
+  "doi": "10.1016/j.visres.2015.02.017",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenny-bosten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick T. Goodbourn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam J. Lawrance-Owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary Bargary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth Esther Hogg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Dixon Mollon"
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

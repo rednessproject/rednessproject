@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maria Stromme",
+  "identifiers": {
+    "orcid": "0000-0002-5496-9664",
+    "wikidata": "Q4980983",
+    "wikipedia": "https://en.wikipedia.org/wiki/Maria_Str%C3%B8mme"
+  },
+  "external": {
+    "description": "Norwegian physicist"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreib3uhhjiwbyqoqz7nj2r3fgyasqd3ewjn7mmuffjjd3qopwcpfdl4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24847
+    },
+    "author": "NTNU – Norwegian University of Science and Technology",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Maria_Str%C3%B8mme_(50266843491).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

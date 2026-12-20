@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Invariant Information Clustering for Unsupervised Image Classification and Segmentation",
+  "year": 2019,
+  "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "doi": "10.1109/iccv.2019.00996",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Vedaldi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João F. Henriques"
+    }
+  ],
+  "citedByCount": 1237,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

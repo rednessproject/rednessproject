@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Donald Hoffman",
+  "social": {
+    "x": "donalddhoffman",
+    "evidence": {
+      "note": "https://sites.socsci.uci.edu/~ddhoff/cvddh.pdf",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q23769269",
+    "openalex": "A5107845431",
+    "googleScholar": "G99fnUgAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Donald_D._Hoffman"
+  },
+  "external": {
+    "description": "American cognitive psychologist and popular science author",
+    "institution": "University of California, Irvine",
+    "website": "http://www.cogsci.uci.edu/~ddhoff/"
+  },
+  "metrics": {
+    "works": 177,
+    "citations": 6589,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidouhh32ktn262s7wgs2x7ydxadwywyhsgyhwicinyp7xvjs3fbsy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 23041
+    },
+    "author": "Themindoftheuniverse",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:DonaldHoffman.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-1984-parts-of-recognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-1997-salience-of-visual-parts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2015-interface-theory-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2019-case-against-reality-why-evolution-hid",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-1982-interpretation-of-biological-motion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singh-1999-parsing-silhouettes-the-short-cut-rule",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2014-objects-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wordenweber-2007-automotive-lighting-and-human-vision"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

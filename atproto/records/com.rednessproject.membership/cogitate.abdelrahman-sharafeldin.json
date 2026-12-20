@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 55,
+  "role": "member (fMRI data collection, Yale)",
+  "section": "Alumni",
+  "institution": "Yale (data collection per Nature); Georgia Institute of Technology (2025 affiliation)",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Team page lists 'Abdel Scharaf'; assumed to be the Nature author Abdelrahman Sharafeldin (not verified)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 65,
+          "byteEnd": 88
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

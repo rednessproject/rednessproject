@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Twice Upon a Time: Multiple Concurrent Temporal Recalibrations of Audiovisual Speech",
+  "year": 2011,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797611413293",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Derek Henry Arnold"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Moral Affiliations of Disgust: A Functional MRI Study",
+  "year": 2005,
+  "venue": "Cognitive and Behavioral Neurology",
+  "doi": "10.1097/01.wnn.0000152236.46475.a7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo de Oliveira‐Souza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fernanda Freire Tovar-Moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fátima Azevedo Ignácio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivanei Edson Bramati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Egas M. Caparelli-Dáquer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 414,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

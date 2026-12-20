@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models : Open X-Embodiment Collaboration 0",
+  "year": 2024,
+  "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+  "doi": "10.1109/icra57147.2024.10611477",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abby O'Neill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abdul Rehman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abhiram Maddukuri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abhishek Gupta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abhishek Padalkar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abraham Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1846,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

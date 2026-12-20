@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Krishnamurti : reflections on the self",
+  "year": 1997,
+  "venue": "Open Court eBooks",
+  "openalex": "W387566174",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jiddu-krishnamurti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raymond Martin"
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

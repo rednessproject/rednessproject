@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Max Tegmark",
+  "social": {
+    "x": "tegmark"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7670-7190",
+    "wikidata": "Q2076321",
+    "openalex": "A5091601455",
+    "googleScholar": "eBXEZxgAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Max_Tegmark"
+  },
+  "external": {
+    "description": "Swedish-American physicist and cosmologist",
+    "institution": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+    "website": "http://space.mit.edu/home/tegmark/"
+  },
+  "metrics": {
+    "works": 496,
+    "citations": 99261,
+    "hIndex": 138,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidan45c3ihfz43kplurdwksjivo76wmfop4dfcijaesgfd2p7knay"
+      },
+      "mimeType": "image/jpeg",
+      "size": 46476
+    },
+    "author": "Web Summit",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Partnership_-_CGTN_%26_Razor_Broadcast_Studio_(54919125534)_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eisenstein-2005-detection-of-the-baryon-acoustic-peak",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abazajian-2009-seventh-data-release-of-the-sloan",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2025-kan-kolmogorov-arnold-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vinuesa-2020-role-of-artificial-intelligence-in-achieving",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tegmark-2004-cosmological-parameters-from-sdss-and-wmap",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tegmark-2004-three-dimensional-power-spectrum-of-galaxies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/percival-2009-baryon-acoustic-oscillations-in-the-sloan",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/udrescu-2020-ai-feynman-a-physics-inspired-method"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

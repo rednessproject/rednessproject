@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Paradox",
+  "year": 1962,
+  "venue": "Scientific American",
+  "doi": "10.1038/scientificamerican0462-84",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

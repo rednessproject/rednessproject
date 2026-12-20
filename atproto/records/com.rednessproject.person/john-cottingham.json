@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Cottingham",
+  "identifiers": {
+    "orcid": "0000-0001-5205-0323",
+    "wikidata": "Q6227249",
+    "openalex": "A5075544506",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Cottingham"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Reading",
+    "website": "http://www.johncottingham.co.uk"
+  },
+  "metrics": {
+    "works": 379,
+    "citations": 4551,
+    "hIndex": 31,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-2003-on-the-meaning-of-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-2005-spiritual-dimension-religion-philosophy-and-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1978-brute-to-the-brutes-descartes-treatment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1979-varieties-of-retribution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1986-partiality-favouritism-and-morality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1996-descartes-meditations-on-first-philosophy-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1998-philosophy-and-the-good-life-reason",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cottingham-1993-descartes-dictionary"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

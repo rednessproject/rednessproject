@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The myth of cognitive agency: subpersonal thinking as a cyclically recurring loss of mental autonomy",
+  "year": 2013,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2013.00931",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 217,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

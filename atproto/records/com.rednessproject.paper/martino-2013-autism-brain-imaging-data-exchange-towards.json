@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The autism brain imaging data exchange: towards a large-scale evaluation of the intrinsic brain architecture in autism",
+  "year": 2013,
+  "venue": "Molecular Psychiatry",
+  "doi": "10.1038/mp.2013.78",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adriana Di Martino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chao‐Gan Yan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qinghong Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin Denio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Xavier Castellanos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kaat Alaerts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3150,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

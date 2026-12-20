@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "U.T. Place",
+  "identifiers": {
+    "wikidata": "Q324190",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ullin_Place"
+  },
+  "external": {
+    "description": "British philosopher (1924-2000)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

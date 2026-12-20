@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Zvi N. Roth",
+  "aliases": [
+    "Zvi Roth"
+  ],
+  "institution": "Tel Aviv University",
+  "identifiers": {
+    "orcid": "0000-0002-2173-1625",
+    "openalex": "A5026307834",
+    "googleScholar": "9vJ8bAYAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Senior Lecturer, Bar-Ilan University (not Tel Aviv); vision, fMRI, representational drift in V1. Field fits, affiliation has changed"
+  },
+  "external": {
+    "institution": "Bar-Ilan University"
+  },
+  "metrics": {
+    "works": 32,
+    "citations": 266,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roth-2018-stimulus-vignetting-and-orientation-selectivity-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roth-2023-representations-in-human-primary-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roth-2022-natural-scene-sampling-reveals-reliable-coarse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roth-2020-task-related-activity-in-human-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/burlingham-2022-task-related-hemodynamic-responses-in-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roth-2015-position-and-identity-information-available-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dreyfus-1991-twelfth-grade-biology-pupils-opinions-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kim-2023-pupil-size-is-sensitive-to-low"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward a unified taxonomy of information dynamics via Integrated Information Decomposition",
+  "year": 2025,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2423297122",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mediano PAM, Rosas FE, Luppi AI, Carhart-Harris RL, Bor D, Seth AK, Barrett AB"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Stratton",
+  "aliases": [
+    "George M. Stratton"
+  ],
+  "lifespan": "1865–1957",
+  "title": "Psychologist",
+  "institution": "University of California, Berkeley",
+  "bio": {
+    "text": "Wore inverting lenses for days to study adaptation."
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stratton-1897-vision-without-inversion-of-the-retinal"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

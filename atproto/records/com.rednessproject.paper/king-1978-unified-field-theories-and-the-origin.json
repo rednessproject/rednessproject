@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unified Field Theories and the Origin of Life",
+  "year": 1978,
+  "url": "https://www.dhushara.com/cossym/UFT&OL150.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. King"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

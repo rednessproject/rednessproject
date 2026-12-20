@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Using virtual reality to induce multi-trial inattentional blindness despite trial-by-trial measures of awareness",
+  "year": 2024,
+  "venue": "Behavior Research Methods",
+  "doi": "10.3758/s13428-024-02401-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rony-hirschhorn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rotem Bennet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Meir Plotnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

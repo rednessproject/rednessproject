@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The visual word form area: expertise for reading in the fusiform gyrus",
+  "year": 2003,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/s1364-6613(03)00134-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce D. McCandliss"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 1735,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

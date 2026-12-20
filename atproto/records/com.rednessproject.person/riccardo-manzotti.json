@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Riccardo Manzotti",
+  "identifiers": {
+    "orcid": "0000-0001-8634-5250",
+    "wikidata": "Q81908735",
+    "openalex": "A5069942717"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "IULM University"
+  },
+  "metrics": {
+    "works": 107,
+    "citations": 952,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chella-2009-machine-consciousness-a-manifesto-for-robotics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chella-2010-artificial-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2019-mind-object-identity-a-solution-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2001-disparity-estimation-on-log-polar-images",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2018-good-old-fashioned-artificial-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2017-perception-based-model-of-complementary-afterimages",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manzotti-2004-from-behaviour-based-robots-to-motivation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/georgeon-2013-eca-an-enactivist-cognitive-architecture-based"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

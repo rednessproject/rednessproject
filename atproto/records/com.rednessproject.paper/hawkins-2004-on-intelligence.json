@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Intelligence",
+  "year": 2004,
+  "openalex": "W2341514930",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sandra Blakeslee"
+    }
+  ],
+  "citedByCount": 302,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

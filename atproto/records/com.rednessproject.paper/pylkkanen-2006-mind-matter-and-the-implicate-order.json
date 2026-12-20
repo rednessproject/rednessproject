@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind, Matter and the Implicate Order",
+  "year": 2006,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-3-540-48058-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    }
+  ],
+  "citedByCount": 104,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

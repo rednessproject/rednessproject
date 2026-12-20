@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Imperial Centre for Psychedelic Research",
+  "kind": "institute",
+  "institution": "Imperial College London",
+  "institutionRor": [
+    "041kmwe10"
+  ],
+  "location": "London, United Kingdom",
+  "url": "https://www.imperial.ac.uk/psychedelic-research-centre/",
+  "description": {
+    "text": "The Centre for Psychedelic Research at Imperial College London was launched on 26 April 2019 as the first formal academic centre for psychedelic research, funded with more than £3 million from five founding donors. It studies psychedelics along two lines: their use in mental health care and their use as tools for probing the brain basis of consciousness. At launch it was led by Robin Carhart-Harris and based at Imperial's Hammersmith campus.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 382,
+          "byteEnd": 402
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robin-carhart-harris"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2019",
+  "timeline": [
+    {
+      "date": "2019-04-26",
+      "description": {
+        "text": "Centre launched at Imperial College London, led by Robin Carhart-Harris and funded by more than £3 million from five founding donors.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 51,
+              "byteEnd": 71
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robin-carhart-harris"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.imperial.ac.uk/news/190994/imperial-launches-worlds-first-centre-psychedelics/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

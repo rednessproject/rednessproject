@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Large-Scale Synchrony",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Wolf Singer and Lucia Melloni treat consciousness as an emergent property of a dynamical system, arising from brief synchronisation among neural assemblies spread across brain areas. Timing coordination, especially in gamma and theta bands, unifies perception, so consciousness depends on how regions interact over time rather than on any particular area or fixed code.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-2010-distinct-characteristics-of-conscious-experience-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-2011-explanatory-gap-in-neuroscience"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/singer-and-melloni-s-large-scale-synchrony"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

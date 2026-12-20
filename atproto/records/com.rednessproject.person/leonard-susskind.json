@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Leonard Susskind",
+  "lifespan": "b. 1940",
+  "title": "Theoretical physicist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Leonard_Susskind"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

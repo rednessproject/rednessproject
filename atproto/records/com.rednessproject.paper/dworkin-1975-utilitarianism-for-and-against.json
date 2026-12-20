@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Utilitarianism: For and Against.",
+  "year": 1975,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2184120",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gerald Dworkin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-j-c-smart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Arthur Owen Williams"
+    }
+  ],
+  "citedByCount": 176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

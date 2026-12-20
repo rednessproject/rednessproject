@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Eleos AI Research",
+  "kind": "organization",
+  "url": "https://eleosai.org/",
+  "description": {
+    "text": "Eleos AI Research is a 501(c)(3) nonprofit whose mission is to understand and address the potential moral status of AI systems. It researches AI consciousness and welfare, assesses frontier models, and advises AI companies and policymakers. Its publications include the report 'Taking AI Welfare Seriously' (November 2024) and 'Studying AI Welfare Empirically' (July 2026)."
+  },
+  "timeline": [
+    {
+      "date": "2024-11-04",
+      "description": {
+        "text": "Publishes the report 'Taking AI Welfare Seriously'."
+      },
+      "source": "https://eleosai.org/"
+    },
+    {
+      "date": "2026-04-07",
+      "description": {
+        "text": "Publishes a welfare assessment of Claude Mythos Preview."
+      },
+      "source": "https://eleosai.org/"
+    },
+    {
+      "date": "2026-07-01",
+      "description": {
+        "text": "Publishes the report 'Studying AI Welfare Empirically'."
+      },
+      "source": "https://eleosai.org/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

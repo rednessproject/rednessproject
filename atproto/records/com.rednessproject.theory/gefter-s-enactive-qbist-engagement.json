@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Enactive-QBist Engagement",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Amanda Gefter combines QBism, a quantum-Bayesian reading of quantum theory as a guide for agents in a participatory universe, with enactive cognitive science. QBism accounts for how the world is constituted through agent-system interactions, and enactivism for how agents arise through engagement with their environment. Together they describe consciousness as the mutual enactment of subject and object through ongoing interaction.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/amanda-gefter"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amanda-gefter"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gefter-2024-enaction-for-qbists"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gefter-s-enactive-qbist-engagement"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

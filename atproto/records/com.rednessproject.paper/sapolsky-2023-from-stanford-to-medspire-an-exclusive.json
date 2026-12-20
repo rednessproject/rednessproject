@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From Stanford to Medspire: an Exclusive Interview with Robert Sapolsky",
+  "year": 2023,
+  "url": "https://medspire.net/en/interview-posts/from-stanford-to-medspire-an-exclusive-interview-with-robert-sapolsky/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

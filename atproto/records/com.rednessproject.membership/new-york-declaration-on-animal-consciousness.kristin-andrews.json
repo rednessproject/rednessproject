@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/new-york-declaration-on-animal-consciousness",
+  "position": 1,
+  "role": "lead author",
+  "institution": "York University",
+  "joined": "2024",
+  "source": "https://sites.google.com/nyu.edu/nydeclaration/declaration",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

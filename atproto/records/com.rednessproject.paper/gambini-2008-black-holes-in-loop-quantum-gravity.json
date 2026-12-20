@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Black Holes in Loop Quantum Gravity: The Complete Space-Time",
+  "year": 2008,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.101.161301",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 186,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

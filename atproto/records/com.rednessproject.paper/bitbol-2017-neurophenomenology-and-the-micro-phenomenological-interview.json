@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neurophenomenology and the Micro‐phenomenological Interview",
+  "year": 2017,
+  "venue": "Wiley eBooks",
+  "doi": "10.1002/9781119132363.ch51",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    }
+  ],
+  "citedByCount": 115,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

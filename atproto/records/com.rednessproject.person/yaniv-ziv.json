@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yaniv Ziv",
+  "institution": "Weizmann Institute of Science",
+  "identifiers": {
+    "orcid": "0000-0001-6658-9303",
+    "openalex": "A5010287804"
+  },
+  "external": {
+    "institution": "Weizmann Institute of Science"
+  },
+  "metrics": {
+    "works": 50,
+    "citations": 10503,
+    "hIndex": 30,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ziv-2006-immune-cells-contribute-to-the-maintenance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ziv-2013-long-term-dynamics-of-ca1-hippocampal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ghosh-2011-miniaturized-integration-of-a-fluorescence-microscope",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butovsky-2005-microglia-activated-by-il-4-or",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ihmels-2002-revealing-modular-organization-in-the-yeast",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rolls-2007-toll-like-receptors-modulate-adult-hippocampal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kipnis-2004-t-cell-deficiency-leads-to-cognitive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sheintuch-2017-tracking-the-same-neurons-across-multiple"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

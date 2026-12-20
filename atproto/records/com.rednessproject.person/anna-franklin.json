@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Anna Franklin",
+  "identifiers": {
+    "orcid": "0000-0003-2201-4377",
+    "openalex": "A5012667644"
+  },
+  "external": {
+    "institution": "University of Sussex",
+    "website": "http://www.sussex.ac.uk/psychology/colour/"
+  },
+  "metrics": {
+    "works": 147,
+    "citations": 4635,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2008-categorical-perception-of-color-is-lateralized",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/taylor-2013-color-preferences-are-not-universal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drivonikou-2007-further-evidence-that-whorfian-effects-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/skelton-2017-biological-origins-of-color-categorization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2004-new-evidence-for-infant-colour-categories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2004-color-term-knowledge-does-not-affect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maule-2022-development-of-color-perception-and-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/franklin-2008-lateralization-of-categorical-perception-of-color"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

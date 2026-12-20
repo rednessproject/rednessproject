@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Regional, functional and transcriptomic decoding of multidimensional brain structure alterations in obsessive-compulsive disorder",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-026-74153-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo Cardoso Saraiva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João Ricardo Sato"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isaac Sebenius"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadža Džinalija"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carla del Río-Torné"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabio Luiz Francheschi Godinho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

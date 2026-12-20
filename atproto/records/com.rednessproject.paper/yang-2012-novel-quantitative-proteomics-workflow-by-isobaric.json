@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A novel quantitative proteomics workflow by isobaric terminal labeling",
+  "year": 2012,
+  "venue": "Journal of Proteomics",
+  "doi": "10.1016/j.jprot.2012.07.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aiying Nie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lei Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guoquan Yan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jun Yao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liqi Xie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 29,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

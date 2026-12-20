@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reactive Astrocytes and Network Functional Connectivity Underlying Cognitive Symptoms in Schizophrenia: A Positron Emission Tomography and Functional Magnetic Resonance Imaging Study",
+  "year": 2026,
+  "venue": "Biological Psychiatry Cognitive Neuroscience and Neuroimaging",
+  "doi": "10.1016/j.bpsc.2026.01.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sunah Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minah Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sang Soo Cho"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harin-oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Woori Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Taekwan Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

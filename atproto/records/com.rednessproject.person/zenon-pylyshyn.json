@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Zenon Pylyshyn",
+  "lifespan": "1937–2022",
+  "title": "Board of Governors Professor of Cognitive Science",
+  "institution": "Rutgers University",
+  "bio": {
+    "text": "Cognitive scientist and computationalist; used neuron-by-chip replacement against Searle."
+  },
+  "identifiers": {
+    "wikidata": "Q4355757",
+    "openalex": "A5112745042",
+    "wikipedia": "https://en.wikipedia.org/wiki/Zenon_Pylyshyn"
+  },
+  "external": {
+    "description": "Canadian cognitive scientist and philosopher (1937–2022)",
+    "institution": "Rutgers, The State University of New Jersey"
+  },
+  "metrics": {
+    "works": 197,
+    "citations": 28371,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1980-causal-power-of-machines"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fodor-1988-connectionism-and-cognitive-architecture-a-critical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1984-computation-and-cognition-toward-a-foundation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1988-tracking-multiple-independent-targets-evidence-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1973-what-the-minds-eye-tells-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1999-is-vision-continuous-with-cognition-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1980-computation-and-cognition-issues-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylyshyn-1981-imagery-debate-analogue-media-versus-tacit",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/trick-1994-why-are-small-and-large-numbers"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

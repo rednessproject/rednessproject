@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Owen Flanagan",
+  "account": "did:plc:r6tqite5f6yuiu6kcmrhru2e",
+  "social": {
+    "bluesky": "owenflanagan.bsky.social"
+  },
+  "identifiers": {
+    "wikidata": "Q1408431",
+    "openalex": "A5160991250",
+    "wikipedia": "https://en.wikipedia.org/wiki/Owen_Flanagan"
+  },
+  "external": {
+    "description": "American philosopher",
+    "website": "https://scholars.duke.edu/person/ojf"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 308,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicqvlrny2mhkobafhykpxnivcz2s7pjzmevstwlzoida5xmefge64"
+      },
+      "mimeType": "image/jpeg",
+      "size": 17779
+    },
+    "author": "Gabriella Clare Marino",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Owen_Flanagan.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-1990-identity-character-and-morality-essays-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ivanhoe-2018-oneness-hypothesis-beyond-the-boundary-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-2021-chapter-seven-the-mature-sense-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-2021-chapter-eight-emotions-for-multicultures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/flanagan-2021-anger-and-flourishing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kaufman-2014-philosophy-of-creativity-new-essays"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

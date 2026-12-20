@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "State–Space Trajectories and Traveling Waves Following Distraction",
+  "year": 2025,
+  "doi": "10.1162/jocn.a.2410",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamal Batabyal, Scott Brincat, Earl K. Miller"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

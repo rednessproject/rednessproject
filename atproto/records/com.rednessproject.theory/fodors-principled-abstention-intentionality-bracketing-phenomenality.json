@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Principled Abstention: Intentionality Bracketing Phenomenality",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Fodor chose not to theorize phenomenal consciousness and argued this was the right approach. His Representational Theory of Mind explains cognition as computation over structured mental representations in an internal language of thought, but says nothing about why any of it should feel like something. He held that no one knows how anything material could be conscious, or even what such an explanation would be like.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jerry-alan-fodor"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jerry-alan-fodor"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fodors-principled-abstention-intentionality-bracketing-phenomenality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

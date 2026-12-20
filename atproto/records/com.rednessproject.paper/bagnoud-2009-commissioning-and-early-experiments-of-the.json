@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Commissioning and early experiments of the PHELIX facility",
+  "year": 2009,
+  "venue": "Applied Physics B",
+  "doi": "10.1007/s00340-009-3855-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "V. Bagnoud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Aurand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Blažević"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan Borneis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Bruske"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Ecker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 240,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

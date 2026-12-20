@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Empathy for Pain Involves the Affective but not Sensory Components of Pain",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1093535",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tania Singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Seymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Philip O’Doherty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Holger Kaube"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raymond J. Dolan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    }
+  ],
+  "citedByCount": 4627,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

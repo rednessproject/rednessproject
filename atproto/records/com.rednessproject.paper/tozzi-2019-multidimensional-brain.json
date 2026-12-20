@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Multidimensional Brain",
+  "year": 2019,
+  "doi": "10.1016/j.plrev.2018.12.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

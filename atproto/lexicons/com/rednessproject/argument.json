@@ -1,0 +1,133 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.argument",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A thought experiment, empirical paradigm or argument about consciousness. Record key is the argument's slug.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "kind", "investigates", "questions", "createdAt"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 300 },
+          "kind": {
+            "type": "string",
+            "knownValues": ["thought-experiment", "experiment", "argument"]
+          },
+          "foundational": {
+            "type": "boolean",
+            "description": "One of the classic cases the field is built on."
+          },
+          "scenarioLabel": {
+            "type": "boolean",
+            "description": "The name is a descriptive label for a generic scenario, not a name used in the literature."
+          },
+          "origin": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "Who introduced it and when."
+          },
+          "investigates": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "What it probes, in one sentence."
+          },
+          "scenario": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "The setup: what happens in the thought experiment, or what the experiment does."
+          },
+          "conclusion": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "What its author meant it to show."
+          },
+          "responses": {
+            "type": "array",
+            "description": "The main replies, interpretations or critiques, each naming who made it and when.",
+            "items": {
+              "type": "ref",
+              "ref": "com.rednessproject.defs#richText"
+            }
+          },
+          "questions": {
+            "type": "array",
+            "description": "Questions it bears on, the most central first.",
+            "minLength": 1,
+            "items": { "type": "ref", "ref": "#questionLink" }
+          },
+          "operations": {
+            "type": "array",
+            "description": "Moves it makes on a system.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.operation record."
+            }
+          },
+          "related": {
+            "type": "array",
+            "description": "Earlier arguments this one depends on.",
+            "items": { "type": "ref", "ref": "#relation" }
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.person record."
+            }
+          },
+          "papers": {
+            "type": "array",
+            "description": "Papers that introduced or developed it.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.paper record."
+            }
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    },
+    "questionLink": {
+      "type": "object",
+      "required": ["question", "role"],
+      "properties": {
+        "question": {
+          "type": "string",
+          "format": "at-uri",
+          "description": "A com.rednessproject.question record."
+        },
+        "role": {
+          "type": "string",
+          "description": "poses: raises or sharpens the question. argues: argues for an answer, given in claim. tests: empirical evidence bearing on it, summarised in claim.",
+          "knownValues": ["poses", "argues", "tests"]
+        },
+        "claim": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "The answer it argues for, or what the evidence suggests."
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["argument", "relation"],
+      "properties": {
+        "argument": {
+          "type": "string",
+          "format": "at-uri",
+          "description": "The earlier com.rednessproject.argument."
+        },
+        "relation": {
+          "type": "string",
+          "description": "reply-to: answers it. variant-of: modifies its setup. tests: an experiment that tests it.",
+          "knownValues": ["reply-to", "variant-of", "tests"]
+        }
+      }
+    }
+  }
+}

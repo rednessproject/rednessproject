@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Animal Traditions: Behavioural Inheritance in Evolution",
+  "year": 2000,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511542251",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eytan Avital"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    }
+  ],
+  "citedByCount": 488,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

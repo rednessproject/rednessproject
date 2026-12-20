@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind and body",
+  "year": 1995,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/ccol0521430232.008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-woodruff-smith"
+    }
+  ],
+  "citedByCount": 107,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

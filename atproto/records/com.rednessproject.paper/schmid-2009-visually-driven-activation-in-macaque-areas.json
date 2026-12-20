@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visually Driven Activation in Macaque Areas V2 and V3 without Input from the Primary Visual Cortex",
+  "year": 2009,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0005527",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Christoph Schmid"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark A. Augath"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikos K. Logothetis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stelios M. Smirnakis"
+    }
+  ],
+  "citedByCount": 97,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

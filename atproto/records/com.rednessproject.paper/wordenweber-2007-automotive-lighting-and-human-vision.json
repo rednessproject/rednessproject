@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Automotive Lighting and Human Vision",
+  "year": 2007,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-3-540-36697-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Burkard Wördenweber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jörg Wallaschek"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Robert Boyce"
+    }
+  ],
+  "citedByCount": 134,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

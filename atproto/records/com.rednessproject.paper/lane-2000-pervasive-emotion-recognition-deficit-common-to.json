@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pervasive Emotion Recognition Deficit Common to Alexithymia and the Repressive Coping Style",
+  "year": 2000,
+  "venue": "Psychosomatic Medicine",
+  "doi": "10.1097/00006842-200007000-00007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard David Lane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lee B. Sechrest"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Riedel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Shapiro"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    }
+  ],
+  "citedByCount": 416,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

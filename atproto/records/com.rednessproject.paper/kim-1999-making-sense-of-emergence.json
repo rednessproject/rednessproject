@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Making Sense of Emergence",
+  "year": 1999,
+  "venue": "Philosophical Studies",
+  "doi": "10.1023/a:1004563122154",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 1156,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

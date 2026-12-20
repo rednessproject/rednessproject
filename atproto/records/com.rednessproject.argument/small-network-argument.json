@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Small Network Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Herzog et al., 2007",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a theory's proposed sufficient conditions imply consciousness in implausibly simple neural networks."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "Theories that state sufficient conditions in structural terms imply consciousness in trivially small networks, which counts against them."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog",
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld",
+    "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herzog-2007-consciousness-the-small-network-argument"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

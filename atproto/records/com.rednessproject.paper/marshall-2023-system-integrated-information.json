@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "System Integrated Information",
+  "year": 2023,
+  "venue": "Entropy",
+  "doi": "10.3390/e25020334",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Grasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William G. P. Mayner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alireza Zaeemzadeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo S. Barbosa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erick J. Chastain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

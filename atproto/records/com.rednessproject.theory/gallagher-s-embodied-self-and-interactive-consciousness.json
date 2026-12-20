@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Embodied Self and Interactive Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Gallagher's embodied and enactive view treats consciousness as an activity of the whole organism engaged with its surroundings, not a process inside the brain. Phenomenological distinctions are tested against empirical findings. His main contributions are two distinctions: between body image and body schema, and between the minimal self and the narrative self.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/shaun-gallagher"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaun-gallagher"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gallagher-s-embodied-self-and-interactive-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

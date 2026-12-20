@@ -1,0 +1,99 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Otto's Notebook",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Andy Clark & David Chalmers, 1998",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 27
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an external notebook can function as part of a person's cognitive system."
+  },
+  "scenario": {
+    "text": "Inga hears about an exhibition, recalls that the Museum of Modern Art is on 53rd Street, and walks there. Otto has Alzheimer's disease and writes everything important in a notebook he always carries; he hears about the same exhibition, looks up the address in his notebook, and walks there. Andy Clark and David Chalmers (1998) argue that the notebook plays the same role for Otto that biological memory plays for Inga.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 291,
+          "byteEnd": 301
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 306,
+          "byteEnd": 320
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Otto believed the museum was on 53rd Street before he looked it up, so the notebook is part of his mind. The mind can extend beyond the skull when external resources are reliably available and endorsed in the right way."
+  },
+  "responses": [
+    {
+      "text": "Coupling-constitution fallacy (Fred Adams and Ken Aizawa 2001): that a notebook is causally coupled to cognition does not make it part of cognition, which requires non-derived content and processes of a distinctive kind."
+    },
+    {
+      "text": "Embedded rather than extended cognition (Robert Rupert 2004): cognition depends heavily on external resources, but the explanatory benefits are kept, and confusions avoided, by locating the cognitive system in the organism."
+    },
+    {
+      "text": "Functionalism overreaches (Mark Sprevak 2009): the functionalist reasoning behind the argument would make the mind extend far too widely, for example to the contents of any book in a library one can use, so it is a reductio of functionalism or of the argument."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "argues",
+      "claim": "Yes: a notebook that plays the role of memory can be part of a person's cognitive system."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark",
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1998-extended-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

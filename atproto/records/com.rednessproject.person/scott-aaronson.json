@@ -1,0 +1,56 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Scott Aaronson",
+  "title": "Schlumberger Centennial Chair of Computer Science",
+  "institution": "University of Texas at Austin",
+  "website": "https://scottaaronson.blog",
+  "bio": {
+    "text": "Theoretical computer scientist whose expander-graph and grid counterexamples challenged IIT.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 88,
+          "byteEnd": 91
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7616-8801",
+    "wikidata": "Q101479293",
+    "openalex": "A5064457148",
+    "googleScholar": "EYv2BNQAAAAJ",
+    "googleScholarSource": "web search (high confidence): UT Austin Schlumberger Chair of Computer Science, quantum computing; the other exact-name profile is unrelated"
+  },
+  "external": {
+    "description": "American psychiatry researcher",
+    "institution": "University of Maryland, Baltimore",
+    "website": "https://www.sheppardpratt.org/why-sheppard-pratt/our-experts/details/scott-aaronson-md/"
+  },
+  "metrics": {
+    "works": 127,
+    "citations": 5992,
+    "hIndex": 34,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aaronson-2014-why-i-am-not-an-integrated"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goodwin-2022-single-dose-psilocybin-for-a-treatment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpenter-2012-transcranial-magnetic-stimulation-tms-for-major",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aaronson-2017-5-year-observational-study-of-patients",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lisanby-2008-daily-left-prefrontal-repetitive-transcranial-magnetic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loo-2017-international-randomized-controlled-trial-of-transcranial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sackeim-2020-clinical-outcomes-in-a-large-registry",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goodwin-2023-single-dose-psilocybin-for-a-treatment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aaronson-2012-vagus-nerve-stimulation-therapy-randomized-to"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

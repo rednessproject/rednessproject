@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rapid assessment of visual function: an electronic sweep technique for the pattern visual evoked potential.",
+  "year": 1979,
+  "venue": "PubMed",
+  "openalex": "W2166371718",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia A. Apkarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis Michael Levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ken Nakayama"
+    }
+  ],
+  "citedByCount": 217,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

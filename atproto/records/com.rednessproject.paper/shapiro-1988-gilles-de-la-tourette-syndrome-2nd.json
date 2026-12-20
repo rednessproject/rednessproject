@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gilles de la Tourette syndrome, 2nd ed.",
+  "year": 1988,
+  "openalex": "W2784438244",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arthur K. Shapiro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elaine Shapiro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Gerald Young"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    }
+  ],
+  "citedByCount": 291,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

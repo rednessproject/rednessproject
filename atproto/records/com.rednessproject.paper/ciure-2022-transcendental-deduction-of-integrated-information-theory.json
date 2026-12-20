@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The transcendental deduction of Integrated Information Theory: connecting the axioms, postulates, and identity through categories",
+  "year": 2022,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-022-03704-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-chis-ciure"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

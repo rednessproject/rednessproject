@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Learned Consciousness via Radical Plasticity",
+  "kind": "theory",
+  "abbreviation": "SOMA",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Axel Cleeremans's Radical Plasticity Thesis holds that consciousness is not a built-in property of certain neural states but a capacity the brain acquires. Through learning, the brain comes to represent, evaluate and predict the consequences of its own representational activity, and this learned self-redescription is what makes states conscious.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cleeremans-s-learned-consciousness-via-radical-plasticity",
+    "https://www.acceleratingresearch.org/theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

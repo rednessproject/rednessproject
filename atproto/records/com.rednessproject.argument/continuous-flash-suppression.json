@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Continuous Flash Suppression",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Naotsugu Tsuchiya & Christof Koch, 2005",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Prolonged suppression of visual awareness despite ongoing stimulation."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Images suppressed from awareness for seconds can still be partly processed, though how much is disputed."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya",
+    "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2005-continuous-flash-suppression-reduces-negative-afterimages"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

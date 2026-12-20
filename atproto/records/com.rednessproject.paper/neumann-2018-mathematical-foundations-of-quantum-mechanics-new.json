@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mathematical Foundations of Quantum Mechanics: New Edition",
+  "year": 2018,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.23943/princeton/9780691178561.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert T. Beyer"
+    }
+  ],
+  "citedByCount": 814,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

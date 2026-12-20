@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentience everywhere: complexity theory, panpsychism, and the role of sentience in the self-organization of the universe",
+  "year": 2013,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. D. Theise, M. C. Kafatos"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

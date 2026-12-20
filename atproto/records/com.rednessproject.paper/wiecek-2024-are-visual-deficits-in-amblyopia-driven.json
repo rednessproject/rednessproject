@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are visual deficits in amblyopia driven by spatial frequency tuning?",
+  "year": 2024,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.24.10.913",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily K. Wiecek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luis D. Ramirez"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam Ling"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

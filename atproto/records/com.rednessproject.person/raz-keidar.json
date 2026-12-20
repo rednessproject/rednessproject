@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Raz Keidar",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "bio": {
+    "text": "Uses oculomotor habituation to masked images to study unconscious processing."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

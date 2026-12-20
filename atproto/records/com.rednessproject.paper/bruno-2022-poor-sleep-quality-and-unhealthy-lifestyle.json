@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Poor sleep quality and unhealthy lifestyle during the lockdown: an Italian study",
+  "year": 2022,
+  "venue": "Sleep Medicine",
+  "doi": "10.1016/j.sleep.2022.01.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Bazzani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Marantonio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francy Cruz Sanabria"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paolo Frumento"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

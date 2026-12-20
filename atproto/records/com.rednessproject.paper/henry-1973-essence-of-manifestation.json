@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Essence of Manifestation",
+  "year": 1973,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-010-2391-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    }
+  ],
+  "citedByCount": 201,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

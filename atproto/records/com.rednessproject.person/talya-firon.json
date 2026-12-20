@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Talya Firon",
+  "title": "MSc student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Co-supervised by Yaara Yeshurun and Liad Mudrik; studies how social meaning affects awareness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

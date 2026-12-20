@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Activity in perceptual classification networks as a basis for human subjective time perception",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-018-08194-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zafeirios Fountas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyriacos Nikiforou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Bhowmik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 125,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

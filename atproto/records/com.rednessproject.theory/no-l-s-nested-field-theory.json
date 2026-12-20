@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Nested Field Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Noël's theory treats consciousness as a pervasive quantum-like information field nested within the quantum fields and operating at a higher frequency, so it cannot be directly detected. The theory is built on the claimed reality of paranormal phenomena and their observable signs, and it claims to explain them more naturally than other theories of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-noel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-noel"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/no-l-s-nested-field-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

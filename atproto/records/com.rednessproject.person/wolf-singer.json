@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Wolf Singer",
+  "institution": "Max Planck Institute",
+  "identifiers": {
+    "orcid": "0000-0002-8299-2319",
+    "wikidata": "Q107150",
+    "openalex": "A5044809786",
+    "googleScholar": "Ho8cFO8AAAAJ",
+    "googleScholarSource": "web search (high confidence): Professor of neuroscience, Max Planck Institute (brain.mpg.de); neural synchrony and oscillations in visual cortex",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wolf_Singer"
+  },
+  "external": {
+    "description": "German neurophysiologist and university teacher (born 1943)",
+    "institution": "Max Planck Society"
+  },
+  "metrics": {
+    "works": 677,
+    "citations": 88400,
+    "hIndex": 135,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibqwxhs2dpi5b2ywqreblcucgqblntm2iqfou2jsirokubpcpgrpq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26727
+    },
+    "author": "User:Mathias Schindler",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wolf_Singer.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-1989-oscillatory-responses-in-cat-visual-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/engel-2001-dynamic-predictions-oscillations-and-synchrony-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-1995-visual-feature-integration-and-the-temporal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-1999-neuronal-synchrony-a-versatile-code-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gray-1989-stimulus-specific-neuronal-oscillations-in-orientation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uhlhaas-2010-abnormal-neural-oscillations-and-synchrony-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uhlhaas-2006-neural-synchrony-in-brain-disorders-relevance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-1993-synchronization-of-cortical-activity-and-its"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

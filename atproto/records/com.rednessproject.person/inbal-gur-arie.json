@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Inbal Gur Arie",
+  "identifiers": {
+    "orcid": "0009-0002-2035-2452",
+    "openalex": "A5012933136"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 4,
+    "citations": 104,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2022-free-will-without-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirschhorn-2021-windows-of-integration-hypothesis-revisited",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parada-2026-low-level-visual-and-auditory-features",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arie-2026-predicting-the-immediate-and-subsequent-effects"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

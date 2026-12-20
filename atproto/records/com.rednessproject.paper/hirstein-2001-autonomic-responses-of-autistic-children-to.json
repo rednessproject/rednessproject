@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Autonomic responses of autistic children to people and objects",
+  "year": 2001,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rspb.2001.1724",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hirstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Portia E. Iversen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+    }
+  ],
+  "citedByCount": 353,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

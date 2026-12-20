@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jeff Hawkins",
+  "social": {
+    "x": "JeffCHawkins",
+    "evidence": {
+      "note": "https://braininspired.co/?p=599",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1416-1561",
+    "wikidata": "Q92993",
+    "openalex": "A5020007508",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Hawkins"
+  },
+  "external": {
+    "description": "American entrepreneur and neuroscientist; founder of Palm Computing (born 1957)",
+    "institution": "Nanjing University of Aeronautics and Astronautics"
+  },
+  "metrics": {
+    "works": 35,
+    "citations": 3602,
+    "hIndex": 17,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreife57ganspamymqz354iyk5f4dkdflkca6xilsjxr6aypb5nkhgla"
+      },
+      "mimeType": "image/jpeg",
+      "size": 39924
+    },
+    "author": "Jeff Kubina from the milky way galaxy",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeff_Hawkins_by_Jeff_Kubina.jpeg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zador-2023-catalyzing-next-generation-artificial-intelligence-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawkins-2016-why-neurons-have-thousands-of-synapses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/george-2009-towards-a-mathematical-theory-of-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawkins-2004-on-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cui-2016-continuous-online-sequence-learning-with-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/george-2006-hierarchical-bayesian-model-of-invariant-pattern",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawkins-2019-framework-for-intelligence-and-cortical-function",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hawkins-2017-theory-of-how-columns-in-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

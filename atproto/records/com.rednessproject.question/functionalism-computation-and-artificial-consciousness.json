@@ -1,0 +1,64 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Functionalism, computation and artificial consciousness",
+  "question": {
+    "text": "Does consciousness depend on what a system does, what it is made of, or how its internal causal structure is organized?"
+  },
+  "position": 2,
+  "notes": [
+    {
+      "text": "The Chinese Room originally targets understanding rather than phenomenal consciousness specifically, but its structure has implications for both. Neuron replacement, fading qualia and dancing qualia more directly address experience.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 4,
+            "byteEnd": 16
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 146,
+            "byteEnd": 164
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 166,
+            "byteEnd": 179
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 184,
+            "byteEnd": 198
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/sasha-devore",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 15,
+  "role": "PI (iEEG site PI, NYU)",
+  "section": "Alumni",
+  "institution": "NYU Langone",
+  "joined": "2019",
+  "left": "2022",
+  "former": true,
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Team page: joined Sept 2019, concluded Dec 2022"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

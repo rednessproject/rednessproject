@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Form, Function, and Feel",
+  "year": 1981,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2025395",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+    }
+  ],
+  "citedByCount": 323,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

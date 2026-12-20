@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Incidence of postoperative hypoxemia as detected by pulse oximetry.",
+  "year": 1992,
+  "venue": "PubMed",
+  "openalex": "W2408771101",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alia S Dabbous"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Bijjani"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Salim Dahdah"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Tarraf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A Baraka"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

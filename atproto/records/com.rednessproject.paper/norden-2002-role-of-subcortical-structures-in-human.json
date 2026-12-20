@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of subcortical structures in human epilepsy",
+  "year": 2002,
+  "venue": "Epilepsy & Behavior",
+  "doi": "10.1016/s1525-5050(02)00029-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew David Norden"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    }
+  ],
+  "citedByCount": 374,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

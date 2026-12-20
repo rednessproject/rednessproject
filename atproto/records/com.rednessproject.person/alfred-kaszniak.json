@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alfred Kaszniak",
+  "aliases": [
+    "Al Kaszniak"
+  ],
+  "institution": "University of Arizona",
+  "identifiers": {
+    "openalex": "A5110583160"
+  },
+  "external": {
+    "institution": "University of Arizona"
+  },
+  "metrics": {
+    "works": 152,
+    "citations": 11978,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rogers-1993-clinical-trial-of-indomethacin-in-alzheimers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-2015-conceptual-and-methodological-issues-in-research",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lane-1996-impaired-verbal-and-nonverbal-emotion-recognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lane-1997-is-alexithymia-the-emotional-equivalent-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayles-1987-communication-and-cognition-in-normal-aging",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lane-2000-pervasive-emotion-recognition-deficit-common-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pannu-2005-metamemory-experiments-in-neurological-populations-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schacter-1991-relation-between-source-memory-and-aging"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

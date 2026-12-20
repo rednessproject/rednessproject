@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Potential Energy and Active Information",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Paavo Pylkkänen holds that the hard problem likely needs new ideas and looks to a Bohm-inspired quantum framework. Matter contains active information, and quantum reality includes a new kind of potential energy that guides systems as wholes. This holistic, non-mechanical layer complements the mechanistic picture of classical physics and neuroscience and gives conscious experience a more natural place.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paavo-pylkkanen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2022-can-quantum-mechanics-solve-the-hard",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2007-mind-matter-and-the-implicate-order",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pylkkanen-2018-quantum-theory-and-the-place-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pylkkaenen-s-quantum-potential-energy-and-active-information"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

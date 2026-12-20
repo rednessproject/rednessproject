@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory processing in the Drosophila antennal lobe increases reliability and separability of ensemble odor representations",
+  "year": 2007,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn1976",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vikas Bhandawat"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathan W. Gouwens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelle L. Schlief"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel I. Wilson"
+    }
+  ],
+  "citedByCount": 391,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

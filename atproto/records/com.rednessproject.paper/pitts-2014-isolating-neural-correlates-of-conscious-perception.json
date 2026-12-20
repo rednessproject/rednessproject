@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Isolating neural correlates of conscious perception from neural correlates of reporting one's perception",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2014.01078",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen Metzler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven A. Hillyard"
+    }
+  ],
+  "citedByCount": 281,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

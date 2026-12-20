@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep and wake disturbances following traumatic brain injury",
+  "year": 2014,
+  "venue": "Pathologie Biologie",
+  "doi": "10.1016/j.patbio.2014.05.014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Dumont"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Wiseman‐Hakes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Arbour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valérie Mongrain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre‐Olivier Gaudreault"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 92,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,68 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“The Blind Spot”",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Adam Frank, Marcello Gleiser and Evan Thompson argue that consciousness has primacy because no one can step outside it to compare it with anything else; all inquiry, including brain research, happens within experience. They describe consciousness and embodiment as forming a strange loop that science tends to ignore, and they see the hard problem as a product of overlooking lived experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-gleiser"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 33,
+          "byteEnd": 46
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-frank"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-gleiser"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thompson-2024-blind-spot-why-science-cannot-ignore"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/frank-gleiser-thompson-s-the-blind-spot"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

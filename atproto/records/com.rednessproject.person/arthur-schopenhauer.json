@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arthur Schopenhauer",
+  "identifiers": {
+    "wikidata": "Q38193",
+    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer"
+  },
+  "external": {
+    "description": "German philosopher (1788-1860)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifirdv6sby6vpilzxz4gzhpmqgs4hdhcsz5uz632q7guvmjon6ztu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 27948
+    },
+    "author": "Johann Schäfer",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

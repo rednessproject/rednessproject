@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neurofunctionalism: Attention Engenders Experience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Jesse Prinz makes two claims: consciousness arises at an intermediate stage of perceptual processing, and it depends on attention, which lets perceptual information reach memory systems. Attention binds features into a unified, viewpoint-based format passed to working memory, and only perceptual content can be conscious, so thoughts and intentions are not experienced as such."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jesse-j-prinz"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/prinz-2012-conscious-brain-how-attention-engenders-experience"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/prinz-s-neurofunctionalism-attention-engenders-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

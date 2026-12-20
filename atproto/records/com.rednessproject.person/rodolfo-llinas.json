@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rodolfo Llinás",
+  "identifiers": {
+    "wikidata": "Q2337396",
+    "openalex": "A5105356849",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rodolfo_Llin%C3%A1s"
+  },
+  "external": {
+    "description": "Colombian neuroscientifico",
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 243,
+    "citations": 28113,
+    "hIndex": 74,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigzkqos64nydl572g2tyek7d3y6em5ryhkm4zlc5luhbrdlpfzihe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 191740
+    },
+    "author": "Rodolfo Llinas",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rodolfo_Llin%C3%A1s_in_2010.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/llinas-1988-intrinsic-electrophysiological-properties-of-mammalian-neurons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steriade-1988-functional-states-of-the-thalamus-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/llinas-1999-thalamocortical-dysrhythmia-a-neurological-and-neuropsychiatric",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steriade-1990-basic-mechanisms-of-cerebral-rhythmic-activities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/llinas-2006-bursting-of-thalamic-neurons-and-states",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/llinas-1982-electrophysiology-of-mammalian-thalamic-neurones-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/welsh-1995-dynamic-organization-of-motor-control-within",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/llinas-1991-of-dreaming-and-wakefulness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

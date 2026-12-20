@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distinctions Without a Difference",
+  "year": 1995,
+  "venue": "The Southern Journal of Philosophy",
+  "doi": "10.1111/j.2041-6962.1995.tb00771.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vann McGee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    }
+  ],
+  "citedByCount": 252,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

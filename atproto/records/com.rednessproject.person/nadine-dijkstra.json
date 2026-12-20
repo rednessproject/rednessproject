@@ -1,0 +1,88 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nadine Dijkstra",
+  "title": "Lead, Imagine Reality Lab",
+  "institution": "University College London",
+  "website": "https://imaginerealitylab.org/",
+  "bio": {
+    "text": "Studies how the brain distinguishes imagination from reality; won the ASSC William James Prize and was named a Transmitter Rising Star (2025). Leads ETHOS Experiment 2B.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 70,
+          "byteEnd": 74
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 75,
+          "byteEnd": 88
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 149,
+          "byteEnd": 154
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:blhors5awc4tqah7zezc5vrm",
+  "social": {
+    "bluesky": "nadinedijkstra.bsky.social",
+    "x": "nadine_dijkstra",
+    "evidence": {
+      "note": "https://www.in.fil.ion.ucl.ac.uk/news/blog-post-title-four-2lmw6-rp23y ; https://bushdrum.com/bsky/nadinedijkstra.bsky.social",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1423-9277",
+    "wikidata": "Q57311984",
+    "openalex": "A5008939278",
+    "googleScholar": "jSooh8YAAAAJ",
+    "googleScholarSource": "web search (high confidence): PI, Imaging Neuroscience, UCL; imagery, perception, reality monitoring"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "UCL Queen Square Institute of Neurology"
+  },
+  "metrics": {
+    "works": 51,
+    "citations": 2299,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2025-neural-basis-for-distinguishing-imagination-from"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2019-shared-neural-mechanisms-of-visual-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2017-vividness-of-visual-imagery-depends-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2017-distinct-top-down-and-bottom-up",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2023-subjective-signal-strength-distinguishes-reality-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2018-differential-temporal-dynamics-during-visual-imagery",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2022-perceptual-reality-monitoring-neural-mechanisms-dissociating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2020-neural-dynamics-of-perceptual-inference-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dijkstra-2021-mistaking-imagination-for-reality-congruent-mental"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

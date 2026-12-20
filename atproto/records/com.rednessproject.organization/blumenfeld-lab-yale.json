@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Blumenfeld lab, Department of Neurology",
+  "kind": "lab",
+  "institution": "Yale School of Medicine",
+  "institutionRor": [
+    "03v76x132"
+  ],
+  "location": "New Haven, CT, USA",
+  "description": {
+    "text": "fMRI data collection site."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

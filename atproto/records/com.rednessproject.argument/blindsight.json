@@ -1,0 +1,118 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Blindsight",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Lawrence Weiskrantz et al., 1974",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Visual discrimination without reported visual experience."
+  },
+  "scenario": {
+    "text": "Patients with damage to primary visual cortex (V1) report that they see nothing in part of their visual field. When forced to guess, they can still point to, detect or discriminate stimuli presented there well above chance. Ernst Pöppel, Richard Held and Douglas Frost reported this in 1973, and Lawrence Weiskrantz and colleagues documented it in patient DB in 1974; Weiskrantz named it 'blindsight'.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 297,
+          "byteEnd": 316
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 369,
+          "byteEnd": 379
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Blindsight is taken to show that visual information can guide behaviour without visual experience, separating processing from consciousness."
+  },
+  "responses": [
+    {
+      "text": "Artefact critique (Joe Campion, Richard Latto and Y. M. Smith 1983): the residual abilities might come from light scattered onto intact parts of the visual field, islands of spared cortex, or near-threshold normal vision."
+    },
+    {
+      "text": "Animal evidence (Alan Cowey and Petra Stoerig 1995): monkeys with V1 lesions localise targets in the affected field but classify the same targets as 'no light' in a detection task, which suggests they too lack visual awareness there."
+    },
+    {
+      "text": "Degraded awareness (Morten Overgaard and colleagues 2008; Ian Phillips 2021): when patients rate visibility on a graded scale rather than yes or no, correct performance mostly comes with some reported awareness, so blindsight may be weak, qualitatively degraded conscious vision combined with conservative reporting."
+    },
+    {
+      "text": "Access without phenomenality (Ned Block 1995): Block uses blindsight to distinguish phenomenal consciousness from access consciousness, and argues that theorists confuse the two when they infer a function of consciousness from what blindsight patients cannot do.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 47,
+            "byteEnd": 52
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Visual information can guide forced-choice responses without reported visual experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "tests",
+      "claim": "Patients use unseen information only when prompted, suggesting experience supports spontaneous, self-initiated action."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz",
+    "at://did:web:rednessproject.com/com.rednessproject.person/elizabeth-warrington"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/weiskrantz-1974-visual-capacity-in-the-hemianopic-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

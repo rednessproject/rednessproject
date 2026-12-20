@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Competition for consciousness among visual events: The psychophysics of reentrant visual processes.",
+  "year": 2000,
+  "venue": "Journal of Experimental Psychology General",
+  "doi": "10.1037/0096-3445.129.4.481",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Di Lollo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James T. Enns"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink"
+    }
+  ],
+  "citedByCount": 793,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

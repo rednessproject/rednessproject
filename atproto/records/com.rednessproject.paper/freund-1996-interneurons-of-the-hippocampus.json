@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interneurons of the hippocampus",
+  "year": 1996,
+  "venue": "Hippocampus",
+  "doi": "10.1002/(sici)1098-1063(1996)6:4<347::aid-hipo1>3.0.co;2-i",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamás F. Freund"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyorgy-buzsaki"
+    }
+  ],
+  "citedByCount": 3858,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

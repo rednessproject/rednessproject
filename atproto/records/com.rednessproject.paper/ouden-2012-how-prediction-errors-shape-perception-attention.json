@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How Prediction Errors Shape Perception, Attention, and Motivation",
+  "year": 2012,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2012.00548",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanneke E.M. den Ouden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 597,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

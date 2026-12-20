@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI and the Footnotes to Semantic Coherence",
+  "year": 2025,
+  "url": "https://drive.google.com/file/d/1J14Z5IKKFXJfgpNHquG4kCqcu_ggCokl/view",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-drabkin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

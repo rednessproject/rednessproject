@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Robot Reply",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Response to Searle, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether grounding computation in sensory and motor interactions creates genuine understanding."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Connecting the program to sensors and motors might ground its symbols and give it understanding."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "relation": "reply-to"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1980-minds-brains-and-programs"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

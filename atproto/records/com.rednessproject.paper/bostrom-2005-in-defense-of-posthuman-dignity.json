@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "IN DEFENSE OF POSTHUMAN DIGNITY",
+  "year": 2005,
+  "venue": "Bioethics",
+  "doi": "10.1111/j.1467-8519.2005.00437.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "citedByCount": 1030,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

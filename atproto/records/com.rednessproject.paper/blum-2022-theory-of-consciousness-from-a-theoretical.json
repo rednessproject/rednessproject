@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A theory of consciousness from a theoretical computer science perspective: Insights from the Conscious Turing Machine",
+  "year": 2022,
+  "doi": "10.1073/pnas.21159341",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. Blum, M. Blum"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

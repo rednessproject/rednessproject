@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eric Schwitzgebel",
+  "account": "did:plc:tdcgbtd4wvhktrrhksipkuvz",
+  "social": {
+    "bluesky": "eschwitz.bsky.social",
+    "x": "eschwitz",
+    "evidence": {
+      "note": "https://x.com/eschwitz (bio: philosophy of consciousness/belief; posts announce Distinguished Professor at UC Riverside); also podcast note https://www.podbean.com/media/share/dir-umjm6-163ef0ab",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4908-7074",
+    "wikidata": "Q30522357",
+    "openalex": "A5033183445",
+    "googleScholar": "SLyTDFEAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eric_Schwitzgebel"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "University of California, Riverside"
+  },
+  "metrics": {
+    "works": 179,
+    "citations": 9581,
+    "hIndex": 45,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2008-unreliability-of-naive-introspection",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2002-phenomenal-dispositional-account-of-belief",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2010-acting-contrary-to-our-professed-beliefs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2012-expertise-in-moral-reasoning-order-effects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2011-perplexities-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2015-philosophers-biased-judgments-persist-despite-training",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schwitzgebel-2015-defense-of-the-rights-of-artificial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

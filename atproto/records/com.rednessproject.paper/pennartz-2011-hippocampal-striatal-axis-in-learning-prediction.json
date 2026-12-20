@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The hippocampal–striatal axis in learning, prediction and goal-directed behavior",
+  "year": 2011,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/j.tins.2011.08.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rutsuko Ito"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul F. M. J. Verschure"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Paolo Battaglia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trevor William Robbins"
+    }
+  ],
+  "citedByCount": 322,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

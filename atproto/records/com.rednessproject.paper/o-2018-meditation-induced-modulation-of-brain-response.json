@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Meditation-induced modulation of brain response to transcranial magnetic stimulation",
+  "year": 2018,
+  "venue": "Brain Stimulation",
+  "doi": "10.1016/j.brs.2018.08.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bodart O, Fecchio M, Massimini M, Wannez S, Virgillito A, Casarotto S, Rosanova M, Lutz A, Ricard M, Laureys S, Gosseries O"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

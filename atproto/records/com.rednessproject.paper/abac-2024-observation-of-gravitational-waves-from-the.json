@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Observation of Gravitational Waves from the Coalescence of a 2.5–4.5 M ⊙ Compact Object and a Neutron Star",
+  "year": 2024,
+  "venue": "The Astrophysical Journal Letters",
+  "doi": "10.3847/2041-8213/ad5beb",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Abac"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Abbott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. Abouelfettouh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Acernese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Adhicary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 397,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness as a Memory System",
+  "year": 2022,
+  "url": "https://journals.lww.com/COGBEHAVNEUROL/FULLTEXT/2022/12000/CONSCIOUSNESS_AS_A_MEMORY_SYSTEM.5.ASPX",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew E. Budson, Kenneth A. RIchman, Elizabeth A. Kensinger"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

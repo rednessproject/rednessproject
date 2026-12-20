@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-marius-t-hart",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 26,
+  "role": "postdoc (Replication 2a)",
+  "section": "Researchers",
+  "institution": "York University, Glendon College",
+  "source": "https://arc-intrepid.com/team/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

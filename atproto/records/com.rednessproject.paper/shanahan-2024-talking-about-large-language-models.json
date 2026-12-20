@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Talking about Large Language Models",
+  "year": 2024,
+  "venue": "Communications of the ACM",
+  "doi": "10.1145/3624724",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    }
+  ],
+  "citedByCount": 1056,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

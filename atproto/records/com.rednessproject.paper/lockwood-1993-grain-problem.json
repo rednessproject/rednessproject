@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Grain Problem",
+  "year": 1993,
+  "venue": "Objections to Physicalism (ed. Howard Robinson), Oxford University Press",
+  "doi": "10.1093/oso/9780198242567.003.0013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-lockwood"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

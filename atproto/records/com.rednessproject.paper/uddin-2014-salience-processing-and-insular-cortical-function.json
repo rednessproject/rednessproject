@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Salience processing and insular cortical function and dysfunction",
+  "year": 2014,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3857",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucina-q-uddin"
+    }
+  ],
+  "citedByCount": 2316,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

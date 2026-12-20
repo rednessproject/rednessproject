@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Naturalized Mind and the Demoted Phenomenal",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "W. V. O. Quine held an identity theory in which mental states are bodily states and consciousness is a condition of the nervous system. Individual mental events are physical events, even though mental categories cannot be reduced to neurological ones. His account shows how stimulation, behavioural dispositions and public language support knowledge and attributions of mind, but does not address why neural activity feels like anything."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/quine-s-naturalized-mind-and-the-demoted-phenomenal"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

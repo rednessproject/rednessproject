@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Varieties of Representation in Evolved and Embodied Neural Networks",
+  "year": 2003,
+  "venue": "Biology & Philosophy",
+  "doi": "10.1023/a:1023336924671",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

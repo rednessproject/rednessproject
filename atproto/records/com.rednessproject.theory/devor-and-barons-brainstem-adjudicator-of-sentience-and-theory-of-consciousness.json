@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Brainstem Adjudicator of Sentience and Theory of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Marshall Devor and Mark Baron place the source of basic experience in a small brainstem region, the mesopontine tegmentum, with the cortex doing nonconscious processing that supplies content. Their main evidence comes from pain, which cortical stimulation rarely evokes but focal brainstem lesions abolish along with consciousness. A brainstem adjudicator weighs competing information by fitness relevance and flags the most important for access; the evidence is strongest for arousal control.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mark-baron"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-baron"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/devor-and-barons-brainstem-adjudicator-of-sentience-and-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "“It’s All Models”",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Susan Blackmore attributes consciousness to the models a system builds of its world rather than to brains, bodies or creatures. Any such model has something it is like to be it, namely whatever the model describes, which is why we can ask what a bat's world-model is like even if we cannot say whether the bat is conscious. On her view there is no experiencer behind experience, only self-models that create that impression.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-1986-who-am-i-changing-models-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blackmore-2016-delusions-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/troscianko-2024-consciousness-an-introduction-4th-edition"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/blackmore-s-it-s-all-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

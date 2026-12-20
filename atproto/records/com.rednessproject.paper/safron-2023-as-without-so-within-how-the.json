@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "As without, so within: How the brain’s temporo-spatial alignment to the environment shapes consciousness",
+  "year": 2023,
+  "doi": "10.1098/rsfs.2022.0076",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Northoff, P. Klar, M. Bein, A. Safron"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

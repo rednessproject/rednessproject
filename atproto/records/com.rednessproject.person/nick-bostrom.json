@@ -1,0 +1,67 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nick Bostrom",
+  "title": "Philosopher",
+  "bio": {
+    "text": "Formulated the simulation argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 11,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-simulation-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q460475",
+    "openalex": "A5027943191",
+    "googleScholar": "oQwpz3QAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nick_Bostrom"
+  },
+  "external": {
+    "description": "Swedish philosopher (born 1973)",
+    "institution": "University of Minnesota",
+    "website": "https://www.nickbostrom.com"
+  },
+  "metrics": {
+    "works": 171,
+    "citations": 17390,
+    "hIndex": 49,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidzurqfoks7cmozhbenr33lx55l3pq2d7mhthawbnedwkvs23tcyi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22553
+    },
+    "author": "Future of Humanity Institute",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Prof_Nick_Bostrom_324-1.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2003-are-you-living-in-a-computer"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2003-are-we-living-in-a-computer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2014-ethics-of-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2005-in-defense-of-posthuman-dignity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2009-cognitive-enhancement-methods-ethics-regulatory-challenges",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muller-2016-future-progress-in-artificial-intelligence-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2013-existential-risk-prevention-as-global-priority",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2005-history-of-transhumanist-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2002-existential-risks-analyzing-human-extinction-scenarios"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

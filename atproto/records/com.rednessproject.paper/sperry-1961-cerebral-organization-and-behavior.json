@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cerebral Organization and Behavior",
+  "year": 1961,
+  "venue": "Science",
+  "doi": "10.1126/science.133.3466.1749",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "citedByCount": 673,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

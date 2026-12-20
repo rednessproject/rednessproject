@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentiment-Aware Word Embedding for Emotion Classification",
+  "year": 2019,
+  "venue": "Applied Sciences",
+  "doi": "10.3390/app9071334",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xingliang Mao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shuai Chang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinjing Shi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronghua Shi"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

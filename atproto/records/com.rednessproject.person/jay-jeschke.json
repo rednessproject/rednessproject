@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jay Jeschke",
+  "institution": "NYU Langone",
+  "identifiers": {
+    "openalex": "A5067223357"
+  },
+  "external": {
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 8,
+    "citations": 670,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/onorati-2021-prospective-study-of-a-multimodal-convulsive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/scheid-2022-intracranial-electroencephalographic-biomarker-predicts-effective-re",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/burkhardt-2022-n-tools-browser-web-based-visualization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feys-2026-virtual-responsive-neurostimulation-implantation-from-intracranial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

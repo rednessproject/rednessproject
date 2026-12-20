@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Menstrual Cycle Dynamics Shape Sleep Spindle Expression and Emotional Memory Consolidation",
+  "year": 2026,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.64898/2026.11.30.770343",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allison Brooke Morehouse"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ali-ekhlasi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandra E. Shuster"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andres Pena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jing Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Gombert Labedens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

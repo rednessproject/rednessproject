@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sensory afferent impulses originate from dorsal root ganglia as well as from the periphery in normal and nerve injured rats",
+  "year": 1983,
+  "venue": "Pain",
+  "doi": "10.1016/0304-3959(83)90164-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick David Wall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    }
+  ],
+  "citedByCount": 696,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

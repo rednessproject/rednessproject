@@ -1,0 +1,177 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.person",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A researcher, philosopher or other thinker. Record key is the person's slug. Roles in labs and projects are membership records; theories and arguments link here from their side.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "createdAt"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 300 },
+          "aliases": {
+            "type": "array",
+            "description": "Other spellings of the name found in sources, e.g. with middle initials.",
+            "items": { "type": "string", "maxLength": 300 }
+          },
+          "lifespan": {
+            "type": "string",
+            "maxLength": 100,
+            "description": "Free text, e.g. 1912–1954 or c. 470–399 BCE."
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Curated one-line description of the person."
+          },
+          "institution": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Curated current institution."
+          },
+          "website": { "type": "string", "format": "uri" },
+          "bio": { "type": "ref", "ref": "com.rednessproject.defs#richText" },
+          "account": {
+            "type": "string",
+            "format": "did",
+            "description": "The person's own ATProto account. Records they publish can be joined to this profile through it."
+          },
+          "social": { "type": "ref", "ref": "#social" },
+          "identifiers": { "type": "ref", "ref": "#identifiers" },
+          "external": { "type": "ref", "ref": "#external" },
+          "metrics": { "type": "ref", "ref": "#metrics" },
+          "portrait": { "type": "ref", "ref": "#portrait" },
+          "keyPapers": {
+            "type": "array",
+            "description": "Curated papers, most important first.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.paper record."
+            }
+          },
+          "mostCitedPapers": {
+            "type": "array",
+            "description": "Most-cited works according to OpenAlex, most cited first.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.paper record."
+            }
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    },
+    "social": {
+      "type": "object",
+      "description": "Social accounts. Handles are stored without a leading @.",
+      "properties": {
+        "bluesky": { "type": "string", "format": "handle" },
+        "x": { "type": "string", "maxLength": 100 },
+        "mastodon": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "user@instance"
+        },
+        "evidence": { "type": "ref", "ref": "#socialEvidence" },
+        "useXAvatar": {
+          "type": "boolean",
+          "description": "Show the X profile photo when there is no portrait. Checked by hand."
+        }
+      }
+    },
+    "socialEvidence": {
+      "type": "object",
+      "description": "Why a handle found by web research belongs to this person.",
+      "required": ["note", "confidence"],
+      "properties": {
+        "note": { "type": "string", "maxLength": 3000 },
+        "confidence": { "type": "string", "knownValues": ["high", "medium"] }
+      }
+    },
+    "identifiers": {
+      "type": "object",
+      "properties": {
+        "orcid": {
+          "type": "string",
+          "maxLength": 19,
+          "description": "ORCID iD, e.g. 0000-0002-3892-4087."
+        },
+        "wikidata": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Wikidata item, e.g. Q1080557."
+        },
+        "openalex": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "OpenAlex author ID, e.g. A5001381023."
+        },
+        "googleScholar": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Google Scholar profile ID."
+        },
+        "googleScholarSource": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "How the Scholar profile was tied to the person: wikidata, orcid, a homepage URL, or web search evidence."
+        },
+        "wikipedia": { "type": "string", "format": "uri" }
+      }
+    },
+    "external": {
+      "type": "object",
+      "description": "Values from Wikidata, OpenAlex and ORCID. The curated fields on the record take precedence.",
+      "properties": {
+        "description": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Wikidata description."
+        },
+        "institution": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Last known institution in OpenAlex."
+        },
+        "website": {
+          "type": "string",
+          "format": "uri",
+          "description": "Official website in Wikidata, else the first homepage in ORCID."
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "description": "Publication counts from OpenAlex at the time of the last enrichment.",
+      "required": ["source"],
+      "properties": {
+        "works": { "type": "integer", "minimum": 0 },
+        "citations": { "type": "integer", "minimum": 0 },
+        "hIndex": { "type": "integer", "minimum": 0 },
+        "source": { "type": "string", "knownValues": ["openalex"] }
+      }
+    },
+    "portrait": {
+      "type": "object",
+      "required": ["image"],
+      "properties": {
+        "image": {
+          "type": "blob",
+          "accept": ["image/jpeg", "image/png", "image/webp"],
+          "maxSize": 2000000
+        },
+        "author": { "type": "string", "maxLength": 1000 },
+        "license": { "type": "string", "maxLength": 200 },
+        "sourcePage": {
+          "type": "string",
+          "format": "uri",
+          "description": "Page the image was taken from, e.g. its Wikimedia Commons file page."
+        }
+      }
+    }
+  }
+}

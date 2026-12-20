@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Attention-Empowered Relationalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "John Campbell's relational view makes conscious attention the basis of reference. To think about a particular object, as in 'that tree' or 'this cup', a person must not only perceive it but consciously attend to it and pick it out from its surroundings. Conscious visual attention binds features into a coherent object, which makes such demonstrative thoughts possible.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/campbell-2002-reference-and-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/campbell-s-attention-empowered-relationalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

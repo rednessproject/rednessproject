@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hyperspectral Image Classification via Sparse Representation With Incremental Dictionaries",
+  "year": 2019,
+  "venue": "IEEE Geoscience and Remote Sensing Letters",
+  "doi": "10.1109/lgrs.2019.2949721",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Junhui Hou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuheng Jia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shaohui Mei"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qian Du"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

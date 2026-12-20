@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Implicit learning: news from the front",
+  "year": 1998,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/s1364-6613(98)01232-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnaud Destrebecqz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maud Boyer"
+    }
+  ],
+  "citedByCount": 766,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

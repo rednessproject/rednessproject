@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Big behavioral data: psychology, ethology and the foundations of neuroscience",
+  "year": 2014,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.3812",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph J. Paton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Raymond Kampff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rui M. Costa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachary F. Mainen"
+    }
+  ],
+  "citedByCount": 347,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

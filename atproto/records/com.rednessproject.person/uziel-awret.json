@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Uziel Awret",
+  "identifiers": {
+    "openalex": "A5087853555"
+  },
+  "external": {
+    "institution": "Inspire Institute"
+  },
+  "metrics": {
+    "works": 13,
+    "citations": 27,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2022-holographic-duality-and-the-physics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2008-las-meninas-and-the-search-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aleksander-2008-assessing-artificial-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2019-neo-naturalism-conciliatory-explanations-and-spatiotemporal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2026-consciousness-space-and-the-holographic-correspondence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2026-editorial-introduction-superpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2025-infinite-geometry-of-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/awret-2024-planta-sapiens-unmasking-plant-intelligence-by"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,126 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Bifurcation Dynamics in a No-Report Paradigm (TWCF 30267)",
+  "fullName": "Bifurcation Dynamics in a No-Report Paradigm",
+  "url": "https://www.templetonworldcharity.org/projects-resources/project-database/30267",
+  "description": {
+    "text": "A TWCF Accelerating Research on Consciousness grant that uses EEG in healthy adults to measure the transition ('bifurcation') from unconscious to conscious visual processing, comparing report and no-report conditions so that conscious perception can be measured without the confound of report-related brain activity. TWCF states the results will inform theories that posit such a bifurcation, which differ on its timing and location.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 2,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 7,
+          "byteEnd": 45
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 317,
+          "byteEnd": 321
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF 30267; USD 229,031)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2022-08-08",
+  "end": "2026-08-07",
+  "timeline": [
+    {
+      "date": "2022-07-27",
+      "description": {
+        "text": "Listed among recently awarded ARC grants.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 30,
+              "byteEnd": 33
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/templeton-world-charity-foundation-announces-recently-awarded-accelerating-research"
+    },
+    {
+      "date": "2022-08-08",
+      "description": {
+        "text": "Grant period starts (to 7 August 2026)."
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30267"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

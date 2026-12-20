@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Terrence J. Sejnowski",
+  "social": {
+    "x": "sejnowski",
+    "evidence": {
+      "note": "https://x.com/sejnowski (bio: Neuroscience from synapses to systems at Salk Institute, UCSD, HHMI; links cnl.salk.edu)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0622-7391",
+    "wikidata": "Q2405291",
+    "openalex": "A5044141636",
+    "googleScholar": "m1qAiOUAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Terry_Sejnowski"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Salk Institute for Biological Studies"
+  },
+  "metrics": {
+    "works": 1204,
+    "citations": 142246,
+    "hIndex": 169,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bell-1995-information-maximization-approach-to-blind-separation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ackley-1985-learning-algorithm-for-boltzmann-machines",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/steriade-1993-thalamocortical-oscillations-in-the-sleeping-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jung-2000-removing-electroencephalographic-artifacts-by-blind-source",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/praag-1999-running-enhances-neurogenesis-learning-and-long",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bell-1997-independent-components-of-natural-scenes-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/makeig-1995-independent-component-analysis-of-electroencephalographic-data",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/montague-1996-framework-for-mesencephalic-dopamine-systems-based"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,71 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "California Institute for Machine Consciousness (CIMC)",
+  "kind": "organization",
+  "location": "San Francisco, CA, USA",
+  "url": "https://cimc.ai/",
+  "description": {
+    "text": "The California Institute for Machine Consciousness aims to formulate testable theories of machine consciousness and to build a culture and ethical framework grounded in an understanding of what consciousness is. It officially launched on 30 May 2025 with an event at the Internet Archive featuring Joscha Bach, Stephen Wolfram, Karl Friston, Michael Levin and Christoph von der Malsburg, and hosts regular Machine Consciousness Salons in San Francisco.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 298,
+          "byteEnd": 309
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 311,
+          "byteEnd": 326
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 328,
+          "byteEnd": 340
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 342,
+          "byteEnd": 355
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2025",
+  "timeline": [
+    {
+      "date": "2025-05-30",
+      "description": {
+        "text": "CIMC officially launches with an event at the Internet Archive."
+      },
+      "source": "https://cimcai.substack.com/p/the-beginning-of-the-california-institute"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Network dynamics with BrainX3: a large-scale simulation of the human brain network with real-time interaction",
+  "year": 2015,
+  "venue": "Frontiers in Neuroinformatics",
+  "doi": "10.3389/fninf.2015.00002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xerxes-d-arsiwalla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Riccardo Zucca"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberto Betella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. Fernández Martínez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Dalmazzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro Omedas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 65,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tim Maudlin",
+  "title": "Professor of Philosophy",
+  "institution": "New York University",
+  "bio": {
+    "text": "Philosopher of physics whose Olympia machine challenges counterfactual-sensitive computationalism."
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8394-7264",
+    "wikidata": "Q75377",
+    "openalex": "A5010243610",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tim_Maudlin"
+  },
+  "external": {
+    "description": "American philosopher of science (born 1958)",
+    "institution": "New York University"
+  },
+  "metrics": {
+    "works": 155,
+    "citations": 5807,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidswr5djrrcakuyc3dbzczzqrya53h5sk4r762lz3shdpng2rgeaq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 142995
+    },
+    "author": "Philosophy at the University of Edinburgh",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tim_Maudlin_2018_(cropped).png"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-1989-computation-and-consciousness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2007-metaphysics-within-physics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-1995-three-measurement-problems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2011-quantum-non-locality-and-relativity-metaphysical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2012-philosophy-of-physics-quantum-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-1993-buckets-of-water-and-waves-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2014-what-bell-did",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2007-completeness-supervenience-and-ontology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maudlin-2019-philosophy-of-physics-quantum-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

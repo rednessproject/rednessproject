@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantifying similarity of pore-geometry in nanoporous materials",
+  "year": 2017,
+  "venue": "Nature Communications",
+  "doi": "10.1038/ncomms15396",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yongjin Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Senja Barthel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paweł Dłotko"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seyed Mohamad Moosavi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Berend Smit"
+    }
+  ],
+  "citedByCount": 245,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

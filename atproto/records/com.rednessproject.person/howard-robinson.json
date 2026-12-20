@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Howard Robinson",
+  "title": "Philosopher",
+  "institution": "Central European University",
+  "bio": {
+    "text": "Philosopher of mind and defender of dualism and sense-datum theory."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2972-5692",
+    "wikidata": "Q5920753",
+    "openalex": "A5035362372",
+    "wikipedia": "https://en.wikipedia.org/wiki/Howard_Robinson"
+  },
+  "external": {
+    "description": "philosopher, best known for his work in the philosophy of mind",
+    "institution": "Central European University"
+  },
+  "metrics": {
+    "works": 105,
+    "citations": 850,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-1982-matter-and-sense"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/snowdon-1990-objects-of-perceptual-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-1974-prime-matter-in-aristotle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2016-from-the-knowledge-argument-to-mental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-1978-mind-and-body-in-aristotle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2013-failure-of-disjunctivism-to-deal-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2003-dualism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2009-idealism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robinson-2008-why-frank-should-not-have-jilted"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

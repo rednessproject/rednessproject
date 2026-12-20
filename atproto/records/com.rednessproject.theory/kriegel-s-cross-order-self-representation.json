@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cross-Order Self-Representation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Uriah Kriegel argues that a phenomenally conscious state is one unified representational state with two integrated parts: a first-order representation of something in the world and a higher-order representation of that same first-order state. Unlike standard higher-order views, which have one state represent another, this self-representational account places awareness of experience inside the experience itself.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/uriah-kriegel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uriah-kriegel"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kriegel-s-cross-order-self-representation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

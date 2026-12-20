@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The interpretation of biological motion",
+  "year": 1982,
+  "venue": "Biological Cybernetics",
+  "doi": "10.1007/bf00340076",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce E. Flinchbaugh"
+    }
+  ],
+  "citedByCount": 251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

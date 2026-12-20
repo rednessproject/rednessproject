@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phasic alerting of neglect patients overcomes their spatial deficit in visual awareness",
+  "year": 1998,
+  "venue": "Nature",
+  "doi": "10.1038/25993",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Hamilton Robertson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-b-mattingley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris Rorden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jon Driver"
+    }
+  ],
+  "citedByCount": 612,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

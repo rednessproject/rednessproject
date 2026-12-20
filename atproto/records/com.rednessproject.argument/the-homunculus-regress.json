@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Homunculus Regress",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "If an internal observer witnesses experience, what enables that observer to experience?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "Positing an inner observer explains nothing, since that observer would need its own observer."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

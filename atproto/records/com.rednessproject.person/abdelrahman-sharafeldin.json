@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Abdelrahman Sharafeldin",
+  "institution": "Yale (data collection per Nature); Georgia Institute of Technology (2025 affiliation)",
+  "identifiers": {
+    "orcid": "0009-0000-2706-0300",
+    "openalex": "A5041759124",
+    "googleScholar": "ChGKihEAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name Abdelrahman (Abdo) Sharafeldin, Georgia Institute of Technology; computational neuroscience, NeuroAI; Cogitate Nature 2025 paper"
+  },
+  "external": {
+    "institution": "Georgia Institute of Technology"
+  },
+  "metrics": {
+    "works": 14,
+    "citations": 520,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sieu-2024-slow-and-fast-cortical-cholinergic-arousal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharafeldin-2024-active-sensing-with-predictive-coding-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sieu-2021-novel-mouse-model-of-focal-limbic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharafeldin-2020-changes-in-local-network-activity-approximated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharafeldin-2026-semantic-foam-unifying-spatial-and-semantic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharafeldin-2025-cell-type-specific-encoding-of-prediction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

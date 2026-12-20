@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inappropriate Medication is a Major Cause of Adverse Drug Reactions in Elderly Patients",
+  "year": 1992,
+  "venue": "Age and Ageing",
+  "doi": "10.1093/ageing/21.4.294",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. M. LINDLEY"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mary Patricia Tully"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vigi Paramsothy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 439,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

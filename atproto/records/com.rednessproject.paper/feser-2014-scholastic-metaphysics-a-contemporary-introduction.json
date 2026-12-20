@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scholastic Metaphysics: A Contemporary Introduction",
+  "year": 2014,
+  "openalex": "W2965128954",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    }
+  ],
+  "citedByCount": 228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

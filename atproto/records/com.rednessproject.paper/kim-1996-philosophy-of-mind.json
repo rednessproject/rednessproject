@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophy of Mind",
+  "year": 1996,
+  "openalex": "W2016121228",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 608,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

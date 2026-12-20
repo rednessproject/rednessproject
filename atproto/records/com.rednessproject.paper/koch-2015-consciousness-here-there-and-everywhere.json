@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness: here, there and everywhere?",
+  "year": 2015,
+  "doi": "10.1098/rstb.2014.0167",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulio Tononi, Christof Koch"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

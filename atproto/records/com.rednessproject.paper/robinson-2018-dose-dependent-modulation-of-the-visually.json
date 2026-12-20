@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dose‐dependent modulation of the visually evoked N1/N170 by perceptual surprise: a clear demonstration of prediction‐error signalling",
+  "year": 2018,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.13920",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J Breakspear"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W. Young"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Johnston"
+    }
+  ],
+  "citedByCount": 45,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

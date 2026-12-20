@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contextual Feedback to Superficial Layers of V1",
+  "year": 2015,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2015.08.057",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Federico De Martino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luca Vizioli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucy-petro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fraser W. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kǎmil Uǧurbil"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 438,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

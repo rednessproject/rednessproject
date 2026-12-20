@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "REM refines and rescues memory representations: a new theory",
+  "year": 2025,
+  "venue": "SLEEP Advances",
+  "doi": "10.1093/sleepadvances/zpaf004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandra E. Shuster"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Allison Brooke Morehouse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Ann McDevitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pin‐Chun Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lauren N. Whitehurst"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jing Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

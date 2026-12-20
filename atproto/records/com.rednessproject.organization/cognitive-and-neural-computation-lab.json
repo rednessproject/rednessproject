@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Cognitive & Neural Computation Lab",
+  "kind": "lab",
+  "institution": "University of California, Irvine",
+  "institutionRor": [
+    "04gyf1771"
+  ],
+  "location": "Irvine, USA",
+  "url": "https://www.meganakpeters.org/",
+  "description": {
+    "text": "Megan Peters's lab on metacognition, uncertainty and subjective experience; contributes to FOHO-LO and ETHOS Experiments 1 and 2A.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 91,
+          "byteEnd": 95
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 103,
+          "byteEnd": 108
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

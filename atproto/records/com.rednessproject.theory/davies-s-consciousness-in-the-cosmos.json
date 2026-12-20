@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness in the Cosmos",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Davies takes the minority scientific view that consciousness plays a fundamental role in the universe and may be bound up with cosmic evolution, even though we only see it in certain physical systems. He suggests consciousness could affect quantum physics at the point of observation, changing how reality unfolds.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/davies-s-consciousness-in-the-cosmos"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

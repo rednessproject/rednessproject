@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Defining brain wiring patterns and mechanisms through gene trapping in mice",
+  "year": 2001,
+  "venue": "Nature",
+  "doi": "10.1038/35065539",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip A. Leighton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa V. Goodrich"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaowei Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathy I. Pinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Scherz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 444,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

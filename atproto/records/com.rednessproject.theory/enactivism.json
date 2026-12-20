@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Enactivism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Associated with Francisco Varela, enactivism studies the mind by looking at living systems acting within their surroundings. Cognition is understood as embodied activity and organism-environment dynamics rather than internal representations, with agents bringing forth a mental world through sensorimotor coupling. Because mental activity cannot be separated from bodily interaction, the view holds that there is no mind without a body.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varela-1991-embodied-mind-cognitive-science-and-human"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/enactivism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

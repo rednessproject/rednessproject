@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Correlation Clustering",
+  "year": 2004,
+  "venue": "Machine Learning",
+  "doi": "10.1023/b:mach.0000033116.57574.95",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikhil Bansal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shuchi Chawla"
+    }
+  ],
+  "citedByCount": 1429,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

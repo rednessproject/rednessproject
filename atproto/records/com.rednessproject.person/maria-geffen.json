@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Maria Geffen",
+  "title": "Experiment Lead (PI), Department of Otorhinolaryngology",
+  "institution": "University of Pennsylvania",
+  "bio": {
+    "text": "Neuroscientist in Penn's Department of Otorhinolaryngology whose lab runs the mouse arm at Penn. Experiment lead in Primates & Mice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 116,
+          "byteEnd": 131
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:zfraqt2rwtcd2sceitftymsj",
+  "social": {
+    "bluesky": "geffenlab.bsky.social",
+    "evidence": {
+      "note": "https://bushdrum.com/bsky/geffenlab.bsky.social (display name Maria Geffen, bio: brain scientist at Penn studying hearing)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "googleScholar": "CervROsAAAAJ",
+    "googleScholarSource": "web search (high confidence): Maria Neimark Geffen, Professor, University of Pennsylvania; systems neuroscience, audition"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

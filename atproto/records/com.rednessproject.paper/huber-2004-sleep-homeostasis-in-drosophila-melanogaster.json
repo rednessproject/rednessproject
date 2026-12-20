@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep Homeostasis in Drosophila Melanogaster",
+  "year": 2004,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/27.4.628",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reto Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sean-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carie Holladay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melissa Biesiadecki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    }
+  ],
+  "citedByCount": 445,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

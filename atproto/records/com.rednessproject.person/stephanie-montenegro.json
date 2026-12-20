@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Stephanie Montenegro",
+  "institution": "NYU Langone",
+  "identifiers": {
+    "orcid": "0000-0002-3037-4156",
+    "openalex": "A5062998608"
+  },
+  "external": {
+    "institution": "Universidad San Francisco de Quito"
+  },
+  "metrics": {
+    "works": 31,
+    "citations": 666,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/groen-2022-temporal-dynamics-of-neural-responses-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/diaz-2018-molecular-signature-and-mechanisms-of-hepatitis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yuasa-2025-precise-spatial-tuning-of-visually-driven",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/montenegro-2019-impact-of-task-specific-training-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/handal-2024-study-of-environmental-exposure-of-mothers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Collected Works of Spinoza.",
+  "year": 1987,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2185168",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Francis Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edwin M. Curley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Shirley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Seymour Feldman"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

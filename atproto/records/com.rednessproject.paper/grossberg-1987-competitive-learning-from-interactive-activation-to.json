@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Competitive Learning: From Interactive Activation to Adaptive Resonance",
+  "year": 1987,
+  "venue": "Cognitive Science",
+  "doi": "10.1111/j.1551-6708.1987.tb00862.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 1812,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

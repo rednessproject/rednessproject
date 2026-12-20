@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Yaden",
+  "account": "did:plc:5oklpxock64l553gkdf7hdxj",
+  "social": {
+    "bluesky": "existwell.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9604-6227",
+    "wikidata": "Q42268707",
+    "openalex": "A5039486115"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Johns Hopkins University"
+  },
+  "metrics": {
+    "works": 253,
+    "citations": 10978,
+    "hIndex": 46,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/guntuku-2017-detecting-depression-and-mental-illness-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaden-2017-varieties-of-self-transcendent-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stade-2024-large-language-models-could-change-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaden-2020-subjective-effects-of-psychedelics-are-necessary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kaufman-2019-light-vs-dark-triad-of-personality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaden-2018-development-of-the-awe-experience-scale",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chirico-2017-effectiveness-of-immersive-videos-in-inducing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaden-2016-overview-effect-awe-and-self-transcendent"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jorge Moll",
+  "identifiers": {
+    "orcid": "0000-0002-4297-591X",
+    "wikidata": "Q47711564",
+    "openalex": "A5042222132"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "D’Or Institute for Research and Education"
+  },
+  "metrics": {
+    "works": 239,
+    "citations": 15731,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nezer-2020-variability-in-the-analysis-of-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2005-neural-basis-of-human-moral-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2006-human-fronto-mesolimbic-networks-guide-decisions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2002-neural-correlates-of-moral-sensitivity-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2002-functional-networks-in-emotional-moral-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahn-2007-social-concepts-are-represented-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krueger-2007-neural-correlates-of-trust",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moll-2005-moral-affiliations-of-disgust-a-functional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentientism, Motivation, and Philosophical Vulcans",
+  "year": 2022,
+  "venue": "Pacific philosophical quarterly",
+  "doi": "10.1111/papq.12420",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/luke-roelofs"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

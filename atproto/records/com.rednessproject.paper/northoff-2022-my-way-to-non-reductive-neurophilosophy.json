@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "My way to non-reductive neurophilosophy",
+  "year": 2022,
+  "doi": "10.5281/zenodo.7254063",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

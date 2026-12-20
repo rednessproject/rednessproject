@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/francis-fallon",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 41,
+  "role": "collaborator",
+  "section": "Collaborators",
+  "institution": "St John's University",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Credited with initial conceptualization of the experiment (Nature)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Brain's concepts: the role of the Sensory-motor system in conceptual knowledge",
+  "year": 2005,
+  "venue": "Cognitive Neuropsychology",
+  "doi": "10.1080/02643290442000310",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vittorio Gallese"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+    }
+  ],
+  "citedByCount": 3425,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Sentience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Alfredo Pereira, Jr. separates consciousness into two modes: sentience, meaning wakefulness and the capacity for basic feelings such as hunger or pain, and cognitive consciousness, meaning thought built on language and imagery. Sentience is tied to biochemical homeostasis and cognition to neural electrical activity. Thinking depends on feeling, but feeling can exist without thinking.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfredo-pereira-jr"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfredo-pereira-jr"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jr-2021-role-of-sentience-in-the-theory"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pereira-s-sentience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

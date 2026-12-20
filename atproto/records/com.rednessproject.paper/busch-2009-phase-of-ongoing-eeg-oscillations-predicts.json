@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Phase of Ongoing EEG Oscillations Predicts Visual Perception",
+  "year": 2009,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0113-09.2009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niko A. Busch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julien Dubois"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rufin-vanrullen"
+    }
+  ],
+  "citedByCount": 1349,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

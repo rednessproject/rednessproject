@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A massively parallel architecture for a self-organizing neural pattern recognition machine",
+  "year": 1987,
+  "venue": "Computer Vision Graphics and Image Processing",
+  "doi": "10.1016/s0734-189x(87)80014-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gail A. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 2890,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

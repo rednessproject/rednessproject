@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/gideon-naude",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/hopkins-center-for-psychedelic-and-consciousness-research",
+  "position": 9,
+  "role": "research associate",
+  "source": "https://hopkinspsychedelic.org/meet-the-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

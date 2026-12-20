@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hippocampal damage associated with prolonged and fatal stress in primates",
+  "year": 1989,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.09-05-01705.1989",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hideo Uno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ross P. Tarara"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J Fjerdingstad Else"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "MA Suleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "citedByCount": 802,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

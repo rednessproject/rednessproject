@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why Sri Aurobindo’s Hermeneutics Still Matters: Philology and the Transformative Possibilities of Scripture",
+  "year": 2021,
+  "venue": "Religions",
+  "doi": "10.3390/rel12070484",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-medhananda"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

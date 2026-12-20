@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cessations of consciousness in meditation: Advancing a scientific understanding of nirodha samāpatti",
+  "year": 2023,
+  "venue": "Progress in brain research",
+  "doi": "10.1016/bs.pbr.2022.12.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew D. Sacchet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk P Barendregt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathryn J. Devaney"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Avijit Chowdhury"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heleen A. Slagter"
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

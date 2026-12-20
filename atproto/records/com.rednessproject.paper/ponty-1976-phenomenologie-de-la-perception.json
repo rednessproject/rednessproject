@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phénoménologie de la perception",
+  "year": 1976,
+  "venue": "Gallimard eBooks",
+  "doi": "10.14375/np.9782070293377",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    }
+  ],
+  "citedByCount": 1597,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,74 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Axel Cleeremans",
+  "title": "Research Director (F.R.S.-FNRS) and Professor of Cognitive Science",
+  "institution": "Université Libre de Bruxelles",
+  "website": "https://axc.ulb.be/",
+  "bio": {
+    "text": "Cognitive scientist who proposed the self-organizing metarepresentational account (SOMA) and the radical plasticity thesis. Co-director of ETHOS.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 83,
+          "byteEnd": 87
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/self-organizing-metacognitive-account"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 139,
+          "byteEnd": 144
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:ceq6y4w6z2rrqfrb63zhg6wn",
+  "social": {
+    "bluesky": "axc.bsky.social",
+    "x": "axelcleeremans",
+    "evidence": {
+      "note": "https://axc.ulb.be/uploads/2019/12/cv2019-1575735797.pdf",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9757-5235",
+    "openalex": "A5048309074",
+    "googleScholar": "k9F2HmUAAAAJ",
+    "googleScholarSource": "web search (high confidence): Professor of Cognitive Science, Universite libre de Bruxelles; consciousness, cognitive neuroscience"
+  },
+  "external": {
+    "institution": "Université Libre de Bruxelles"
+  },
+  "metrics": {
+    "works": 902,
+    "citations": 19501,
+    "hIndex": 72,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cleeremans-2011-radical-plasticity-thesis-how-the-brain"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maquet-2000-experience-dependent-changes-in-cerebral-activation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doyen-2012-behavioral-priming-its-all-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cleeremans-1991-learning-the-structure-of-event-sequences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cleeremans-1998-implicit-learning-news-from-the-front",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/destrebecqz-2001-can-sequence-learning-be-implicit-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cleeremans-1989-finite-state-automata-and-simple-recurrent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacton-2001-implicit-learning-out-of-the-lab",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sandberg-2010-measuring-consciousness-is-one-measure-better"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

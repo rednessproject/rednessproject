@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epistemic Operators",
+  "year": 1970,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2024710",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fred-dretske"
+    }
+  ],
+  "citedByCount": 1329,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

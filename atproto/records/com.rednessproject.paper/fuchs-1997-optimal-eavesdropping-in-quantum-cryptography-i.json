@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimal eavesdropping in quantum cryptography. I. Information bound and optimal strategy",
+  "year": 1997,
+  "venue": "Physical Review A",
+  "doi": "10.1103/physreva.56.1163",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas Gisin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert B. Griffiths"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chi-Sheng Niu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Asher Peres"
+    }
+  ],
+  "citedByCount": 590,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

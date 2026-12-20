@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Confabulation: Knowledge and recollective experience",
+  "year": 1993,
+  "venue": "Cognitive Neuropsychology",
+  "doi": "10.1080/02643299308253454",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    }
+  ],
+  "citedByCount": 238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

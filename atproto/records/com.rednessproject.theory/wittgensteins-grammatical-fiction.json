@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Grammatical Fiction",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Wittgenstein offers no theory of consciousness; he argues that the demand for one comes from a grammatical confusion, treating words for sensations as names of private inner objects in the way nouns name public things. He does not deny pain, imagery, emotion, thought or first-person immediacy, only that their meaning depends on a private inner theater. His approach is a form of conceptual therapy and a main source for deflationary views of qualia.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wittgensteins-grammatical-fiction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

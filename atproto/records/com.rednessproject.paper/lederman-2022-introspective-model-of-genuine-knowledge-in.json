@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Introspective Model of Genuine Knowledge in Wang Yangming",
+  "year": 2022,
+  "venue": "The Philosophical Review",
+  "doi": "10.1215/00318108-9554691",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harvey-lederman"
+    }
+  ],
+  "citedByCount": 59,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

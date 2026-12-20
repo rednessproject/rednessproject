@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Global Neuronal Workspace Theory",
+  "kind": "theory",
+  "abbreviation": "GNWT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "This theory holds that a content becomes conscious when cortical pyramidal neurons with long-range axons amplify and sustain it, making it available across specialised nonconscious processors. Access happens through \"ignition\", a sudden, self-sustaining, brain-wide activation that selects one content and suppresses rivals. It is framed as neurobiology, including receptors, inhibitory interneurons, reward and vigilance systems and development; experiments support some predictions and challenge others."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jean-pierre-changeux"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farisco-2026-global-neuronal-workspace-as-a-multilevel",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2017-what-is-consciousness-and-could-machines"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dehaene-and-changeux-s-global-neuronal-workspace-theory",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/cogitate",
+    "https://www.acceleratingresearch.org/animal-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

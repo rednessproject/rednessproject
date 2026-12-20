@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The emotional basis of moral judgments",
+  "year": 2006,
+  "venue": "Philosophical Explorations",
+  "doi": "10.1080/13869790500492466",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jesse-j-prinz"
+    }
+  ],
+  "citedByCount": 574,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

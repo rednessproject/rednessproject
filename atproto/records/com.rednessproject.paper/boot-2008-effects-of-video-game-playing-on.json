@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The effects of video game playing on attention, memory, and executive control",
+  "year": 2008,
+  "venue": "Acta Psychologica",
+  "doi": "10.1016/j.actpsy.2008.09.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter R. Boot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arthur F. Kramer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Monica Fabiani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gabriele Gratton"
+    }
+  ],
+  "citedByCount": 1287,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

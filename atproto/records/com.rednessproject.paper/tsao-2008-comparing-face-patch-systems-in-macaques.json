@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparing face patch systems in macaques and humans",
+  "year": 2008,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0809662105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sebastian Moeller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winrich A. Freiwald"
+    }
+  ],
+  "citedByCount": 715,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Studying the experience of meditation through Micro-phenomenology",
+  "year": 2018,
+  "venue": "Current Opinion in Psychology",
+  "doi": "10.1016/j.copsyc.2018.10.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martijn van Beek"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-bitbol"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Michel Nissou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Roepstorff"
+    }
+  ],
+  "citedByCount": 193,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

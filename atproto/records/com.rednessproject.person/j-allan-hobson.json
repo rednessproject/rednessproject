@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "J. Allan Hobson",
+  "institution": "Harvard Medical School",
+  "identifiers": {
+    "wikidata": "Q943092",
+    "openalex": "A5113408777",
+    "wikipedia": "https://en.wikipedia.org/wiki/Allan_Hobson"
+  },
+  "external": {
+    "description": "American psychiatrist (1933-2021)"
+  },
+  "metrics": {
+    "works": 334,
+    "citations": 30918,
+    "hIndex": 83,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihlqxkdbrhiv64rvtcnfh3le3s5yuzziztykhxpvdsl5dsy2vckaq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38952
+    },
+    "author": "G ambrus (talk)",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Allan_Hobson.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/walker-2002-practice-with-sleep-makes-perfect-sleep",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobson-1975-sleep-cycle-oscillation-reciprocal-discharge-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/walker-2003-dissociable-stages-of-human-memory-consolidation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobson-1977-brain-as-a-dream-state-generator",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schott-2002-neurobiology-of-sleep-genetics-cellular-physiology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobson-2000-dreaming-and-the-brain-toward-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hobson-2002-cognitive-neuroscience-of-sleep-neuronal-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stickgold-2001-sleep-learning-and-dreams-off-line"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

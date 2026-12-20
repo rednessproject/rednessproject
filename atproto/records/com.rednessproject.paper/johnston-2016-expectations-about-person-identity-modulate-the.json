@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Expectations about person identity modulate the face-sensitive N170",
+  "year": 2016,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2016.10.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Johnston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne M. Overell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordy Kaufman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W. Young"
+    }
+  ],
+  "citedByCount": 47,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

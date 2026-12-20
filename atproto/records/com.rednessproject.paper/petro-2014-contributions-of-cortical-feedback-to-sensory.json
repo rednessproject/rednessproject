@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contributions of cortical feedback to sensory processing in primary visual cortex",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2014.01223",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucy-petro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luca Vizioli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    }
+  ],
+  "citedByCount": 87,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

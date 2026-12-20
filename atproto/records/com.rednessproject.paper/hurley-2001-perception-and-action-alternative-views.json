@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perception And Action: Alternative Views",
+  "year": 2001,
+  "venue": "Synthese",
+  "doi": "10.1023/a:1012643006930",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    }
+  ],
+  "citedByCount": 395,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

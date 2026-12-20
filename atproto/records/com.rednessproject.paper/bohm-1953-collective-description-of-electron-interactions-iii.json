@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Collective Description of Electron Interactions: III. Coulomb Interactions in a Degenerate Electron Gas",
+  "year": 1953,
+  "venue": "Physical Review",
+  "doi": "10.1103/physrev.92.609",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-bohm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Pines"
+    }
+  ],
+  "citedByCount": 2145,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

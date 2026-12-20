@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE ANTI-ZOMBIE ARGUMENT",
+  "year": 2007,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1111/j.1467-9213.2007.510.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

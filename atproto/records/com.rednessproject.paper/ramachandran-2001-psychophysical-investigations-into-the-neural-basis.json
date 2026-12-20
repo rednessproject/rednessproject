@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychophysical investigations into the neural basis of synaesthesia",
+  "year": 2001,
+  "venue": "Proceedings of the Royal Society B: Biological Sciences",
+  "doi": "10.1098/rspb.2000.1576",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/v-s-ramachandran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward M. Hubbard"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

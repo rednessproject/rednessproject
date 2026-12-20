@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Deconstruction of Self-Presence",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Derrida argues against an assumption shared by most Western theories of consciousness: that consciousness is a basic, self-present and self-transparent immediacy in which the subject coincides with itself and its experience is given directly. His work is an extended deconstruction of that assumption.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jacques-derrida"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacques-derrida"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/derrida-s-deconstruction-of-self-presence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

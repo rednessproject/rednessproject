@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of feedback in learning a vernier discrimination task",
+  "year": 1997,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(97)00043-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred W. Fahle"
+    }
+  ],
+  "citedByCount": 293,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

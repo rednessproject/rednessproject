@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuronal coding of multiscale temporal features in communication sequences within the bat auditory cortex",
+  "year": 2018,
+  "venue": "Communications Biology",
+  "doi": "10.1038/s42003-018-0205-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francisco García‐Rosales"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Jerome Beetz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuranny Cabral‐Calderín"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfred Kössl"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julio-c-hechavarria"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

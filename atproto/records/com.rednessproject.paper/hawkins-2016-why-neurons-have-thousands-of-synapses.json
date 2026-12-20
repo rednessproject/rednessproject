@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why Neurons Have Thousands of Synapses, a Theory of Sequence Memory in Neocortex",
+  "year": 2016,
+  "venue": "Frontiers in Neural Circuits",
+  "doi": "10.3389/fncir.2016.00023",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-hawkins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Subutai Ahmad"
+    }
+  ],
+  "citedByCount": 511,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

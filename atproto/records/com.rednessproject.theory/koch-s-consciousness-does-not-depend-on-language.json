@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Does Not Depend on Language",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "Christof Koch states plainly that consciousness does not depend on language, citing clinical cases of brain injury in which language is lost while consciousness remains. Consciousness comes from brain processes and is not unique to humans. Language can shape experience, but basic awareness and sentience do not require it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2019-consciousness-doesnt-depend-on-language-nautilus"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/koch-s-consciousness-does-not-depend-on-language"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

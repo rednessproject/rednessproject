@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Putting a spin on the dorsal–ventral divide of the striatum",
+  "year": 2004,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/j.tins.2004.06.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pieter Voorn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louk J. M. J. Vanderschuren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk J. Groenewegen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trevor William Robbins"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 1427,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

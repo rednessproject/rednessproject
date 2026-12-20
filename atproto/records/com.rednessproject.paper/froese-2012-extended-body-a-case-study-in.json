@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The extended body: a case study in the neurophenomenology of social interaction",
+  "year": 2012,
+  "venue": "Phenomenology and the Cognitive Sciences",
+  "doi": "10.1007/s11097-012-9254-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas A. E. Fuchs"
+    }
+  ],
+  "citedByCount": 239,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

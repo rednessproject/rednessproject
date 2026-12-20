@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael J. Winkelman",
+  "identifiers": {
+    "orcid": "0000-0002-9936-348X",
+    "openalex": "A5050298685"
+  },
+  "external": {
+    "institution": "Arizona State University"
+  },
+  "metrics": {
+    "works": 188,
+    "citations": 5944,
+    "hIndex": 37,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/williams-1988-signs-of-all-times-entoptic-phenomena",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winkelman-1994-cultural-shock-and-adaptation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frecska-2016-therapeutic-potentials-of-ayahuasca-possible-effects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winkelman-2010-shamanism-a-biopsychosocial-paradigm-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winkelman-2000-shamanism-the-neural-ecology-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/noll-1985-mental-imagery-cultivation-as-a-cultural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winkelman-1990-shamans-and-other-magico-religious-healers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winkelman-2005-drug-tourism-or-spiritual-healing-ayahuasca"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A distinct electrophysiological signature for synaesthesia that is independent of individual differences in sensory sensitivity",
+  "year": 2021,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2021.02.031",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/reny-baykova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin James Dyson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jowinn Chew"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie Luise Schreiter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Beste"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

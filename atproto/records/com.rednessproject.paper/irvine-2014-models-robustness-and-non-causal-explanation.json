@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Models, robustness, and non-causal explanation: a foray into cognitive science and biology",
+  "year": 2014,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-014-0524-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elizabeth-irvine"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

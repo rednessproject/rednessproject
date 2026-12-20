@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Martian Scientist",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "B. A. Farrell, 1950",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether humans could understand sensory experiences belonging to a radically different organism."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/farrell-1950-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

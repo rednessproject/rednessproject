@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ultra-Fine-Tuned Personal Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Cohen's idea of ultra-fine-tuned personal consciousness holds that every necessary prior condition, from physics, chemistry and the formation of stars and planets to evolution, brain structure, world history and family history, had to occur in exactly the required sequence for the reader to be having conscious experience now.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jundo-cohen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jundo-cohen"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cohen-s-ultra-fine-tuned-personal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

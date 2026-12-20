@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intuitive thinking as a spiritual path : a philosophy of freedom",
+  "year": 1995,
+  "venue": "Anthroposophic Press eBooks",
+  "openalex": "W561288245",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rudolf-steiner"
+    }
+  ],
+  "citedByCount": 57,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

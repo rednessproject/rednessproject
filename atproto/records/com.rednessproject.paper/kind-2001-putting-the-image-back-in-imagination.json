@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Putting the Image Back in Imagination",
+  "year": 2001,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.1111/j.1933-1592.2001.tb00042.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+    }
+  ],
+  "citedByCount": 296,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

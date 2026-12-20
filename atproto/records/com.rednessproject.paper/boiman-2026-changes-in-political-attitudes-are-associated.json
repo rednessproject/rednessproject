@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in political attitudes are associated with changes in neural responses to political content",
+  "year": 2026,
+  "venue": "Communications Psychology",
+  "doi": "10.1038/s44271-026-00395-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gal Boiman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Ohad"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yohay-zvi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noa Katabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yaara Yeshurun"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

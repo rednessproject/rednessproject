@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Mechanics on Spacetime I: Spacetime State Realism",
+  "year": 2010,
+  "venue": "The British Journal for the Philosophy of Science",
+  "doi": "10.1093/bjps/axq010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wallace"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher G. Timpson"
+    }
+  ],
+  "citedByCount": 296,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

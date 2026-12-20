@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anterior Cingulate Cortex, Error Detection, and the Online Monitoring of Performance",
+  "year": 1998,
+  "venue": "Science",
+  "doi": "10.1126/science.280.5364.747",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cameron S. Carter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd Samuel Braver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deanna M. Barch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Douglas C. Noll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan D. Cohen"
+    }
+  ],
+  "citedByCount": 3695,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

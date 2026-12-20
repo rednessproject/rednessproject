@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Impairment of learning and memory in TAG-1 deficient mice associated with shorter CNS internodes and disrupted juxtaparanodes",
+  "year": 2008,
+  "venue": "Molecular and Cellular Neuroscience",
+  "doi": "10.1016/j.mcn.2008.07.025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria Savvaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonios Stamatakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irene Sargiannidou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pinelopi Karatzioula"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kazutada Watanabe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 87,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coding the Location of the Arm by Sight",
+  "year": 2000,
+  "venue": "Science",
+  "doi": "10.1126/science.290.5497.1782",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dylan F. Cooke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlotte S. R. Taylor"
+    }
+  ],
+  "citedByCount": 633,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

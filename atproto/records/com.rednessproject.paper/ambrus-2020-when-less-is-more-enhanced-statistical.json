@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "When less is more: Enhanced statistical learning of non-adjacent dependencies after disruption of bilateral DLPFC",
+  "year": 2020,
+  "venue": "Journal of Memory and Language",
+  "doi": "10.1016/j.jml.2020.104144",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Géza Gergely Ambrus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Teodóra Vékony"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karolina Janacsek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna B. C. Trimborn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dezső Németh"
+    }
+  ],
+  "citedByCount": 96,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

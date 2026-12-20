@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "VIEWPOINTS: A FRAMEWORK FOR INTEGRATING MULTIPLE PERSPECTIVES IN SYSTEM DEVELOPMENT",
+  "year": 1992,
+  "venue": "International Journal of Software Engineering and Knowledge Engineering",
+  "doi": "10.1142/s0218194092000038",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeff Kramer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bashar Nuseibeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. Finkelstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Goedicke"
+    }
+  ],
+  "citedByCount": 635,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The pathways of interoceptive awareness",
+  "year": 2009,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.2411",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sahib S. Khalsa"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-rudrauf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin S. Feinstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Tranel"
+    }
+  ],
+  "citedByCount": 455,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

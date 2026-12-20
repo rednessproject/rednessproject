@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/erc-xspect",
+  "position": 1,
+  "role": "Principal Investigator",
+  "institution": "University of Edinburgh; University of Sussex",
+  "joined": "2017",
+  "left": "2021",
+  "former": true,
+  "source": "https://cordis.europa.eu/project/id/692739/reporting",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

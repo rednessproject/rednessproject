@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can the universe afford inflation?",
+  "year": 2004,
+  "venue": "Physical Review D",
+  "doi": "10.1103/physrevd.70.063528",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andreas-albrecht"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lorenzo Sorbo"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

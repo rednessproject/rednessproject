@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paul Thagard",
+  "identifiers": {
+    "orcid": "0000-0002-6594-4761",
+    "wikidata": "Q2435752",
+    "openalex": "A5083402270",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paul_Thagard"
+  },
+  "external": {
+    "description": "Canadian philosopher",
+    "institution": "University of Waterloo"
+  },
+  "metrics": {
+    "works": 367,
+    "citations": 25186,
+    "hIndex": 70,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holland-1986-induction-processes-of-inference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holyoak-1989-analogical-mapping-by-constraint-satisfaction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-1992-conceptual-revolutions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-2000-coherence-in-thought-and-action",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-1989-explanatory-coherence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kunda-1996-forming-impressions-from-stereotypes-traits-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holyoak-1994-mental-leaps-analogy-in-creative-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thagard-1988-computational-philosophy-of-science"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

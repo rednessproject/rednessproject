@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The visual word form area: Spatial and temporal characterization of an initial stage of reading in normal subjects and posterior split-brain patients",
+  "year": 2000,
+  "venue": "Brain",
+  "doi": "10.1093/brain/123.2.291",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stéphane Lehéricy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ghislaine Dehaene‐Lambertz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Anne Hénaff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

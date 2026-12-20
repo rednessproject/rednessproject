@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dendritic Integration Theory",
+  "kind": "theory",
+  "abbreviation": "DIT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Dendritic Integration Theory, from Matthew Larkum and Jaan Aru, places the basis of experience in nonlinear computation within the apical dendrites of cortical pyramidal neurons. These dendrites combine top-down and bottom-up signals, and calcium spikes amplify inputs that match, bringing them into awareness. The theory ties conscious access to mechanisms inside single cells rather than only to large-scale networks.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 35,
+          "byteEnd": 49
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 54,
+          "byteEnd": 62
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/aru-2020-cellular-mechanisms-of-conscious-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-2023-primer-on-the-dendritic-integration-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2013-cellular-mechanism-for-cortical-associations-an"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dendritic-integration-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

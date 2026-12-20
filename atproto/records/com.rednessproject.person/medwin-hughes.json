@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Medwin Hughes",
+  "identifiers": {
+    "wikidata": "Q6807448",
+    "wikipedia": "https://en.wikipedia.org/wiki/Medwin_Hughes"
+  },
+  "external": {
+    "description": "Welsh vice-chancellor and academic"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

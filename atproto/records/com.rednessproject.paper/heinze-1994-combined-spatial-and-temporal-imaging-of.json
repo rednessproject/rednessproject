@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Combined spatial and temporal imaging of brain activity during visual selective attention in humans",
+  "year": 1994,
+  "venue": "Nature",
+  "doi": "10.1038/372543a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans J. Heinze"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George R. Mangun"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wolfgang Burchert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Hinrichs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Scholz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Frank Münte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1025,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

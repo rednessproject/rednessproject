@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Diagnostic accuracy of the vegetative and minimally conscious state: Clinical consensus versus standardized neurobehavioral assessment",
+  "year": 2009,
+  "venue": "BMC Neurology",
+  "doi": "10.1186/1471-2377-9-35",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Schnakers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Audrey Vanhaudenhuyse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph T. Giacino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manfredi Ventura"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve Majerus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2078,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

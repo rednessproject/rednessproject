@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Intentionality and Self-Awareness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Brentano described consciousness as a structured field of mental acts, each directed at an object and at the same time aware of itself. His central claim is that intentionality, being about or directed toward something, is what marks the mental, so every conscious episode presents some object. This work laid the immediate groundwork for Husserl's phenomenology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/franz-brentano"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/franz-brentano"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/brentano-s-intentionality-and-self-awareness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

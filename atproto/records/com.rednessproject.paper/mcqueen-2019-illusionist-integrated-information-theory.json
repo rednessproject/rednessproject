@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Illusionist Integrated Information Theory",
+  "year": 2019,
+  "venue": "Chapman University Digital Commons (Chapman University)",
+  "openalex": "W3010873661",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

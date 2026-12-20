@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Nonphysical Component in the Human Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Robert Lawrence Kuhn offers a general proposal that the human mind may need some nonphysical component working with the brain, distinct from the traditional immortal soul. The component would not be aware itself but would enable richer cognition, and animals might have simpler versions. The biblical account of Nebuchadnezzar's change of mind is used to illustrate how such a component might be altered.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-lawrence-kuhn"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nonphysical-component-in-the-human-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Biyu Jade He",
+  "title": "Associate Professor of Neurology, Neuroscience and Radiology",
+  "institution": "New York University Grossman School of Medicine",
+  "website": "https://med.nyu.edu/faculty/biyu-j-he",
+  "bio": {
+    "text": "Neuroscientist who studies perceptual processing and spontaneous and aperiodic brain activity with human imaging, stimulation and modelling. Project director of FOHO (TWCF0567).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 161,
+          "byteEnd": 165
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:6ltt6yaxmhiwqr7hqjov3gxk",
+  "social": {
+    "bluesky": "biyuhe.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1549-1351",
+    "wikidata": "Q41045420",
+    "openalex": "A5045988972",
+    "googleScholar": "JXFqP7IAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name 'Biyu J He', NYU Medical Center; cognitive and computational neuroscience, human neuroimaging"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "NYU Langone Health",
+    "website": "http://www.med.nyu.edu/helab/"
+  },
+  "metrics": {
+    "works": 94,
+    "citations": 8407,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-memory-representations-during-slow-change-blindness"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2010-temporal-structures-and-functional-significance-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2007-breakdown-of-functional-connectivity-in-frontoparietal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2014-scale-free-brain-activity-past-present",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2008-electrophysiological-correlates-of-the-brains-intrinsic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2011-scale-free-properties-of-the-functional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/he-2009-fmri-signal-slow-cortical-potential-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mccormick-2020-neuromodulation-of-brain-state-and-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnston-2008-loss-of-resting-interhemispheric-functional-connectivity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

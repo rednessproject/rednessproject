@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Penetration of Colour Experience: Rethinking the Issue in Light of an Indirect Mechanism",
+  "year": 2011,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.1111/j.1933-1592.2010.00481.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fiona-macpherson"
+    }
+  ],
+  "citedByCount": 560,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

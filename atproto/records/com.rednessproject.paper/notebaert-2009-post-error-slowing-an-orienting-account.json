@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Post-error slowing: An orienting account",
+  "year": 2009,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2009.02.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Notebaert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Femke Houtman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/filip-van-opstal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Gevers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wim Fias"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Verguts"
+    }
+  ],
+  "citedByCount": 627,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

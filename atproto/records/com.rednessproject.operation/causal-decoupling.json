@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Causal decoupling",
+  "position": 11,
+  "manipulates": {
+    "text": "Separate experience from its presumed effects."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

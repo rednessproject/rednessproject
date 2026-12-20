@@ -1,0 +1,71 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rafael Yuste",
+  "title": "Replication lead, Experiment 1",
+  "institution": "Columbia University",
+  "bio": {
+    "text": "Neuroscientist at Columbia University who leads the independent replication of INTREPID's optogenetics experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 79,
+          "byteEnd": 87
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "yusterafa"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4206-497X",
+    "wikidata": "Q11160749",
+    "openalex": "A5083888813",
+    "googleScholar": "G0WcJagAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Yuste"
+  },
+  "external": {
+    "description": "Spanish scientist",
+    "institution": "Columbia University"
+  },
+  "metrics": {
+    "works": 475,
+    "citations": 48336,
+    "hIndex": 117,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieo4eakuqvcndave7drkvvt2uddetcp4q7lapuuy6oogevk44sbwu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 23716
+    },
+    "author": "Rafael Yuste",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rafael_Yuste_(cropped).jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hodge-2019-conserved-cell-types-with-divergent-features",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yuste-2001-morphological-changes-in-dendritic-spines-associated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yuste-2017-four-ethical-priorities-for-neurotechnologies-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pnevmatikakis-2016-simultaneous-denoising-deconvolution-and-demixing-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yuste-1995-dendritic-spines-as-basic-functional-units",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/defelipe-2013-new-insights-into-the-classification-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ikegaya-2004-synfire-chains-and-cortical-songs-temporal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yuste-2015-from-the-neuron-doctrine-to-neural"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

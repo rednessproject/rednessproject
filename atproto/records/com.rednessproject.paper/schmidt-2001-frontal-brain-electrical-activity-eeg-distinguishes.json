@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Frontal brain electrical activity (EEG) distinguishes valence and intensity of musical emotions",
+  "year": 2001,
+  "venue": "Cognition & Emotion",
+  "doi": "10.1080/02699930126048",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis A. Schmidt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    }
+  ],
+  "citedByCount": 721,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

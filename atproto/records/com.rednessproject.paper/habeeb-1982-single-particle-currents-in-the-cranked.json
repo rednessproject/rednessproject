@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Single-particle currents in the cranked harmonic oscillator model",
+  "year": 1982,
+  "venue": "Canadian Journal of Physics",
+  "doi": "10.1139/p82-113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mohammed-a-z-habeeb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. R. K. Aziz"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

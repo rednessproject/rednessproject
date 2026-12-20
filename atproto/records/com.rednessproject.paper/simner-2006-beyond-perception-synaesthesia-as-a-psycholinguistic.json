@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond perception: synaesthesia as a psycholinguistic phenomenon",
+  "year": 2006,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2006.10.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    }
+  ],
+  "citedByCount": 220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Denison Lab",
+  "kind": "lab",
+  "institution": "Boston University",
+  "institutionRor": [
+    "05qwgg493"
+  ],
+  "location": "Boston, USA",
+  "url": "https://sites.bu.edu/denisonlab/",
+  "description": {
+    "text": "Rachel Denison's lab on visual perception, attention and awareness; co-leads FOHO-LO and ETHOS Experiment 1.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rachel-denison"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 77,
+          "byteEnd": 81
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 89,
+          "byteEnd": 94
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

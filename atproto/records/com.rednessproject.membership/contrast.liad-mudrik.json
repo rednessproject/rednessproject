@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+  "position": 2,
+  "role": "PI; senior author; steering committee",
+  "section": "Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "joined": "2021",
+  "source": "https://contrastdb.tau.ac.il/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

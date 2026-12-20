@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural processing of visual information under interocular suppression: a critical review",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2014.00453",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karin Ludwig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcus Rothkirch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guido Hesselmann"
+    }
+  ],
+  "citedByCount": 177,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

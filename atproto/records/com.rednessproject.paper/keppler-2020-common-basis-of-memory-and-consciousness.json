@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Common Basis of Memory and Consciousness: Understanding the Brain as a Write–Read Head Interacting With an Omnipresent Background Field",
+  "year": 2020,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2019.02968",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

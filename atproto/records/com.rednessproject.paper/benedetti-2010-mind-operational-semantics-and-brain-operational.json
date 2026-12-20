@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind Operational Semantics and Brain Operational Architectonics: A Putative Correspondence",
+  "year": 2010,
+  "venue": "The Open Neuroimaging Journal",
+  "doi": "10.2174/1874440001004010053",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulio Benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giorgio-marchetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander A. Fingelkurts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew A. Fingelkurts"
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

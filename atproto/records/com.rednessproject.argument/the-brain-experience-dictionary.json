@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Brain–Experience Dictionary",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Could a complete mapping between neural states and experience establish what another subject actually experiences?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "poses"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

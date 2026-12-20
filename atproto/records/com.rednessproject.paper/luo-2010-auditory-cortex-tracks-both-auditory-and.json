@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Auditory Cortex Tracks Both Auditory and Visual Stimulus Dynamics Using Low-Frequency Neuronal Phase Modulation",
+  "year": 2010,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.1000445",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/huan-luo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zuxiang Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Poeppel"
+    }
+  ],
+  "citedByCount": 256,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

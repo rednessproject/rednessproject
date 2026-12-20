@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "I.—Knowing How and Knowing that: The Presidential Address",
+  "year": 1946,
+  "venue": "Proceedings of the Aristotelian Society (Hardback)",
+  "doi": "10.1093/aristotelian/46.1.1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-ryle"
+    }
+  ],
+  "citedByCount": 1117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yuranny Cabral-Calderin",
+  "account": "did:plc:c4jomy7qzoyjvbizmgtfozdr",
+  "social": {
+    "bluesky": "ycabral.bsky.social",
+    "evidence": {
+      "note": "https://ycabralcalderin.github.io/",
+      "confidence": "high"
+    }
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

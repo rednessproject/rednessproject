@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Processes in the Synapse",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Developed by Friedrich Beck with Nobel laureate John Eccles, this early quantum-neurobiological proposal holds that conscious intention can shape brain activity by biasing quantum events at synapses. Volition is said to change the probability that neurotransmitter is released during exocytosis through quantum state reduction. Free will is thereby tied to quantum uncertainty in calcium-ion dynamics at synaptic trigger sites.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 27
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/friedrich-beck"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 48,
+          "byteEnd": 59
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-eccles"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/friedrich-beck"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eccles-1992-quantum-aspects-of-brain-activity-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eccles-1998-quantum-processes-in-the-brain-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/beck-eccles-s-quantum-processes-in-the-synapse"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

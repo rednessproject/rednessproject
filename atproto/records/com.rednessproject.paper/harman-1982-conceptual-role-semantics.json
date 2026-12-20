@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conceptual role semantics.",
+  "year": 1982,
+  "venue": "Notre Dame Journal of Formal Logic",
+  "doi": "10.1305/ndjfl/1093883628",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman"
+    }
+  ],
+  "citedByCount": 297,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

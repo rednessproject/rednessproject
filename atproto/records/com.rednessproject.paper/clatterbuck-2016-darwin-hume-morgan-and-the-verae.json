@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Darwin, Hume, Morgan, and the verae causae of psychology",
+  "year": 2016,
+  "venue": "Studies in History and Philosophy of Science Part C Studies in History and Philosophy of Biological and Biomedical Sciences",
+  "doi": "10.1016/j.shpsc.2016.09.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

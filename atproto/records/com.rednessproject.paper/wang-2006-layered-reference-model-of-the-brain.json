@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A layered reference model of the brain (LRMB)",
+  "year": 2006,
+  "venue": "IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews)",
+  "doi": "10.1109/tsmcc.2006.871126",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yingxu-wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shushma Patel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dilip A. Patel"
+    }
+  ],
+  "citedByCount": 412,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

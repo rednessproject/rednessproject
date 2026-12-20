@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Olenka Graham Castaneda",
+  "institution": "University of California, Irvine",
+  "identifiers": {
+    "orcid": "0000-0002-2887-8523",
+    "openalex": "A5001045347",
+    "googleScholar": "SGRvEVMAAAAJ",
+    "googleScholarSource": "web search (high confidence): Junior research specialist, UC Irvine; vision and consciousness, perceptual confidence, co-author of Brian Maniscalco"
+  },
+  "external": {
+    "institution": "University of California, Irvine"
+  },
+  "metrics": {
+    "works": 9,
+    "citations": 109,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dou-2024-neural-signatures-of-evidence-accumulation-encode",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/teixeira-2018-classification-and-phylogenetic-analyses-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2026-relative-psychometric-function-a-general-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2024-attention-robustly-dissociates-objective-performance-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/castaneda-2020-relative-psychometric-function-a-general-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2026-supplemental-material-for-the-relative-psychometric",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maniscalco-2025-relative-psychometric-function-a-general-analysis"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

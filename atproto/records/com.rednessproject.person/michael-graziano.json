@@ -1,0 +1,72 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Graziano",
+  "aliases": [
+    "Michael S. A. Graziano",
+    "Michael S.A. Graziano"
+  ],
+  "lifespan": "b. 1967",
+  "title": "Professor of Psychology and Neuroscience",
+  "institution": "Princeton University",
+  "bio": {
+    "text": "Neuroscientist and novelist who proposed attention schema theory: the brain models its own attention, and that simplified model is what it reports as subjective awareness. Earlier work mapped how motor and premotor cortex encode movement and the space around the body.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 41,
+          "byteEnd": 64
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/graziano-s-attention-schema-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-7727-3475",
+    "wikidata": "Q6830743",
+    "openalex": "A5007961852",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Graziano"
+  },
+  "external": {
+    "description": "American entrepreneur, investor, scientist and novelist",
+    "institution": "Princeton University",
+    "website": "http://www.princeton.edu/~graziano/"
+  },
+  "metrics": {
+    "works": 139,
+    "citations": 16900,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihbnkl3ke76qii3numf6hwdu5k73yyfoucdrdjsaxbipblut7sebu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24948
+    }
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2011-human-consciousness-and-its-relationship-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2013-consciousness-and-the-social-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2015-attention-schema-theory-a-mechanistic-account",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2019-rethinking-consciousness-a-scientific-theory-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gould-1999-neurogenesis-in-the-neocortex-of-adult",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2002-complex-movements-evoked-by-microstimulation-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-1994-coding-of-visual-space-by-premotor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/strachan-2024-testing-theory-of-mind-in-large",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-1997-visuospatial-properties-of-ventral-premotor-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2000-coding-the-location-of-the-arm",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2005-parieto-frontal-interactions-personal-space-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-1999-where-is-my-arm-the-relative"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

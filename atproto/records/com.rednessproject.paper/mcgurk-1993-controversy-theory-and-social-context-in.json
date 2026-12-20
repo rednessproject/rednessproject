@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Controversy, Theory and Social Context in Contemporary Day Care Research",
+  "year": 1993,
+  "venue": "Journal of Child Psychology and Psychiatry",
+  "doi": "10.1111/j.1469-7610.1993.tb00965.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marlene Zelek Caplan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eilis Hennessy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Moss"
+    }
+  ],
+  "citedByCount": 82,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Anti-Neuromania Skepticism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Tallis, a former neurologist, rejects the idea that neural activity alone can fully explain consciousness and calls reductionist approaches self-contradictory. He argues that objective, quantitative science cannot capture features of experience such as aboutness, unity and lived time, and criticizes the move from correlation to identity, noting that brain states look nothing like the experiences they are said to be.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tallis-2009-zhuangzi-and-that-bloody-butterfly",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tallis-2010-you-wont-find-consciousness-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tallis-2011-undiscovered-new-humanist-vol-126"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tallis-s-anti-neuromania-skepticism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

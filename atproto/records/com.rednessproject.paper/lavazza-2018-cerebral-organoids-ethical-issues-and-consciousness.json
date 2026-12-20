@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cerebral organoids: ethical issues and consciousness assessment",
+  "year": 2018,
+  "venue": "Journal of Medical Ethics",
+  "doi": "10.1136/medethics-2017-104555",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Lavazza"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Animal Action in the Space of Reasons",
+  "year": 2003,
+  "venue": "Mind & Language",
+  "doi": "10.1111/1468-0017.00223",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    }
+  ],
+  "citedByCount": 203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE EXISTENCE OF GOD",
+  "year": 1965,
+  "venue": "Analysis Claves de Pensamiento Contemporáneo",
+  "doi": "10.63413/analysis.93",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "citedByCount": 693,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

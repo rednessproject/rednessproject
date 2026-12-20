@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Computational Two Tiers and Traveling Waves",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Terrence Sejnowski offers a computational framework centred on the global dynamics of spiking neurons and travelling waves. He proposes that consciousness depends on a two-tier organisation in the cerebral cortex, in which high-level cognition operates alongside ordinary sensorimotor processing while remaining functionally separate from it."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sejnowski-s-computational-two-tiers-and-traveling-waves"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

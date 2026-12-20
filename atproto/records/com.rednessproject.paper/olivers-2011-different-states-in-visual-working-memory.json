@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Different states in visual working memory: when it guides attention and when it does not",
+  "year": 2011,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.05.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian N. L. Olivers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Judith Carolien Peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roos Houtkamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+    }
+  ],
+  "citedByCount": 803,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

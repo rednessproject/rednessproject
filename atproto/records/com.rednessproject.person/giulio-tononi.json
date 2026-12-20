@@ -1,0 +1,71 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Giulio Tononi",
+  "title": "Professor of Psychiatry, David P. White Chair in Sleep Medicine",
+  "institution": "University of Wisconsin–Madison",
+  "bio": {
+    "text": "Originator of Integrated Information Theory and researcher on sleep and consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 14,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3892-4087",
+    "wikidata": "Q1080557",
+    "openalex": "A5001381023",
+    "googleScholar": "914hL5QAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Giulio_Tononi"
+  },
+  "external": {
+    "description": "Italian neuroscientist and psychiatrist (born 1960)",
+    "institution": "University of Wisconsin System"
+  },
+  "metrics": {
+    "works": 633,
+    "citations": 92236,
+    "hIndex": 140,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidbn34yrvfnoiu4wsdslauahmu7pbr7fl3av5ucc52rt2x7z7vwqi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 10009
+    },
+    "author": "NIH",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Giulio_Tononi_at_NIH_PioneerAwardg_2005.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2004-information-integration-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2008-consciousness-as-integrated-information-a-provisional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/oizumi-2014-from-the-phenomenology-to-the-mechanisms"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sporns-2005-human-connectome-a-structural-description-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2014-sleep-and-the-price-of-plasticity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2004-information-integration-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2005-sleep-function-and-synaptic-homeostasis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2008-consciousness-as-integrated-information-a-provisional",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huber-2004-local-sleep-and-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2016-neural-correlates-of-consciousness-progress-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

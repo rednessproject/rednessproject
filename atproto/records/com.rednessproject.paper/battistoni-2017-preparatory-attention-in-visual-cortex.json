@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Preparatory attention in visual cortex",
+  "year": 2017,
+  "venue": "Annals of the New York Academy of Sciences",
+  "doi": "10.1111/nyas.13320",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisa Battistoni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marius V. Peelen"
+    }
+  ],
+  "citedByCount": 115,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

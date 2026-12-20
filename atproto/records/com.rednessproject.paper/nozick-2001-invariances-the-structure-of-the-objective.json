@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Invariances: The Structure of the Objective World",
+  "year": 2001,
+  "openalex": "W2077229098",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+    }
+  ],
+  "citedByCount": 497,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

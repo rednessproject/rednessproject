@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Verbal overshadowing of visual memories: Some things are better left unsaid",
+  "year": 1990,
+  "venue": "Cognitive Psychology",
+  "doi": "10.1016/0010-0285(90)90003-m",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tonya Y. Schooler"
+    }
+  ],
+  "citedByCount": 984,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

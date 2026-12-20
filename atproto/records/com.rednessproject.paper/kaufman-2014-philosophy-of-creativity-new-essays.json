@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Philosophy of creativity: new essays",
+  "year": 2014,
+  "venue": "Choice Reviews Online",
+  "doi": "10.5860/choice.185287",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Kaufman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elliot Samuel Paul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roy Frederick Baumeister"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon Blackburn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret A. Boden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noël Carroll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

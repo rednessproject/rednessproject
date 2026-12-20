@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Thinking Animal",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Eric Olson, 1997",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-olson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If both a person and a biological organism occupy the same space, which one is doing the thinking?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "We are human animals; otherwise two thinkers would occupy one place."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/eric-olson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/olson-1997-human-animal-personal-identity-without-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

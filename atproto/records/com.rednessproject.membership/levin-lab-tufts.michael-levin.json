@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/levin-lab-tufts",
+  "position": 1,
+  "role": "principal investigator; director, Allen Discovery Center at Tufts University",
+  "source": "https://drmichaellevin.org/people/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

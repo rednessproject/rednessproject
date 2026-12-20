@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Magnetoencephalographic signatures of conscious processing before birth",
+  "year": 2021,
+  "venue": "Developmental Cognitive Neuroscience",
+  "doi": "10.1016/j.dcn.2021.100964",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moser J, Schleger F, Weiss M, Sippel K, Semeia L, Preissl H"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

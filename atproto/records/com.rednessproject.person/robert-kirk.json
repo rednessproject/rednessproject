@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Kirk",
+  "lifespan": "b. 1933",
+  "title": "Philosopher",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Robert_Kirk_(philosopher)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

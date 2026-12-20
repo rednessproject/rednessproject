@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Magical-Compelling User Illusion",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Nicholas Humphrey treats phenomenal consciousness as an evolved user illusion, an inner show the brain stages for itself because it helps survival. The brain builds a rich self-model that simulates qualia without any intrinsic properties behind them, so experience works as adaptive and enchanting but misleading \"performance art\".",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2006-seeing-red-a-study-in-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2011-soul-dust-the-magic-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/humphrey-s-magical-compelling-user-illusion"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

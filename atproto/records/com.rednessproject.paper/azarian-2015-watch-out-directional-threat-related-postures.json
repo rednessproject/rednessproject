@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Watch out! Directional threat-related postures cue attention and the eyes",
+  "year": 2015,
+  "venue": "Cognition & Emotion",
+  "doi": "10.1080/02699931.2015.1013089",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth G. Esser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew S. Peterson"
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

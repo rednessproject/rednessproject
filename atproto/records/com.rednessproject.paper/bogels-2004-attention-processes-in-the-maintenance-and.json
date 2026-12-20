@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention processes in the maintenance and treatment of social phobia: hypervigilance, avoidance and self-focused attention",
+  "year": 2004,
+  "venue": "Clinical Psychology Review",
+  "doi": "10.1016/j.cpr.2004.06.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan Maria Bögels"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    }
+  ],
+  "citedByCount": 669,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

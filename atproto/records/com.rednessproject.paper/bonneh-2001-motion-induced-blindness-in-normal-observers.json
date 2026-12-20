@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Motion-induced blindness in normal observers",
+  "year": 2001,
+  "venue": "Nature",
+  "doi": "10.1038/35081073",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoram S. Bonneh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Cooperman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dov Sagi"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

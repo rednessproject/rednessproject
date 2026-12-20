@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "“Steven Pinker: On the Problem of Consciousness.”",
+  "year": 2025,
+  "url": "https://www.themontrealreview.com/Articles/Problem_of_consciousness_Steven_Pinker.php",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

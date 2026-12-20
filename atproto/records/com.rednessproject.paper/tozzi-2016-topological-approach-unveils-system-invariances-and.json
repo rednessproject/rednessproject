@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A topological approach unveils system invariances and broken symmetries in the brain",
+  "year": 2016,
+  "venue": "Journal of Neuroscience Research",
+  "doi": "10.1002/jnr.23720",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Francis Peters"
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

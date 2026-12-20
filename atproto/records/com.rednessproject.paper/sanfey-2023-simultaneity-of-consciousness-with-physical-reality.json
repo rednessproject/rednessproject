@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Simultaneity of consciousness with physical reality: the key that unlocks the mind-matter problem",
+  "year": 2023,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2023.1173653",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-sanfey"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

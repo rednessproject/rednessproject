@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spatiotemporal neuroscience – what is it and why we need it",
+  "year": 2020,
+  "doi": "10.1016/j.plrev.2020.06.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Georg Northoff, et al"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

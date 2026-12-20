@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Julio C. Hechavarria",
+  "identifiers": {
+    "orcid": "0000-0001-9277-2339",
+    "openalex": "A5089150888"
+  },
+  "external": {
+    "institution": "Goethe University Frankfurt"
+  },
+  "metrics": {
+    "works": 102,
+    "citations": 988,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hechavarria-2013-blurry-topography-for-precise-target-distance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hechavarria-2016-distress-vocalization-sequences-broadcasted-by-bats",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kossl-2013-neural-maps-for-target-range-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beetz-2016-temporal-tuning-in-the-bat-auditory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosales-2018-neuronal-coding-of-multiscale-temporal-features",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schaefer-2015-quantification-of-mid-and-late-evoked",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hechavarria-2013-evolution-of-neuronal-mechanisms-for-echolocation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hechavarria-2020-bats-distress-vocalizations-carry-fast-amplitude"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

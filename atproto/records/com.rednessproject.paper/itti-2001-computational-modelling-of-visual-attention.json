@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Computational modelling of visual attention",
+  "year": 2001,
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/35058500",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "citedByCount": 5598,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

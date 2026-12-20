@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Blind Man's Cane",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Maurice Merleau-Ponty, 1945",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the experienced boundary of one's body extends into a tool."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "argues",
+      "claim": "Yes: the experienced boundary of the body can extend to the tip of a tool."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ponty-1945-phenomenology-of-perception"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

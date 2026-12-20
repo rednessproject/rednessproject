@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Arm immobilization causes cortical plastic changes and locally decreases sleep slow wave activity",
+  "year": 2006,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn1758",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reto Huber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria Felice Ghilardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabio Ferrarelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J. Peterson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 687,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

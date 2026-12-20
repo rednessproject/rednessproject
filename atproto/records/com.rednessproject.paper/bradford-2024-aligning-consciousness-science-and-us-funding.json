@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Aligning consciousness science and U.S. funding agency priorities",
+  "year": 2024,
+  "venue": "Communications Biology",
+  "doi": "10.1038/s42003-024-07011-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nora Bradford"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/angela-shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian Odegaard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

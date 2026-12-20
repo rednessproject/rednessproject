@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory and Meaning",
+  "year": 1979,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780198245858.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+    }
+  ],
+  "citedByCount": 167,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

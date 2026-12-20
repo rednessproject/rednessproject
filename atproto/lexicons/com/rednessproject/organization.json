@@ -1,0 +1,67 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.organization",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A lab, institute, society, funder or funding program. Record key is the organization's slug. Members are membership records that link here.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "createdAt"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 300 },
+          "kind": {
+            "type": "string",
+            "knownValues": [
+              "lab",
+              "institute",
+              "organization",
+              "program",
+              "funder"
+            ]
+          },
+          "institution": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Host university or parent institution."
+          },
+          "identifiers": { "type": "ref", "ref": "#identifiers" },
+          "institutionRor": {
+            "type": "array",
+            "description": "ROR IDs of the host institutions, most specific first. Set for labs and centres that have no ROR ID of their own.",
+            "items": { "type": "string", "maxLength": 9 }
+          },
+          "location": { "type": "string", "maxLength": 300 },
+          "url": { "type": "string", "format": "uri" },
+          "description": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText"
+          },
+          "founded": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#partialDate"
+          },
+          "timeline": {
+            "type": "array",
+            "items": {
+              "type": "ref",
+              "ref": "com.rednessproject.defs#timelineEvent"
+            }
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    },
+    "identifiers": {
+      "type": "object",
+      "properties": {
+        "ror": {
+          "type": "string",
+          "maxLength": 9,
+          "description": "The organization's own ROR ID, without the https://ror.org/ prefix, e.g. 03cpe7c52."
+        }
+      }
+    }
+  }
+}

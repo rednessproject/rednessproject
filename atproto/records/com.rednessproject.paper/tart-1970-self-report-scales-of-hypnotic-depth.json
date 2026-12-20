@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Self-report scales of hypnotic depth",
+  "year": 1970,
+  "venue": "International Journal of Clinical and Experimental Hypnosis",
+  "doi": "10.1080/00207147008415909",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

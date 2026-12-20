@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What insects can tell us about the origins of consciousness",
+  "year": 2016,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1520084113",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew B. Barron"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+    }
+  ],
+  "citedByCount": 551,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

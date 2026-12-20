@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A polymeric, PDMS-based large-scale skull replacement suitable for optical and mechanical access for long-term neuronal imaging, electrophysiology, and optogenetics",
+  "year": 2025,
+  "venue": "bioRxiv (preprint)",
+  "doi": "10.1101/2025.04.15.648966",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jun-Ying Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/samuel-pontes-quero"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-yuste"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

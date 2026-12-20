@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Real Combination Problem: Panpsychism, Micro-Subjects, and Emergence",
+  "year": 2013,
+  "venue": "Erkenntnis",
+  "doi": "10.1007/s10670-013-9431-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+    }
+  ],
+  "citedByCount": 260,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

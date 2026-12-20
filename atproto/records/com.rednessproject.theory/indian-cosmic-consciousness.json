@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Indian Cosmic Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Indian traditions begin from consciousness as the basic given rather than something to explain, and Advaita Vedānta goes furthest: consciousness, Brahman, is the only nondual reality, self-luminous and never an object, identical with the self. Body, mind and world appear within it, and the qualitative content of experience belongs to an insentient inner organ. The hard problem becomes why one unlimited awareness appears as many limited subjects, answered by superimposition and ignorance, and liberation is realising oneself as that limitless consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Advaita Vedanta"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-sarvapriyananda"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/indian-cosmic-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

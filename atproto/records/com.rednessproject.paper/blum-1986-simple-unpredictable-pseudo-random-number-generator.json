@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Simple Unpredictable Pseudo-Random Number Generator",
+  "year": 1986,
+  "venue": "SIAM Journal on Computing",
+  "doi": "10.1137/0215025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mike Shub"
+    }
+  ],
+  "citedByCount": 1176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

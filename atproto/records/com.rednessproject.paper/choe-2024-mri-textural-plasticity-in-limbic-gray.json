@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "MRI textural plasticity in limbic gray matter associated with clinical response to electroconvulsive therapy for psychosis",
+  "year": 2024,
+  "venue": "Molecular Psychiatry",
+  "doi": "10.1038/s41380-024-02755-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugenie Choe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minah Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sunah Choi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harin-oh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moonyoung Jang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sunghyun Park"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

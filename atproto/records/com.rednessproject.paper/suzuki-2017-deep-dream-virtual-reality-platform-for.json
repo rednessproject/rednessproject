@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Deep-Dream Virtual Reality Platform for Studying Altered Perceptual Phenomenology",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-017-16316-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keisuke Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 132,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

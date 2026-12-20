@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hannah Cabasco",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "orcid": "0009-0001-7899-2463",
+    "openalex": "A5092104716"
+  },
+  "external": {
+    "institution": "Allen Institute"
+  },
+  "metrics": {
+    "works": 4,
+    "citations": 87,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/westerberg-2024-hierarchical-substrates-of-prediction-in-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shin-2025-recurrent-pattern-completion-drives-the-neocortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bennett-2024-shield-skull-shaped-hemispheric-implants-enabling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

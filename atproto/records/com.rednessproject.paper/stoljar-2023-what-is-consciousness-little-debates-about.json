@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Is Consciousness? (Little Debates about Big Questions. Taylor and Francis",
+  "year": 2023,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy Kind, Daniel Stoljar"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hylomorphism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Aquinas holds that the soul is the substantial form of the body, so a human being is one thing, not two. While he has no modern theory of phenomenal consciousness, his psychology explains sensation as receiving form without matter, with the interior common sense unifying the senses and registering that we sense. The intellect is immaterial but depends on sensory images, and the mind knows itself only through its own acts, all within a theological view of humans as made in God's image.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-aquinas"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-aquinas"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/aquinas-s-hylomorphism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

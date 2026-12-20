@@ -1,0 +1,61 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness-Collapse: Experience at the Quantum Cut",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "This theory starts from John von Neumann's split between continuous quantum evolution and discontinuous measurement, with a measurement chain running from apparatus through brain to observer. Eugene Wigner drew the explicit conclusion that consciousness causes collapse, since experience is always definite and what acts on consciousness must be acted on by it. It gives experience a causal role without explaining its existence. Wigner later withdrew the idea, but modern collapse models remain open to testing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 24,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 192,
+          "byteEnd": 205
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 430,
+          "byteEnd": 436
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wigner-von-neumann-s-consciousness-collapse-experience-at-the-quantum-cut"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimal protocols for minimal work processes in underdamped stochastic thermodynamics",
+  "year": 2008,
+  "venue": "The Journal of Chemical Physics",
+  "doi": "10.1063/1.2948948",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Schmiedl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Udo Seifert"
+    }
+  ],
+  "citedByCount": 178,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

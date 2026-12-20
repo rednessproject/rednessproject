@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "(Dis)confirming theories of consciousness and their predictions: towards a Lakatosian consciousness science",
+  "year": 2024,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niae012",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-negro"
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

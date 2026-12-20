@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher Krupenye",
+  "institution": "Johns Hopkins University",
+  "identifiers": {
+    "orcid": "0000-0003-2029-1872",
+    "wikidata": "Q57890762",
+    "openalex": "A5007108269"
+  },
+  "external": {
+    "description": "researcher, ORCID id # 0000-0003-2029-1872",
+    "institution": "Canadian Institute for Advanced Research",
+    "website": "https://social-cognitive-origins.com/"
+  },
+  "metrics": {
+    "works": 96,
+    "citations": 2962,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krupenye-2016-great-apes-anticipate-that-other-individuals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krupenye-2019-theory-of-mind-in-animals-current",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kano-2019-great-apes-use-self-experience-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/foerster-2015-social-bonds-in-the-dispersing-sex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krupenye-2017-test-of-the-submentalizing-hypothesis-apes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krupenye-2018-bonobos-prefer-individuals-that-hinder-others",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feldblum-2021-social-bonds-provide-multiple-pathways-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bray-2013-ring-tailed-lemurs-lemur-catta-exploit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

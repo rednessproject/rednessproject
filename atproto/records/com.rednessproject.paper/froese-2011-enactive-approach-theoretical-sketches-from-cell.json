@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The enactive approach: Theoretical sketches from cell to society",
+  "year": 2011,
+  "venue": "Pragmatics & Cognition",
+  "doi": "10.1075/pc.19.1.01fro",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-froese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ezequiel Alejandro Di Paolo"
+    }
+  ],
+  "citedByCount": 399,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

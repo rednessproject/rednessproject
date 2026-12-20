@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Prolonged glucocorticoid exposure reduces hippocampal neuron number: implications for aging",
+  "year": 1985,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.05-05-01222.1985",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lewis C. Krey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "BS McEwen"
+    }
+  ],
+  "citedByCount": 1252,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

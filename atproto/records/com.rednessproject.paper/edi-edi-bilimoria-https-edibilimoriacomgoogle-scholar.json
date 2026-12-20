@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Edi Bilimoria https://edibilimoria.comGoogle Scholar",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bilimoria, Edi(n.d.)"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

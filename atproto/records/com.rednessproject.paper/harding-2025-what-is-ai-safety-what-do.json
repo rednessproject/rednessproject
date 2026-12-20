@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is AI safety? What do we want it to be?",
+  "year": 2025,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-025-02367-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqueline-harding"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cameron Domenico Kirk‐Giannini"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

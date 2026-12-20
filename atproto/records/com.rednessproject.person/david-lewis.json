@@ -1,0 +1,82 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David Lewis",
+  "aliases": [
+    "David K. Lewis"
+  ],
+  "lifespan": "1941–2001",
+  "title": "Philosopher",
+  "institution": "Princeton University",
+  "bio": {
+    "text": "Metaphysician who reconciled type-identity theory with mad pain and Martian pain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 55,
+          "byteEnd": 63
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/mad-pain"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 68,
+          "byteEnd": 80
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/martian-pain"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8059-0773",
+    "wikidata": "Q384522",
+    "openalex": "A5028051693",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Lewis_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher (1941–2001)",
+    "institution": "Princeton University"
+  },
+  "metrics": {
+    "works": 96,
+    "citations": 20899,
+    "hIndex": 42,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibspws5jx6lxr2vz2esjooxsw3thuk5phtf46umqkhim7awpcqywy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 21526
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:David_Lewis_(1962)_(cropped).webp"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1980-mad-pain-and-martian-pain"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1983-new-work-for-a-theory-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1973-causation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1979-scorekeeping-in-a-language-game",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1970-general-semantics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1984-putnams-paradox",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1997-finkish-dispositions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1982-logic-for-equivocators",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1972-general-semantics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

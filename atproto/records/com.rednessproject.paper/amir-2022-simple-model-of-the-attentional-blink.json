@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A simple model of the attentional blink and its modulation by mental training",
+  "year": 2022,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1010398",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadav-amir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naftali Tishby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Israel Nelken"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

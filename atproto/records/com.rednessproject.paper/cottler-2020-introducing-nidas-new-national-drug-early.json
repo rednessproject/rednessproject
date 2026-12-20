@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Introducing NIDA’s New National Drug Early Warning System",
+  "year": 2020,
+  "venue": "Drug and Alcohol Dependence",
+  "doi": "10.1016/j.drugalcdep.2020.108286",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linda Bauer Cottler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce A. Goldberger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sara Jo Nixon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine W. Striley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicole D. Fitzgerald"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 53,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

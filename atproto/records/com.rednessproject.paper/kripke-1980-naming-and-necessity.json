@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Naming and Necessity",
+  "year": 1980,
+  "venue": "Harvard University Press (lectures 1970, published 1972)",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

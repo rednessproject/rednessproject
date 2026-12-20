@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Efficient and reproducible pipelines for spike sorting large-scale electrophysiology data",
+  "year": 2026,
+  "venue": "eLife",
+  "doi": "10.7554/elife.110170.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessio Paolo Buccino"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arjun-sridhar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David H. Feng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karel Svoboda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua H. Siegle"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

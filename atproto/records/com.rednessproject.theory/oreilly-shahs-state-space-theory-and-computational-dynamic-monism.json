@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "State Space Theory and Computational Dynamic Monism",
+  "kind": "theory",
+  "abbreviation": "SST",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Vikas O'Reilly-Shah's State Space Theory proposes that experience arises from hierarchical delay coordinate embedding in plastic recurrent networks, through which the brain reconstructs the dynamic history of its own states and surroundings. The accompanying Computational Dynamic Monism identifies consciousness with this time-extended computation, not with static states, functional roles or intrinsic properties, and claims to dissolve the hard problem by identity."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/vikas-n-oreilly-shah"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/oreilly-shahs-state-space-theory-and-computational-dynamic-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

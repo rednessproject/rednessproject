@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effects of early experience upon the behavior of animals.",
+  "year": 1954,
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0061176",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Ambrose Beach"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "citedByCount": 225,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

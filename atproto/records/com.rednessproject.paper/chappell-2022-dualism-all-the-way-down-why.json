@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dualism All the Way Down: Why There is No Paradox of Phenomenal Judgment",
+  "year": 2022,
+  "url": "https://philarchive.org/rec/YETDAT?utm_source=chatgpt.com",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/helen-yetter-chappell"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

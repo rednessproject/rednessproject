@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Undetectable Qualia Change",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Daniel Dennett, 1988; David Chalmers, 1995",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 36
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could experience change without any capacity to notice or remember the change?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett",
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1988-quining-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-absent-qualia-fading-qualia-dancing-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

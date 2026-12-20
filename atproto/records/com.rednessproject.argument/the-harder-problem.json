@@ -1,0 +1,101 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Harder Problem",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Ned Block, 2002",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a physicalist can ever have grounds to say that a functional duplicate of a human with a different physical make-up is conscious."
+  },
+  "scenario": {
+    "text": "Commander Data, the android from Star Trek, is functionally like a human: he reasons, reports and behaves as we do. But his internals are silicon rather than neurons, so he shares our functional organisation without sharing whatever physical property our consciousness consists in. Ask whether Data is conscious."
+  },
+  "conclusion": {
+    "text": "Ned Block argued that for a physicalist who is not a functionalist, the question has no answer we could ever know: we have no reason to believe Data is conscious and no reason to believe he is not. He called this the harder problem, and took it to show an epistemic tension within physicalism about consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Brian McLaughlin, in A Naturalist-Phenomenal Realist Response to Block's Harder Problem (2003), argued that a physicalist who is a realist about phenomenal consciousness is not forced into the epistemic position Block describes.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 65,
+            "byteEnd": 70
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 212,
+            "byteEnd": 217
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "No: if consciousness is a physical property of human brains, no behavioural or functional evidence can settle whether a differently built functional duplicate has it."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2002-the-harder-problem-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

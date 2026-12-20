@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Melatonin suppression does not automatically alter sleepiness, vigilance, sensory processing, or sleep",
+  "year": 2022,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/zsac199",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine Blume"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maria-niedernhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuel Spitschan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen Christina Slawik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Meyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 36,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

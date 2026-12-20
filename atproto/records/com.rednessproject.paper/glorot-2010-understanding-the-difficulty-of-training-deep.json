@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Understanding the difficulty of training deep feedforward neural networks",
+  "year": 2010,
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "openalex": "W1533861849",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xavier Glorot"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    }
+  ],
+  "citedByCount": 25081,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

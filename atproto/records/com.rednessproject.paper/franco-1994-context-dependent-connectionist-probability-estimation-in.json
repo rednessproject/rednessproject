@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Context-dependent connectionist probability estimation in a hybrid hidden Markov model-neural net speech recognition system",
+  "year": 1994,
+  "venue": "Computer Speech & Language",
+  "doi": "10.1006/csla.1994.1010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Horacio Franco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nelson H. Morgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David E. Rumelhart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Victor Abrash"
+    }
+  ],
+  "citedByCount": 53,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

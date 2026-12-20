@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lorentz Invariance with an Invariant Energy Scale",
+  "year": 2002,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.88.190403",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João Magueijo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "citedByCount": 1453,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

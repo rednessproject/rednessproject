@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functions of gamma‐band synchronization in cognition: from single circuits to functional diversity across cortical and subcortical systems",
+  "year": 2014,
+  "venue": "European Journal of Neuroscience",
+  "doi": "10.1111/ejn.12606",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/conrado-bosman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carien S. Lansink"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 259,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

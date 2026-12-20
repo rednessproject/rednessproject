@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distraction by a Human or a Robot: Effects of Perceptual Load and Action Type",
+  "year": 2025,
+  "venue": "ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+  "doi": "10.1109/hri61500.2025.10974021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ataol-burak-ozsu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tuğçe Nur Pekçetin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Defne Şiir Faydali"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Burcu A. Ürgen"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

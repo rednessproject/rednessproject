@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Genetic Analysis of Netrin Genes in Drosophila: Netrins Guide CNS Commissural Axons and Peripheral Motor Axons",
+  "year": 1996,
+  "venue": "Neuron",
+  "doi": "10.1016/s0896-6273(00)80153-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer L Doyle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tito A. Serafini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy E. Kennedy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Tessier‐Lavigne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Corey S. Goodman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 562,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

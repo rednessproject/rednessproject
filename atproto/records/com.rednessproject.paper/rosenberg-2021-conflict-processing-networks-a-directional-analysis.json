@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conflict processing networks: A directional analysis of stimulus-response compatibilities using MEG",
+  "year": 2021,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0247408",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica Rosenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qunxi Dong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Esther Florin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/praveen-sripad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Boers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Reske"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

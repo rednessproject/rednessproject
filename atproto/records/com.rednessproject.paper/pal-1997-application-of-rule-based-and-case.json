@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An application of rule-based and case-based reasoning within a single legal knowledge-based system",
+  "year": 1997,
+  "venue": "ACM SIGMIS Database the DATABASE for Advances in Information Systems",
+  "doi": "10.1145/277339.277344",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kamalendu Pal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-campbell"
+    }
+  ],
+  "citedByCount": 45,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

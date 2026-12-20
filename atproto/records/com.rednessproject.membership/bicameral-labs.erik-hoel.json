@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/bicameral-labs",
+  "position": 1,
+  "role": "founder",
+  "source": "https://www.bicamerallabs.org",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

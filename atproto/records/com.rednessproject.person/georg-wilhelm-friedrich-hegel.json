@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Georg Wilhelm Friedrich Hegel",
+  "identifiers": {
+    "wikidata": "Q9235",
+    "googleScholar": "DCxpNRMAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+  },
+  "external": {
+    "description": "German philosopher and theologian (1770–1831)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreif2xee42mc6qsmrqcymyoo2z3koopxx5ps33j6bodhjbolfaub334"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31854
+    },
+    "author": "Jakob Schlesinger",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

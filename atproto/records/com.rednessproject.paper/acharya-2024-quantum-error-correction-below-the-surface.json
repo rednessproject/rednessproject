@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum error correction below the surface code threshold",
+  "year": 2024,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-024-08449-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rajeev Acharya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dmitry A. Abanin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laleh Aghababaie Beni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. L. Aleǐner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trond I. Andersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Ansmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2228,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

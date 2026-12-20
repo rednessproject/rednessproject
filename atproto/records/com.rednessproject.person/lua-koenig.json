@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lua Koenig",
+  "institution": "New York University",
+  "account": "did:plc:pezw5qzygyr756q2kvbb2mk2",
+  "social": {
+    "bluesky": "luakoenig.bsky.social",
+    "x": "luakoenig",
+    "evidence": {
+      "note": "https://luakoenig.github.io (X link); Bluesky bio 'Neuroscience of Perception & Consciousness | NYU Langone'",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3371-0661",
+    "openalex": "A5025555158",
+    "googleScholar": "3pouo0IAAAAJ",
+    "googleScholarSource": "web search (high confidence): NYU Medical Center; conscious and unconscious perception, paper with B.J. He"
+  },
+  "external": {
+    "institution": "The Graduate Center, CUNY"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 61,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koenig-2018-dissociations-of-conscious-and-unconscious-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ro-2021-unconscious-touch-perception-after-disruption-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koenig-2025-spontaneous-slow-cortical-potentials-and-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-memory-representations-during-slow-change-blindness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koenig-2026-sound-frequency-predicts-the-bodily-location",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-novel-semi-automatic-procedure-for-generating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hachisuka-2026-probing-the-neural-geometry-of-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baumgarten-2026-neural-mechanisms-of-time-forward-predictions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

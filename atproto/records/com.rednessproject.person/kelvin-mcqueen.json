@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kelvin McQueen",
+  "identifiers": {
+    "orcid": "0000-0003-3157-5168",
+    "openalex": "A5022060805"
+  },
+  "external": {
+    "institution": "Chapman University"
+  },
+  "metrics": {
+    "works": 44,
+    "citations": 506,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2022-consciousness-and-the-collapse-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcqueen-2018-in-defence-of-the-self-location",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcqueen-2015-four-tails-problems-for-dynamical-collapse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/waegell-2020-reformulating-bells-theorem-the-search-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcqueen-2019-illusionist-integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcqueen-2015-mass-additivity-and-a-priori-entailment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/colyvan-2018-two-flavours-of-mathematical-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elliott-2012-epistemic-two-dimensionalism-and-arguments-from"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

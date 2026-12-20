@@ -1,0 +1,146 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The AI Consciousness Test",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Susan Schneider and Edwin Turner, 2017",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an AI that has never been given human talk about consciousness, yet readily grasps and uses concepts based on experience, should count as conscious."
+  },
+  "scenario": {
+    "text": "An AI is kept 'boxed in': no internet access and no training material that describes consciousness. It is then asked questions that are easy for a conscious being and hard otherwise, such as whether it could survive the deletion of its program, what it would be like to swap bodies, or what an afterlife might be. Its answers are checked for spontaneous understanding of concepts that depend on having experience."
+  },
+  "conclusion": {
+    "text": "Susan Schneider and Edwin Turner proposed that passing this Artificial Consciousness Test is sufficient but not necessary evidence of machine consciousness. Susan Schneider developed the proposal in Artificial You (2019).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 157,
+          "byteEnd": 172
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "John Mark Bishop (2018) asked whether a non-conscious system could still pass, for example by producing the right answers from a large look-up table of the kind Ned Block described in 1981.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 5,
+            "byteEnd": 16
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 161,
+            "byteEnd": 170
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "David Udell and Eric Schwitzgebel, in Susan Schneider's Proposed Tests for AI Consciousness: Promising but Flawed (2021), argued that the test's conditions are hard to meet and that passing it would not settle the question.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 16,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 38,
+            "byteEnd": 53
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "argues",
+      "claim": "A boxed-in AI that passes would give sufficient, though not necessary, evidence that it is conscious."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "argues",
+      "claim": "Yes: experience can be probed from outside if the system cannot have learned to talk about it from us."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-turing-test",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/susan-schneider"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-2017-is-anyone-home-a-way-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-2019-artificial-you-ai-and-the-future"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

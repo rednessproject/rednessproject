@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hearing Words and Seeing Colours: An Experimental Investigation of a Case of Synaesthesia",
+  "year": 1987,
+  "venue": "Perception",
+  "doi": "10.1068/p160761",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon Baron-Cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria A. Wyke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Binnie"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

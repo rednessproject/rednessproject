@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predicting the immediate and subsequent effects of commercials on product valuation using EEG and deep learning",
+  "year": 2026,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "doi": "10.64898/2026.09.22.751523",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/inbal-gur-arie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Andrew Atad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Hakim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dino J. Levy"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

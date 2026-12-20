@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Richard Swinburne",
+  "identifiers": {
+    "orcid": "0000-0001-9898-6135",
+    "wikidata": "Q712709",
+    "openalex": "A5000997487",
+    "wikipedia": "https://en.wikipedia.org/wiki/Richard_Swinburne"
+  },
+  "external": {
+    "description": "British philosopher of religion",
+    "institution": "University of Oxford",
+    "website": "http://users.ox.ac.uk/~orie0087"
+  },
+  "metrics": {
+    "works": 574,
+    "citations": 6967,
+    "hIndex": 33,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibptpps3uwwq4yla62gqld2f6xnjmpmmp6di4xqqpsj5ne27e4sgu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22506
+    },
+    "author": "Andrzej Zet",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Richard_Swinburne.jpeg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1965-existence-of-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1998-providence-and-the-problem-of-evil",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1994-christian-god",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1989-responsibility-and-atonement",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-2001-epistemic-justification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1993-coherence-of-theism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1970-concept-of-miracle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-1997-evolution-of-the-soul"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

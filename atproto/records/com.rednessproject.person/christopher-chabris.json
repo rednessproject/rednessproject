@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher Chabris",
+  "title": "Psychologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Chabris"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

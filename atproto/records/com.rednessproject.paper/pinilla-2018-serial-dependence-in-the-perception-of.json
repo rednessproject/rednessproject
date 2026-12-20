@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Serial dependence in the perception of visual variance",
+  "year": 2018,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/18.7.4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marta Suárez‐Pinilla"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warrick-roseboom"
+    }
+  ],
+  "citedByCount": 108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

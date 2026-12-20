@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are you living in a computer simulation?",
+  "year": 2003,
+  "venue": "The Philosophical Quarterly",
+  "url": "https://simulation-argument.com/simulation.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shifts in Selective Visual Attention: Towards the Underlying Neural Circuitry",
+  "year": 1987,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-009-3833-5_5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimon Ullman"
+    }
+  ],
+  "citedByCount": 2638,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

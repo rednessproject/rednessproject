@@ -1,0 +1,103 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.project",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A research project, collaboration or initiative. Record key is the project's slug. Members are membership records that link here.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "createdAt"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 300 },
+          "fullName": { "type": "string", "maxLength": 1000 },
+          "url": { "type": "string", "format": "uri" },
+          "description": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText"
+          },
+          "funding": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "Funders and grant references as stated by the source. Funders with a record are linked by facets."
+          },
+          "program": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText",
+            "description": "Funding program or umbrella initiative."
+          },
+          "grants": {
+            "type": "array",
+            "items": { "type": "ref", "ref": "#grant" }
+          },
+          "start": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#partialDate"
+          },
+          "end": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#partialDate"
+          },
+          "status": {
+            "type": "string",
+            "maxLength": 200,
+            "knownValues": ["active", "completed", "unknown"]
+          },
+          "statusNote": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#richText"
+          },
+          "theories": {
+            "type": "array",
+            "description": "Theories the project tests or is built around.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.theory record."
+            }
+          },
+          "timeline": {
+            "type": "array",
+            "items": {
+              "type": "ref",
+              "ref": "com.rednessproject.defs#timelineEvent"
+            }
+          },
+          "papers": {
+            "type": "array",
+            "description": "Papers the project produced.",
+            "items": {
+              "type": "string",
+              "format": "at-uri",
+              "description": "A com.rednessproject.paper record."
+            }
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    },
+    "grant": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Grant number as the funder writes it, e.g. TWCF0389."
+        },
+        "doi": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "DOI without the https://doi.org/ prefix."
+        },
+        "amountUsd": { "type": "integer", "minimum": 0 },
+        "start": {
+          "type": "ref",
+          "ref": "com.rednessproject.defs#partialDate"
+        },
+        "end": { "type": "ref", "ref": "com.rednessproject.defs#partialDate" }
+      }
+    }
+  }
+}

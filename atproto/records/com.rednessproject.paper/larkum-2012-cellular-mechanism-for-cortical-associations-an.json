@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A cellular mechanism for cortical associations: an organizing principle for the cerebral cortex",
+  "year": 2012,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/j.tins.2012.11.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    }
+  ],
+  "citedByCount": 851,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

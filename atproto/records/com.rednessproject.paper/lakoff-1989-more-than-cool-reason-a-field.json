@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "More than Cool Reason: A Field Guide to Poetic Metaphor",
+  "year": 1989,
+  "venue": "University of Chicago Press eBooks",
+  "doi": "10.7208/chicago/9780226470986.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Turner"
+    }
+  ],
+  "citedByCount": 4953,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

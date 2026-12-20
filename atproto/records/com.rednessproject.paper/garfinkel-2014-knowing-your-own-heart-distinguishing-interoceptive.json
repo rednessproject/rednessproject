@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness",
+  "year": 2014,
+  "venue": "Biological Psychology",
+  "doi": "10.1016/j.biopsycho.2014.11.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah N. Garfinkel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-barrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keisuke Suzuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley"
+    }
+  ],
+  "citedByCount": 2011,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

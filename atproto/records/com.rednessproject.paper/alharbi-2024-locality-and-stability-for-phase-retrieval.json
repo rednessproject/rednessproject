@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Locality and stability for phase retrieval",
+  "year": 2024,
+  "venue": "Sampling Theory Signal Processing and Data Analysis",
+  "doi": "10.1007/s43670-024-00084-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wedad R. Alharbi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Salah H. Alshabhi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorsa Ghoreishi"
+    }
+  ],
+  "citedByCount": 23,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

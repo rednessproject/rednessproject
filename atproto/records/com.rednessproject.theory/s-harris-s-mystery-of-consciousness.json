@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mystery of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Harris presents consciousness as a mystery rather than offering a theory. It is the one thing that shows itself directly, yet there is no evidence of it in the physical world, and even a perfect map of the brain would not reveal what experience feels like. He dismisses emergence as a pseudo-explanation that restates a miracle without making it understandable.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2011-mystery-of-consciousness-part-i-october"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/s-harris-s-mystery-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

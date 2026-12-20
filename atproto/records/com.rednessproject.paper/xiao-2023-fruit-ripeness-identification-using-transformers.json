@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fruit ripeness identification using transformers",
+  "year": 2023,
+  "venue": "Applied Intelligence",
+  "doi": "10.1007/s10489-023-04799-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bingjie Xiao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Qi Yan"
+    }
+  ],
+  "citedByCount": 69,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

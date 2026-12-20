@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A new metric based on extended spatial frequency and its application to DWT based fusion algorithms",
+  "year": 2005,
+  "venue": "Information Fusion",
+  "doi": "10.1016/j.inffus.2005.04.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yufeng Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward A. Essock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce C. Hansen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-haun"
+    }
+  ],
+  "citedByCount": 296,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

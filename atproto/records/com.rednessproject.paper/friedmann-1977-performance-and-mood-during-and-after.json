@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Performance and Mood During and After Gradual Sleep Reduction",
+  "year": 1977,
+  "venue": "Psychophysiology",
+  "doi": "10.1111/j.1469-8986.1977.tb01169.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joyce K. Friedmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Huntley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Mullaney"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Naitoh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laverne C. Johnson"
+    }
+  ],
+  "citedByCount": 133,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

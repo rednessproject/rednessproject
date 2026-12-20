@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wrongdoing and the Moral Emotions",
+  "year": 2021,
+  "doi": "10.1093/oso/9780192846006.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

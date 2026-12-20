@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Cultural Neuroscience Approach to the Biosocial Nature of the Human Brain",
+  "year": 2012,
+  "venue": "Annual Review of Psychology",
+  "doi": "10.1146/annurev-psych-071112-054629",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shihui Han"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kai Thorsten Vogeley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruce E. Wexler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shinobu Kitayama"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael E. W. Varnum"
+    }
+  ],
+  "citedByCount": 483,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

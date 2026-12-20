@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Combining Minds: A Defence of the Possibility of Experiential Combination",
+  "year": 2015,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "openalex": "W2556503385",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/luke-roelofs"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

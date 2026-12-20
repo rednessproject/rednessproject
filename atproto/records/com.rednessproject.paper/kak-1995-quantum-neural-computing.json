@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Neural Computing",
+  "year": 1995,
+  "venue": "Advances in imaging and electron physics",
+  "doi": "10.1016/s1076-5670(08)70147-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "citedByCount": 252,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

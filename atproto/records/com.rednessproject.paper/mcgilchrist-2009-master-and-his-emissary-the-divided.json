@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Master and His Emissary: the Divided Brain and the Making of the Western World",
+  "year": 2009,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

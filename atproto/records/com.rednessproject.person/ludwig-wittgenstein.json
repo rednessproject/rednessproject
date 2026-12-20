@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ludwig Wittgenstein",
+  "lifespan": "1889–1951",
+  "title": "Philosopher",
+  "institution": "University of Cambridge",
+  "bio": {
+    "text": "His private-language remarks question whether inner sensations can fix public meaning."
+  },
+  "identifiers": {
+    "wikidata": "Q9391",
+    "openalex": "A5031459087",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein"
+  },
+  "external": {
+    "description": "Austrian philosopher and logician (1889–1951)",
+    "institution": "Yale University",
+    "website": "http://www.wittgen-cam.ac.uk"
+  },
+  "metrics": {
+    "works": 487,
+    "citations": 15652,
+    "hIndex": 53,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigjdy7ytzdyx6bywwcu35zf74yae4jukpzgabjvwikee3nlcp2nzy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 46205
+    },
+    "author": "Moritz Nähr",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1953-philosophical-investigations"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1969-on-certainty",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1965-i-a-lecture-on-ethics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1966-lectures-and-conversations-on-aesthetics-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1961-notebooks-1914-1916",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1958-philosophical-investigations-philosophische-untersuchungen",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1989-tractatus-logico-philosophicus-tagebucher-1914-1916",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ambrose-1954-philosophical-investigations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wittgenstein-1953-philosophische-untersuchungen-philosophical-investigations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

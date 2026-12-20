@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Electronic Supplementary Materials for the 6-Dimensional Visual Hallucination Questionnaire (6D-VHQ) from Measuring the contents of hallucinations from psychedelics and stroboscopic light: the six-dimensional visual hallucination questionnaire",
+  "year": 2026,
+  "venue": "Figshare",
+  "doi": "10.6084/m9.figshare.33058577",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/trevor-hewitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

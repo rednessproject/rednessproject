@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The WU-Minn Human Connectome Project: An overview",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.05.041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David C. Van Essen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen M. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deanna M. Barch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy E.J. Behrens"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kǎmil Uǧurbil"
+    }
+  ],
+  "citedByCount": 6519,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

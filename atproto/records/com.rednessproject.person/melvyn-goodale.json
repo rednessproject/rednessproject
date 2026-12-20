@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Melvyn Goodale",
+  "institution": "Western University",
+  "identifiers": {
+    "orcid": "0000-0001-6748-0561",
+    "wikidata": "Q6814124",
+    "wikipedia": "https://en.wikipedia.org/wiki/Melvyn_A._Goodale"
+  },
+  "external": {
+    "description": "Canadian neuroscientist",
+    "website": "https://scholars.latrobe.edu.au/mgoodale"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreib5cuh6fgw2woda3fgzy55tjliiff3onpt2lcppvaozuuu74wv27q"
+      },
+      "mimeType": "image/jpeg",
+      "size": 96558
+    },
+    "author": "Alan thistle",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Photo_of_Melvyn_Goodale_taken_in_2008.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

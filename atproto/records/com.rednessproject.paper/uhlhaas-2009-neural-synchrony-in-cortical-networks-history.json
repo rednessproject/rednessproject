@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural synchrony in cortical networks: history, concept and current status",
+  "year": 2009,
+  "venue": "Frontiers in Integrative Neuroscience",
+  "doi": "10.3389/neuro.07.017.2009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter J. Uhlhaas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gordon Pipa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruss Lima"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Neuenschwander"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Danko Nikolić"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 858,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

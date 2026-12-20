@@ -1,0 +1,258 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Explanatory Argument",
+  "kind": "argument",
+  "origin": {
+    "text": "David Chalmers, 1995, 2003; developed from Joseph Levine's explanatory gap (1983)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 56
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a physical account of the brain can explain consciousness, and whether materialism survives if it cannot."
+  },
+  "scenario": {
+    "text": "David Chalmers (2003) states it in three steps. (1) Physical accounts explain at most structure and function. (2) Explaining structure and function does not suffice to explain consciousness. (3) So no physical account can explain consciousness. The first premise holds because physics describes the world in terms of structure and dynamics. The second holds because, once every function of the brain is explained, it still makes sense to ask why performing those functions is accompanied by experience. Chalmers adds that what cannot be physically explained is not physical. The argument turns The Explanatory Gap, which Joseph Levine (1983) treated as a gap in our understanding only, into an argument about what exists.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 503,
+          "byteEnd": 511
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 594,
+          "byteEnd": 613
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-gap"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 621,
+          "byteEnd": 634
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-levine"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Consciousness cannot be reductively explained in physical terms. Since materialism requires every truth to be explicable from the physical truths, materialism is false."
+  },
+  "responses": [
+    {
+      "text": "Type-A materialism (Daniel Dennett 1991, 1996): denies premise 2. Once the functions are explained nothing is left over, and the sense of a further question is an intuition to be explained away, as the vitalists' question about life was.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 34
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Illusionism (Keith Frankish 2016): phenomenal consciousness is an introspective illusion, so the task is to explain why we judge that there is something beyond function. Chalmers (2018) calls explaining those judgments the meta-problem of consciousness, a task every view has to take on.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 13,
+            "byteEnd": 27
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 170,
+            "byteEnd": 178
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 223,
+            "byteEnd": 252
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-meta-problem-of-consciousness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Type-B materialism (Brian Loar 1990; Ned Block and Robert Stalnaker 1999): accepts that consciousness cannot be derived a priori from the physical truths but denies that reductive explanation requires this. Water is H2O is not known a priori either, and identities need no further explanation.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 37,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Reply to type-B (David Chalmers and Frank Jackson 2001): the water case does involve an a priori derivation once the macroscopic physical truths are included, so a psychophysical identity would be the one primitive, unexplained exception.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 36,
+            "byteEnd": 49
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Type-C materialism (Patricia Churchland 1996; Daniel Stoljar 2006): the gap reflects present ignorance and will close with future science or with physical truths we do not yet grasp. Chalmers (2003) replies that any future physics would still describe structure and dynamics, so premise 1 would still apply.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/patricia-churchland"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 46,
+            "byteEnd": 60
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 183,
+            "byteEnd": 191
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: physical descriptions explain only structure and function, and explaining those leaves consciousness unexplained."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2003-consciousness-and-its-place-in-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-facing-up-to-the-problem-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1983-materialism-and-qualia-the-explanatory-gap",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-1999-conceptual-analysis-dualism-and-the-explanatory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2001-conceptual-analysis-and-reductive-explanation"
+  ],
+  "createdAt": "2026-12-20T00:00:00.000Z"
+}

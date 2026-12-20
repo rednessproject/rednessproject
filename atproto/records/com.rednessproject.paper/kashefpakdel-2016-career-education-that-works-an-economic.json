@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Career education that works: an economic analysis using the British Cohort Study",
+  "year": 2016,
+  "venue": "Journal of Education and Work",
+  "doi": "10.1080/13639080.2016.1177636",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elnaz Kashefpakdel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+    }
+  ],
+  "citedByCount": 107,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

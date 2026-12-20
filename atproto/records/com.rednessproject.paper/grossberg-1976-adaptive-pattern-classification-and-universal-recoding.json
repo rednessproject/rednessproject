@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Adaptive pattern classification and universal recoding: I. Parallel development and coding of neural feature detectors",
+  "year": 1976,
+  "venue": "Biological Cybernetics",
+  "doi": "10.1007/bf00344744",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 2081,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

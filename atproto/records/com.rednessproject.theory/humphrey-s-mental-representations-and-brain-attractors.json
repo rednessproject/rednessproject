@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mental Representations and Brain Attractors",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "Nicholas Humphrey uses an evolutionary framework that combines mental representations with attractor states in the brain to give a materialist account of phenomenal consciousness. Experience is the brain's interpretation of sensory input rather than raw neural activity. He regards consciousness as a late evolutionary development, present only in animals that needed a strong sense of self, and not widespread.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2022-seeing-and-somethingness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2023-invention-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/humphrey-2023-sentience-the-invention-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/humphrey-s-mental-representations-and-brain-attractors"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Conscious Mental Field",
+  "kind": "theory",
+  "abbreviation": "CMF",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Benjamin Libet proposed that consciousness is a unified, brain-generated but nonphysical field that cannot be reduced to the neural activity producing it and may act back on neural processes. This runs against the common reading of his readiness-potential experiments as showing that unconscious brain activity precedes and drives intention. Libet himself called subjective experience nonphysical and introduced the field partly to keep both the unity of experience and real mental causation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 342,
+          "byteEnd": 347
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/libets-conscious-mental-field"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

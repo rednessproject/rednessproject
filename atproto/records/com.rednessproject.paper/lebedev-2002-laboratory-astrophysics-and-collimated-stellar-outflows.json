@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Laboratory Astrophysics and Collimated Stellar Outflows: The Production of Radiatively Cooled Hypersonic Plasma Jets",
+  "year": 2002,
+  "venue": "The Astrophysical Journal",
+  "doi": "10.1086/324183",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. V. Lebedev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. P. Chittenden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. N. Beg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. N. Bland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Ciardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Ampleford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 219,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Data Poisoning Attacks Against Federated Learning Systems",
+  "year": 2020,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/978-3-030-58951-6_24",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vale Tolpegin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stacey Truex"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mehmet Emre Gürsoy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    }
+  ],
+  "citedByCount": 1378,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

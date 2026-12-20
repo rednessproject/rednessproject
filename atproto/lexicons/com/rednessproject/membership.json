@@ -1,0 +1,66 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.membership",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "One person's role in an organization or project. A person with several roles in the same body has several records. Kept as its own record, like a follow, so either side can publish it. Record key is <subject slug>.<person slug>, with a numeric suffix for further roles.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["member", "subject", "createdAt"],
+        "properties": {
+          "member": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "A com.rednessproject.person record."
+          },
+          "subject": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "A com.rednessproject.organization or com.rednessproject.project record."
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Order in the subject's roster, as the source lists it."
+          },
+          "role": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Role as the source states it, e.g. PI (project lead)."
+          },
+          "section": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Section of the roster, e.g. Leadership or Alumni."
+          },
+          "institution": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "The person's institution while in this role."
+          },
+          "joined": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#partialDate"
+          },
+          "left": {
+            "type": "ref",
+            "ref": "com.rednessproject.defs#partialDate"
+          },
+          "former": {
+            "type": "boolean",
+            "description": "The person no longer holds the role. Set with or without a known left date."
+          },
+          "source": {
+            "type": "string",
+            "format": "uri",
+            "description": "Page the role was found on."
+          },
+          "note": { "type": "ref", "ref": "com.rednessproject.defs#richText" },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    }
+  }
+}

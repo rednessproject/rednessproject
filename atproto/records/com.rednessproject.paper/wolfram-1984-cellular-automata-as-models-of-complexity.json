@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cellular automata as models of complexity",
+  "year": 1984,
+  "venue": "Nature",
+  "doi": "10.1038/311419a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "citedByCount": 1800,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

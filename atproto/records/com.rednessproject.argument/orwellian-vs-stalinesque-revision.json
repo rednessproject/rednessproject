@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Orwellian vs. Stalinesque Revision",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Daniel Dennett, 1991",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether apparent experiences are constructed before awareness or retrospectively modified in memory."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "There may be no fact as to whether content was experienced first or rewritten in memory afterwards."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1991-consciousness-explained"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

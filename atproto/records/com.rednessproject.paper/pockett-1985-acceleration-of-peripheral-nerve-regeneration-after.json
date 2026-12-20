@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Acceleration of peripheral nerve regeneration after crush injury in rat",
+  "year": 1985,
+  "venue": "Neuroscience Letters",
+  "doi": "10.1016/0304-3940(85)90203-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-pockett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R.M. Gavin"
+    }
+  ],
+  "citedByCount": 123,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

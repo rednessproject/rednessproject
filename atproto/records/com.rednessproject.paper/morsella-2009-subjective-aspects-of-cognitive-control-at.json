@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Subjective aspects of cognitive control at different stages of processing",
+  "year": 2009,
+  "venue": "Attention Perception & Psychophysics",
+  "doi": "10.3758/app.71.8.1807",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L. E. Wilson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher C. Berger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mikaela Honhongva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam H. Gazzaley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John A. Bargh"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

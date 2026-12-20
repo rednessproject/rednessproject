@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Neo-Russellian Ignorance Hypothesis : a hybrid account of phenomenal consciousness",
+  "year": 2013,
+  "venue": "University of Warwick",
+  "doi": "10.82444/warw.33726622",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-mcclelland"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

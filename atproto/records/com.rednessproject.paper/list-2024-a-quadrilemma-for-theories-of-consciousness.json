@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A quadrilemma for theories of consciousness",
+  "year": 2024,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1093/pq/pqae053",
+  "openalex": "W4399303266",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

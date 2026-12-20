@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neurobiologicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "Brian McLaughlin holds that each type of experience is identical to some type of neurobiological state, an identity discovered empirically but necessary if true. He accepts an explanatory gap in knowledge but denies a gap in reality, arguing that tight neural-phenomenal correlations justify identity as the best explanation and that conceivability arguments reflect the recognitional nature of phenomenal concepts. Consciousness on this view depends on its biological substrate, not just functional organisation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 334,
+          "byteEnd": 358
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mclaughlins-neurobiologicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

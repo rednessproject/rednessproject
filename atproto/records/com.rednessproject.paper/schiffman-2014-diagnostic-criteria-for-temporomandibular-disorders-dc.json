@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications: Recommendations of the International RDC/TMD Consortium Network* and Orofacial Pain Special Interest Group†",
+  "year": 2014,
+  "venue": "Journal of Oral & Facial Pain and Headache",
+  "doi": "10.11607/jop.1151",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric L. Schiffman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard K. Ohrbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edmond L. Truelove"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John O. Look"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary Anderson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Paul Goulet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5840,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

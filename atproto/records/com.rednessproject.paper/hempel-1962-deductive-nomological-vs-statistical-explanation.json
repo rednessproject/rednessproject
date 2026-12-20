@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deductive-Nomological vs. Statistical Explanation",
+  "year": 1962,
+  "venue": "University of Minnesota Digital Conservancy (University of Minnesota)",
+  "openalex": "W2192087435",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Hempel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Marxwell"
+    }
+  ],
+  "citedByCount": 199,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

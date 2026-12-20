@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conflict monitoring and cognitive control.",
+  "year": 2001,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.108.3.624",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd Samuel Braver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deanna M. Barch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cameron S. Carter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan D. Cohen"
+    }
+  ],
+  "citedByCount": 8442,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

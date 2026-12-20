@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The plurality of consciousness",
+  "year": 2004,
+  "url": "https://soar.suny.edu/bitstream/handle/20.500.12648/3208/phil_ex/vol32/iss1/2/fulltext%20(1).pdf?sequence=1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

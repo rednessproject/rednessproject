@@ -1,0 +1,71 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "NYU Center for Mind, Brain, and Consciousness",
+  "kind": "institute",
+  "institution": "New York University",
+  "institutionRor": [
+    "0190ak572"
+  ],
+  "location": "New York, NY, USA",
+  "url": "https://wp.nyu.edu/consciousness/",
+  "description": {
+    "text": "The NYU Center for Mind, Brain, and Consciousness is devoted to foundational issues in the mind-brain sciences, drawing on philosophy, psychology, neuroscience, linguistics and computer science. It hosts postdoctoral fellows and visitors, runs a series of public debates between leading researchers (for example on unconscious perception, predictive coding and the prefrontal cortex), and organizes conferences and workshops. It organized the 26th meeting of the Association for the Scientific Study of Consciousness in June 2023.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 463,
+          "byteEnd": 516
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2023-06",
+      "description": {
+        "text": "Center organizes the 26th meeting of the Association for the Scientific Study of Consciousness (ASSC 26).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 41,
+              "byteEnd": 94
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 96,
+              "byteEnd": 100
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/assc"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://wp.nyu.edu/consciousness/"
+    },
+    {
+      "date": "2027-05-20",
+      "description": {
+        "text": "Scheduled host of the 2nd Biennial Meeting of the Society for Philosophy & Neuroscience (20-22 May 2027)."
+      },
+      "source": "https://wp.nyu.edu/consciousness/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

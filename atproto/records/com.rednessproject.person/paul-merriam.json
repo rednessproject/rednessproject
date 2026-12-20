@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paul Merriam",
+  "identifiers": {
+    "orcid": "0000-0001-9217-980X",
+    "openalex": "A5004813930"
+  },
+  "metrics": {
+    "works": 122,
+    "citations": 48,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2022-theory-of-the-big-bang-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2022-presentist-fragmentalism-and-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2006-physical-laws-must-be-invariant-over",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2021-fragmental-presentism-and-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2025-resolving-paradoxes-through-presentist-fragmentalism-eight",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2024-why-there-is-something-rather-than",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2022-calculus-of-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merriam-2022-knowledge-arguments-for-time"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

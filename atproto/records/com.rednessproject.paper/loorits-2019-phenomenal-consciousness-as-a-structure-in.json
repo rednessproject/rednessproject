@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenal Consciousness as a Structure in Our Brains. Dissertation, Department of Philosophy, History and Art Studies",
+  "year": 2019,
+  "url": "https://helda.helsinki.fi/server/api/core/bitstreams/7d37bd98-4b75-4314-86f6-f2d79f2885de/content",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristjan-loorits"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

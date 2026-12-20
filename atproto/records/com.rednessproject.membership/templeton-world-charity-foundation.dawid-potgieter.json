@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation",
+  "position": 1,
+  "role": "Senior Program Officer, responsible for ARC (2019); later Director of Programs in Discovery Science (described as former in 2025)",
+  "source": "https://www.metascience2019.org/invited-speakers/dawid-potgieter/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

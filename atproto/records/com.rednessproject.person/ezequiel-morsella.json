@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ezequiel Morsella",
+  "identifiers": {
+    "orcid": "0000-0002-8649-5520",
+    "wikidata": "Q59690547",
+    "openalex": "A5038639400"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of California, San Francisco",
+    "website": "http://online.sfsu.edu/morsella/people.html"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 3945,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bargh-2008-unconscious-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morsella-2005-function-of-phenomenal-states-supramodular-interaction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morsella-2004-role-of-gestures-in-spatial-working",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morsella-2002-evidence-for-a-cascade-model-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krauss-2002-inferring-speakers-physical-attributes-from-their",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morsella-2015-homing-in-on-consciousness-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/merrick-2014-olfactory-system-as-the-gateway-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morsella-2009-subjective-aspects-of-cognitive-control-at"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

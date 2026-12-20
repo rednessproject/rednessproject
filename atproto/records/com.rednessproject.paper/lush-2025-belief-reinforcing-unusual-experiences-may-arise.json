@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Belief-reinforcing unusual experiences may arise from phenomenological control",
+  "year": 2025,
+  "venue": "PsyArXiv preprint",
+  "url": "https://www.arc-ethos.org/s/Belief-reinforcing-unusual-experiences-may-arise-from-phenomenological-control.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-lush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. B. Scott"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Lovell"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

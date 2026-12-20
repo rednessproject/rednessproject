@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiplexed Echo Planar Imaging for Sub-Second Whole Brain FMRI and Fast Diffusion Imaging",
+  "year": 2010,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0015710",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David A. Feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steen Moeller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen M. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward J. Auerbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sudhir Ramanna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matt F. Glasser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1362,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

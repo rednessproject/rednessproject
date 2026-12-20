@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence accumulation in the pre-supplementary motor area and insula drives confidence and changes of mind",
+  "year": 2025,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-025-61744-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorian Goueytes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-stockart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexis Robin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucien Gyger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Rouy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Hoffmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

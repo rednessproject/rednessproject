@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gappiness and the Case for Liberalism about Phenomenal Properties",
+  "year": 2016,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1093/pq/pqv128",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tom-mcclelland"
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pattern of performance and ability attribution: An unexpected primacy effect.",
+  "year": 1968,
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/h0026818",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward Ellsworth Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leslie Rock"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly G. Shaver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George R. Goethals"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    }
+  ],
+  "citedByCount": 304,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

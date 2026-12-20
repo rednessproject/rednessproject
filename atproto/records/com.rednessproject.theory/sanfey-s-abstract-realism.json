@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Abstract Realism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "John Sanfey's Abstract Realism claims consciousness has a definable physical function. His Temporal Uncertainty Principle describes it as integrating two conflicting temporal perspectives, one extended over time and one simultaneous, a problem he compares to reconciling quantum and classical mathematics. Consciousness evolved so that temporally extended information can act at single instants without computational paralysis; it cannot be observed directly but has effects like strong emergence without new physics.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-sanfey"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-sanfey"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sanfey-s-abstract-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

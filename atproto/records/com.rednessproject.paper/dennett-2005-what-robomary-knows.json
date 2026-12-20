@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What RoboMary Knows",
+  "year": 2005,
+  "venue": "Sweet Dreams: Philosophical Obstacles to a Science of Consciousness (MIT Press)",
+  "doi": "10.7551/mitpress/6576.003.0007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

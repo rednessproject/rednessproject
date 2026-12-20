@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Roundabout Controls Axon Crossing of the CNS Midline and Defines a Novel Subfamily of Evolutionarily Conserved Guidance Receptors",
+  "year": 1998,
+  "venue": "Cell",
+  "doi": "10.1016/s0092-8674(00)80915-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Kidd"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katja Brose"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Doty Fetter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Tessier‐Lavigne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Corey S. Goodman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1016,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

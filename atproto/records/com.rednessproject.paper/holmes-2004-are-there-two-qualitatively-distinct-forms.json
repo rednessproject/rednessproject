@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are there two qualitatively distinct forms of dissociation? A review and some clinical implications",
+  "year": 2004,
+  "venue": "Clinical Psychology Review",
+  "doi": "10.1016/j.cpr.2004.08.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily Alexandra Holmes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard James Brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pasco R. M. Fearon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elaine Catherine Margaret Hunter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Frasquilho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 781,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

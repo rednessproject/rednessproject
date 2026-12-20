@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Physics within Nondual Consciousness",
+  "year": 2001,
+  "venue": "Philosophy East and West",
+  "doi": "10.1353/pew.2001.0056",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amit-goswami"
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

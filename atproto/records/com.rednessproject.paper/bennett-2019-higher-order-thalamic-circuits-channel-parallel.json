@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Higher-Order Thalamic Circuits Channel Parallel Streams of Visual Information in Mice",
+  "year": 2019,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2019.02.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/corbett-bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/samuel-gale"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marina Garrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melissa L. Newton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward M. Callaway"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gabe J. Murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 184,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

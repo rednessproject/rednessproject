@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spatial maps in piriform cortex during olfactory navigation",
+  "year": 2021,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-021-04242-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cindy Poo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gautam Agarwal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-bonacchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachary F. Mainen"
+    }
+  ],
+  "citedByCount": 162,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

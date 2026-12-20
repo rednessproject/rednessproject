@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Only the Whole Is Conscious",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Chopra describes consciousness as what makes experience, perception and cognition possible, and treats it as the non-physical source of everything. Matter, energy, space and time are shaped out of one all-encompassing consciousness. Individual beings are not conscious in their own right; they take part in consciousness only as parts of the conscious whole.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/deepak-chopra"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/deepak-chopra"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chopra-2023-why-does-consciousness-leave-so-many"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/chopra-s-only-the-whole-is-conscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

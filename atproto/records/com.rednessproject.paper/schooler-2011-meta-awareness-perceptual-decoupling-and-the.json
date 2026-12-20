@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Meta-awareness, perceptual decoupling and the wandering mind",
+  "year": 2011,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2011.05.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Smallwood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kalina Christoff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Todd C. Handy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erik D. Reichle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Sayette"
+    }
+  ],
+  "citedByCount": 1193,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Theory of Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Schlitz treats consciousness as an interface that ties inner subjective experience, what it feels like to be someone, to outer observable behavior and events. She suggests the boundary between inner and outer is fluid, which may let minds draw on shared, possibly non-local fields of information, and offers this as a possible explanation for psi and transpersonal experiences.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marilyn-schlitz"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marilyn-schlitz"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schlitz-s-theory-of-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Experience-dependent changes in cerebral activation during human REM sleep",
+  "year": 2000,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/77744",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Maquet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Laureys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Peigneux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonia Fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christophe Petiau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christophe L. M. Phillips"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 875,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

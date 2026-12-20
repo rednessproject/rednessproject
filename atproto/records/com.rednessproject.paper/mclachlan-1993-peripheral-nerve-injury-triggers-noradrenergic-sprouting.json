@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Peripheral nerve injury triggers noradrenergic sprouting within dorsal root ganglia",
+  "year": 1993,
+  "venue": "Nature",
+  "doi": "10.1038/363543a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elspeth M. McLachlan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wilfrid Jänig"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marshall-devor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Michaelis"
+    }
+  ],
+  "citedByCount": 816,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

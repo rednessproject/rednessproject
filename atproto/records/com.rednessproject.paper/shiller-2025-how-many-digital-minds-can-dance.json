@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How many digital minds can dance on the streaming multiprocessors of a GPU cluster?",
+  "year": 2025,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-025-05310-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derek-shiller"
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Giving Up on Consciousness as the Ghost in the Machine",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Halligan, David Oakley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

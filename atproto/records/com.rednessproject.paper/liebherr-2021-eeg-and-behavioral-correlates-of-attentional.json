@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments",
+  "year": 2021,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-021-01772-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Magnus Liebherr"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Phillip M. Alday"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Wade Coussens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valeria Bellan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caitlin A. Howlett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

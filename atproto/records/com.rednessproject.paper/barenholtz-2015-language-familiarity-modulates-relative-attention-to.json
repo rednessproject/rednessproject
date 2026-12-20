@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Language familiarity modulates relative attention to the eyes and mouth of a talker",
+  "year": 2015,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2015.11.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lauren Mavica"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Lewkowicz"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

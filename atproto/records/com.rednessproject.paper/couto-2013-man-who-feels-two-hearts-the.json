@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The man who feels two hearts: the different pathways of interoception",
+  "year": 2013,
+  "venue": "Social Cognitive and Affective Neuroscience",
+  "doi": "10.1093/scan/nst108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Blas Couto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alejo Salles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucas Sedeño"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margarita A. Peradejordi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pablo Barttfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrés Canales‐Johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 115,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

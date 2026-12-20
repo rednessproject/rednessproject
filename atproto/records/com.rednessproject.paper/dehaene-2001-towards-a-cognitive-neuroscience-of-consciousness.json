@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a cognitive neuroscience of consciousness: basic evidence and a workspace framework",
+  "year": 2001,
+  "venue": "Cognition",
+  "doi": "10.1016/s0010-0277(00)00123-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "L Naccache"
+    }
+  ],
+  "citedByCount": 3081,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Butterfly Dream",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Zhuangzi, c. 4th century BCE",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/zhuangzi"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether one can distinguish between competing experienced identities and realities."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/zhuangzi"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

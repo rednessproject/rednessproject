@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Statistical Learning of Distractor Suppression Downregulates Prestimulus Neural Excitability in Early Visual Cortex",
+  "year": 2023,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1703-22.2022",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/oscar-ferrante"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Zhigalov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clayton Hickey"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ole-jensen"
+    }
+  ],
+  "citedByCount": 82,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

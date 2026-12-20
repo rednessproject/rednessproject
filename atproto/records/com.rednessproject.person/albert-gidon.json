@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Albert Gidon",
+  "title": "Neuroscientist",
+  "institution": "Humboldt University of Berlin",
+  "bio": {
+    "text": "Lead author of the brain-activity replay thought experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-1610-0201",
+    "wikidata": "Q92380349",
+    "openalex": "A5013964408"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0003-1610-0201)",
+    "institution": "Humboldt-Universität zu Berlin"
+  },
+  "metrics": {
+    "works": 29,
+    "citations": 3393,
+    "hIndex": 13,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/markram-2015-reconstruction-and-simulation-of-neocortical-microcircuitry",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2020-dendritic-action-potentials-and-computation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/druckmann-2007-novel-multiple-objective-optimization-framework-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2012-principles-governing-the-operation-of-synaptic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2022-guide-to-dendritic-spikes-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ilan-2013-role-of-dendritic-inhibition-in-shaping",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/munn-2023-thalamocortical-substrate-for-integrated-information-via",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-2023-biological-complexity-facilitates-tuning-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

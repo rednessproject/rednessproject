@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hylomorphism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "William Jaworski argues that the hard problem of consciousness arises only if hylomorphism is false. Hylomorphism treats structure as a basic principle that makes individuals the kinds of things they are and gives them their powers. Consciousness is a structured activity, and mental states depend on how physical parts are organized and coordinated, not on the parts alone.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-jaworski"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-jaworski"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2016-structure-and-the-metaphysics-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2020-hylomorphism-and-the-construct-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/jaworski-s-hylomorphism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

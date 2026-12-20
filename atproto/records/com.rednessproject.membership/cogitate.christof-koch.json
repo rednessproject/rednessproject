@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 7,
+  "role": "theory leader (IIT proponent)",
+  "section": "Theory leaders",
+  "institution": "Allen Institute (MindScope Program); Tiny Blue Dot Foundation",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Listed in General Assembly on team page; named an IIT proponent in Nature author contributions",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 50,
+          "byteEnd": 53
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

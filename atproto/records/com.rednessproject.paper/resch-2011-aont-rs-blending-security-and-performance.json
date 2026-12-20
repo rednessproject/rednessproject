@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AONT-RS: blending security and performance in dispersed storage systems",
+  "year": 2011,
+  "venue": "File and Storage Technologies",
+  "openalex": "W1482576848",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-resch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James S. Plank"
+    }
+  ],
+  "citedByCount": 174,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

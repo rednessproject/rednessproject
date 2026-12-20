@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond the Brain: Birth, Death, and Transcendence in Psychotherapy",
+  "year": 1985,
+  "openalex": "W396047198",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stanislav Grof"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erlendur Haraldsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Grosso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Fenwick"
+    }
+  ],
+  "citedByCount": 465,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

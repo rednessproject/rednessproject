@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Spatially Distributed Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Arnold Zuboff, 1981",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the components of a conscious system must occupy a contiguous region of space."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/spatial-transformation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/arnold-zuboff"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zuboff-1981-story-of-a-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Triple-Aspect Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Alfredo Pereira Jr. describes brain activity as having three inseparable aspects of one substance: physiological, mental-unconscious and mental-conscious. Consciousness co-emerges from these, with neurons, astrocytes and electromagnetic processes interacting to produce feelings that shape thought and behaviour. Adding a distinct mental-unconscious aspect is meant to bridge physical processes and conscious awareness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfredo-pereira-jr"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jr-2014-triple-aspect-monism-physiological-mental-unconscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jr-2018-triple-aspect-monism-and-nagarjunas-approach"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pereira-s-three-aspect-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

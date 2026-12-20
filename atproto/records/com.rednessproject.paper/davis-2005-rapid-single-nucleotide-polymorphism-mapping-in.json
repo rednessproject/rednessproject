@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rapid single nucleotide polymorphism mapping in C. elegans",
+  "year": 2005,
+  "venue": "BMC Genomics",
+  "doi": "10.1186/1471-2164-6-118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Wayne Davis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marc Hammarlund"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tracey Harrach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Hullett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erik M. Jørgensen"
+    }
+  ],
+  "citedByCount": 363,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

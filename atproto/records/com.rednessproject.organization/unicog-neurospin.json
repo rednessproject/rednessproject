@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Cognitive Neuroimaging Unit (UNICOG), NeuroSpin",
+  "kind": "institute",
+  "institution": "INSERM-CEA, Université Paris-Saclay",
+  "identifiers": {
+    "ror": "056wdpc91"
+  },
+  "institutionRor": [
+    "02vjkv261",
+    "00jjx8s55",
+    "03xjwb503"
+  ],
+  "location": "Gif-sur-Yvette, France",
+  "description": {
+    "text": "Stanislas Dehaene's unit, representing the GNWT side.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 43,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

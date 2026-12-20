@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-rohaut",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/picnic-lab-paris-brain-institute",
+  "position": 5,
+  "role": "PI",
+  "source": "https://parisbraininstitute.org/paris-brain-institute-research-teams/picnic-neuropsychology-and-functional-neuroimaging",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

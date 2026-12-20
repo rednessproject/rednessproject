@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dysfunction in the Neural Circuitry of Emotion Regulation--A Possible Prelude to Violence",
+  "year": 2000,
+  "venue": "Science",
+  "doi": "10.1126/science.289.5479.591",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Katherine M. Putnam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine L. Larson"
+    }
+  ],
+  "citedByCount": 2299,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

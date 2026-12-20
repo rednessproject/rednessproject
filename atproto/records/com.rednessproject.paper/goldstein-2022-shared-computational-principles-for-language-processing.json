@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shared computational principles for language processing in humans and deep language models",
+  "year": 2022,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-022-01026-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ariel Goldstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zaid Zada"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eliav Buchnik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariano Schain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amy Rose Price"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bobbi Aubrey"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 707,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

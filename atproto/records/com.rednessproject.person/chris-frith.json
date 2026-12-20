@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Chris Frith",
+  "account": "did:plc:gqldbwawtauyk2vsrhiwlyfd",
+  "social": {
+    "bluesky": "cdfrith.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8665-0690",
+    "wikidata": "Q1077217",
+    "openalex": "A5023888505",
+    "googleScholar": "0YEXoMMAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chris_Frith"
+  },
+  "external": {
+    "description": "British psychologist, neuroscientist",
+    "institution": "University of London",
+    "website": "https://sites.google.com/site/chrisdfrith/Home"
+  },
+  "metrics": {
+    "works": 1071,
+    "citations": 197024,
+    "hIndex": 218,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiahyw6ndmvkuwn4bn2cd4kbuwix6pd5rcrwsjdz2fskp4tebgroi4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33742
+    },
+    "author": "Cfrith",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:CHRIS1_BW.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-1994-statistical-parametric-maps-in-functional-imaging",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/singer-2004-empathy-for-pain-involves-the-affective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/amodio-2006-meeting-of-minds-the-medial-frontal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/friston-1995-spatial-registration-and-normalization-of-images",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maguire-2000-navigation-related-structural-change-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frith-2003-development-and-neurophysiology-of-mentalizing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2003-functional-imaging-of-theory-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/paulesu-1993-neural-correlates-of-the-verbal-component"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

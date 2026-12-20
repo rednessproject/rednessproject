@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Kahana",
+  "institution": "University of Pennsylvania",
+  "identifiers": {
+    "orcid": "0000-0001-8122-9525",
+    "wikidata": "Q62092098",
+    "openalex": "A5000983569",
+    "googleScholar": "i1KamSEAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "American psychology professor",
+    "institution": "University of Pennsylvania"
+  },
+  "metrics": {
+    "works": 404,
+    "citations": 34058,
+    "hIndex": 90,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekstrom-2003-cellular-networks-underlying-human-spatial-navigation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/howard-2002-distributed-representation-of-temporal-context",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manning-2009-broadband-shifts-in-local-field-potential",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/raghavachari-2001-gating-of-human-theta-oscillations-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/howard-2003-gamma-oscillations-correlate-with-working-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sederberg-2003-theta-and-gamma-oscillations-during-encoding",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/polyn-2009-context-maintenance-and-retrieval-model-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kahana-1999-human-theta-oscillations-exhibit-task-dependence"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

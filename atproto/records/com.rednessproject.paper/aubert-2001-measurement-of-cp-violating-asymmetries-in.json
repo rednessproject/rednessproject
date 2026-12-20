@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measurement of CP -Violating Asymmetries in B0 Decays to CP Eigenstates",
+  "year": 2001,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.86.2515",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Aubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Boutigny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Isabelle De Bonis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-M. Gaillard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Jérémie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Y. Karyotakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 272,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

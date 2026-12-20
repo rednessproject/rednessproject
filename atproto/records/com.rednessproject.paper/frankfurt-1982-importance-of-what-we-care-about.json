@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The importance of what we care about",
+  "year": 1982,
+  "venue": "Synthese",
+  "doi": "10.1007/bf00484902",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+    }
+  ],
+  "citedByCount": 508,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Biyu He Lab",
+  "kind": "lab",
+  "institution": "New York University Grossman School of Medicine",
+  "institutionRor": [
+    "0190ak572"
+  ],
+  "location": "New York, USA",
+  "url": "https://med.nyu.edu/faculty/biyu-j-he",
+  "description": {
+    "text": "Biyu Jade He's lab using multimodal human brain imaging and computation to study perceptual processing; leads FOHO and its FOHO-HO branch.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 110,
+          "byteEnd": 114
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 123,
+          "byteEnd": 127
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

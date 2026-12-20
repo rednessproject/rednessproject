@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jonathan Schooler",
+  "social": {
+    "x": "JonathanSchool6",
+    "evidence": {
+      "note": "https://x.com/JonathanSchool6 (bio: Psych professor at UCSB who studies and enjoys minds)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4929-3372",
+    "wikidata": "Q117839231",
+    "openalex": "A5000454013"
+  },
+  "external": {
+    "description": "psychologist, graduated from University of Washington with a Graduate Degree in Psychology",
+    "institution": "University of California, Santa Barbara"
+  },
+  "metrics": {
+    "works": 403,
+    "citations": 40463,
+    "hIndex": 87,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smallwood-2006-restless-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smallwood-2014-science-of-mind-wandering-empirically-navigating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/christoff-2009-experience-sampling-during-fmri-reveals-default",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilson-1991-thinking-too-much-introspection-can-reduce",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mrazek-2013-mindfulness-training-improves-working-memory-capacity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baird-2012-inspired-by-distraction-mind-wandering-facilitates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-2011-meta-awareness-perceptual-decoupling-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-1990-verbal-overshadowing-of-visual-memories-some"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

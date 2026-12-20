@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Holographic Duality and the Physics of Consciousness",
+  "year": 2022,
+  "venue": "Frontiers in Systems Neuroscience",
+  "doi": "10.3389/fnsys.2022.685699",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uziel-awret"
+    }
+  ],
+  "citedByCount": 11,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

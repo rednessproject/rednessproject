@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phaneroscopic Semiotics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Peirce studied whatever appears to the mind through three basic categories: Firstness, or qualitative feeling; Secondness, or brute reaction; and Thirdness, or mediation, habit and meaning. Phenomenal consciousness belongs to Firstness, a simple quality hidden from introspection. He rejected introspection and intuition, tied experience to sign processes, and placed it in an idealist cosmos where matter is worn-out mind; he is now often read as an independent forerunner of phenomenology.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/charles-sanders-peirce"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-sanders-peirce"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/peirce-s-phaneroscopic-semiotics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

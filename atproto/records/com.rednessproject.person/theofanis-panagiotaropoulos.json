@@ -1,0 +1,74 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Theofanis Panagiotaropoulos",
+  "aliases": [
+    "Theofanis I. Panagiotaropoulos"
+  ],
+  "title": "Experiment Lead (PI)",
+  "institution": "National and Kapodistrian University of Athens",
+  "bio": {
+    "text": "Primate neurophysiologist; listed at NeuroSpin on the ARC project page and at the National and Kapodistrian University of Athens on the team page and 2026 protocol. Experiment lead in Primates & Mice.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 54,
+          "byteEnd": 57
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 184,
+          "byteEnd": 199
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:chevyajiuo2dp3kdciicfgs7",
+  "social": {
+    "bluesky": "fanispa.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/fanispa.bsky.social (bio: consciousness and cognition; posts on PFC and consciousness theory testing)",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4621-1183",
+    "wikidata": "Q59647352",
+    "openalex": "A5065576142",
+    "googleScholar": "p8mNtlEAAAAJ",
+    "googleScholarSource": "web search (high confidence): Assistant Professor of Cognitive Neuroscience, National and Kapodistrian University of Athens; consciousness, prefrontal cortex; COGITATE Nature 2025 paper"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-4621-1183",
+    "institution": "National and Kapodistrian University of Athens"
+  },
+  "metrics": {
+    "works": 103,
+    "citations": 2278,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/panagiotaropoulos-2012-neuronal-discharges-and-gamma-oscillations-explicitly",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kapoor-2022-decoding-internally-generated-transitions-of-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schmid-2009-visually-driven-activation-in-macaque-areas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/savvaki-2008-impairment-of-learning-and-memory-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stamatakis-2008-effect-of-neonatal-handling-on-adult"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

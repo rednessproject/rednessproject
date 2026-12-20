@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Possibilianism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Eagleman calls himself a possibilian, urging openness on the large questions about existence and consciousness. He rejects firm atheism, theism and passive agnosticism alike, and holds that both materialist and non-materialist explanations should stay on the table until evidence settles the matter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-eagleman"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/david-what-is-consciousness-david-eaglemanhttps-eaglemancom"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/eagleman-s-possibilianism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

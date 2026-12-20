@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dragan Okanovic",
+  "title": "Researcher and software engineer",
+  "website": "https://abstractalgo.com/",
+  "bio": {
+    "text": "Researcher and software engineer working on hyper-collaboration software, with an interest in computation, complexity, qualia and consciousness."
+  },
+  "social": {
+    "x": "abstractalgo",
+    "bluesky": "abstractalgo.bsky.social",
+    "evidence": {
+      "note": "https://abstractalgo.com/ links twitter.com/abstractalgo",
+      "confidence": "high"
+    },
+    "useXAvatar": true
+  },
+  "identifiers": {
+    "orcid": "0000-0003-3675-9820",
+    "googleScholar": "5ECYas4AAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

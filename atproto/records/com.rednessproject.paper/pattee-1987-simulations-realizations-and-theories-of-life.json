@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Simulations, Realizations, and Theories of Life.",
+  "year": 1987,
+  "doi": "10.13140/2.1.1871.8723",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 129,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

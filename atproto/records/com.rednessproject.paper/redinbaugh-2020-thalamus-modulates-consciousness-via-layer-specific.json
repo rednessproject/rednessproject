@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Thalamus Modulates Consciousness via Layer-Specific Control of Cortex",
+  "year": 2020,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2020.01.005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michelle J. Redinbaugh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica M. Phillips"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niranjan A. Kambi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sounak Mohanta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Andryk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gaven L. Dooley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 428,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

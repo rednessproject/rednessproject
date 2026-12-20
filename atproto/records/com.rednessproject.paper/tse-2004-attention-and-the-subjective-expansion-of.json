@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention and the subjective expansion of time",
+  "year": 2004,
+  "venue": "Perception & Psychophysics",
+  "doi": "10.3758/bf03196844",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Ulric Tse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M Intriligator"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josée Rivest"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    }
+  ],
+  "citedByCount": 638,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

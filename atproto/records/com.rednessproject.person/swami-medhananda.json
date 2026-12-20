@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Swami Medhananda",
+  "identifiers": {
+    "orcid": "0000-0002-8395-8446",
+    "openalex": "A5112888608"
+  },
+  "external": {
+    "institution": "University of Southern California"
+  },
+  "metrics": {
+    "works": 37,
+    "citations": 271,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2022-swami-vivekanandas-vedantic-cosmopolitanism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2022-playful-self-involution-of-divine-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2020-was-swami-vivekananda-a-hindu-supremacist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2022-from-good-to-god-swami-vivekanandas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2021-great-adventure-of-the-soul-sri",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2021-why-sri-aurobindos-hermeneutics-still-matters",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/medhananda-2025-karma-and-rebirth-in-hinduism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bruntrup-2019-panentheism-and-panpsychism-philosophy-of-religion"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Unconscious Higher-Order Thought",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "David Rosenthal, 1986",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an unconscious representation of a mental state can make that state conscious."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-rosenthal"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-1986-two-concepts-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

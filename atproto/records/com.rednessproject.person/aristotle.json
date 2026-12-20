@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aristotle",
+  "identifiers": {
+    "wikidata": "Q868",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aristotle"
+  },
+  "external": {
+    "description": "Greek philosopher"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiaik3bg2xbopa7xd473g4rtmpekzxyiibgsdhkqz5s3mylffvt4yu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 41058
+    },
+    "author": "After Lysippos",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

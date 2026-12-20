@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jan Brascamp",
+  "title": "Associate Professor of Cognition and Cognitive Neuroscience",
+  "institution": "Michigan State University",
+  "website": "https://psychology.msu.edu/directory/brascamp-jan.html",
+  "bio": {
+    "text": "Studies how sensation becomes conscious visual perception using psychophysics, fMRI, modelling and TMS. Co-leads the FOHO-HO branch.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 117,
+          "byteEnd": 121
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7955-5479",
+    "openalex": "A5030822363",
+    "googleScholar": "S3_eQdwAAAAJ",
+    "googleScholarSource": "web search (high confidence): Michigan State University; binocular rivalry, bistable perception, visual attention"
+  },
+  "external": {
+    "institution": "Michigan State University"
+  },
+  "metrics": {
+    "works": 132,
+    "citations": 3604,
+    "hIndex": 28,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frey-2024-novel-semi-automatic-procedure-for-generating"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brascamp-2006-time-course-of-binocular-rivalry-reveals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/knapen-2011-role-of-frontal-and-parietal-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pearson-2008-sensory-memory-for-ambiguous-vision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brascamp-2015-laws-of-binocular-rivalry-50-years",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/knapen-2016-cognitive-and-ocular-factors-jointly-determine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2014-on-the-use-of-continuous-flash",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brascamp-2017-multistable-perception-and-the-role-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brascamp-2015-negligible-fronto-parietal-bold-activity-accompanying"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Frankfurt Cases",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Harry Frankfurt, 1969",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether genuine agency requires the ability to act otherwise."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "argues",
+      "claim": "Moral responsibility does not require the ability to do otherwise."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankfurt-1969-alternate-possibilities-and-moral-responsibility"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

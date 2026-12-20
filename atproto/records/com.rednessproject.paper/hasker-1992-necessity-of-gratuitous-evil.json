@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Necessity of Gratuitous Evil",
+  "year": 1992,
+  "venue": "Faith and Philosophy",
+  "doi": "10.5840/faithphil1992911",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-hasker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "The Society of Christian Philosophers"
+    }
+  ],
+  "citedByCount": 91,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

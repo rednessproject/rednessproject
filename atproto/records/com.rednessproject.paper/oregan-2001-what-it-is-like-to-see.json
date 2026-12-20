@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What it is like to see: A sensorimotor theory of perceptual experience",
+  "year": 2001,
+  "venue": "Synthese",
+  "doi": "10.1023/a:1012699224677",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Kevin O'Regan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "citedByCount": 331,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

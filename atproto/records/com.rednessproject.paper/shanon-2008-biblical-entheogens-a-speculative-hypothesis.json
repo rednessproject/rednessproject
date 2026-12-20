@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Biblical Entheogens: a Speculative Hypothesis",
+  "year": 2008,
+  "venue": "Time and Mind",
+  "doi": "10.2752/175169608783489116",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+    }
+  ],
+  "citedByCount": 58,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

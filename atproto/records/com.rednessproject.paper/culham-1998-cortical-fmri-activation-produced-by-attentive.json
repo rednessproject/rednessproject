@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical fMRI Activation Produced by Attentive Tracking of Moving Targets",
+  "year": 1998,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.1998.80.5.2657",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jody C. Culham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephan A. Brandt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nancy Kanwisher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anders Martin Dale"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger B. H. Tootell"
+    }
+  ],
+  "citedByCount": 586,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

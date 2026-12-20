@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mahendra Samarawickrama",
+  "social": {
+    "x": "MindCausationAI"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-9224-6432",
+    "openalex": "A5017555248"
+  },
+  "external": {
+    "institution": "Boston University",
+    "website": "https://sciprofiles.com/profile/samarawickrama"
+  },
+  "metrics": {
+    "works": 41,
+    "citations": 156,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2022-ai-governance-and-ethics-framework-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alsolbi-2023-conceptual-design-of-an-ai-enabled",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2009-fpga-based-compact-and-flexible-architecture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2023-unifying-matter-energy-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2024-mathematical-modeling-of-consciousness-for-unifying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2010-hls-approach-in-designing-fpga-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alsolbi-2022-analyzing-donors-behaviors-in-nonprofit-organizations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/samarawickrama-2024-conscious-model-of-particle-physics-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Semantical Analysis of Modal Logic I Normal Modal Propositional Calculi",
+  "year": 1963,
+  "venue": "Mathematical logic quarterly",
+  "doi": "10.1002/malq.19630090502",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+    }
+  ],
+  "citedByCount": 1717,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

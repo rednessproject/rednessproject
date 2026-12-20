@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Describing one’s subjective experience in the second person: An interview method for the science of consciousness",
+  "year": 2006,
+  "venue": "Phenomenology and the Cognitive Sciences",
+  "doi": "10.1007/s11097-006-9022-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    }
+  ],
+  "citedByCount": 1123,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

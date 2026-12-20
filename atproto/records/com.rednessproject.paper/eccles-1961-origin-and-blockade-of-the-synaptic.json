@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Origin and blockade of the synaptic responses of curarized sympathetic ganglia",
+  "year": 1961,
+  "venue": "The Journal of Physiology",
+  "doi": "10.1113/jphysiol.1961.sp006738",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosamond M. Eccles"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    }
+  ],
+  "citedByCount": 446,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

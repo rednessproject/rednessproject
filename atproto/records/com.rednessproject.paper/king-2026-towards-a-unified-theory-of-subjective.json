@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a unified theory of subjective consciousness and the natural universe",
+  "year": 2026,
+  "doi": "10.56280/1766264419",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. King"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

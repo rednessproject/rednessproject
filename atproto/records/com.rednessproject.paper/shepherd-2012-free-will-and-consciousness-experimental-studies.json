@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Free will and consciousness: Experimental studies",
+  "year": 2012,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2012.03.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joshua-shepherd"
+    }
+  ],
+  "citedByCount": 137,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "RESPIRATORY AND VASCULAR RESPONSES IN MONKEYS FROM TEMPORAL POLE, INSULA, ORBITAL SURFACE AND CINGULATE GYRUS: A PRELIMINARY REPORT",
+  "year": 1949,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.1949.12.5.347",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Birger R. Kaada"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph A. Epstein"
+    }
+  ],
+  "citedByCount": 313,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

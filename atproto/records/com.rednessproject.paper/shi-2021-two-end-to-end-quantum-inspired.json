@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Two End-to-End Quantum-Inspired Deep Neural Networks for Text Classification",
+  "year": 2021,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "doi": "10.1109/tkde.2021.3130598",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinjing Shi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhenhuan Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Lai"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronghua Shi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yanyan Feng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 75,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

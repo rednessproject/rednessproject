@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rony Hirschhorn",
+  "title": "Former PhD student, Mudrik Lab",
+  "institution": "Tel Aviv University",
+  "bio": {
+    "text": "Mudrik lab alumna who co-authored work on the ecological validity of studying conscious versus unconscious processes."
+  },
+  "identifiers": {
+    "orcid": "0000-0001-7710-5159",
+    "openalex": "A5076308164"
+  },
+  "external": {
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 46,
+    "citations": 757,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirschhorn-2021-windows-of-integration-hypothesis-revisited",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mudrik-2024-taking-consciousness-for-real-increasing-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/korisky-2018-real-life-continuous-flash-suppression-cfs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lepauvre-2024-standardized-framework-to-test-event-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirschhorn-2024-using-virtual-reality-to-induce-multi"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

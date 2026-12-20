@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Homeostatic Feelings and Emergence of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Antonio Damasio roots consciousness in feelings about the body's internal state in organisms with nervous systems. Interoceptive signals produce \"homeostatic feelings\" that tell the brain how the body is faring and help regulate it. These feelings are conscious by nature and form the biological basis of subjectivity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/antonio-damasio"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-1999-feeling-of-what-happens-body-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-2021-feeling-knowing-making-minds-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/damasio-2021-preface-to-the-special-issue-sentience"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/damasio-s-homeostatic-feelings-and-emergence-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

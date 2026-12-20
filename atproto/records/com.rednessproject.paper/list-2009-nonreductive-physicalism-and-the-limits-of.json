@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nonreductive Physicalism and the Limits of the Exclusion Principle",
+  "year": 2009,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.5840/jphil2009106936",
+  "openalex": "W2059679522",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Menzies"
+    }
+  ],
+  "citedByCount": 384,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

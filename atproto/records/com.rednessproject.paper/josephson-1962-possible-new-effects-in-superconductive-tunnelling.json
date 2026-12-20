@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Possible new effects in superconductive tunnelling",
+  "year": 1962,
+  "venue": "Physics Letters",
+  "doi": "10.1016/0031-9163(62)91369-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "citedByCount": 5998,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

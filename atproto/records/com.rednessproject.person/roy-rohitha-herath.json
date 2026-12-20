@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Roy (Rohitha) Herath",
+  "identifiers": {
+    "orcid": "0009-0006-3361-3446",
+    "openalex": "A5126942206"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 1,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-state-space-selection-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-untriggered-state-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-sentience-factor-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-mind-as-dynamical-template-selection-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-mind-dependent-axiomatic-model-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-hard-problem-revisited-how-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/herath-2026-machine-consciousness-redefined-real-time-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

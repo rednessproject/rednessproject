@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rodolfo Gambini",
+  "identifiers": {
+    "orcid": "0000-0002-2988-9902",
+    "wikidata": "Q1281950",
+    "openalex": "A5081882135",
+    "googleScholar": "s5bfRPcAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rodolfo_Gambini"
+  },
+  "external": {
+    "description": "physicist, professor, writer",
+    "institution": "Universidad de la República de Uruguay"
+  },
+  "metrics": {
+    "works": 286,
+    "citations": 6925,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreib7newk4vdcp2inn2s7dsc3krd6j53nmbxbbhedaozsw3mlgfwtci"
+      },
+      "mimeType": "image/jpeg",
+      "size": 61519
+    },
+    "author": "Pullin",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rodolfo_Gambini.gif"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-1999-nonstandard-optics-from-quantum-space-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-1996-loops-knots-gauge-theories-and-quantum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-2011-first-course-in-loop-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-2013-loop-quantization-of-the-schwarzschild-black",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-2008-black-holes-in-loop-quantum-gravity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-2014-quantum-black-holes-in-loop-quantum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-2009-conditional-probabilities-with-dirac-observables-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gambini-1986-gauge-dynamics-in-the-c-representation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

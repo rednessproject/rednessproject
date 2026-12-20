@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Francois Stockart",
+  "institution": "Univ. Grenoble Alpes, CNRS, LPNC",
+  "account": "did:plc:h2jhueuls3u2x77xapgbflic",
+  "social": {
+    "bluesky": "francoisstock.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6945-0638",
+    "openalex": "A5037932154"
+  },
+  "external": {
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 20,
+    "citations": 344,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2021-bifurcation-in-brain-dynamics-reveals-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2025-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2025-cortical-evidence-accumulation-for-visual-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goueytes-2025-evidence-accumulation-in-the-pre-supplementary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2024-studying-unconscious-processing-contention-and-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stockart-2026-neural-correlates-of-perceptual-consciousness-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/msheik-2022-ubiquitousness-and-functional-roles-of-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,154 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Teletransportation Paradox",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Derek Parfit, 1984",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If your body is destroyed and reconstructed elsewhere, do you survive?"
+  },
+  "scenario": {
+    "text": "Derek Parfit (1984) imagines entering a teletransporter on Earth. A scanner records the exact state of every cell in your body and destroys it, and the information is sent by radio to Mars, where a replicator builds an exact copy from new matter. The person who wakes up on Mars has your memories, character and plans, and believes they are you.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Parfit argued that this is about as good as ordinary survival: what matters is psychological continuity and connectedness, however caused, not the continued existence of the same body or a further fact about identity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Bodily continuity intuitions (Bernard Williams, 'The Self and the Future', 1970): when described from the first-person perspective of the person about to be destroyed, such cases make it seem that we would die, which counts against psychological criteria.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-williams"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 53,
+            "byteEnd": 72
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-self-and-the-future"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Animalism (Eric Olson, The Human Animal, 1997): you are a human animal, and the animal is destroyed in the scanner, so you do not survive, however similar the replica is.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 11,
+            "byteEnd": 21
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-olson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Closest continuer theory (Robert Nozick, Philosophical Explanations, 1981): if the replica is your only close continuer, it is you; whether it is depends on whether there are competitors, as in the branch-line case.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 26,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 194,
+            "byteEnd": 214
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-branch-line-case"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "argues",
+      "claim": "What matters is psychological continuity, not whether the same body or matter survives."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/duplication"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parfit-1984-reasons-and-persons"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

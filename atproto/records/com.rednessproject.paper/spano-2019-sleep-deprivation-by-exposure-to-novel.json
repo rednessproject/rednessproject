@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep Deprivation by Exposure to Novel Objects Increases Synapse Density and Axon–Spine Interface in the Hippocampal CA1 Region of Adolescent Mice",
+  "year": 2019,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0380-19.2019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanna Maria Spano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sebastian Weyn Banningh"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luisa de Vivo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michele Bellesi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sophia S Loschky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 111,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

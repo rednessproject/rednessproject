@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuroanatomy Through Clinical Cases",
+  "year": 2002,
+  "openalex": "W1515523742",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    }
+  ],
+  "citedByCount": 427,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

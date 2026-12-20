@@ -1,0 +1,223 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "ConTraSt",
+  "fullName": "Consciousness Theories Studies (ConTraSt) database",
+  "url": "https://contrastdb.tau.ac.il/",
+  "description": {
+    "text": "ConTraSt is an open-access database and interactive website that classifies empirical experiments interpreted in light of neuroscientific theories of consciousness. Each experiment is coded for its methods (paradigm, technique, task, measure) and for which theory it supports or challenges, so users can query trends and plot how methodological choices relate to theoretical conclusions. The original analysis of 412 experiments found that the theory a study supports can be predicted from its methods alone, and that most studies interpret results post hoc rather than testing theory predictions a priori. The database was created by Itay Yaron in Liad Mudrik's lab at Tel Aviv University and has since been expanded into a community hub where authors can upload and vet papers, governed by a steering committee. As of December 2026 the site reports 518 approved experiments.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 635,
+          "byteEnd": 645
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 649,
+          "byteEnd": 660
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF0389, TWCF0599 for the original paper; TWCF0608 for the community hub); National Science Foundation (BCS-1829470) acknowledged on the 2022 paper",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2021",
+  "status": "active",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing"
+  ],
+  "timeline": [
+    {
+      "date": "2021-06",
+      "description": {
+        "text": "Preprint posted on bioRxiv (doi 10.1101/2021.06.10.447863)."
+      },
+      "source": "https://www.biorxiv.org/content/10.1101/2021.06.10.447863v1"
+    },
+    {
+      "date": "2022-02-21",
+      "description": {
+        "text": "Paper published online in Nature Human Behaviour, introducing the database (412 experiments, four theories: GNW, IIT, HOT, RPT) and the public website ContrastDB.tau.ac.il.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 113,
+              "byteEnd": 116
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 123,
+              "byteEnd": 126
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1038/s41562-021-01284-5"
+    },
+    {
+      "date": "2022-04",
+      "description": {
+        "text": "Paper appears in print, Nature Human Behaviour vol. 6, issue 4, pp. 593-604."
+      },
+      "source": "https://europepmc.org/article/MED/35190711"
+    },
+    {
+      "date": "2022-09",
+      "description": {
+        "text": "Founding board of the ConTraSt hub met and decided on modes of governance (scope, website operation, steering committee, measures of success)."
+      },
+      "source": "https://contrastdb.tau.ac.il/"
+    },
+    {
+      "date": "2022-12-01",
+      "description": {
+        "text": "Founding board approved the Modes of Governance."
+      },
+      "source": "https://contrastdb.tau.ac.il/"
+    },
+    {
+      "date": "2022-12-01",
+      "description": {
+        "text": "TWCF grant 0608 'Developing The Consciousness Theories Studies (ConTraSt) Community Hub' begins (USD 257,967, PI Liad Mudrik, runs to 2027-07-12).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 4
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 113,
+              "byteEnd": 124
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/0608"
+    },
+    {
+      "date": "2022-12",
+      "description": {
+        "text": "Source code repository for the rebuilt website (Mudrik-Lab/Contrast2) created on GitHub; site expanded to accept community uploads, with theory classes now GNW, IIT, HOT and first-order & predictive processing theories.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 48,
+              "byteEnd": 54
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 161,
+              "byteEnd": 164
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://github.com/Mudrik-Lab/Contrast2"
+    },
+    {
+      "date": "2025-01",
+      "description": {
+        "text": "Sister database UnconTrust (studies of unconscious processing) published in Scientific Data and linked from the ConTraSt site.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 16,
+              "byteEnd": 26
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1038/s41597-025-04465-3"
+    },
+    {
+      "date": "2026-12",
+      "description": {
+        "text": "Website reports 518 approved experiments (up from 412 in the 2022 paper)."
+      },
+      "source": "https://contrastdb.tau.ac.il/api/configuration/configuration/studies_form/"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yaron-2022-contrast-database-for-analysing-and-comparing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schreiber-2025-uncontrust-database-for-studies-of-unconscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

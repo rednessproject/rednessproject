@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "T3 SHOWS SYNERGISM WITH ISOPRENALINE IN ENDOTOXIN EXPOSED RAT ATRIA",
+  "year": 1997,
+  "venue": "Shock",
+  "doi": "10.1097/00024382-199703001-00367",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth L. Campbell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abbas Burhan Qadir"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/meghan-walsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Armour Forse"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

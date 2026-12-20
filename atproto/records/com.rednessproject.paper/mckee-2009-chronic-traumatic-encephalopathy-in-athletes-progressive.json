@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Chronic Traumatic Encephalopathy in Athletes: Progressive Tauopathy After Repetitive Head Injury",
+  "year": 2009,
+  "venue": "Journal of Neuropathology & Experimental Neurology",
+  "doi": "10.1097/nen.0b013e3181a9d503",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ann Carolyn McKee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert C. Cantu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Nowinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. Tessa Hedley‐Whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brandon E. Gavett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-e-budson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2587,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

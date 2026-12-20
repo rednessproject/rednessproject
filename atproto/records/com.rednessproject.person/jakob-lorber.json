@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jakob Lorber",
+  "identifiers": {
+    "wikidata": "Q78592",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jakob_Lorber"
+  },
+  "external": {
+    "description": "Austrian mystic (1800-1864)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicaq4aaxgqm7prcgrfuy3kucu5l55ckew3lqe7lea52e6sbht2rxe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28742
+    },
+    "author": "Neu Salems Verlag",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lorber1.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

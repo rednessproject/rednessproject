@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Mind's Past",
+  "year": 1998,
+  "venue": "University of California Press eBooks",
+  "doi": "10.1525/9780520925489",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    }
+  ],
+  "citedByCount": 747,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

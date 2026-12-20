@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phase of Energy Resonator Model",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Edwin Lewis and Ronald MacGregor model consciousness as a two-way flow of energy between a mental realm and the physical brain, treating mental and physical as phases of energy in the way gas and liquid are phases of matter. Brain activity produces mental states, which act back on the brain through a proposed \"dispositional energy\", and they suggest a generic resonator as a possible physical realisation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/edwin-lewis"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edwin-lewis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-macgregor"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macgregor-2010-natural-science-approach-to-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lewis-and-macgregor-s-phase-of-energy-resonator-model"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

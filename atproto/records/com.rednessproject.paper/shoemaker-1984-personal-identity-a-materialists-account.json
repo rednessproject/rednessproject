@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Personal Identity: A Materialist's Account",
+  "year": 1984,
+  "venue": "Personal Identity (Sydney Shoemaker and Richard Swinburne), Blackwell",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hard Incompatibilism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Robert Sapolsky is a hard incompatibilist: he holds that determinism is true and that free will does not exist, since biological organisms governed by physical law cannot contain a self that escapes biology. Brain activity precedes conscious intention, so choices are stories told afterward, and consciousness is a side effect of brain processes rather than a driver of action.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-2023-determined-a-science-of-life-without",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-2023-from-stanford-to-medspire-an-exclusive"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sapolsky-s-hard-incompatibilism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

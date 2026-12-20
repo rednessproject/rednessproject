@@ -1,0 +1,67 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "NUMEROUS",
+  "fullName": "NeUronal MEchanisms foR consciOUS perception",
+  "url": "https://cordis.europa.eu/project/id/101052963",
+  "description": {
+    "text": "NUMEROUS is an ERC Advanced Grant to Pieter Roelfsema at the Royal Netherlands Academy of Arts and Sciences (Netherlands Institute for Neuroscience) on the neuronal mechanisms that decide whether visual stimuli are consciously perceived or remain subliminal. It builds on the lab's finding that weak simple stimuli are reported once they evoke minimal frontal activity linked to working-memory storage, while complex stimuli need sustained interaction between visual cortex and associative regions related to scene segmentation and attention. The project asks how conscious perception relates to attention and working memory.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 37,
+          "byteEnd": 53
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "European Research Council (grant 101052963; EU contribution EUR 2,500,000)"
+  },
+  "program": {
+    "text": "ERC Advanced Grant (ERC-2021-ADG)"
+  },
+  "start": "2023-01-01",
+  "end": "2027-12-31",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "2023-01-01",
+      "description": {
+        "text": "Grant starts (runs to 31 December 2027)."
+      },
+      "source": "https://cordis.europa.eu/project/id/101052963"
+    },
+    {
+      "date": "2024-03-05",
+      "description": {
+        "text": "Grant acknowledged on the multi-author Neuron review 'An integrative, multiscale view on neural theories of consciousness'.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 54,
+              "byteEnd": 121
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/storm-2024-integrative-multiscale-view-on-neural-theories"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1016/j.neuron.2024.02.004"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pr-2023-solving-the-binding-problem-assemblies-form",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/storm-2024-integrative-multiscale-view-on-neural-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

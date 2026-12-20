@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mindfulness Training Improves Working Memory Capacity and GRE Performance While Reducing Mind Wandering",
+  "year": 2013,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797612459659",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael D. Mrazek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael S. Franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dawa T. Phillips"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "citedByCount": 1434,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

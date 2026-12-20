@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Direct Perception Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Direct Perception Theory holds that the information needed for perception lies outside the observer, so objects are perceived from the properties of the distal stimulus without inference, memory or constructed representations. Ned Block discusses it among non-mainstream views, on which the phenomenal character of an experience depends on the actual object perceived and not only on brain activity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 227,
+          "byteEnd": 236
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2023-border-between-seeing-and-thinking"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/direct-perception-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

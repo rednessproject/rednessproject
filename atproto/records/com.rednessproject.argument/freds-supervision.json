@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Fred's Supervision",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Frank Jackson, 1982",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "A person distinguishes two shades of red that everyone else experiences as identical. Can others understand what he experiences?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: physical knowledge of Fred's discrimination does not convey what his extra colour is like."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackson-1982-epiphenomenal-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

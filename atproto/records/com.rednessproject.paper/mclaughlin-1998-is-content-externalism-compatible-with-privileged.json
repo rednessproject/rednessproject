@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is Content-Externalism Compatible with Privileged Access?",
+  "year": 1998,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2998442",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "citedByCount": 160,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

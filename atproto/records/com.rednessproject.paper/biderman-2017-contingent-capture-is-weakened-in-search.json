@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contingent capture is weakened in search for multiple features from different dimensions.",
+  "year": 2017,
+  "venue": "Journal of Experimental Psychology Human Perception & Performance",
+  "doi": "10.1037/xhp0000422",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/natalie-biderman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alon Zivony"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dominique Lamy"
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

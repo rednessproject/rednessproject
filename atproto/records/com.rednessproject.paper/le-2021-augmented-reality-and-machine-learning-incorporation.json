@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Augmented Reality and Machine Learning Incorporation Using YOLOv3 and ARKit",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "doi": "10.3390/app11136006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Huy Le"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wei Qi Yan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hoa Hong Nguyen"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

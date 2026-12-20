@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of dendritic inhibition in shaping the plasticity of excitatory synapses",
+  "year": 2013,
+  "venue": "Frontiers in Neural Circuits",
+  "doi": "10.3389/fncir.2012.00118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lital Bar-Ilan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idan Segev"
+    }
+  ],
+  "citedByCount": 70,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

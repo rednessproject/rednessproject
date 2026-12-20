@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why I Am not an integrated information theorist (or, the unconscious expander)",
+  "year": 2014,
+  "venue": "Shtetl-Optimized (blog)",
+  "url": "https://scottaaronson.blog/?p=1799",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

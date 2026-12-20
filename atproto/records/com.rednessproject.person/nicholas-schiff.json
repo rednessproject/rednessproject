@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicholas Schiff",
+  "aliases": [
+    "Nicholas D. Schiff"
+  ],
+  "institution": "Weill Cornell Medical College",
+  "identifiers": {
+    "googleScholar": "8v-z95oAAAAJ",
+    "googleScholarSource": "web search (high confidence): Weill Cornell Medicine; disorders of consciousness, thalamic stimulation, anesthesia and coma"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

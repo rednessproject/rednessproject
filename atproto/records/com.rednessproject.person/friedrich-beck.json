@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Friedrich Beck",
+  "identifiers": {
+    "wikidata": "Q97747",
+    "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Beck"
+  },
+  "external": {
+    "description": "German physicist (1927–2008)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

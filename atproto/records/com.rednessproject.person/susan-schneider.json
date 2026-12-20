@@ -1,0 +1,49 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Susan Schneider",
+  "account": "did:plc:nnxtsqzpbaw26vl57fwzjmsr",
+  "social": {
+    "bluesky": "susanschneider.bsky.social",
+    "x": "DrSueSchneider",
+    "evidence": {
+      "note": "https://x.com/DrSueSchneider (bio: Director, Center for the Future of AI, Mind and Society/FAU); Bluesky https://bsky.app/profile/susanschneider.bsky.social is name-match only",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0009-0006-1366-1723",
+    "wikidata": "Q22095879",
+    "openalex": "A5125199478",
+    "wikipedia": "https://en.wikipedia.org/wiki/Susan_Schneider"
+  },
+  "external": {
+    "description": "American professor of philosophy and cognitive science",
+    "institution": "Florida Atlantic University",
+    "website": "https://schneiderwebsite.com/index.html#/"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 10,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieplddncx3otup6soipksxekbome57gtpfbdlxpzr66b6eoreokwi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26900
+    },
+    "author": "WikiUser5628",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:34266723-1886770384676793-8361192811432771584-o.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-2026-error-theory-of-llm-consciousness-there",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bailey-2026-when-wholes-resist-decomposition-a-spectral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schneider-quantum-darwinist-theory-of-consciousness-resonance"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

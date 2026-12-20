@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "LAWS, LANGUAGE and LIFE: Howard Pattee’s classic papers on the physics of symbols with contemporary commentary",
+  "year": 2012,
+  "venue": "Biosemiotics/Biosemiotics. Bookseries",
+  "doi": "10.1007/978-94-007-5161-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joanna Rączaszek‐Leonardi"
+    }
+  ],
+  "citedByCount": 115,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

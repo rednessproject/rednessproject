@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A review on IoT healthcare monitoring applications and a vision for transforming sensor data into real-time clinical feedback",
+  "year": 2017,
+  "venue": "International Conference on Computer Supported Cooperative Work in Design (CSCWD)",
+  "doi": "10.1109/cscwd.2017.8066704",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hoa Hong Nguyen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Farhaan Mirza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Asif Naeem"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/minh-nguyen"
+    }
+  ],
+  "citedByCount": 142,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

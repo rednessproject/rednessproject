@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain stimulation to left prefrontal cortex modulates attentional orienting to gaze cues",
+  "year": 2019,
+  "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rstb.2018.0430",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eva Wiese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Abdulaziz Abubshait"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bobby-azarian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eric J. Blumberg"
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Avicenna",
+  "aliases": [
+    "Ibn Sina"
+  ],
+  "lifespan": "c. 980–1037",
+  "title": "Philosopher and physician",
+  "bio": {
+    "text": "His floating man argues for self-awareness independent of the body and senses.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-floating-man"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q8011",
+    "wikipedia": "https://en.wikipedia.org/wiki/Avicenna"
+  },
+  "external": {
+    "description": "Persian polymath, physician and philosopher (c. 980–1037)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiaqmbecf75pr23ydedqma4btonoaa5tx2ltgah5df5hkly42ahpru"
+      },
+      "mimeType": "image/jpeg",
+      "size": 27159
+    },
+    "author": "Original work: Abolhassan Sadighi Depiction: User:Ehsan 1987",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pursina.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/avicenna-kitab-al-nafs-book-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

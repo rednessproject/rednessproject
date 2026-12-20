@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How we might be able to Understand the Brainhttps://web-archive.southampton.ac.uk/cogprints.org/5225/02/ICCS2004.paper.pdfGoogle Scholar",
+  "year": 2004,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

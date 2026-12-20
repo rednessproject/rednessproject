@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Campbell",
+  "identifiers": {
+    "wikidata": "Q6225008",
+    "openalex": "A5101586427",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Campbell_(philosopher)"
+  },
+  "external": {
+    "description": "Professor of Philosophy at the University of California in Berkeley, California",
+    "institution": "University College London"
+  },
+  "metrics": {
+    "works": 67,
+    "citations": 376,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifmg2bvbkeedkozd66eld5hy4dy6b73ay5jduvdbs6ydennnx2y3a"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24026
+    },
+    "author": "Ponderingpondpony",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jc_2017_for_profile.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pal-1997-application-of-rule-based-and-case",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reategui-1995-classification-system-for-credit-card-transactions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bazzan-1999-moral-sentiments-in-multi-agent-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abel-2005-knowledge-acquisition-and-interpretation-problem-solving",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goonatilake-1995-genetic-fuzzy-systems-for-financial-decision",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reategui-1995-using-a-neural-network-to-learn",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pal-1995-hybrid-system-for-decision-making-about",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/manela-1993-fitting-spline-functions-to-noisy-data"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

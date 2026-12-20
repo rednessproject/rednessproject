@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Fish",
+  "identifiers": {
+    "wikidata": "Q112484578",
+    "openalex": "A5023906809"
+  },
+  "external": {
+    "description": "professor in Philosophy (b. 1972)",
+    "institution": "Massey University"
+  },
+  "metrics": {
+    "works": 36,
+    "citations": 1274,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2009-perception-hallucination-and-illusion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2010-philosophy-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corazza-2002-who-is-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2008-disjunctivism-indistinguishability-and-the-nature-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2012-high-level-properties-and-visual-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2005-disjunctivism-and-non-disjunctivism-making-sense",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2012-perception-hallucination-and-illusion-reply-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2008-relationalism-and-the-problems-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

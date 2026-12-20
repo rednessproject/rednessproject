@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Belief in the paranormal: Probability judgements, illusory control, and the ‘chance baseline shift’",
+  "year": 1985,
+  "venue": "British Journal of Psychology",
+  "doi": "10.1111/j.2044-8295.1985.tb01969.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Trościanko"
+    }
+  ],
+  "citedByCount": 179,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

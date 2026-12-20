@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sam Harris",
+  "identifiers": {
+    "orcid": "0000-0001-6666-9485",
+    "wikidata": "Q296047",
+    "openalex": "A5078818236",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sam_Harris"
+  },
+  "external": {
+    "description": "American author, philosopher and neuroscientist (born 1967)",
+    "institution": "UK Dementia Research Institute",
+    "website": "https://www.samharris.org/"
+  },
+  "metrics": {
+    "works": 46,
+    "citations": 1020,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig7pmmcnmswxlgbqczsmrofbgimrsd7m7ighdlekicojbzwqey4eq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 26027
+    },
+    "author": "Cmichel67 (Christopher Michel)",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sam_Harris_2016_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2020-tipping-the-scales-peptide-dependent-dysregulation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rajani-2024-selective-suppression-of-oligodendrocyte-derived-amyloid",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haylett-2016-neurogenesis-of-p1-and-n1-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kennerley-2011-early-and-late-stimulus-evoked-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sharp-2015-comparison-of-stimulus-evoked-cerebral-hemodynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harris-2025-alzheimers-disease-patient-derived-high-molecular",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milioto-2024-polygr-and-polypr-knock-in-mice",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zheng-2010-dynamic-model-of-neurovascular-coupling-implications"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

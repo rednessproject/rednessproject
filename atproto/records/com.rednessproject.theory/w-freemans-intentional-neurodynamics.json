@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Intentional Neurodynamics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Walter Freeman described experience as a sequence of brief, globally coherent cortical states, like film frames, formed by phase transitions in interacting neural populations within a limbic-driven action-perception cycle. Meaning is built through learned, goal-directed engagement with the world. Awareness arrives late and acts as a large-scale order parameter that constrains neural activity, helping delay action while options are weighed, though the account does not explain why these dynamics are felt."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/walter-j-freeman-iii"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/w-freemans-intentional-neurodynamics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

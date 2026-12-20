@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE QUALION HYPOTHESES: Some New Proposals on the Physical and Supraphysical Bases of the Conscious Mind (Part 1)",
+  "year": 2016,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-arnold-mascari"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

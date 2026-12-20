@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Broad's critical essays in moral philosophy",
+  "year": 1971,
+  "venue": "DigitalGeorgetown (Georgetown University Library)",
+  "openalex": "W410384153",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David R. Cheney"
+    }
+  ],
+  "citedByCount": 108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

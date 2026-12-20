@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andy Clark",
+  "title": "Professor of Cognitive Philosophy",
+  "institution": "University of Sussex",
+  "bio": {
+    "text": "Proponent of the extended mind and predictive-processing accounts of cognition."
+  },
+  "identifiers": {
+    "orcid": "0000-0002-1233-8629",
+    "wikidata": "Q4760523",
+    "openalex": "A5088506012",
+    "googleScholar": "JLYTMxgAAAAJ",
+    "googleScholarSource": "web search (medium confidence): University of Sussex; philosophy and cognitive science, The Extended Mind, Surfing Uncertainty. A second, likely older profile of the same person (Edinburgh) also exists; this one matches the current affiliation",
+    "wikipedia": "https://en.wikipedia.org/wiki/Andy_Clark_(philosopher)"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 424,
+    "citations": 46234,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihvfhxwxmqqk7ce5xim6zlgw72lv44tyhnt4ybh52h6go2nocnsvm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 13867
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Andy_Clark.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1998-extended-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2016-surfing-uncertainty"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1998-extended-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2013-whatever-next-predictive-brains-situated-agents",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2008-supersizing-the-mind-embodiment-action-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1996-being-there-putting-brain-body-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-2015-surfing-uncertainty-prediction-action-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1999-embodied-cognitive-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gelder-1998-being-there-putting-brain-body-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clark-1989-microcognition-philosophy-cognitive-science-and-parallel"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

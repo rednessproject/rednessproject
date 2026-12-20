@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Opposite Effects of Recent History on Perception and Decision",
+  "year": 2017,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2017.01.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Fritsche"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pim Mostert"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 456,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

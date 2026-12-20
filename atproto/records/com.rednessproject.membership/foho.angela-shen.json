@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/angela-shen",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 17,
+  "role": "team member",
+  "section": "FOHO-LO",
+  "institution": "University of California, Irvine",
+  "source": "https://www.arc-foho.org/foho-lo",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

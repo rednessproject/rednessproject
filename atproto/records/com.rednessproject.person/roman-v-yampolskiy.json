@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Roman V. Yampolskiy",
+  "social": {
+    "x": "romanyam"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9637-1161",
+    "wikidata": "Q7362250",
+    "openalex": "A5060472193",
+    "googleScholar": "0_Rq68cAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roman_Yampolskiy"
+  },
+  "external": {
+    "description": "Latvian computer scientist (born 1979)",
+    "institution": "University of Louisville",
+    "website": "https://www.romanyampolskiy.com/"
+  },
+  "metrics": {
+    "works": 270,
+    "citations": 7845,
+    "hIndex": 41,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidgucb7qnv2pb73vm42b2zblonzr6yrgjcmyeycpgzgyx7kkyrsla"
+      },
+      "mimeType": "image/jpeg",
+      "size": 38113
+    },
+    "author": "uoflphoto3",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SCH1473_(52734656870)_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brundage-2018-malicious-use-of-artificial-intelligence-forecasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yampolskiy-2008-behavioural-biometrics-a-survey-and-classification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yampolskiy-2012-artificial-intelligence-safety-engineering-why-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sotala-2014-responses-to-catastrophic-agi-risk-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/monett-2020-special-issue-on-defining-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yampolskiy-2016-artificial-intelligence-safety-and-cybersecurity-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yampolskiy-2012-safety-engineering-for-artificial-general-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yampolskiy-2020-unexplainability-and-incomprehensibility-of-ai"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

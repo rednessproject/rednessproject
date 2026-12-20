@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-ethics-and-policy",
+  "position": 1,
+  "role": "director",
+  "source": "https://nonhumanminds.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

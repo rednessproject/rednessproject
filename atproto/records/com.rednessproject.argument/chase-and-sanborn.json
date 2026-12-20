@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Chase and Sanborn",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Daniel Dennett, 1988",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "When someone's taste preferences change, did their experience change or merely their attitude toward it?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "Introspection may be unable to tell whether a quality changed or only one's reaction to it."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "Yes: if no fact separates a changed quality from a changed reaction, there are no further qualia to explain."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1988-quining-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

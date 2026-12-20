@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Depth of Anesthesia and Nociception Monitoring: Current State and Vision For 2050",
+  "year": 2024,
+  "venue": "Anesthesia & Analgesia",
+  "doi": "10.1213/ane.0000000000006860",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal L. Langlois"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis Morisson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sean D. Jeffries"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fabien Espitalier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philippe Richebé"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

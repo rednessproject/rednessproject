@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Evolution of Minds",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Daniel Dennett emphasizes the power of evolution, sometimes producing counterintuitive results, in explaining how consciousness and minds in general developed. His book From Bacteria to Bach and Back: The Evolution of Minds traces this development. The entry gives no further detail on the mechanism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1995-darwins-dangerous-idea-evolution-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2017-from-bacteria-to-bach-and-back",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-2023-ive-been-thinking"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dennett-s-evolution-of-minds"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

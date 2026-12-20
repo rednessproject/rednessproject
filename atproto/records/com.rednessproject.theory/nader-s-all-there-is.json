@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "All There Is",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Nader holds that consciousness is the only reality, and that matter and individual centers of awareness are consciousness experiencing itself from limited viewpoints that hide its true nature. He formalizes this in a mathematical monistic field theory that models all of reality as triples of observer, process of observing and observed.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tony-nader-tony-nd-websitehttps-wwwdrtonynadercomgoogle-scholar"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nader-s-all-there-is"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

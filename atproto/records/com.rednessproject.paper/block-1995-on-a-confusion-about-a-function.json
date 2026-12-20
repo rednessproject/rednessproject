@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On a Confusion About a Function of Consciousness",
+  "year": 1995,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00038188",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "citedByCount": 4238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

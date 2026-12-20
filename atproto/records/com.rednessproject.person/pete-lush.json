@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Pete Lush",
+  "institution": "University of Sussex",
+  "account": "did:plc:uqomdsvufm6yhqspavkranw5",
+  "social": {
+    "bluesky": "peterlush.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/peterlush.bsky.social (bio: University of Sussex, phenomenological control)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "googleScholar": "ss-_0MMAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name Peter Lush, University of Sussex; phenomenological control, intentional binding, hypnotizability"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

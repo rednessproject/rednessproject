@@ -1,0 +1,85 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "LUMINOUS",
+  "fullName": "LUMINOUS: Studying, Measuring and Altering Consciousness through information theory in the electrical brain",
+  "url": "https://cordis.europa.eu/project/id/686764",
+  "description": {
+    "text": "LUMINOUS was an EU Horizon 2020 FET Open project to study, model, quantify and alter consciousness using information theory and algorithmic complexity applied to EEG and MEG, combined with non-invasive brain stimulation. Human studies covered perception, sleep, anaesthesia, locked-in syndrome, disorders of consciousness and fetal recordings. The final report states that complexity measures of spontaneous EEG classified 150 conscious and unconscious subjects with 95% precision, that one frontoparietal tDCS session improved consciousness in 6 of 17 minimally conscious patients (not lastingly), and that the project produced over 50 journal papers. It was coordinated by Starlab Barcelona with partners in Germany, Belgium, Italy, France and the UK, including the Universities of Liège, Milan, Tübingen and Oxford and INSERM."
+  },
+  "funding": {
+    "text": "European Commission, Horizon 2020 (grant 686764; EU contribution EUR 3,925,588.50)"
+  },
+  "program": {
+    "text": "H2020 FET Open (H2020-FETOPEN-2014-2015, RIA)"
+  },
+  "start": "2016-03-01",
+  "end": "2020-02-29",
+  "status": "completed",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+  ],
+  "timeline": [
+    {
+      "date": "2016-03-01",
+      "description": {
+        "text": "Project starts; coordinated by Starlab Barcelona SL with eight beneficiaries."
+      },
+      "source": "https://cordis.europa.eu/project/id/686764"
+    },
+    {
+      "date": "2017",
+      "description": {
+        "text": "Giulio Ruffini publishes 'An algorithmic information theory of consciousness', acknowledging LUMINOUS support.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 14
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-ruffini"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 26,
+              "byteEnd": 76
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/ruffini-2017-algorithmic-information-theory-of-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://doi.org/10.1093/nc/nix019"
+    },
+    {
+      "date": "2018-10-24",
+      "description": {
+        "text": "Rosanova et al. show sleep-like cortical OFF-periods disrupt causality and complexity in unresponsive wakefulness syndrome (Nature Communications), with LUMINOUS funding."
+      },
+      "source": "https://doi.org/10.1038/s41467-018-06871-1"
+    },
+    {
+      "date": "2020-02-29",
+      "description": {
+        "text": "Project ends. Final report lists over 50 journal papers and more than 100 conference communications."
+      },
+      "source": "https://cordis.europa.eu/project/id/686764/reporting"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruffini-2017-algorithmic-information-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/m-2018-sleep-like-cortical-off-periods-disrupt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/o-2018-meditation-induced-modulation-of-brain-response",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/h-2021-magnetoencephalographic-signatures-of-conscious-processing-before",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/h-2023-not-with-a-zap-but-with"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andreas Albrecht",
+  "title": "Cosmologist",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Albrecht_(cosmologist)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

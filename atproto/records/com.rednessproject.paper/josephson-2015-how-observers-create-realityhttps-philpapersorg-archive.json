@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How observers create realityhttps://philpapers.org/archive/JOSHOC.pdfGoogle Scholar",
+  "year": 2015,
+  "url": "https://philpapers.org/archive/JOSBTT.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

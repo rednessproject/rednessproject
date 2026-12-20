@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "First-Order Representationalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Peter Carruthers holds that conscious experience comes directly from first-order perceptual states that represent the world, not from representations of those representations as higher-order theories require. Consciousness therefore needs no inner monitoring or self-representation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2000-phenomenal-consciousness-a-naturalistic-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2011-opacity-of-mind-an-integrative-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2017-in-defence-of-first-order-representationalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/carruthers-first-order-representationalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

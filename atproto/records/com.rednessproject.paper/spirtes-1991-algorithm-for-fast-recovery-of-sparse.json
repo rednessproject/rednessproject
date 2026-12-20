@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Algorithm for Fast Recovery of Sparse Causal Graphs",
+  "year": 1991,
+  "venue": "Social Science Computer Review",
+  "doi": "10.1177/089443939100900106",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Spirtes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    }
+  ],
+  "citedByCount": 1396,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Oxford Handbook of Synesthesia",
+  "year": 2013,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oxfordhb/9780199603329.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward M. Hubbard"
+    }
+  ],
+  "citedByCount": 210,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spatially Dependent Electromagnetically Induced Transparency",
+  "year": 2015,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.114.123603",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neal Radwell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bruno Piccirillo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen Mark Barnett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonja Franke‐Arnold"
+    }
+  ],
+  "citedByCount": 187,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Godfrey-Smith",
+  "identifiers": {
+    "orcid": "0000-0003-1519-3661",
+    "wikidata": "Q7174267",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Godfrey-Smith"
+  },
+  "external": {
+    "description": "Australian philosopher",
+    "website": "https://petergodfreysmith.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiay473wdqaphd2wc7rxhkzfb7iuwdmgwe5supxdig6ozebc3rhv64"
+      },
+      "mimeType": "image/jpeg",
+      "size": 44036
+    },
+    "author": "Danimations",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:P1160335_peter_godfrey-smith_reading.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

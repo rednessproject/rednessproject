@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Todd Feinberg",
+  "identifiers": {
+    "openalex": "A5111697687"
+  },
+  "external": {
+    "institution": "Icahn School of Medicine at Mount Sinai"
+  },
+  "metrics": {
+    "works": 91,
+    "citations": 5552,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-1986-facial-discrimination-and-emotional-recognition-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2016-ancient-origins-of-consciousness-how-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-1992-two-alien-hand-syndromes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shapiro-1988-gilles-de-la-tourette-syndrome-2nd",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2010-resting-state-hypothesis-of-major-depressive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2001-altered-egos-how-the-brain-creates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2005-where-in-the-brain-is-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feinberg-2009-neuroanatomy-of-asomatognosia-and-somatoparaphrenia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lateralization of categorical perception of color changes with color term acquisition",
+  "year": 2008,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0809952105",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. V. Drivonikou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Clifford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terry Regier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian R. L. Davies"
+    }
+  ],
+  "citedByCount": 149,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

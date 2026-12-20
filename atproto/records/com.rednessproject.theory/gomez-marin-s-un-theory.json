@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Un-Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "This entry for Àlex Gómez-Marín's Un-Theory is a placeholder; its description has not yet been written, so the source gives no details of the view.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 15,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gomez-marin-s-un-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,63 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Conscious Grid",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scott Aaronson & Giulio Tononi, 2014",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 17,
+          "byteEnd": 30
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could a sufficiently large, simple grid of logic gates be highly conscious?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "Integrated Information Theory implies a large inactive grid of logic gates could be highly conscious, which critics count against it."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/expander-graphs",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson",
+    "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

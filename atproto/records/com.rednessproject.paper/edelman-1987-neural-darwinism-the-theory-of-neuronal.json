@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Darwinism: the Theory of Neuronal Group Selection",
+  "year": 1987,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G.M. Edelman"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

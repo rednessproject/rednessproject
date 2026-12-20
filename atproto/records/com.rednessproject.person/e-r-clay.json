@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "E. R. Clay",
+  "title": "Writer",
+  "bio": {
+    "text": "Pseudonymous author (Edmund Robert Kelly) who coined 'specious present'.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 54,
+          "byteEnd": 70
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-specious-present"
+          }
+        ]
+      }
+    ]
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clay-1882-alternative-a-study-in-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

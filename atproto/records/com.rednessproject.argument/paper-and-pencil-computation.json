@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Paper-and-Pencil Computation",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Douglas Hofstadter, 1981",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a person manually executing a brain-simulation algorithm instantiates another consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hofstadter-1981-conversation-with-einsteins-brain"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

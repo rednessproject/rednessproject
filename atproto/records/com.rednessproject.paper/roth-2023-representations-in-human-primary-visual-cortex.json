@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Representations in human primary visual cortex drift over time",
+  "year": 2023,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-023-40144-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisha P. Merriam"
+    }
+  ],
+  "citedByCount": 41,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

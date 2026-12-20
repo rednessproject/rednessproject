@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+  "year": 2000,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.070039597",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eleanor A. Maguire"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David G. Gadian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ingrid S. Johnsrude"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catriona D. Good"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3983,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

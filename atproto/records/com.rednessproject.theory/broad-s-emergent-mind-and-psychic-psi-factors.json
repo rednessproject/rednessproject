@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Mind and Psychic/Psi Factors",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Broad held that consciousness is real and irreducible, since complete physical knowledge of a brain would not reveal what an experience such as smelling ammonia is like. Comparing seventeen mind-matter theories, he favored emergent materialism on ordinary evidence. Taking psychical research seriously, he also considered a compound theory in which consciousness arises from the brain together with a further psychic factor, treating telepathy, precognition and survival evidence as possible tests without claiming they were established.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/broad-s-emergent-mind-and-psychic-psi-factors"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

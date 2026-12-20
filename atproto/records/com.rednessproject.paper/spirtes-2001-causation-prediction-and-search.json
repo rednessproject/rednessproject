@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Causation, Prediction, and Search",
+  "year": 2001,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/1754.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Spirtes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Scheines"
+    }
+  ],
+  "citedByCount": 6781,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

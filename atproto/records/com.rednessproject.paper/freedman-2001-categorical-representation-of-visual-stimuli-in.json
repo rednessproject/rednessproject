@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Categorical Representation of Visual Stimuli in the Primate Prefrontal Cortex",
+  "year": 2001,
+  "venue": "Science",
+  "doi": "10.1126/science.291.5502.312",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Freedman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maximilian Riesenhuber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomaso Poggio"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    }
+  ],
+  "citedByCount": 1252,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

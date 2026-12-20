@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Integrated theory of false insights and beliefs under psychedelics",
+  "year": 2024,
+  "venue": "Communications Psychology",
+  "doi": "10.1038/s44271-024-00120-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugh T. McGovern"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hilary Jane Grimmer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manoj K. Doss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brendan T. Hutchinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Timmermann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aidan Lyon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 86,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

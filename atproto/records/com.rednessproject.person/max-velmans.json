@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Max Velmans",
+  "identifiers": {
+    "orcid": "0000-0002-5684-5331",
+    "wikidata": "Q1399051",
+    "openalex": "A5033114476",
+    "wikipedia": "https://en.wikipedia.org/wiki/Max_Velmans"
+  },
+  "external": {
+    "description": "British psychologist",
+    "institution": "Goldsmiths University of London"
+  },
+  "metrics": {
+    "works": 196,
+    "citations": 3206,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-1991-is-human-information-processing-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-2007-blackwell-companion-to-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-2009-understanding-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-1991-consciousness-from-a-first-person-perspective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-1990-consciousness-brain-and-the-physical-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-2002-understanding-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergstrom-2007-erp-evidence-for-successful-voluntary-avoidance",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/velmans-1990-is-the-mind-conscious-functional-or"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How Learning to Read Changes the Cortical Networks for Vision and Language",
+  "year": 2010,
+  "venue": "Science",
+  "doi": "10.1126/science.1194140",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felipe Pegado"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lúcia Willadino Braga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paulo Ventura"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gilberto Nunes Filho"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antoinette Jobert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1542,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Levin Lab / Allen Discovery Center at Tufts University",
+  "kind": "lab",
+  "institution": "Tufts University (Department of Biology)",
+  "institutionRor": [
+    "05wvpxv85"
+  ],
+  "location": "Medford, MA, USA",
+  "url": "https://drmichaellevin.org/",
+  "description": {
+    "text": "Michael Levin's lab and the Allen Discovery Center at Tufts, which he directs, study how groups of cells build and repair complex anatomies, and develop tools and models to read and rewrite the bioelectric information that guides this, which the center calls the 'Morphogenetic Code'. The Allen Discovery Center was founded by the Paul G. Allen Frontiers Group.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

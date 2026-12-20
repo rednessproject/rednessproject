@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why Images Cannot be Arguments, But Moving Ones Might",
+  "year": 2019,
+  "venue": "Argumentation",
+  "doi": "10.1007/s10503-019-09484-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ahti‐Veikko Pietarinen"
+    }
+  ],
+  "citedByCount": 49,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

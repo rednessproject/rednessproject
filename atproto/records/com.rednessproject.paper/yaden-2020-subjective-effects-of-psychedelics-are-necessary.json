@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Subjective Effects of Psychedelics Are Necessary for Their Enduring Therapeutic Effects",
+  "year": 2020,
+  "venue": "ACS Pharmacology & Translational Science",
+  "doi": "10.1021/acsptsci.0c00194",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roland-griffiths"
+    }
+  ],
+  "citedByCount": 629,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

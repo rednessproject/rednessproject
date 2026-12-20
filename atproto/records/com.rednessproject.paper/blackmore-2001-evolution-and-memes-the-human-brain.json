@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EVOLUTION AND MEMES: THE HUMAN BRAIN AS A SELECTIVE IMITATION DEVICE",
+  "year": 2001,
+  "venue": "Cybernetics & Systems",
+  "doi": "10.1080/019697201300001867",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    }
+  ],
+  "citedByCount": 151,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Language and Tool-Driven Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.language-relationships",
+  "summary": {
+    "text": "John Parrington proposes that human self-conscious awareness was a qualitative leap in evolution. Language and the continual design and use of tools to change the environment reshaped human brain structures, making abstract thought and inner speech possible.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-parrington"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-parrington"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parrington-2023-consciousness-how-our-brains-turn-matter"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/parrington-s-language-and-tool-driven-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

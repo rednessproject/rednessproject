@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "full-FORCE: A target-based method for training recurrent networks",
+  "year": 2018,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0191527",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian DePasquale"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Cueva"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kanaka-rajan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. Sean Escola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Larry F. Abbott"
+    }
+  ],
+  "citedByCount": 152,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

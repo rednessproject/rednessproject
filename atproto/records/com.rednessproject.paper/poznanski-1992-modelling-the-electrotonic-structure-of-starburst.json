@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modelling the electrotonic structure of starburst amacrine cells in the rabbit retina: A functional interpretation of dendritic morphology",
+  "year": 1992,
+  "venue": "Bulletin of Mathematical Biology",
+  "doi": "10.1007/bf02460658",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "citedByCount": 55,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

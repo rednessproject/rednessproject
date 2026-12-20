@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Granger Causality and Transfer Entropy Are Equivalent for Gaussian Variables",
+  "year": 2009,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.103.238701",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-barnett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-barrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 1344,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Locating consciousness: why experience can't be objectified",
+  "year": 2019,
+  "url": "https://naturalism.org/sites/naturalism.org/files/Locating%20Consciousness_0.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

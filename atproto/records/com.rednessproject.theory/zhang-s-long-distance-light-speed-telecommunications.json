@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Long-Distance Light-Speed Telecommunications",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Ping Zhang proposes that the brain-mind puzzle might be addressed by light-speed communication among distant cells arranged in parallel. Action potentials create travelling electrical fields that link such neurons almost instantly, allowing faster and more flexible coordination than synaptic transmission and possibly underpinning consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ping-zhang"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ping-zhang"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhang-2019-second-law-of-thermodynamic-and-human"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/zhang-s-long-distance-light-speed-telecommunications"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

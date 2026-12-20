@@ -1,0 +1,58 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Philip Goff",
+  "title": "Professor of Philosophy",
+  "institution": "Durham University",
+  "bio": {
+    "text": "Defends panpsychism and has developed the subject-summing formulation of the combination problem."
+  },
+  "account": "did:plc:vv6sohk4v63c427ksoatmbaf",
+  "social": {
+    "bluesky": "philipgoff.bsky.social",
+    "x": "Philip_Goff"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4461-3848",
+    "wikidata": "Q108304406",
+    "openalex": "A5047705680",
+    "wikipedia": "https://en.wikipedia.org/wiki/Philip_Goff_(philosopher)"
+  },
+  "external": {
+    "description": "British Philosopher of mind, known for revitalizing Panpsychism",
+    "institution": "Durham University"
+  },
+  "metrics": {
+    "works": 96,
+    "citations": 2758,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieobyce2ed6akqk6bwzizuptp6o5fdullxwosdtzmnn3f3ttfgrwu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22063
+    },
+    "author": "Art Uncut",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Philip_Goff.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2009-why-panpsychism-doesnt-help-us-explain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2017-consciousness-and-fundamental-reality"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2017-consciousness-and-fundamental-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2019-galileos-error-foundations-for-a-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2009-why-panpsychism-doesnt-help-us-explain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2010-posteriori-physicalists-get-our-phenomenal-concepts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2023-why-the-purpose-of-the-universe",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2015-real-acquaintance-and-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2016-phenomenal-bonding-solution-to-the-combination",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goff-2018-did-the-universe-design-itself"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

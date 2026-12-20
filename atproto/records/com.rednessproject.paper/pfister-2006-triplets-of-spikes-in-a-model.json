@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Triplets of Spikes in a Model of Spike Timing-Dependent Plasticity",
+  "year": 2006,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1425-06.2006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Pascal Pfister"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    }
+  ],
+  "citedByCount": 746,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

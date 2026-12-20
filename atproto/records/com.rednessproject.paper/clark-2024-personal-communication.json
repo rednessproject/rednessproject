@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Personal Communication",
+  "year": 2024,
+  "url": "https://www.naturalism.org/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

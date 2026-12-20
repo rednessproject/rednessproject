@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Distinguishing the Neural Correlates of Perceptual Awareness and Postperceptual Processing",
+  "year": 2020,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0120-20.2020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevin Ortego"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Kyroudis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    }
+  ],
+  "citedByCount": 179,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A generalized inverse for matrices",
+  "year": 1955,
+  "venue": "Mathematical Proceedings of the Cambridge Philosophical Society",
+  "doi": "10.1017/s0305004100030401",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 5823,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

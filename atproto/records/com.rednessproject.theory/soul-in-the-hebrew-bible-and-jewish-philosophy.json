@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Soul in the Hebrew Bible and Jewish Philosophy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry looks at how the Hebrew scriptures, foundational for Judaism, Christianity and Islam, speak of soul through two terms. Nephesh, usually rendered 'soul', refers to living beings and bodily life. Ruach, usually 'spirit', covers spirit, wind and mental states and is often tied to divine action, and both differ from modern ideas of the soul."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-segal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eduard-shyfrin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/segal-2023-do-we-have-a-soul-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/post-2024-shyfrin-eduard-nd-kabbalah-jerus-post",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shyfrin-2019-from-infinity-to-man-the-fundamental"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/soul-in-the-hebrew-bible-and-jewish-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

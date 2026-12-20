@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vision in a Monkey without Striate Cortex: A Case Study",
+  "year": 1974,
+  "venue": "Perception",
+  "doi": "10.1068/p030241",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nicholas-humphrey"
+    }
+  ],
+  "citedByCount": 258,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

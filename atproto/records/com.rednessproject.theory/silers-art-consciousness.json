@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Art of Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Todd Siler's entry approaches consciousness through art, using his practice of metaphorming, the creation of metaphorical forms or metaphorms, as a way of revealing the nature of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/todd-siler"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-siler"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/silers-art-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

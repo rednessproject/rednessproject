@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophical Foundations of Neuroscience",
+  "year": 2005,
+  "venue": "Philosophical Investigations",
+  "doi": "10.1111/j.1467-9205.2005.00251.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Max R. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-hacker"
+    }
+  ],
+  "citedByCount": 498,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

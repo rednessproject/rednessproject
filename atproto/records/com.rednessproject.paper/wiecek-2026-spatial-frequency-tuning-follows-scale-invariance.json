@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Spatial Frequency Tuning Follows Scale Invariance in the Human Visual Cortex",
+  "year": 2026,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1490-25.2025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emily K. Wiecek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luis D. Ramirez"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michaela-klimova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam Ling"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Look twice: A generalist computational model predicts return fixations across tasks and species",
+  "year": 2022,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1010654",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mengmi Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Will Xiao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olivia Claire Rose"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katarina-bendtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margaret S. Livingstone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

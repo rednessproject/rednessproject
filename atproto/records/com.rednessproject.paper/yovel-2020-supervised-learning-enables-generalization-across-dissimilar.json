@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Supervised learning enables generalization across dissimilar appearances of the same identity by conceptual rather than perceptual mechanisms",
+  "year": 2020,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.20.11.501",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Galit Yovel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maya Gotlieb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Naphtali Abudarham"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yarden-shir"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

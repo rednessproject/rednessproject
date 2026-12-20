@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Origin, Evolution, and Future of Consciousness (e-preprint)",
+  "year": 2025,
+  "url": "https://philpapers.org/archive/CAITOE.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Cai, T. Cai"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

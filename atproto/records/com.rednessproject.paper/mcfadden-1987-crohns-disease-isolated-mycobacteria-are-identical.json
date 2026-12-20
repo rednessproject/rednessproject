@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Crohn's disease-isolated mycobacteria are identical to Mycobacterium paratuberculosis, as determined by DNA probes that distinguish between mycobacterial species",
+  "year": 1987,
+  "venue": "Journal of Clinical Microbiology",
+  "doi": "10.1128/jcm.25.5.796-801.1987",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip D. Butcher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rodrick J. Chiodini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Hermon-Taylor"
+    }
+  ],
+  "citedByCount": 273,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

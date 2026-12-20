@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The extent of crowding in peripheral vision does not scale with target size",
+  "year": 2002,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(02)00197-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    }
+  ],
+  "citedByCount": 194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Noise-tolerant learning, the parity problem, and the statistical query model",
+  "year": 2003,
+  "venue": "Journal of the ACM",
+  "doi": "10.1145/792538.792543",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/avrim-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Tauman Kalai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hal Wasserman"
+    }
+  ],
+  "citedByCount": 812,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

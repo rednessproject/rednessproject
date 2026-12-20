@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tony Nader",
+  "social": {
+    "x": "DrTonyNader"
+  },
+  "identifiers": {
+    "wikidata": "Q7823045",
+    "openalex": "A5073781131",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tony_Nader"
+  },
+  "external": {
+    "description": "Lebanese neurologist",
+    "institution": "Massachusetts Institute of Technology",
+    "website": "https://drtonynader.com/"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 376,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid4lahz6yfbigdt62bdhcu6coinyzlbwjq2y264ttr4gqtktw5tuq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29313
+    },
+    "author": "Davram",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dr_Tony_Nader.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brzezinski-1988-circadian-rhythm-of-plasma-melatonin-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wurtman-1988-calorie-and-nutrient-intakes-of-elderly",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/growdon-1991-l-threonine-in-the-treatment-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dabbous-1992-incidence-of-postoperative-hypoxemia-as-detected",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nader-1989-l-threonine-its-ability-to-increase"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

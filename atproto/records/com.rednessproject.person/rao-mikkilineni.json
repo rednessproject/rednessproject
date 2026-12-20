@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rao Mikkilineni",
+  "identifiers": {
+    "orcid": "0000-0002-8762-7070",
+    "openalex": "A5061802657"
+  },
+  "external": {
+    "institution": "Dominican University of California"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 822,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sarathy-2010-next-generation-cloud-computing-architecture-enabling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mikkilineni-2009-cloud-computing-and-the-lessons-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goyal-2009-fcaps-in-the-business-services-fabric",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goyal-2009-policy-based-event-driven-services-oriented",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mikkilineni-2011-designing-a-new-class-of-distributed",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mikkilineni-2022-new-class-of-autopoietic-and-cognitive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/burgin-2021-from-data-processing-to-knowledge-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mikkilineni-2012-going-beyond-computation-and-its-limits"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

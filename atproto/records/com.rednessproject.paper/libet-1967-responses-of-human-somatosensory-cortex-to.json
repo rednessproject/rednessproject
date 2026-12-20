@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Responses of Human Somatosensory Cortex to Stimuli below Threshold for Conscious Sensation",
+  "year": 1967,
+  "venue": "Science",
+  "doi": "10.1126/science.158.3808.1597",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W. Watson Alberts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. W. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bertram Feinstein"
+    }
+  ],
+  "citedByCount": 404,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

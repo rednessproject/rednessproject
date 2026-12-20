@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Modeling Sleep and Wakefulness in the Thalamocortical System",
+  "year": 2004,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00915.2004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sean-hill"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    }
+  ],
+  "citedByCount": 447,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

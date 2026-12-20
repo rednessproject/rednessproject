@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Sussex Centre for Consciousness Science",
+  "kind": "institute",
+  "institution": "University of Sussex",
+  "institutionRor": [
+    "00ayhx656"
+  ],
+  "location": "Brighton, United Kingdom",
+  "url": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/",
+  "description": {
+    "text": "The Sussex Centre for Consciousness Science aims to advance the scientific and philosophical understanding of consciousness and to apply that research in medicine, technology and society. It is one of 12 Centres of Excellence at the University of Sussex and brings together researchers in neuroscience, philosophy, mathematics, psychiatry, informatics and psychology. It led the Perception Census, which collected data from more than 33,000 participants in over 100 countries.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 379,
+          "byteEnd": 396
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/perception-census"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

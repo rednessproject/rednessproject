@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mental states as macrostates emerging from brain electrical dynamics",
+  "year": 2009,
+  "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+  "doi": "10.1063/1.3072788",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carsten Allefeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiří Wackermann"
+    }
+  ],
+  "citedByCount": 106,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Karl H. Pribram",
+  "identifiers": {
+    "wikidata": "Q113786",
+    "openalex": "A5071978801",
+    "wikipedia": "https://en.wikipedia.org/wiki/Karl_H._Pribram"
+  },
+  "external": {
+    "description": "Austrian neuroscientist (1919–2015)",
+    "institution": "University of Tennessee at Knoxville",
+    "website": "http://www.karlpribram.com/"
+  },
+  "metrics": {
+    "works": 576,
+    "citations": 22881,
+    "hIndex": 67,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiaqzijslslvbfeerd6daff67edtajysph4tg6nyxwj5uz4ahanipm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33620
+    },
+    "author": "omikron88",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Karl_Pribram_Kepler_Museum_Prague_s.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miller-1960-plans-and-the-structure-of-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/a-1966-higher-cortical-functions-in-man",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pribram-1975-arousal-activation-and-effort-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pribram-1971-languages-of-the-brain-experimental-paradoxes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/douglas-1966-learning-and-limbic-lesions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosvold-1954-influence-of-amygdalectomy-on-social-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kaada-1949-respiratory-and-vascular-responses-in-monkeys",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hudspeth-1990-stages-of-brain-and-cognitive-maturation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

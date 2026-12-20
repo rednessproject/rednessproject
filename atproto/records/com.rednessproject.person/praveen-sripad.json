@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Praveen Sripad",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0000-0001-6361-2571",
+    "wikidata": "Q91645921",
+    "openalex": "A5041707630"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0001-6361-2571)",
+    "institution": "Max Planck Institute for Empirical Aesthetics"
+  },
+  "metrics": {
+    "works": 17,
+    "citations": 833,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rajkumar-2018-comparison-of-eeg-microstates-with-resting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hasasneh-2018-deep-learning-approach-for-automatic-classification",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shah-2017-multimodal-fingerprints-of-resting-state-networks",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sripad-2020-effect-of-zolpidem-in-the-aftermath",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenberg-2021-conflict-processing-networks-a-directional-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

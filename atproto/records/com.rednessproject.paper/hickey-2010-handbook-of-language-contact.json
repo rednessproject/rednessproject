@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Handbook of Language Contact",
+  "year": 2010,
+  "venue": "Wiley eBooks",
+  "doi": "10.1002/9781444318159",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-hickey"
+    }
+  ],
+  "citedByCount": 460,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

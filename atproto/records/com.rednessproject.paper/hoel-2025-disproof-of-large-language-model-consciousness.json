@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Disproof of Large Language Model Consciousness: The Necessity of Continual Learning for Consciousness",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2512.12802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

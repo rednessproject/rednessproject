@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Diagonal Argument Strikes Again: Why Physical Systems Can Never Be Sure",
+  "year": 2019,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/m7rgd",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-m-reason"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

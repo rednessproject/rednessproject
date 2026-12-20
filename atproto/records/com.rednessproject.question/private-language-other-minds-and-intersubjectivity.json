@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Private language, other minds and intersubjectivity",
+  "question": {
+    "text": "Can we meaningfully describe, compare or scientifically investigate experiences that are accessible only from a particular perspective?"
+  },
+  "position": 6,
+  "notes": [
+    {
+      "text": "The last two are general formulations rather than uniquely named historical thought experiments."
+    },
+    {
+      "text": "Wittgenstein's challenge is particularly interesting because it questions whether some of the distinctions presupposed by other thought experiments are themselves meaningful or adequately specified."
+    },
+    {
+      "text": "For instance, if two experiences cannot be compared even in principle, what establishes that they are inverted rather than identical?"
+    },
+    {
+      "text": "Kleiner's mathematical work treats this comparability problem explicitly."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

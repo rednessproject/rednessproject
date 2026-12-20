@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Convolutional neural networks for deep feature learning in retinal vessel segmentation",
+  "year": 2016,
+  "venue": "Proceedings - International Conference on Image Processing",
+  "doi": "10.1109/icip.2016.7532384",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aya-khalaf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Inas A. Yassine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ahmed S. Fahmy"
+    }
+  ],
+  "citedByCount": 56,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

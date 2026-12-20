@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Strong nonequilibrium effects in spin-torque systems",
+  "year": 2017,
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.95.075425",
+  "openalex": "W2546285910",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-ludwig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. S. Burmistrov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Gefen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Shnirman"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

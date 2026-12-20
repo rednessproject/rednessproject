@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a fourth spatial dimension of brain activity",
+  "year": 2016,
+  "venue": "Cognitive Neurodynamics",
+  "doi": "10.1007/s11571-016-9379-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Francis Peters"
+    }
+  ],
+  "citedByCount": 77,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

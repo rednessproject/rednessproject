@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Prabhat Ranjan Sarkar",
+  "identifiers": {
+    "wikidata": "Q10352345",
+    "wikipedia": "https://en.wikipedia.org/wiki/Prabhat_Ranjan_Sarkar"
+  },
+  "external": {
+    "description": "Indian spiritual Guru, philosopher, social reformer and composer (1921–1990)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigkucdzhl7yh5ad735gwtdrn7proc4fwpuocuoh2j4gbbzvngs6qy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 10203
+    },
+    "author": "Ananda Marga Pracaraka Samgha",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:PRSarkar_GentlemanPhoto_3.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

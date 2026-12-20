@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neurorepresentationalism",
+  "kind": "theory",
+  "abbreviation": "PP-NREP",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Cyriel Pennartz describes phenomenal consciousness as a unified, multimodal best-guess representation of the body and its surroundings, produced by predictive inference to support goal-directed action. Since the brain receives only uniform spike trains, qualitative character must be built from feature coding and cross-modal correlations at a level of multimodal superinference. He frames this as non-reductive materialism and derives graded indicators of consciousness for animals, AI and patients, though whether it explains why feeling exists remains open.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pennartz-s-neurorepresentationalism",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/intrepid"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

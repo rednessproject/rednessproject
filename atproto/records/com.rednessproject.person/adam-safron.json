@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Adam Safron",
+  "social": {
+    "x": "adamsafron",
+    "evidence": {
+      "note": "https://www.adamsafron.com",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3102-7623",
+    "wikidata": "Q57012957",
+    "openalex": "A5059737776"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Tufts University"
+  },
+  "metrics": {
+    "works": 96,
+    "citations": 4355,
+    "hIndex": 30,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalsa-2017-interoception-and-mental-health-a-roadmap",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/paller-2014-benefits-of-mindfulness-training-for-patients",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/safron-2020-integrated-world-modeling-theory-iwmt-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/safron-2007-neural-correlates-of-sexual-arousal-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/catal-2021-robot-navigation-as-hierarchical-active-inference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eckert-2011-preferential-networks-of-the-mediodorsal-nucleus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosenthal-2011-sexual-arousal-patterns-of-bisexual-men",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ciaunica-2021-back-to-square-one-the-bodily"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

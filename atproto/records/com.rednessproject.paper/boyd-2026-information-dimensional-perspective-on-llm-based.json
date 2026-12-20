@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Information Dimensional Perspective on LLM-Based Cyber–Social Systems",
+  "year": 2026,
+  "venue": "Philosophies",
+  "doi": "10.3390/philosophies11040139",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-boyd"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

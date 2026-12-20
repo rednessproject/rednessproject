@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jay L. Garfield",
+  "identifiers": {
+    "orcid": "0000-0002-1544-0944",
+    "wikidata": "Q28018074",
+    "openalex": "A5010747081",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jay_L._Garfield"
+  },
+  "external": {
+    "description": "philosopher",
+    "institution": "Smith College",
+    "website": "http://jaygarfield.org"
+  },
+  "metrics": {
+    "works": 374,
+    "citations": 5708,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-1995-fundamental-wisdom-of-the-middle-way",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2015-engaging-buddhism-why-it-matters-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2001-social-cognition-language-acquisition-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stillings-1987-cognitive-science-an-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2003-nagarjuna-and-the-limits-of-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-1987-modularity-in-knowledge-representation-and-natural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-2001-empty-words-buddhist-philosophy-and-cross",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/garfield-1990-epoche-and-sunyata-skepticism-east-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

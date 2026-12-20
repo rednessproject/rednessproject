@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+  "year": 2016,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4393",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karla L. Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fidel Alfaro‐Almagro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neal K. Bangerter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Lee Thomas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Junqian Xu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2183,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

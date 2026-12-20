@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Panentheism and Panpsychism: Philosophy of Religion Meets Philosophy of Mind",
+  "year": 2019,
+  "venue": "Brill | mentis eBooks",
+  "doi": "10.30965/9783957437303",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Godehard Brüntrup"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benedikt Paul Göcke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ludwig J. Jaskolla"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-medhananda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl Pfeifer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Theodore Walker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

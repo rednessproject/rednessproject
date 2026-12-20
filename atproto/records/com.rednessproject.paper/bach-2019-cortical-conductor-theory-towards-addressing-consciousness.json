@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The cortical conductor theory: towards addressing consciousness in AI models",
+  "year": 2019,
+  "url": "http://cadia.ru.is/workshops/aga2017/proceedings/AGA_2017_Bach.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

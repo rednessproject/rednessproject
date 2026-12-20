@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-brain-and-consciousness",
+  "position": 2,
+  "role": "co-director",
+  "source": "https://wp.nyu.edu/consciousness/people/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

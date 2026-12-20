@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perfectionism and psychopathology: a review of research and treatment",
+  "year": 2001,
+  "venue": "Clinical Psychology Review",
+  "doi": "10.1016/s0272-7358(00)00072-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roz Shafran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    }
+  ],
+  "citedByCount": 953,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

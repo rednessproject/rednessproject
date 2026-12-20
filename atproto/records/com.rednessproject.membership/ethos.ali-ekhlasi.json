@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ali-ekhlasi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+  "position": 19,
+  "role": "postdoc (Experiment 2A)",
+  "section": "Experiment 2A",
+  "institution": "University of California, Irvine",
+  "joined": "2025",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

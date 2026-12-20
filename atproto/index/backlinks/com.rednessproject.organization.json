@@ -1,0 +1,1516 @@
+{
+  "accelerating-research-on-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/accelerating-research-on-consciousness.dawid-potgieter",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/accelerating-research-on-consciousness.tanya-brown",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/theofanis-panagiotaropoulos",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "program.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "program.facets[0]",
+      "mention": true
+    }
+  ],
+  "allen-institute": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/allen-institute.christof-koch",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch",
+      "path": "bio.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[0].description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "description.facets[4]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    }
+  ],
+  "amcs": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.johannes-kleiner",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.jonathan-mason",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.lenore-blum",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.robert-prentner",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.robin-lorenz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/amcs.xerxes-d-arsiwalla",
+      "path": "subject"
+    }
+  ],
+  "assc": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.adrian-owen",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.jacobo-sitt",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.kia-nobre",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.liad-mudrik",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.lionel-naccache",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.lucie-charles",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.maria-niedernhuber",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.matthias-michel",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.megan-peters",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.olivia-carter",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/assc.stephen-fleming",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-brain-and-consciousness",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-brain-and-consciousness",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/nyu-center-for-mind-brain-and-consciousness",
+      "path": "timeline[0].description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[7].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[16].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "timeline[5].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "timeline[9].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[10].description.facets[0]",
+      "mention": true
+    }
+  ],
+  "bicameral-labs": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/bicameral-labs.erik-hoel",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/qualiaphobic-ai",
+      "path": "description.facets[0]",
+      "mention": true
+    }
+  ],
+  "blumenfeld-lab-yale": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/blumenfeld-lab-yale.abdelrahman-sharafeldin",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/blumenfeld-lab-yale.aya-khalaf",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/blumenfeld-lab-yale.hal-blumenfeld",
+      "path": "subject"
+    }
+  ],
+  "brain-and-consciousness-lscp": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/brain-and-consciousness-lscp.arthur-biancarelli",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/brain-and-consciousness-lscp.gwendal-kerdavid",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/brain-and-consciousness-lscp.sid-kouider",
+      "path": "subject"
+    }
+  ],
+  "california-institute-for-machine-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/california-institute-for-machine-consciousness.jim-rutt",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/california-institute-for-machine-consciousness.joscha-bach",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/california-institute-for-machine-consciousness.lou-de-k",
+      "path": "subject"
+    }
+  ],
+  "center-for-consciousness-studies-arizona": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-consciousness-studies-arizona.abi-behar-montefiore",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-consciousness-studies-arizona.david-chalmers",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-consciousness-studies-arizona.stuart-hameroff",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference",
+      "path": "funding.facets[0]",
+      "mention": true
+    }
+  ],
+  "center-for-the-future-mind-fau": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-the-future-mind-fau.elan-barenholtz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-the-future-mind-fau.mark-bailey",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/center-for-the-future-mind-fau.susan-schneider",
+      "path": "subject"
+    }
+  ],
+  "champalimaud": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/champalimaud.niccolo-bonacchi",
+      "path": "subject"
+    }
+  ],
+  "cognitive-and-neural-computation-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cognitive-and-neural-computation-lab.ali-ekhlasi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cognitive-and-neural-computation-lab.megan-peters",
+      "path": "subject"
+    }
+  ],
+  "de-lange-lab-donders": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.david-richter",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.floris-de-lange",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.matthias-ekman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.monique-smulders",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.sarah-kusch",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/de-lange-lab-donders.yamil-vidal",
+      "path": "subject"
+    }
+  ],
+  "denison-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/denison-lab.karen-tian",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/denison-lab.rachel-denison",
+      "path": "subject"
+    }
+  ],
+  "eleos-ai-research": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.carter-allen",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.derek-shiller",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.dillon-plunkett",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.jack-carroll-rose",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.luisa-rodriguez",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.patrick-butlin",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.robert-long",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.rosie-campbell",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.steven-adler",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/eleos-ai-research.tim-duffy",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/taking-ai-welfare-seriously",
+      "path": "description.facets[1]",
+      "mention": true
+    }
+  ],
+  "he-lab-nyu": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/he-lab-nyu.biyu-jade-he",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/he-lab-nyu.lua-koenig",
+      "path": "subject"
+    }
+  ],
+  "hopkins-center-for-psychedelic-and-consciousness-research": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.albert-garcia-romeu",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.bit-yaden",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.ceyda-sayal",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.david-yaden",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.frederick-barrett",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.gideon-naude",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.praachi-tiwari",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.roland-griffiths",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/hopkins-center-for-psychedelic-and-consciousness-research.sandeep-nayak",
+      "path": "subject"
+    }
+  ],
+  "imagine-reality-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/imagine-reality-lab.ataol-burak-ozsu",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/imagine-reality-lab.nadine-dijkstra",
+      "path": "subject"
+    }
+  ],
+  "imperial-centre-for-psychedelic-research": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/imperial-centre-for-psychedelic-research.robin-carhart-harris",
+      "path": "subject"
+    }
+  ],
+  "intrepid-consortium": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/intrepid-consortium.cyriel-pennartz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/uva-cognitive-and-systems-neuroscience",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/reinder-dorman",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "jensen-lab-birmingham": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jensen-lab-birmingham.dorottya-hetenyi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jensen-lab-birmingham.ole-jensen",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jensen-lab-birmingham.oscar-ferrante",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jensen-lab-birmingham.tara-ghafari",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jensen-lab-birmingham.xuan-cui",
+      "path": "subject"
+    }
+  ],
+  "jeremy-coller-centre-for-animal-sentience": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.clotilde-pinchet",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.feiyang-wang",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.frederic-basso",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.jackie-mcandrew",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.jeff-sebo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.jonathan-birch",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.kristin-andrews",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.lars-chittka",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.natasha-boyland",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/jeremy-coller-centre-for-animal-sentience.steven-mcculloch",
+      "path": "subject"
+    }
+  ],
+  "kreiman-lab-harvard": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/kreiman-lab-harvard.david-r-mazumder",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/kreiman-lab-harvard.gabriel-kreiman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/kreiman-lab-harvard.katarina-bendtz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/kreiman-lab-harvard.marcelo-armendariz",
+      "path": "subject"
+    }
+  ],
+  "levin-lab-tufts": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.daniel-lobo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.douglas-blackiston",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.emma-taddeo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.gizem-gumuskaya",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.michael-levin",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/levin-lab-tufts.samuel-kriegman",
+      "path": "subject"
+    }
+  ],
+  "luo-lab-pku": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/luo-lab-pku.huan-luo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/luo-lab-pku.ling-liu",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/luo-lab-pku.shujun-yang",
+      "path": "subject"
+    }
+  ],
+  "melloni-lab-mpi-ea": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.alex-lepauvre",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.diptyajit-das",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.fatemeh-taheriyan",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.harin-oh",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.kyle-kahraman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.lucia-melloni",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.pablo-oyarzo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.praveen-sripad",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/melloni-lab-mpi-ea.tanya-brown",
+      "path": "subject"
+    }
+  ],
+  "metalab-ucl": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/metalab-ucl.benjy-barnett",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/metalab-ucl.stephen-fleming",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "mind-and-life-institute": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.adam-engle",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.alfred-kaszniak",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.arthur-zajonc",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.carolyn-jacobs",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.francisco-j-varela",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.jon-kabat-zinn",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.michael-potts",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.richard-j-davidson",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.sona-dimidjian",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.susan-bauer-wu",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.tenzin-gyatso",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mind-and-life-institute.thupten-jinpa",
+      "path": "subject"
+    }
+  ],
+  "mudrik-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.adva-levi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.amir-tal",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.eden-elbaz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.inbal-gur-arie",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.itay-yaron",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.karine-jospe",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.liad-mudrik",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.maor-schreiber",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.nadav-amir",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.natalie-biderman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.niccolo-negro",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.raz-keidar",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.rony-hirschhorn",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.rony-hirschhorn.2",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shahaf-bitan",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shai-fischer",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shaked-lublinsky",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shani-bachar-avnieli",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shir-sagy",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shira-fink",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.shira-yaacobi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.talya-firon",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.tamadur-sawaed",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.tamara-bester-arest",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.tomer-daloomi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.uri-koriski",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.yarden-shir",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.yohay-zvi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.zvi-n-roth",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/mudrik-lab.zvi-n-roth.2",
+      "path": "subject"
+    }
+  ],
+  "neuromove-ulb": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/neuromove-ulb.ana-maria-cebolla-alvarez",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/neuromove-ulb.dominique-ristori",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/neuromove-ulb.guy-cheron",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/neuromove-ulb.said-iraj-hashemi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ana-maria-cebolla-alvarez",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "nyu-center-for-mind-brain-and-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.danielle-williams",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.david-chalmers",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.francois-kammerer",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.hedda-hassel-m-rch",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.jonathan-simon",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.luke-roelofs",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.matthias-michel",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.ned-block",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-brain-and-consciousness.robert-chis-ciure",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+      "path": "bio.facets[3]",
+      "mention": true
+    }
+  ],
+  "nyu-center-for-mind-ethics-and-policy": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.charles-beasley",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.harvey-lederman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.ivy-gilbert",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.jeff-sebo",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.sofia-fogel",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-center-for-mind-ethics-and-policy.toni-sims",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/taking-ai-welfare-seriously",
+      "path": "description.facets[0]",
+      "mention": true
+    }
+  ],
+  "nyu-langone-neurology": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.alia-seedat",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.jay-jeschke",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.lucia-melloni",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.sasha-devore",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.simon-henin",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/nyu-langone-neurology.stephanie-montenegro",
+      "path": "subject"
+    }
+  ],
+  "oizumi-lab-tokyo": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/oizumi-lab-tokyo.masafumi-oizumi",
+      "path": "subject"
+    }
+  ],
+  "picnic-lab-paris-brain-institute": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.benjamin-rohaut",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.jacobo-sitt",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.laurent-cohen",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.lionel-naccache",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.marie-villain",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/picnic-lab-paris-brain-institute.paolo-bartolomeo",
+      "path": "subject"
+    }
+  ],
+  "pitts-lab-reed": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/pitts-lab-reed.michael-pitts",
+      "path": "subject"
+    }
+  ],
+  "qualia-research-institute": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qri-s-state-space-qualia-formalism-valence-realism",
+      "path": "summary.facets[0]",
+      "mention": true
+    }
+  ],
+  "research-philanthropy-advisors": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/research-philanthropy-advisors.dawid-potgieter",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/research-philanthropy-advisors.tanya-brown",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter",
+      "path": "bio.facets[2]",
+      "mention": true
+    }
+  ],
+  "saalmann-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/saalmann-lab.raghuram-holenarasipura-venkatasubbaiah",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/saalmann-lab.yuri-saalmann",
+      "path": "subject"
+    }
+  ],
+  "subjectivity-lab": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/subjectivity-lab.jorge-morales",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/subjectivity-lab.michaela-klimova",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/subjectivity-lab.seth-schallies",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/subjectivity-lab.xueyi-huang",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "sussex-centre-for-consciousness-science": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.adam-barrett",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.andy-clark",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.anil-seth",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.anna-franklin",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.chris-buckley",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.david-schwartzman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.fernando-rosas",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.hugo-critchley",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.james-stone",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.jamie-ward",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.jenny-bosten",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.julia-simner",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.lionel-barnett",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.maxine-sherman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.robert-chis-ciure",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.ron-chrisley",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.sarah-sawyer",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.warrick-roseboom",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/sussex-centre-for-consciousness-science.zoltan-dienes",
+      "path": "subject"
+    }
+  ],
+  "templeton-world-charity-foundation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cogitate.daniel-marcus",
+      "path": "note.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cogitate.lucia-melloni",
+      "path": "note.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/templeton-world-charity-foundation.dawid-potgieter",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/allen-institute",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dawid-potgieter",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming",
+      "path": "bio.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-bifurcation-no-report",
+      "path": "funding.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "funding.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "funding.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-sleep-loss-of-consciousness-intracranial",
+      "path": "funding.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[2].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[4].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[13].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "timeline[5].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "description.facets[6]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "timeline[1].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "timeline[4].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "timeline[1].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "timeline[6].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[0].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[1].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[7].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[9].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "funding.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "timeline[1].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/uncontrust",
+      "path": "funding.facets[0]",
+      "mention": true
+    }
+  ],
+  "tononi-lab-uw-madison": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/tononi-lab-uw-madison.csaba-kozma",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/tononi-lab-uw-madison.giulio-tononi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/tononi-lab-uw-madison.maximilian-grobbelaar",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/tononi-lab-uw-madison.melanie-boly",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/tononi-lab-uw-madison.urszula-gorska-klimowska",
+      "path": "subject"
+    }
+  ],
+  "unicog-neurospin": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/unicog-neurospin.fosca-al-roumi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/unicog-neurospin.stanislas-dehaene",
+      "path": "subject"
+    }
+  ],
+  "uva-cognitive-and-systems-neuroscience": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/uva-cognitive-and-systems-neuroscience.cyriel-pennartz",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/uva-cognitive-and-systems-neuroscience.kengo-takahashi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/uva-cognitive-and-systems-neuroscience.kwangjun-lee",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/uva-cognitive-and-systems-neuroscience.reinder-dorman",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/uva-cognitive-and-systems-neuroscience.umberto-olcese",
+      "path": "subject"
+    }
+  ],
+  "wisconsin-institute-for-sleep-and-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.andrew-haun",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.benjamin-baird",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.brady-riedner",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.casie-zoellick",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.chiara-cirelli",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.david-t-plante",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.giulio-tononi",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.larissa-albantakis",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.melanie-boly",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.robert-sanders",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.stephanie-g-jones",
+      "path": "subject"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/wisconsin-institute-for-sleep-and-consciousness.william-marshall",
+      "path": "subject"
+    }
+  ]
+}

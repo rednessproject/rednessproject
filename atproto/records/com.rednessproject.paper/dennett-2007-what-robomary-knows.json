@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What RoboMary Knows",
+  "year": 2007,
+  "venue": "Phenomenal Concepts and Phenomenal Knowledge (Oxford University Press)",
+  "doi": "10.1093/acprof:oso/9780195171655.003.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Existential Hypotheses: Realistic versus Phenomenalistic Interpretations",
+  "year": 1950,
+  "venue": "Philosophy of Science",
+  "doi": "10.1086/287065",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/herbert-feigl"
+    }
+  ],
+  "citedByCount": 175,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

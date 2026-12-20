@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unlimited Associative Learning and the origins of consciousness: a primer and some predictions",
+  "year": 2020,
+  "venue": "Biology & Philosophy",
+  "doi": "10.1007/s10539-020-09772-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    }
+  ],
+  "citedByCount": 194,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

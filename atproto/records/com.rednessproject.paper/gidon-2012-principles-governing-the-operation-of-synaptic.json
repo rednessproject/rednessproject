@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Principles Governing the Operation of Synaptic Inhibition in Dendrites",
+  "year": 2012,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2012.05.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idan Segev"
+    }
+  ],
+  "citedByCount": 242,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

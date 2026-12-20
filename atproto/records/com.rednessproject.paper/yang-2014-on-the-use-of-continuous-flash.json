@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On the use of continuous flash suppression for the study of visual processing outside of awareness",
+  "year": 2014,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2014.00724",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eunice Yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-brascamp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Min-Suk Kang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Randolph Blake"
+    }
+  ],
+  "citedByCount": 197,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

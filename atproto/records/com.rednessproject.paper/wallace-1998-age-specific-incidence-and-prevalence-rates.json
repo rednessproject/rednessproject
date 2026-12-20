@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Age-specific incidence and prevalence rates of treated epilepsy in an unselected population of 2 052 922 and age-specific fertility rates of women with epilepsy",
+  "year": 1998,
+  "venue": "The Lancet",
+  "doi": "10.1016/s0140-6736(98)04512-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H.K. Wallace"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simon D. Shorvon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 429,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual awareness negativity: a physiological correlate of sensory consciousness",
+  "year": 2021,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2021.05.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cole Dembski"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

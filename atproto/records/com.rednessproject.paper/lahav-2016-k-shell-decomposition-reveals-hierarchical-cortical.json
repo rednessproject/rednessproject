@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "K -shell decomposition reveals hierarchical cortical organization of the human brain",
+  "year": 2016,
+  "venue": "New Journal of Physics",
+  "doi": "10.1088/1367-2630/18/8/083013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nir-lahav"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Baruch Ksherim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eti Ben Simon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adi Maron‐Katz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reuven Cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shlomo Havlin"
+    }
+  ],
+  "citedByCount": 43,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

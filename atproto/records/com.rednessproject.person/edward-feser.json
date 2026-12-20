@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Edward Feser",
+  "social": {
+    "x": "FeserEdward",
+    "evidence": {
+      "note": "https://edwardfeser.com/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8625-1163",
+    "wikidata": "Q15429164",
+    "openalex": "A5026787528",
+    "wikipedia": "https://en.wikipedia.org/wiki/Edward_Feser"
+  },
+  "external": {
+    "description": "American professor of philosophy",
+    "institution": "Pasadena City College",
+    "website": "http://www.edwardfeser.com/"
+  },
+  "metrics": {
+    "works": 171,
+    "citations": 4639,
+    "hIndex": 31,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig4apkzsxo53uzhn2y767morkzcbk3bue5gulcz6brz6xe4gdj5di"
+      },
+      "mimeType": "image/jpeg",
+      "size": 6860
+    },
+    "author": "Edward Feser",
+    "license": "CC0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:157_Ed_Feser_-_Copy.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2000-national-industry-cluster-templates-a-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergman-1999-industrial-and-regional-clusters-concepts-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2014-scholastic-metaphysics-a-contemporary-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2003-what-regions-do-rather-than-make",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drucker-2011-regional-industrial-structure-and-agglomeration-economies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feser-2008-clusters-and-economic-development-outcomes-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/malizia-2020-understanding-local-economic-development",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/isserman-2009-why-some-rural-places-prosper-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

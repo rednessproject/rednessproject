@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Dan Zahavi",
+  "identifiers": {
+    "orcid": "0000-0002-2869-4951",
+    "wikidata": "Q2896505",
+    "openalex": "A5031927870",
+    "googleScholar": "nuQOo2oAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dan_Zahavi"
+  },
+  "external": {
+    "description": "Danish philosopher (1967-)",
+    "institution": "University of Copenhagen"
+  },
+  "metrics": {
+    "works": 515,
+    "citations": 21913,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreia76ozuo66k2fm2th7burhrazy2ii565xambbt7o67ibuphp5nvjy"
+      },
+      "mimeType": "image/jpeg",
+      "size": 13641
+    },
+    "author": "Thomas Szanto",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dan_Zahavi,_2014.JPG"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-2005-subjectivity-and-selfhood-investigating-the-first",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-2014-self-and-other-exploring-subjectivity-empathy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallagher-2007-phenomenological-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-2002-husserls-phenomenology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parnas-2005-ease-examination-of-anomalous-self-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-2018-phenomenology-the-basics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-1999-self-awareness-and-alterity-a-phenomenological",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zahavi-2011-empathy-and-direct-social-perception-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

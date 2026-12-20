@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Daniel Boyd",
+  "identifiers": {
+    "orcid": "0000-0003-2645-6367",
+    "openalex": "A5106105634"
+  },
+  "metrics": {
+    "works": 17,
+    "citations": 19,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2020-design-and-self-assembly-of-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2024-existing-in-the-information-dimension-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2022-achieving-transparency-in-adaptive-digital-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2024-information-technologies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2022-hybrid-information-systems-who-is-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2026-information-dimensional-perspective-on-llm-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2025-comparison-of-the-effect-of-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boyd-2024-technological-information-systems"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

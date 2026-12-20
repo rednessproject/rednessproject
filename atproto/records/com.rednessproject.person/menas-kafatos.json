@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Menas Kafatos",
+  "social": {
+    "x": "mckafatos"
+  },
+  "identifiers": {
+    "wikidata": "Q6816481",
+    "wikipedia": "https://en.wikipedia.org/wiki/Menas_Kafatos"
+  },
+  "external": {
+    "description": "American physicist",
+    "website": "http://www.chapman.edu/our-faculty/menas-kafatos"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihydxbmumdio3nyrzgo5v3zr7k3i5utc23stk4ijwklydffxelmpi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 15786
+    },
+    "author": "Dreas1892",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Menaskafatos.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

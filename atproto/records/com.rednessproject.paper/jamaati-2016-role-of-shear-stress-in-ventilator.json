@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Role of shear stress in ventilator-induced lung injury",
+  "year": 2016,
+  "venue": "The Lancet Respiratory Medicine",
+  "doi": "10.1016/s2213-2600(16)30159-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hamidreza Jamaati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milad Nazari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reza Darooei"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tara-ghafari"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammad Reza Raoufy"
+    }
+  ],
+  "citedByCount": 16,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

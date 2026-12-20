@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence of the body possessing a form of consciousness beyond its soul",
+  "year": 2021,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

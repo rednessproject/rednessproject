@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconscious cerebral initiative and the role of conscious will in voluntary action",
+  "year": 1985,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00044903",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    }
+  ],
+  "citedByCount": 3133,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

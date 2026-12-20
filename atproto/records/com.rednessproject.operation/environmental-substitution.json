@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Environmental substitution",
+  "position": 13,
+  "manipulates": {
+    "text": "Preserve internal states while changing external circumstances."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

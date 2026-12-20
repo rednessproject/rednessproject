@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "No-Go Theorem against Materialism/Supervenience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Reason's theorem claims that conscious humans' ability to know with certainty that they are conscious cannot be matched by any meaningfully defined physical system. If so, materialist, physicalist and supervenience-based theories, and possibly some dual-aspect or panpsychist physicalist views, cannot account for all of human consciousness, and any physicalist description of a self-aware intelligent system would be internally inconsistent.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-m-reason"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-m-reason"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2026-formalizable-proof-of-the-no-supervenience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reason-2019-no-go-theorem-for-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shah-2021-conscious-macrostates-do-not-supervene-on"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/reasons-no-go-theorem-against-materialism-supervenience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Cinematic Model",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether experience consists of discrete frames resembling those of a film."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

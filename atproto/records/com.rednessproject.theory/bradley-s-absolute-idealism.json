@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Absolute Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Bradley takes sentient experience to be the only reality. At its most basic, consciousness is immediate feeling, a unified, qualitatively varied whole that comes before relations, and from which subject and object, judgment, body, self and nature are later abstracted. Individual centers of experience are partial appearances of one all-embracing Absolute experience.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francis-herbert-f-h-bradley"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-herbert-f-h-bradley"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bradley-s-absolute-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

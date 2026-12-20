@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Archangel",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "C. D. Broad, 1925",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could an intellectually superior being deduce the smell of ammonia purely from physical knowledge?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: even an ideal reasoner could not deduce the smell of ammonia from physical knowledge alone."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broad-1925-mind-and-its-place-in-nature"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

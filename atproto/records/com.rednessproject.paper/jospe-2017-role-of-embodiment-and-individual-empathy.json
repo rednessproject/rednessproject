@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Role of Embodiment and Individual Empathy Levels in Gesture Comprehension",
+  "year": 2017,
+  "venue": "Experimental Psychology (formerly Zeitschrift für Experimentelle Psychologie)",
+  "doi": "10.1027/1618-3169/a000351",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Agnes Flöel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michal Lavidor"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

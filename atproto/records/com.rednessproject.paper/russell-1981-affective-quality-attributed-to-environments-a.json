@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Affective Quality Attributed to Environments: A Factor Analytic Study",
+  "year": 1981,
+  "venue": "Environment and Behavior",
+  "doi": "10.1177/0013916581133001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James A. Russell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geraldine Pratt"
+    }
+  ],
+  "citedByCount": 531,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

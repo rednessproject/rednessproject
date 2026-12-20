@@ -1,0 +1,1044 @@
+{
+  "absent-qualia": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "conclusion.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "responses[0].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "path": "notes[0].facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/shoemaker-s-functionalist-realism-about-qualia",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "allegory-of-the-cave": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plato",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "backward-masking": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "description.facets[3]",
+      "mention": true
+    }
+  ],
+  "binocular-rivalry": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/aphantasia",
+      "path": "responses[0].facets[0]",
+      "mention": true
+    }
+  ],
+  "blindsight": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/aphantasia",
+      "path": "responses[1].facets[4]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/superblindsight",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/superblindsight",
+      "path": "scenario.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "blockhead": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "argument"
+    }
+  ],
+  "body-swap-illusion": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson",
+      "path": "bio.facets[1]",
+      "mention": true
+    }
+  ],
+  "brain-activity-replay": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/synaptic-disconnection-during-replay",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/albert-gidon",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/brain-activity-replay",
+      "path": "argument"
+    }
+  ],
+  "brain-in-a-vat": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "butterfly-dream": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/zhuangzi",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "change-blindness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ronald-rensink",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "timeline[3].description.facets[0]",
+      "mention": true
+    }
+  ],
+  "china-brain-chinese-nation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/connected-humanity",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-united-states",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "argument"
+    }
+  ],
+  "chinese-room": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-brain-simulator-reply",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chinese-gym",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-robot-reply",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-systems-reply",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/chinese-room",
+      "path": "argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "path": "notes[0].facets[0]",
+      "mention": true
+    }
+  ],
+  "color-phi-phenomenon": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cutaneous-rabbit",
+      "path": "related[1].argument"
+    }
+  ],
+  "continuous-flash-suppression": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "dancing-qualia": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "responses[2].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "path": "responses[1].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "path": "notes[0].facets[3]",
+      "mention": true
+    }
+  ],
+  "dancing-with-pixies": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-mark-bishop",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "expander-graphs": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conscious-grid",
+      "path": "related[0].argument"
+    }
+  ],
+  "fading-qualia": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/china-brain-chinese-nation",
+      "path": "responses[2].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "path": "responses[1].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "path": "notes[0].facets[2]",
+      "mention": true
+    }
+  ],
+  "gradual-neuron-replacement": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-qualia",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chip-test",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/clark-glymour",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "path": "notes[0].facets[1]",
+      "mention": true
+    }
+  ],
+  "inattentional-blindness-invisible-gorilla": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "inverted-earth": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-spectrum",
+      "path": "responses[3].facets[0]",
+      "mention": true
+    }
+  ],
+  "inverted-spectrum": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-earth",
+      "path": "related[0].argument"
+    }
+  ],
+  "lucid-dreaming": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/laukkonen-friston-and-chandaria-s-beautiful-loop-theory",
+      "path": "summary.facets[0]",
+      "mention": true
+    }
+  ],
+  "mad-pain": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/martian-pain",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "martian-pain": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis",
+      "path": "bio.facets[1]",
+      "mention": true
+    }
+  ],
+  "marys-room": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/robomary",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "path": "conclusion.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-knowledge-argument",
+      "path": "scenario.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "path": "notes[0].facets[0]",
+      "mention": true
+    }
+  ],
+  "mcgurk-effect": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "mind-uploading": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-vs-destructive-uploading",
+      "path": "related[0].argument"
+    }
+  ],
+  "molyneuxs-problem": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/restored-sight-and-molyneuxs-problem",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "path": "notes[0].facets[0]",
+      "mention": true
+    }
+  ],
+  "motion-induced-blindness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "description.facets[1]",
+      "mention": true
+    }
+  ],
+  "movie-graph-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bruno-marchal",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "no-report-paradigms": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya",
+      "path": "bio.facets[1]",
+      "mention": true
+    }
+  ],
+  "orwellian-vs-stalinesque-revision": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cutaneous-rabbit",
+      "path": "related[0].argument"
+    }
+  ],
+  "ottos-notebook": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-extended-conscious-mind",
+      "path": "related[0].argument"
+    }
+  ],
+  "out-of-body-illusion": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "perturbational-complexity-index": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-organoid-consciousness",
+      "path": "conclusion.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marcello-massimini",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-pci-rodents-cortical-layers",
+      "path": "description.facets[2]",
+      "mention": true
+    }
+  ],
+  "phenomenal-overflow": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sperlings-partial-report-experiment",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "argument"
+    }
+  ],
+  "philosophical-zombies": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/micro-experiential-zombies",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/phenomenal-zombies-with-different-physics",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument",
+      "path": "responses[0].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument",
+      "path": "responses[4].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument",
+      "path": "responses[6].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument",
+      "path": "scenario.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-conceivability-argument",
+      "path": "scenario.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-consciousness-switch",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-gap",
+      "path": "responses[0].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-phenomenal-judgment-paradox",
+      "path": "investigates.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-phenomenal-judgment-paradox",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "path": "notes[0].facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/azarian-s-self-modeling-strange-loop-theory",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "putnams-computational-triviality-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/dancing-with-pixies",
+      "path": "related[0].argument"
+    }
+  ],
+  "robomary": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "path": "responses[1].facets[1]",
+      "mention": true
+    }
+  ],
+  "rubber-hand-illusion": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/body-swap-illusion",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/full-body-ownership-illusion",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "sensory-substitution": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-bach-y-rita",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "ship-of-theseus": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/plutarch",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-hobbes",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "simulated-brain-vs-physical-brain": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "argument"
+    }
+  ],
+  "small-network-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-esfeld",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "split-brain-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/gradually-disconnecting-a-brain",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-experiments",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/split-brain-consciousness",
+      "path": "argument"
+    }
+  ],
+  "split-brain-experiments": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-consciousness",
+      "path": "scenario.facets[0]",
+      "mention": true
+    }
+  ],
+  "subject-summing-problem": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-hundred-feelings",
+      "path": "responses[2].facets[0]",
+      "mention": true
+    }
+  ],
+  "substitution-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "path": "notes[1].facets[1]",
+      "mention": true
+    }
+  ],
+  "superblindsight": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/superblindsight",
+      "path": "argument"
+    }
+  ],
+  "swampman": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-davidson",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "argument"
+    }
+  ],
+  "teletransportation-paradox": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-branch-line-case",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-branch-line-case",
+      "path": "scenario.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-ai-consciousness-test": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chip-test",
+      "path": "conclusion.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-chip-test",
+      "path": "responses[0].facets[2]",
+      "mention": true
+    }
+  ],
+  "the-artificial-sensory-organ": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sensory-augmentation",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-automaton-hypothesis": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/epiphenomenalism-dualism",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "the-blue-banana": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/marys-room",
+      "path": "responses[3].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/robomary",
+      "path": "related[1].argument"
+    }
+  ],
+  "the-brain-transplant": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-fission",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-branch-line-case": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox",
+      "path": "responses[2].facets[1]",
+      "mention": true
+    }
+  ],
+  "the-brave-officer": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-reid",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-causal-exclusion-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-conceivability-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies",
+      "path": "scenario.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/mclaughlins-neurobiologicalism",
+      "path": "summary.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-conscious-grid": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "argument"
+    }
+  ],
+  "the-disembodied-brain": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-organoid-consciousness",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-epiphenomenal-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/i-spy-experiment",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-evolution-of-epiphenomenal-qualia",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-evil-demon": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-in-a-vat",
+      "path": "conclusion.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-in-a-vat",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-experience-machine": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-nozick",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-explanatory-gap": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-argument",
+      "path": "scenario.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/c-d-broad",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/armstrong-s-causal-role-central-state-materialism",
+      "path": "summary.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/ismaels-reflexive-representation-and-situated-self",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "the-floating-man": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/avicenna",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-grain-problem": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-hundred-feelings": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-knowledge-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/robomary",
+      "path": "responses[0].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-blue-banana",
+      "path": "responses[0].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-meta-problem-of-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-explanatory-argument",
+      "path": "responses[1].facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+      "path": "bio.facets[2]",
+      "mention": true
+    }
+  ],
+  "the-missing-shade-of-blue": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-hume",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-phenomenal-world": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/velmans-s-reflexive-monism",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "the-physical-spectrum": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-combined-spectrum",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-prince-and-the-cobbler": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-state-transfer",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-brain-transplant",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-self-and-the-future",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-psychological-spectrum": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-combined-spectrum",
+      "path": "related[1].argument"
+    }
+  ],
+  "the-robot-reply": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "path": "responses[1].facets[0]",
+      "mention": true
+    }
+  ],
+  "the-self-and-the-future": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/teletransportation-paradox",
+      "path": "responses[0].facets[1]",
+      "mention": true
+    }
+  ],
+  "the-simulation-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-slicing-problem": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andres-gomez-emilsson",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-specious-present": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/e-r-clay",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "the-systems-reply": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/chinese-room",
+      "path": "responses[0].facets[0]",
+      "mention": true
+    }
+  ],
+  "the-tactile-television": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/sensory-substitution",
+      "path": "related[0].argument"
+    }
+  ],
+  "the-transparent-experience": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gilbert-harman",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/tye-s-panic-representationalism",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "the-turing-test": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-ai-consciousness-test",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-gaming-problem",
+      "path": "related[0].argument"
+    }
+  ],
+  "twin-earth": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/inverted-earth",
+      "path": "related[1].argument"
+    }
+  ],
+  "unfolding-argument": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/substitution-argument",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/adrien-doerig",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kathryn-hess",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "path": "notes[1].facets[0]",
+      "mention": true
+    }
+  ],
+  "what-is-it-like-to-be-a-bat": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/radically-alien-experience",
+      "path": "related[0].argument"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-knowledge-argument",
+      "path": "scenario.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/b-a-farrell",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "path": "notes[0].facets[1]",
+      "mention": true
+    }
+  ],
+  "where-am-i": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-remotely-embodied-brain",
+      "path": "related[0].argument"
+    }
+  ]
+}

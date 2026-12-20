@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Arousal, activation, and effort in the control of attention.",
+  "year": 1975,
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0076780",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-h-pribram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diane McGuinness"
+    }
+  ],
+  "citedByCount": 1389,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

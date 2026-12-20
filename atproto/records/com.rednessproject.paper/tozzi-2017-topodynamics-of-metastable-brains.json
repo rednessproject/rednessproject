@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Topodynamics of metastable brains",
+  "year": 2017,
+  "venue": "Physics of Life Reviews",
+  "doi": "10.1016/j.plrev.2017.03.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James Francis Peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew A. Fingelkurts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander A. Fingelkurts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro C. Marijuán"
+    }
+  ],
+  "citedByCount": 70,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

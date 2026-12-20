@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bobby Azarian",
+  "social": {
+    "x": "BobbyAzarian",
+    "evidence": {
+      "note": "https://upcarta.onrender.com/resources/60927-natures-designs-the-biology-of-survival/recommenders",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5036641149"
+  },
+  "external": {
+    "institution": "George Mason University"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 111,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/feng-2016-mortality-salience-reduces-the-discrimination-between",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2015-watch-out-directional-threat-related-postures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2017-averted-body-postures-facilitate-orienting-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wiese-2019-brain-stimulation-to-left-prefrontal-cortex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2015-evidence-from-the-eyes-threatening-postures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2026-graded-selection-in-quantum-darwinism-preregistered",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2026-tutor-ultra-reciprocal-coupling-of-structured",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/azarian-2026-neu-tutor-provenance-bearing-revision-capable"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

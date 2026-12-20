@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "SHIELD: Skull-shaped hemispheric implants enabling large-scale electrophysiology datasets in the mouse brain",
+  "year": 2024,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2024.06.015",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/corbett-bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Ouellette"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamina K. Ramirez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Cahoon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hannah-cabasco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoni Browning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

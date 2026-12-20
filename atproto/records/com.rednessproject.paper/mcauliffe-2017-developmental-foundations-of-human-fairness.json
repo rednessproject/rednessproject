@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The developmental foundations of human fairness",
+  "year": 2017,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-016-0042",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter R. Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikolaus Steinbeis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Warneken"
+    }
+  ],
+  "citedByCount": 362,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Online surveillance of novel psychoactive substances (NPS): Monitoring Reddit discussions as a predictor of increased NPS-related exposures",
+  "year": 2021,
+  "venue": "International Journal of Drug Policy",
+  "doi": "10.1016/j.drugpo.2021.103393",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex J. Krotulski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Morris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicole D. Fitzgerald"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Austin Le"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Donna M Papsun"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 52,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

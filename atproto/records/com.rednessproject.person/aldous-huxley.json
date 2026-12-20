@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aldous Huxley",
+  "identifiers": {
+    "wikidata": "Q81447",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aldous_Huxley"
+  },
+  "external": {
+    "description": "British author (1894–1963)",
+    "website": "https://www.huxley.net"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreict3phkjykswtecybrcyo3aramz3hxvmey4ph4fic7cga46rtq6gq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 261366
+    },
+    "author": "AnonymousUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aldous_Huxley_1947.png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

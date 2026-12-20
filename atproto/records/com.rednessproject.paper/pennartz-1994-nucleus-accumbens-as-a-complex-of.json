@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The nucleus accumbens as a complex of functionally distinct neuronal ensembles: An integration of behavioural, electrophysiological and anatomical data",
+  "year": 1994,
+  "venue": "Progress in Neurobiology",
+  "doi": "10.1016/0301-0082(94)90025-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk J. Groenewegen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F LOPESDASILVA"
+    }
+  ],
+  "citedByCount": 894,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

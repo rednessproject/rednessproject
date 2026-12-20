@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cosmic Significance",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Raman argues that the arrival of awareness, which he calls the Third Big Bang, was a major event in cosmic history. Without consciousness the universe would be inert and silent; awareness acts as a screen on which the features of the physical world are displayed, and only sentient perception gives the universe meaning, beauty and structure.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/varadaraja-venkata-v-v-raman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/varadaraja-venkata-v-v-raman"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/raman-s-cosmic-significance"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

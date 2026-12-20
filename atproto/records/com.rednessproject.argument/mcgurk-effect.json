@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "McGurk Effect",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Harry McGurk & John MacDonald, 1976",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether sensory modalities jointly construct perceptual experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Seen lip movements change which speech sound is heard, so perceptual experience combines the senses."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgurk-1976-hearing-lips-and-seeing-voices"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

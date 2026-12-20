@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Subjectivity Lab",
+  "kind": "lab",
+  "institution": "Northeastern University",
+  "institutionRor": [
+    "04t5xt781"
+  ],
+  "location": "Boston, USA",
+  "url": "https://subjectivitylab.org",
+  "description": {
+    "text": "Jorge Morales's lab on mental imagery and subjective experience; contributes to ETHOS Experiment 2A.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-morales"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 80,
+          "byteEnd": 85
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

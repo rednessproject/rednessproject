@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Don't Think of an Elephant!: Know Your Values and Frame the Debate--The Essential Guide for Progressives",
+  "year": 2004,
+  "openalex": "W631469306",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-lakoff"
+    }
+  ],
+  "citedByCount": 2506,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hilary Putnam",
+  "lifespan": "1926–2016",
+  "title": "Cogan University Professor",
+  "institution": "Harvard University",
+  "bio": {
+    "text": "Originated machine-state functionalism and later argued that any open physical system implements every finite automaton."
+  },
+  "identifiers": {
+    "wikidata": "Q221697",
+    "openalex": "A5113463563",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hilary_Putnam"
+  },
+  "external": {
+    "description": "American philosopher and mathematician",
+    "institution": "Harvard University"
+  },
+  "metrics": {
+    "works": 614,
+    "citations": 41667,
+    "hIndex": 81,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig5fah26afhztyx4x4pwfiq6pkm7rbcafd7axmwacvsukbw22l7aa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 54752
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY-SA 2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hilary_Putnam.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1975-meaning-of-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1981-reason-truth-and-history",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1988-representation-and-reality"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1981-reason-truth-and-history",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davis-1960-computing-procedure-for-quantification-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1975-mind-language-and-reality-philosophical-papers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-2010-meaning-of-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1988-representation-and-reality",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1983-realism-and-reason-philosophical-papers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1967-psychological-predicates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1973-meaning-and-reference-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

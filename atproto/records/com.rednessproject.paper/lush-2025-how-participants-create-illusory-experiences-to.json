@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "How participants create illusory experiences to help experimenters",
+  "year": 2025,
+  "venue": "PsyArXiv preprint",
+  "url": "https://www.arc-ethos.org/s/How-participants-create-illusory-experiences-to-help-experimenters.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-lush"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zoltan-dienes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. B. Scott"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

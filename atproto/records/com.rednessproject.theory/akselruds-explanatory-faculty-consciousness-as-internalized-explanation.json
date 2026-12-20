@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Explanatory Faculty: Consciousness as Internalized Explanation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Akselrud holds that consciousness consists in the mind's innate, ungrounded capacity to produce and recognize explanations, turned back on its own states, so that self-consciousness is internalized explanation. The hard problem is neither solved nor dissolved but denied: it is not a feature of nature but a clash between two incompatible forms of explanation, impersonal physical law and first-person givenness, each coherent alone but paradoxical together.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/boris-akselrud"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/boris-akselrud"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/akselruds-explanatory-faculty-consciousness-as-internalized-explanation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Probing consciousness with event-related potentials in the vegetative state",
+  "year": 2011,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.0b013e3182217ee8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frédéric Faugeras"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-rohaut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas Weiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Damien Galanaud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Louis Puybasset"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 223,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

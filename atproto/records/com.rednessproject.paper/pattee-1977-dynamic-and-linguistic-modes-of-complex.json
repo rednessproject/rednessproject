@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "DYNAMIC AND LINGUISTIC MODES OF COMPLEX SYSTEMS",
+  "year": 1977,
+  "venue": "International Journal of General Systems",
+  "doi": "10.1080/03081077708934771",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 295,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 8,
+  "role": "Theory Leader (Recurrent Processing Theory)",
+  "section": "Theory leaders",
+  "institution": "University of Amsterdam",
+  "source": "https://www.acceleratingresearch.org/first-order-higher-order/team-he",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

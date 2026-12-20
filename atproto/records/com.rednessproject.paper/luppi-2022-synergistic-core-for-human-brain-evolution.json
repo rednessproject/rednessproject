@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A synergistic core for human brain evolution and cognition",
+  "year": 2022,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-022-01070-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea I. Luppi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro A. M. Mediano"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Negin Holland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim D. Fryer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Tiernan O'Brien"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 407,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perception, memory and aesthetics of indeterminate art",
+  "year": 2007,
+  "venue": "Brain Research Bulletin",
+  "doi": "10.1016/j.brainresbull.2007.04.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alumit Ishai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Laurence Fairhall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+    }
+  ],
+  "citedByCount": 108,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

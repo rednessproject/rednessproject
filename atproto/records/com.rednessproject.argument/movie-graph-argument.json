@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Movie Graph Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Bruno Marchal, 1988",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bruno-marchal"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether replacing an active computation with progressively more passive implementations preserves consciousness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Computationalism conflicts with physical supervenience: a passive replay reproduces the states without the computation."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/replay"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/bruno-marchal"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchal-1988-informatique-theorique-et-philosophie-de"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

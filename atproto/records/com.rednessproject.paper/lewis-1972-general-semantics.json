@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "General Semantics",
+  "year": 1972,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-94-010-2557-7_7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+    }
+  ],
+  "citedByCount": 629,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural signature of the conscious processing of auditory regularities",
+  "year": 2009,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0809667106",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tristan Andres Bekinschtein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-rohaut"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "François Tadel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    }
+  ],
+  "citedByCount": 850,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

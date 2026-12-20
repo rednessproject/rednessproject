@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Emergent Optimization Process",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Rao Mikkilineni and Max Michaels hold that consciousness evolved as a regulatory process for coping with the uncertainty of life. Positioned where material and mental structures meet, this \"emergent optimization process\" combines stored knowledge with real-time feedback, keeping metastable biological systems coherent and adaptive instead of sliding into disorder.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 20,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/max-michaels"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-michaels"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mikkilineni-2025-general-theory-of-information-and-mindful"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mikkilineni-and-michaels-emergent-optimization-process"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

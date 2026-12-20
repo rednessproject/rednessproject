@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ground Substance of Creation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Richheimer treats consciousness as the basic, all-pervading substance of reality. In a purposeful cosmic cycle it becomes a three-layered cosmic mind and then the material world; where planetary conditions allow, life evolves into sentient beings who seek to complete the cycle by reuniting with Cosmic Consciousness. He presents this top-down spiritual ontology as better than materialism at explaining puzzles in physics, psi, mystical states and consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/steven-richheimer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-richheimer"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/richheimer-2025-logic-of-the-spiritual-worldview-how"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/richheimer-s-ground-substance-of-creation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

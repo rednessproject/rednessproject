@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Challenge Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "This section collects further theories in the Challenge category that are not covered in the individual entries."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/challenge-theories-additional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

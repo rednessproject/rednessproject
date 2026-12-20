@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Gospel of Thomas: A Forschungsbericht and Analysis",
+  "year": 1988,
+  "venue": "De Gruyter eBooks",
+  "doi": "10.1515/9783110860245-002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-fallon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ron Cameron"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

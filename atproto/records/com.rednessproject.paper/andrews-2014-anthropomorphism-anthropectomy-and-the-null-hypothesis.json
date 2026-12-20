@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anthropomorphism, anthropectomy, and the null hypothesis",
+  "year": 2014,
+  "venue": "Biology & Philosophy",
+  "doi": "10.1007/s10539-014-9442-2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kristin-andrews"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian Huss"
+    }
+  ],
+  "citedByCount": 130,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

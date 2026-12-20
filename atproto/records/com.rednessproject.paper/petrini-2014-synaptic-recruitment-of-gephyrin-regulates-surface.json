@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synaptic recruitment of gephyrin regulates surface GABAA receptor dynamics for the expression of inhibitory LTP",
+  "year": 2014,
+  "venue": "Nature Communications",
+  "doi": "10.1038/ncomms4921",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Enrica Maria Petrini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiziana Ravasenga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Torben Johann Hausrat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giuliano Iurilli"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Victor Racine"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 220,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

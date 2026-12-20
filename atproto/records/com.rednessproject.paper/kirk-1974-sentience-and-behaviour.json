@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentience and Behaviour",
+  "year": 1974,
+  "venue": "Mind",
+  "doi": "10.1093/mind/lxxxiii.329.43",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-kirk"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

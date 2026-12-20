@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mood congruency affects physiological synchrony but not empathic accuracy in a naturalistic empathy task",
+  "year": 2023,
+  "venue": "Biological Psychology",
+  "doi": "10.1016/j.biopsycho.2023.108720",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanxi Pan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhiyun Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Qi Gao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinyou Sheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zaifeng Gao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

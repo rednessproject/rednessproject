@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The First-Person Perspective and Other Essays",
+  "year": 1996,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511624674",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "citedByCount": 887,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

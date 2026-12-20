@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/hopkins-center-for-psychedelic-and-consciousness-research",
+  "position": 6,
+  "role": "research faculty (Associate Professor)",
+  "source": "https://hopkinspsychedelic.org/meet-the-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

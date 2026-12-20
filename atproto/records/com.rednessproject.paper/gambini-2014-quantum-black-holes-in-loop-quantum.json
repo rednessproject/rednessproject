@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum black holes in loop quantum gravity",
+  "year": 2014,
+  "venue": "Classical and Quantum Gravity",
+  "doi": "10.1088/0264-9381/31/9/095009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-gambini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Javier Olmedo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 165,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

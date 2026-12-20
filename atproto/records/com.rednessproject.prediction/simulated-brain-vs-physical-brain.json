@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.prediction",
+  "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/simulated-brain-vs-physical-brain",
+  "scenario": "Digital brain simulation",
+  "verdicts": [
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/functionalism",
+      "label": "Functionalism",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory",
+      "label": "IIT",
+      "verdict": "not-conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/searle-s-biological-naturalism",
+      "label": "Biological naturalism",
+      "verdict": "not-conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+      "label": "GNWT",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/rosenthal-s-higher-order-thought",
+      "label": "Higher-order thought",
+      "verdict": "conscious"
+    },
+    {
+      "theory": "at://did:web:rednessproject.com/com.rednessproject.theory/frankish-s-illusionism",
+      "label": "Illusionism",
+      "verdict": "conscious"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

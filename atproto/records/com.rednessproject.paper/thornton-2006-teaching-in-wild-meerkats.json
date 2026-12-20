@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Teaching in Wild Meerkats",
+  "year": 2006,
+  "venue": "Science",
+  "doi": "10.1126/science.1128727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Thornton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    }
+  ],
+  "citedByCount": 486,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

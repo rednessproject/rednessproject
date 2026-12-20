@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "High-level visual prediction errors in early visual cortex",
+  "year": 2024,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3002829",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-richter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Christian Kietzmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

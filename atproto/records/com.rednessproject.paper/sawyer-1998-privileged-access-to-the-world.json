@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Privileged access to the world",
+  "year": 1998,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048409812348651",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-sawyer"
+    }
+  ],
+  "citedByCount": 126,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tanya Brown",
+  "title": "Scientific Project Manager",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "bio": {
+    "text": "Runs COGITATE project management, analysis coordination and the data release plan.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 5,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6515-9715",
+    "openalex": "A5059451967"
+  },
+  "external": {
+    "institution": "Max Planck Institute for Empirical Aesthetics",
+    "website": "https://tanyabrown.io"
+  },
+  "metrics": {
+    "works": 18,
+    "citations": 546,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carpentier-2020-complexity-matching-brain-signals-mirror-environment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zheng-2024-fair-workflow-guide-for-researchers-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faber-2025-mapping-multi-modal-dynamic-network-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2026-open-multi-center-meg-eeg-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/khalaf-2026-open-access-multi-site-fmri-dataset"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

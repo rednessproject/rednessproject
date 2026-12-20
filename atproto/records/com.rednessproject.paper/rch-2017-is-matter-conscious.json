@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is Matter Conscious?",
+  "year": 2017,
+  "url": "https://nautil.us/is-matter-conscious-236546/",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hedda-hassel-m-rch"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

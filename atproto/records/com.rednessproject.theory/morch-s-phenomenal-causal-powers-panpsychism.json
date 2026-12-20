@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Phenomenal-Causal Powers Panpsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Hedda Hassel Mørch's panpsychism, drawing on Russell's neutral monism, treats consciousness as fundamental and present even in basic particles. Her distinctive claim is that phenomenal properties are identical to causal powers, so felt experience actively determines how matter behaves rather than being passive. She also connects the view to Integrated Information Theory, casting consciousness as the intrinsic basis of reality's structure.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hedda-hassel-m-rch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 344,
+          "byteEnd": 373
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hedda-hassel-m-rch"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2023-non-physicalist-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2017-is-matter-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rch-2020-phenomenal-powers-and-the-meta-problem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/morch-s-phenomenal-causal-powers-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Impact of task-specific training on saccadic eye movement performance",
+  "year": 2019,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00020.2019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-montenegro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jay A. Edelman"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

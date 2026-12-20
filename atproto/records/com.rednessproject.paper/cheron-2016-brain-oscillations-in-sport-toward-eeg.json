@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain Oscillations in Sport: Toward EEG Biomarkers of Performance",
+  "year": 2016,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2016.00246",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Géraldine Petit"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julian Chéron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Axelle Leroy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Maria Cebolla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlos Cevallos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 260,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Retinotopy and color sensitivity in human visual cortical area V8",
+  "year": 1998,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/681",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nouchine K. Hadjikhani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arthur K. Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anders Martin Dale"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roger B. H. Tootell"
+    }
+  ],
+  "citedByCount": 602,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

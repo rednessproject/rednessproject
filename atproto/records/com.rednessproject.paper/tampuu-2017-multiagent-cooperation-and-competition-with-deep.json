@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiagent cooperation and competition with deep reinforcement learning",
+  "year": 2017,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0172395",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ardi Tampuu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tambet Matiisen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorian Kodelja"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilya Kuzovkin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kristjan Korjus"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1183,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

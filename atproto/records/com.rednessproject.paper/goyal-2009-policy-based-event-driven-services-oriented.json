@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Policy-Based Event-Driven Services-Oriented Architecture for Cloud Services Operation & Management",
+  "year": 2009,
+  "venue": "IEEE ... International Conference on Cloud Computing",
+  "doi": "10.1109/cloud.2009.76",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pankaj Goyal"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rao-mikkilineni"
+    }
+  ],
+  "citedByCount": 37,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Approach-withdrawal and cerebral asymmetry: Emotional expression and brain physiology: I.",
+  "year": 1990,
+  "venue": "Journal of Personality and Social Psychology",
+  "doi": "10.1037/0022-3514.58.2.330",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clifford D. Saron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph A. Senulis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wallace V. Friesen"
+    }
+  ],
+  "citedByCount": 1976,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

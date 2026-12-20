@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epistemic Two-Dimensionalism and Arguments from Epistemic Misclassification",
+  "year": 2012,
+  "venue": "Australasian Journal of Philosophy",
+  "doi": "10.1080/00048402.2012.693112",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward J. R. Elliott"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kelvin-mcqueen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clas Weber"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

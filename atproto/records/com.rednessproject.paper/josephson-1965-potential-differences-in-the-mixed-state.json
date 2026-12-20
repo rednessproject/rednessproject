@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Potential differences in the mixed state of type II superconductors",
+  "year": 1965,
+  "venue": "Physics Letters",
+  "doi": "10.1016/0031-9163(65)90826-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-josephson"
+    }
+  ],
+  "citedByCount": 237,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Immune cells contribute to the maintenance of neurogenesis and spatial learning abilities in adulthood",
+  "year": 2006,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn1629",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noga Ron‐Harel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oleg Butovsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gennady Landa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Einav Sudai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadav Greenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1338,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

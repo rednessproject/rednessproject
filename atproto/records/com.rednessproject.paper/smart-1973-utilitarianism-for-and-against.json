@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Utilitarianism: For and Against",
+  "year": 1973,
+  "venue": "Cambridge University Press eBooks",
+  "doi": "10.1017/cbo9780511840852",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-j-c-smart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Arthur Owen Williams"
+    }
+  ],
+  "citedByCount": 2506,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

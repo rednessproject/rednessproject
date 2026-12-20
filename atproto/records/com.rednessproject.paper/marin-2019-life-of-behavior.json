@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Life of Behavior",
+  "year": 2019,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2019.09.017",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Asif A. Ghazanfar"
+    }
+  ],
+  "citedByCount": 198,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

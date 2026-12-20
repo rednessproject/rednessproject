@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are There Neural Correlates of Consciousness",
+  "year": 2004,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W1542415238",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "citedByCount": 275,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Illusionism and its place in contemporary philosophy of mind",
+  "year": 2022,
+  "doi": "10.1515/humaff-2022-0023",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Frankish, K. Sklutová"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

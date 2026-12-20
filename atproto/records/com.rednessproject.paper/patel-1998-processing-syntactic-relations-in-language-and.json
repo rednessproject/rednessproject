@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Processing Syntactic Relations in Language and Music: An Event-Related Potential Study",
+  "year": 1998,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/089892998563121",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aniruddh-patel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward A. F. Gibson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer Ratner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mireille Besson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Phillip J. Holcomb"
+    }
+  ],
+  "citedByCount": 839,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

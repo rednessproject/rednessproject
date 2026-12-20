@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Career ready? How schools can better prepare young people for working life in the era of COVID-19",
+  "year": 2020,
+  "venue": "OECD education working papers",
+  "doi": "10.1787/e1503534-en",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony Mann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vanessa Denis"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-percy"
+    }
+  ],
+  "citedByCount": 121,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

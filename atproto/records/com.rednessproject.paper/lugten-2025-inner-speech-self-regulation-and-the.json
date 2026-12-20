@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inner Speech, Self-regulation and the Modular-with-Feedback-Theory of Free Will",
+  "year": 2025,
+  "venue": "Qeios",
+  "doi": "10.32388/7xgjtm.2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-lugten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alain Morin"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

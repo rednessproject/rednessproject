@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Lycan",
+  "identifiers": {
+    "orcid": "0009-0000-2500-7565",
+    "wikidata": "Q3480449",
+    "openalex": "A5005106562",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Lycan"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "University of Connecticut"
+  },
+  "metrics": {
+    "works": 287,
+    "citations": 5914,
+    "hIndex": 43,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-1981-form-function-and-feel",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-1990-mind-and-cognition-a-reader",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2001-real-conditionals",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2001-case-for-phenomenal-externalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2006-on-the-gettier-problem-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2001-moore-against-the-new-skeptics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boer-1980-who-me",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lycan-2001-simple-argument-for-a-higher-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

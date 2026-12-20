@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Imaginary Foundations",
+  "year": 2018,
+  "venue": "Ergo",
+  "doi": "10.3998/ergo.12405314.0005.029",
+  "openalex": "W4242451962",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-schwarz"
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The why of consciousness: a non-issue for materialists",
+  "year": 1996,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/valarie-gray-hardcastle"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

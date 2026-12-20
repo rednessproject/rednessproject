@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Artificial Suffering: An Argument for a Global Moratorium on Synthetic Phenomenology",
+  "year": 2021,
+  "venue": "Journal of Artificial Intelligence and Consciousness",
+  "doi": "10.1142/s270507852150003x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-metzinger"
+    }
+  ],
+  "citedByCount": 315,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

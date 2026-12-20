@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "ICA-based artefact removal and accelerated fMRI acquisition for improved resting state network imaging",
+  "year": 2014,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2014.03.034",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ludovica Griffanti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gholamreza Salimi‐Khorshidi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian F. Beckmann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward J. Auerbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gwenaëlle Douaud"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claire E. Sexton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1370,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Qualia Force",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "On this view consciousness is a deep feature of physical reality that emerges from the fields and particles of fundamental physics. The emergence may be strong, meaning physics could never explain it, even in principle and with knowledge beyond today's. Unlike panpsychism, consciousness is derived from physical laws but not reducible to them."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/qualia-force"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

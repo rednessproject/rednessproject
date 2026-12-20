@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Separate neural subsystems support goal-directed speech listening",
+  "year": 2022,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2022.119613",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Liu-Fang Zhou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan Zhao"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xuan-cui"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bingbing Guo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fangwei Zhu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chunliang Feng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

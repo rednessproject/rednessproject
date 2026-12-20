@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The autism- and schizophrenia-associated protein CYFIP1 regulates bilateral brain connectivity and behaviour",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-019-11203-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nuria Domıńguez-Iturza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian C. Lo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Disha Shah"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Vannelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valentina Mercaldo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 104,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

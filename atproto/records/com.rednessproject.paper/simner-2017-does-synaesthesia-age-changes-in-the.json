@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Does synaesthesia age? Changes in the quality and consistency of synaesthetic associations",
+  "year": 2017,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2017.09.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-simner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberta Ipser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca Smees"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

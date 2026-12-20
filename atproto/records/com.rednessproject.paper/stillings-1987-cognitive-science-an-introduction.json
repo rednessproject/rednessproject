@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Science: An Introduction",
+  "year": 1987,
+  "openalex": "W1760205449",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil A. Stillings"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Feinstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edwina Rissland Michener"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Α. Rosenbaum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Weisler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 301,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

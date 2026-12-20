@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Unified, Multidimensional Consciousness: Structure Before Mechanism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Tim Bayne does not propose a neural mechanism or a solution to the hard problem; instead he seeks structural constraints any adequate theory of consciousness must meet. His main claim, the Unity Thesis, says that all the conscious states a subject has at one moment are necessarily included within a single overall conscious state.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bayne-s-unified-multidimensional-consciousness-structure-before-mechanism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

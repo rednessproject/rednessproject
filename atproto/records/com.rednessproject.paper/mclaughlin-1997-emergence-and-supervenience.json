@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Emergence and Supervenience",
+  "year": 1997,
+  "venue": "Intellectica Revue de l Association pour la Recherche Cognitive",
+  "doi": "10.3406/intel.1997.1555",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    }
+  ],
+  "citedByCount": 202,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

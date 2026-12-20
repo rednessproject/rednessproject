@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Time bounds for selection",
+  "year": 1973,
+  "venue": "Journal of Computer and System Sciences",
+  "doi": "10.1016/s0022-0000(73)80033-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert W. Floyd"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vaughan Pratt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronald L. Rivest"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Endre Tarjan"
+    }
+  ],
+  "citedByCount": 1495,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

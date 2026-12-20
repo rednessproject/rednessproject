@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantum Approaches to Consciousness",
+  "year": 2006,
+  "url": "https://escholarship.org/uc/item/4kv7z7m4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henry-stapp"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Àlex Gómez-Marín",
+  "identifiers": {
+    "orcid": "0000-0003-2764-2583",
+    "wikidata": "Q64911404",
+    "openalex": "A5015640751"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Universitat de Miguel Hernández d'Elx",
+    "website": "http://agomezmarin.com"
+  },
+  "metrics": {
+    "works": 100,
+    "citations": 4432,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krakauer-2017-neuroscience-needs-behavior-correcting-a-reductionist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2014-big-behavioral-data-psychology-ethology-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2011-active-sampling-and-decision-making-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kafkafi-2018-reproducibility-and-replicability-of-rodent-phenotyping",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2019-life-of-behavior",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2008-optimal-protocols-for-minimal-work-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2008-lower-bounds-on-dissipation-upon-coarse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marin-2011-active-sensation-during-orientation-behavior-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Panpsychism Additional Theories",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "This section collects further panpsychist theories, mostly from lesser-known authors, that offer original ideas and perspectives."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/panpsychism-additional-theories"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

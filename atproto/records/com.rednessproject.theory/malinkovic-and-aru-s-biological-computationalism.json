@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Biological Computationalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Borjan Milinkovic and Jaan Aru propose that the physical and energetic properties of biological tissue are part of the computations that support consciousness. Brains process information across scales that cannot be separated, as a way of saving metabolic cost, and combine discrete spikes with continuous computation arising from their fluid substrate. In biology, they argue, the substrate is the algorithm.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/borjan-milinkovic"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 30
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/borjan-milinkovic"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2025-on-biological-and-artificial-consciousness-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/malinkovic-and-aru-s-biological-computationalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

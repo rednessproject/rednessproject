@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Thomas Bever",
+  "institution": "University of Arizona",
+  "identifiers": {
+    "orcid": "0000-0001-9900-3006",
+    "wikidata": "Q7787614",
+    "openalex": "A5029819624",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Bever"
+  },
+  "external": {
+    "description": "American psychologist and linguist",
+    "institution": "University of Arizona"
+  },
+  "metrics": {
+    "works": 205,
+    "citations": 10500,
+    "hIndex": 49,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibpjchxsptnc4o6lbpn2epeboz7ubiw5ylnipec42dp5xjd6myrdi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 49980
+    },
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tom_Bever.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bever-1974-cerebral-dominance-in-musicians-and-nonmusicians",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/terrace-1979-can-an-ape-create-a-sentence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/townsend-2001-sentence-comprehension-the-integration-of-habits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/slobin-1982-children-use-canonical-sentence-schemas-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fodor-1965-psychological-reality-of-linguistic-segments",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mehler-1967-cognitive-capacity-of-very-young-children",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mintz-2002-distributional-structure-of-grammatical-categories-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bever-2013-cognitive-basis-for-linguistic-structures1"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

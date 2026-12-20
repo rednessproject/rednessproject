@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Efficient, formal, material, and final causes in biology and technology",
+  "year": 2023,
+  "doi": "10.3390/e25091301",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-f-r-ellis"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

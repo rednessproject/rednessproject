@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "School Attendance, Chronotype, and Day-of-the-Week Effect in Adolescent Male Basketball Players",
+  "year": 2023,
+  "venue": "Journal of Biological Rhythms",
+  "doi": "10.1177/07487304221144340",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Bazzani"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Ferri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iacopo Granieri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francy Cruz Sanabria"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

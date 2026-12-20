@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The ontogeny of fairness in seven societies",
+  "year": 2015,
+  "venue": "Nature",
+  "doi": "10.1038/nature15703",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter R. Blake"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John D. Corbit Jr."
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tara C. Callaghan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oumar Barry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aleah Bowie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 588,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

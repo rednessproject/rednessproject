@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The character of mind",
+  "year": 1982,
+  "openalex": "W2023519709",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "citedByCount": 397,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

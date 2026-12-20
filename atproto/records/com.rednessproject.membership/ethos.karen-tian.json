@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/karen-tian",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+  "position": 28,
+  "role": "PhD student (Experiment 1); completed PhD during project",
+  "section": "Experiment 1",
+  "institution": "Boston University",
+  "joined": "2024",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

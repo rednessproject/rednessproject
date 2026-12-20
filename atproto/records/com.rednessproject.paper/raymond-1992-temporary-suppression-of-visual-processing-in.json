@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Temporary suppression of visual processing in an RSVP task: An attentional blink?",
+  "year": 1992,
+  "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+  "doi": "10.1037/0096-1523.18.3.849",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jane E. Raymond"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kimron L. Shapiro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen M. Arnell"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

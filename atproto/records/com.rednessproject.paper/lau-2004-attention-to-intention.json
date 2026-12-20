@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention to Intention",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1090973",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert David Rogers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Haggard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Edward Passingham"
+    }
+  ],
+  "citedByCount": 648,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Light vs. Dark Triad of Personality: Contrasting Two Very Different Profiles of Human Nature",
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2019.00467",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Scott Barry Kaufman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Hyde"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eli Tsukayama"
+    }
+  ],
+  "citedByCount": 542,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

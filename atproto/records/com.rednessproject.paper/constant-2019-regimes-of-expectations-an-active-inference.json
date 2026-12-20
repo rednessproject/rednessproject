@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Regimes of Expectations: An Active Inference Model of Social Conformity and Human Decision Making",
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2019.00679",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/axel-constant"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxwell J. D. Ramstead"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel P. L. Veissière"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

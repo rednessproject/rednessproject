@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A FAIR Workflow Guide for Researchers in Human Cognitive Neuroscience",
+  "year": 2024,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/yhj5c",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zefan Zheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaoli Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tanya-brown"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helena Cousijn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

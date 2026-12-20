@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Eternal Discarnate Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Hiller describes consciousness as an eternal soul that exists before, during and after bodily life and, once free of the body, operates within a Universal Field of Consciousness that can be seen as the mind of God. The soul brings that field's moral values into life, where they can clash with the pleasure-seeking id and ego. He takes out-of-body experiences to show a nonphysical reality with timeless perception and universal telepathy.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-2019-near-death-experience-of-space-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-2021-evidence-of-the-body-possessing-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hiller-s-eternal-discarnate-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

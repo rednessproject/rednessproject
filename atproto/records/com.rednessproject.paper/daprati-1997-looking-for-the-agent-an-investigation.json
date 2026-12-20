@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Looking for the agent: an investigation into consciousness of action and self-consciousness in schizophrenic patients",
+  "year": 1997,
+  "venue": "Cognition",
+  "doi": "10.1016/s0010-0277(97)00039-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elena Daprati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolás Franck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicolas Georgieff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joëlle Proust"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elisabeth-pacherie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J Daléry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 635,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

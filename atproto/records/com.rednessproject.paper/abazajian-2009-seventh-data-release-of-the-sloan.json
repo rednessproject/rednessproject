@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE SEVENTH DATA RELEASE OF THE SLOAN DIGITAL SKY SURVEY",
+  "year": 2009,
+  "venue": "The Astrophysical Journal Supplement Series",
+  "doi": "10.1088/0067-0049/182/2/543",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kevork N. Abazajian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jennifer Adelman-McCarthy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcel A. Agüeros"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Allam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlos Allende Prieto"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Deokkeun An"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 6019,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

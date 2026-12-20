@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The functional architecture of human visual motion perception",
+  "year": 1995,
+  "venue": "Vision Research",
+  "doi": "10.1016/0042-6989(95)00025-u",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhong‐Lin Lu"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 486,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

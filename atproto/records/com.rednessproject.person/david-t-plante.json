@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David T. Plante",
+  "identifiers": {
+    "wikidata": "Q5238605",
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Plante"
+  },
+  "external": {
+    "description": "American writer (born 1940)"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

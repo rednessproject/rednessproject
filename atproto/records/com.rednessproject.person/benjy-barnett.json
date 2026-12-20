@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Benjy Barnett",
+  "institution": "University College London",
+  "account": "did:plc:l4yvzilqsiedy6zvzuyb6h34",
+  "social": {
+    "bluesky": "benjyb.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4123-5693",
+    "openalex": "A5082760515",
+    "googleScholar": "Aul2KNYAAAAJ",
+    "googleScholarSource": "web search (high confidence): Birkbeck, University of London (not UCL); consciousness, cognitive neuroscience; papers co-authored with S.M. Fleming and N. Dijkstra (MetaLab)"
+  },
+  "external": {
+    "institution": "University College London"
+  },
+  "metrics": {
+    "works": 17,
+    "citations": 31,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2024-symbolic-and-non-symbolic-representations-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2024-identifying-content-invariant-neural-signatures-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-vivid-imagery-is-reported-faster-than",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-distinct-neural-representations-of-perceptual-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-author-response-distinct-neural-representations-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-joint-perception-biases-subjective-awareness-reports",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-author-response-distinct-neural-representations-of-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barnett-2026-supplemental-material-for-joint-perception-biases"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

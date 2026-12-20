@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Seasonal influences on sleep and executive function in the migratory White-crowned Sparrow (Zonotrichia leucophrys gambelii)",
+  "year": 2010,
+  "venue": "BMC Neuroscience",
+  "doi": "10.1186/1471-2202-11-87",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephanie-g-jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elliott M. Paletz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William H. Obermeyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C.T. Hannan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth M. Benca"
+    }
+  ],
+  "citedByCount": 40,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

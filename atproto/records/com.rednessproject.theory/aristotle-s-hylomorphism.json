@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Hylomorphism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Aristotle treats the soul as the form of a living body rather than something inside it, so awareness is a capacity of the animal, not of a separate substance. Perception receives sensible form without matter, and the common sense unifies the senses and includes awareness that one is perceiving. His view of the active intellect as separate and everlasting sits uneasily with this naturalism, and the entry notes he gives no solution to the modern hard problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aristotle"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aristotle"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/aristotle-s-hylomorphism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

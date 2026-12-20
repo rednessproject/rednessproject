@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EEG microstates are a candidate endophenotype for schizophrenia",
+  "year": 2020,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-020-16914-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janir Nuno da Cruz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ophélie Favrod"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maya Roinishvili"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eka D. Chkonia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Brand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine Möhr"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 278,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

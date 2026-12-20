@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Grainy, Atomic Feels",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Jan Holmgren holds that human experience is grainy, made of discrete atomic feels that arise as brief microprocesses in the brain out of a continuous universe. These feels combine into rich spectra of qualia, which are the only material available for building knowledge; concepts form when feels cluster into memory engrams. His Multi-Aspect Monism understands reality through several interrelated perspectives, so consciousness is not reducible to one.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-2014-natural-evolution-and-human-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holmgren-2017-human-consciousness-a-parsimonious-approach-principles"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/holmgren-s-grainy-atomic-feels"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

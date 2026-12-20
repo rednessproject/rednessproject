@@ -1,0 +1,197 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Split-Brain Experiments",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Michael Gazzaniga, Joseph Bogen & Roger Sperry, 1962",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 34,
+          "byteEnd": 46
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether dividing neural communication divides consciousness."
+  },
+  "scenario": {
+    "text": "To treat severe epilepsy, some patients had the corpus callosum cut, separating the two cerebral hemispheres (Michael Gazzaniga, Joseph Bogen and Roger Sperry 1962). When a word is flashed only to the left visual field, which goes to the right hemisphere, the patient says they saw nothing, yet their left hand can pick out the named object. Each hemisphere seems to know things the other does not.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 110,
+          "byteEnd": 127
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 146,
+          "byteEnd": 158
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Sperry interpreted the results as showing two separate spheres of conscious awareness in one skull, one in each hemisphere.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Two minds (Roger Sperry 1968; Roland Puccetti 1981): each hemisphere is a separate conscious subject, and Puccetti argued this was true even before surgery.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 11,
+            "byteEnd": 23
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "No countable number of minds (Thomas Nagel, 'Brain Bisection and the Unity of Consciousness', 1971): the evidence fits neither one mind nor two, so our concept of a single unified subject may not apply.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 42
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 45,
+            "byteEnd": 91
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-1971-brain-bisection-and-the-unity-of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Left-hemisphere interpreter (Michael Gazzaniga and Joseph LeDoux 1978): the speaking left hemisphere makes up plausible explanations for actions started by the right hemisphere, which shows how unified self-reports can be constructed.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 29,
+            "byteEnd": 46
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 51,
+            "byteEnd": 64
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Undivided consciousness (Yair Pinto and colleagues 2017): two patients could report and respond accurately to stimuli in either visual field with either hand or verbally, which suggests divided perception but a single conscious agent."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "tests",
+      "claim": "Each hemisphere can respond to information the other lacks, suggesting divided awareness, though whether there are two subjects is disputed."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "The verbal hemisphere invents explanations for actions driven by the other, so reports about one's own reasons can be wrong."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/division"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/split-brain-consciousness",
+      "relation": "tests"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry",
+    "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gazzaniga-1962-some-functional-effects-of-sectioning-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

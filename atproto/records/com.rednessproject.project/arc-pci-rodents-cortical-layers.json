@@ -1,0 +1,127 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "PCI in rodents: cortical areas and layers (TWCF 30263)",
+  "fullName": "Investigating the contribution of different cortical areas and layers to consciousness and its signatures",
+  "url": "https://www.templetonworldcharity.org/projects-resources/project-database/30263",
+  "description": {
+    "text": "A TWCF Accelerating Research on Consciousness grant at the University of Wisconsin to validate the Perturbational Complexity Index (PCI), a clinical measure of consciousness, in freely moving mice and rats. The team stimulates different cortical areas and layers while recording hundreds of cortical and subcortical neurons with high-density probes; preliminary results suggested the measure distinguishes waking, NREM sleep, REM sleep and anaesthesia. The aim is to test which cortical areas or layers best track the level of consciousness, a point on which theories disagree.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 2,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 7,
+          "byteEnd": 45
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 99,
+          "byteEnd": 130
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/perturbational-complexity-index"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "Templeton World Charity Foundation (TWCF 30263; USD 230,000)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 36,
+          "byteEnd": 40
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "text": "Accelerating Research on Consciousness",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2022-08-06",
+  "end": "2024-08-05",
+  "status": "completed",
+  "timeline": [
+    {
+      "date": "2022-07-27",
+      "description": {
+        "text": "Listed among recently awarded ARC grants.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 30,
+              "byteEnd": 33
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.templetonworldcharity.org/blog/templeton-world-charity-foundation-announces-recently-awarded-accelerating-research"
+    },
+    {
+      "date": "2022-08-06",
+      "description": {
+        "text": "Grant period starts (to 5 August 2024)."
+      },
+      "source": "https://www.templetonworldcharity.org/projects-resources/project-database/30263"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

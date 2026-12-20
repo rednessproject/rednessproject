@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Rapid Fear Detection Relies on High Spatial Frequencies",
+  "year": 2013,
+  "venue": "Psychological Science",
+  "doi": "10.1177/0956797613512509",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/timo-stein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kiley J. Seymour"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin N. Hebart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philipp Sterzer"
+    }
+  ],
+  "citedByCount": 141,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

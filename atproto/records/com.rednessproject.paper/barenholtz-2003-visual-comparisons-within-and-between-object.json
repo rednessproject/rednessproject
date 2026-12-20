@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual comparisons within and between object parts: evidence for a single-part superiority effect",
+  "year": 2003,
+  "venue": "Vision Research",
+  "doi": "10.1016/s0042-6989(03)00166-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elan-barenholtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacob Feldman"
+    }
+  ],
+  "citedByCount": 73,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

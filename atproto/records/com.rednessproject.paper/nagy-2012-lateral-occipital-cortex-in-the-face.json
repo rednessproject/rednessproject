@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Lateral Occipital Cortex in the Face Perception Network: An Effective Connectivity Study",
+  "year": 2012,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2012.00141",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Krisztina Nagy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark W. Greenlee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    }
+  ],
+  "citedByCount": 135,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

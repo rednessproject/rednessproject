@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Iain McGilchrist",
+  "social": {
+    "x": "dr_mcgilchrist",
+    "evidence": {
+      "note": "https://channelmcgilchrist.com/home/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q16732304",
+    "openalex": "A5064180241",
+    "wikipedia": "https://en.wikipedia.org/wiki/Iain_McGilchrist"
+  },
+  "external": {
+    "description": "British psychiatrist and writer (born 1953)",
+    "institution": "Royal Society of Arts"
+  },
+  "metrics": {
+    "works": 47,
+    "citations": 385,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreideweaj4f3s552owzytyhj4f3kwhw3fx3ylpkomavwsrz55nqhtsi"
+      },
+      "mimeType": "image/jpeg",
+      "size": 110646
+    },
+    "author": "Rebel Wisdom",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Iain_McGilchrist.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barta-1995-asymmetry-of-the-planum-temporale-methodological",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-1993-thalamo-frontal-psychosis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2010-reciprocal-organization-of-the-cerebral-hemispheres",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-1995-somatic-delusions-in-schizophrenia-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2019-cerebral-lateralization-and-religion-a-phenomenological",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2018-ways-of-attending",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2011-paying-attention-to-the-bipartite-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rowson-2018-divided-brain-divided-world"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

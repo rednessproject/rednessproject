@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Conscious Realism: The Case Against Reality",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Hoffman argues that perception evolved to track fitness for survival and reproduction, not the truth about reality, so what we perceive is a useful interface rather than an accurate picture. On his view consciousness is fundamental, space-time and objects are icons in that interface, and reality itself is a network of interacting conscious agents.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/donald-hoffman"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2008-conscious-realism-and-the-mind-body",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2019-case-against-reality-how-evolution-hid",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoffman-2019-imitation-and-extinction-the-case-against"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hoffman-s-conscious-realism-the-case-against-reality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

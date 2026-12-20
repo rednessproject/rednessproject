@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jiddu Krishnamurti",
+  "identifiers": {
+    "wikidata": "Q179266",
+    "openalex": "A5021591175",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+  },
+  "external": {
+    "description": "Indian spiritual philosopher, mystic, speaker and writer (1895–1986)",
+    "website": "http://www.jkrishnamurti.org"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 898,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicqyzp2g7lume2czlwdk6mbqqknzic6rwf4olrts2f7u3tk4zqqna"
+      },
+      "mimeType": "image/jpeg",
+      "size": 30919
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jiddu_Krishnamurti_01.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1955-education-and-the-significance-of-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1975-first-and-last-freedom",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1976-awakening-of-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1996-total-freedom-the-essential-krishnamurti",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1970-think-on-these-things",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1985-ending-of-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1981-wholeness-of-life",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krishnamurti-1997-krishnamurti-reflections-on-the-self"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

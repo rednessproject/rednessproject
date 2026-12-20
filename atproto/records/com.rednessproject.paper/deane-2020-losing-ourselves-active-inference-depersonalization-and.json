@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Losing Ourselves: Active Inference, Depersonalization, and Meditation",
+  "year": 2020,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2020.539726",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-deane"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark M. Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam Wilkinson"
+    }
+  ],
+  "citedByCount": 98,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

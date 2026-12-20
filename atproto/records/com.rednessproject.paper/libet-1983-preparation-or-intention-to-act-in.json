@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Preparation- or intention-to-act, in relation to pre-event potentials recorded at the vertex",
+  "year": 1983,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(83)90262-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. W. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Curtis A. Gleason"
+    }
+  ],
+  "citedByCount": 398,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

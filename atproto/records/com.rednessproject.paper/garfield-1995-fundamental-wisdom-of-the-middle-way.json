@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Fundamental Wisdom of the Middle Way: Nāgārjuna’s Mūlamadhyamakakārikiā",
+  "year": 1995,
+  "doi": "10.1093/oso/9780195103175.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    }
+  ],
+  "citedByCount": 713,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

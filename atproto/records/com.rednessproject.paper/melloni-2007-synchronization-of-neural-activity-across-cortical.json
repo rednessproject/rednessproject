@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synchronization of Neural Activity across Cortical Areas Correlates with Conscious Perception",
+  "year": 2007,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.4623-06.2007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lucia-melloni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlos Molina"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcela Peña"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Torres"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugenio Rodríguez"
+    }
+  ],
+  "citedByCount": 823,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

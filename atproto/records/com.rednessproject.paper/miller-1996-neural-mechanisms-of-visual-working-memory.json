@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Mechanisms of Visual Working Memory in Prefrontal Cortex of the Macaque",
+  "year": 1996,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.16-16-05154.1996",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. A. Erickson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Desimone"
+    }
+  ],
+  "citedByCount": 1686,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

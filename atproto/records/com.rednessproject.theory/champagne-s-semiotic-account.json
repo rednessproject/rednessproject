@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Semiotic Account",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Champagne builds on Peirce's point that qualities can be separated from causal and inferential relations only in thought, not in fact. Extending the type and token distinction to include tone and emphasizing reference based on similarity, he offers conceptual tools meant to keep experiential qualities from being anomalous. The goal is to dissolve the hard problem by not treating a legitimate distinction as a real separation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/champagne-s-semiotic-account"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

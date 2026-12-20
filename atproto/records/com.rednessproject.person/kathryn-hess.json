@@ -1,0 +1,64 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kathryn Hess",
+  "title": "Professor of Mathematics",
+  "institution": "EPFL",
+  "bio": {
+    "text": "Algebraic topologist working on applications to neuroscience; co-author of the unfolding argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 79,
+          "byteEnd": 97
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2788-9754",
+    "wikidata": "Q25816687",
+    "openalex": "A5070189468",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kathryn_Hess"
+  },
+  "external": {
+    "description": "American mathematician",
+    "institution": "École Polytechnique Fédérale de Lausanne",
+    "website": "https://www.epfl.ch/labs/hessbellwald-lab/"
+  },
+  "metrics": {
+    "works": 102,
+    "citations": 3344,
+    "hIndex": 27,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig2br3qwtqlkefofj3uprhdcwi6d4jbgyfr2zbcvk5vpludevg5iq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 32461
+    },
+    "author": "EPFL-MEDIACOM",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:EPFL_Kathryn_Hess_Bellwald_Portrait.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reimann-2017-cliques-of-neurons-bound-into-cavities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tauzin-2020-giotto-tda-a-topological-data-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lee-2017-quantifying-similarity-of-pore-geometry-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-unfolding-argument-why-iit-and-other",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanari-2017-topological-representation-of-branching-neuronal-morphologies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanari-2019-objective-morphological-classification-of-neocortical-pyramidal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hess-2017-necessary-and-sufficient-condition-for-induced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/colombo-2022-tool-for-mapping-microglial-morphology-morphomics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

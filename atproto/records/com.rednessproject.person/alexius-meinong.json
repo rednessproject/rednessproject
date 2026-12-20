@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alexius Meinong",
+  "identifiers": {
+    "wikidata": "Q78600",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alexius_Meinong"
+  },
+  "external": {
+    "description": "Austrian philosopher (1853–1920)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibcnfyabje7wjyuwa4hgequ3waj5jyaenhjujg4nasnwzs3noeipa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 27888
+    },
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alexius_Meinong_1900.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

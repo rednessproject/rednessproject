@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gravitational Collapse and Space-Time Singularities",
+  "year": 1965,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.14.57",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-penrose"
+    }
+  ],
+  "citedByCount": 3879,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

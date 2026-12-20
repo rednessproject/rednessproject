@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Generalized Lorentz invariance with an invariant energy scale",
+  "year": 2003,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.67.044017",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João Magueijo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "citedByCount": 737,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

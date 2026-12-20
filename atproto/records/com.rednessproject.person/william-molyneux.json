@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Molyneux",
+  "lifespan": "1656–1698",
+  "title": "Natural philosopher",
+  "bio": {
+    "text": "Irish scientist who posed to Locke whether a newly sighted person could recognise shapes by sight."
+  },
+  "identifiers": {
+    "wikidata": "Q2096504",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Molyneux"
+  },
+  "external": {
+    "description": "Irish natural philosopher and writer on politics"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihksfuhhr5vwvvkmyhoxtixf3pp3xm6ag4ahhojmji6uet6dpa2u4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 18629
+    },
+    "author": "Attributed to Sir Godfrey Kneller, Bt",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:William_Molyneux_-_Kneller.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

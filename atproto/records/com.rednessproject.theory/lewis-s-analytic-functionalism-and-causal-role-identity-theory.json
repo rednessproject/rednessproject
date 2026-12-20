@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Analytic Functionalism and Causal-Role Identity Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "David Lewis combined functional analysis with psychophysical identity: experiences are defined by their causal relations to stimuli, behaviour and other mental states, and science finds which physical states, usually neural ones, fill those roles. The result is reductive but does not eliminate qualia; they exist as occupants of functional roles rather than as intrinsic feels revealed simply by having them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/lewis-s-analytic-functionalism-and-causal-role-identity-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

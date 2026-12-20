@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The molecular genetics of cognition: dopamine, COMT and BDNF",
+  "year": 2005,
+  "venue": "Genes Brain & Behavior",
+  "doi": "10.1111/j.1601-183x.2005.00163.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan B. Savitz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raj Ramesar"
+    }
+  ],
+  "citedByCount": 356,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

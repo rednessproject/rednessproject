@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Object-related activity revealed by functional magnetic resonance imaging in human occipital cortex.",
+  "year": 1995,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.92.18.8135",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John B. Reppas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Randall R. Benson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth K. Kwong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haiyan Jiang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W A Kennedy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1981,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

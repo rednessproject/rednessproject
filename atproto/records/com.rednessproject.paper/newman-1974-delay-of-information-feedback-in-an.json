@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Delay of Information Feedback in an Applied Setting: Effects on Initially Learned and Unlearned Items",
+  "year": 1974,
+  "venue": "The Journal of Experimental Education",
+  "doi": "10.1080/00220973.1974.11011494",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Morris I. Newman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Reed G. Williams"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

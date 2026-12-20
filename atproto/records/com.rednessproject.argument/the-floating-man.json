@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Floating Man",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Avicenna, c. 1020",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/avicenna"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a person deprived of all sensory input would nevertheless possess self-awareness."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "argues",
+      "claim": "No: self-awareness would remain without any bodily or sensory experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/avicenna"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/avicenna-kitab-al-nafs-book-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lower bounds on dissipation upon coarse graining",
+  "year": 2008,
+  "venue": "Physical Review E",
+  "doi": "10.1103/physreve.78.011107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan M. R. Parrondo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Van den Broeck"
+    }
+  ],
+  "citedByCount": 139,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

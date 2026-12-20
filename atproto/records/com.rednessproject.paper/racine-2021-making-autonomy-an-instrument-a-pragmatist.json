@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Making autonomy an instrument: a pragmatist account of contextualized autonomy",
+  "year": 2021,
+  "venue": "Humanities and Social Sciences Communications",
+  "doi": "10.1057/s41599-021-00811-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Éric Racine"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sarah-kusch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Ariel Cascio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aline Bogossian"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

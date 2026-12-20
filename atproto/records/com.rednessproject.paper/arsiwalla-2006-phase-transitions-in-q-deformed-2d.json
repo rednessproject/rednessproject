@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phase transitions in q -deformed 2D Yang-Mills theory and topological strings",
+  "year": 2006,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.73.026005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xerxes-d-arsiwalla"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rutger H. Boels"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcos Mariño"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annamária Sinkovics"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

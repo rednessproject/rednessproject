@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "States of Consciousness and State-Specific Sciences",
+  "year": 1972,
+  "venue": "Science",
+  "doi": "10.1126/science.176.4040.1203",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-tart"
+    }
+  ],
+  "citedByCount": 367,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

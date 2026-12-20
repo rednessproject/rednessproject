@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From many to (n)one: Meditation and the plasticity of the predictive mind",
+  "year": 2021,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2021.06.021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Heleen A. Slagter"
+    }
+  ],
+  "citedByCount": 241,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

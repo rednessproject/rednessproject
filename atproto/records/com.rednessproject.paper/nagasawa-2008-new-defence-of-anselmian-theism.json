@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A NEW DEFENCE OF ANSELMIAN THEISM",
+  "year": 2008,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1111/j.1467-9213.2008.578.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    }
+  ],
+  "citedByCount": 74,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

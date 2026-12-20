@@ -1,0 +1,105 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Principles for Responsible AI Consciousness Research",
+  "fullName": "Principles for Responsible AI Consciousness Research and the open letter 'Guiding Research into Machine Consciousness'",
+  "url": "https://conscium.com/open-letter-guiding-research-into-machine-consciousness/",
+  "description": {
+    "text": "A set of five principles for organisations doing research relevant to AI consciousness, drafted by Patrick Butlin with Theodoros Lappas and organised by Conscium, published as a paper and as a public open letter. The principles cover research objectives (prioritising understanding and assessing AI consciousness), constraints on developing conscious AI, a phased approach with safety protocols and external consultation, knowledge sharing, and avoiding overconfident or misleading public statements. The paper argues that any organisation doing advanced AI work needs policies on this, whether or not it studies AI consciousness directly, and recommends voluntary public commitments. Initial signatories of the letter include Karl Friston, Mark Solms, Wendell Wallach and Stephen Fry.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 99,
+          "byteEnd": 113
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-butlin"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 119,
+          "byteEnd": 135
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/theodoros-lappas"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 727,
+          "byteEnd": 739
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 741,
+          "byteEnd": 751
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/mark-solms"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 753,
+          "byteEnd": 768
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 773,
+          "byteEnd": 784
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fry"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2025",
+  "status": "completed",
+  "timeline": [
+    {
+      "date": "2025-01-13",
+      "description": {
+        "text": "Paper posted on arXiv (2501.07290)."
+      },
+      "source": "https://arxiv.org/abs/2501.07290"
+    },
+    {
+      "date": "2025-03-25",
+      "description": {
+        "text": "Paper published in Journal of Artificial Intelligence Research, vol. 82."
+      },
+      "source": "https://jair.org/index.php/jair/article/view/17310"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2025-principles-for-responsible-ai-consciousness-research"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

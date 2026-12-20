@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ethik in geometrischer Ordnung dargestellt",
+  "year": 2015,
+  "venue": "Felix Meiner Verlag eBooks",
+  "doi": "10.28937/978-3-7873-2823-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    }
+  ],
+  "citedByCount": 63,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

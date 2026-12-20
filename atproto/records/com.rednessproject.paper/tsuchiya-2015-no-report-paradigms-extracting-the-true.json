@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "No-Report Paradigms: Extracting the True Neural Correlates of Consciousness",
+  "year": 2015,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2015.10.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melanie Wilke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan Frässle"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    }
+  ],
+  "citedByCount": 667,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

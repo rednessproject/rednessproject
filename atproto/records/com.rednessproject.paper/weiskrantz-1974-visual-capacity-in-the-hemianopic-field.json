@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "VISUAL CAPACITY IN THE HEMIANOPIC FIELD FOLLOWING A RESTRICTED OCCIPITAL ABLATION",
+  "year": 1974,
+  "venue": "Brain",
+  "doi": "10.1093/brain/97.1.709",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth K. Warrington"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael D. Sanders"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. MARSHALL"
+    }
+  ],
+  "citedByCount": 1591,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

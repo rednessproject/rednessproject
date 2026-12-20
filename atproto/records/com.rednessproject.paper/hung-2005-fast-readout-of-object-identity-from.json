@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fast Readout of Object Identity from Macaque Inferior Temporal Cortex",
+  "year": 2005,
+  "venue": "Science",
+  "doi": "10.1126/science.1117593",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chou Po Hung"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gabriel-kreiman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomaso Poggio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James J. DiCarlo"
+    }
+  ],
+  "citedByCount": 960,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attentional and meta‐cognitive processes underlying mind wandering episodes during continuous naturalistic reading are associated with specific changes in eye behavior",
+  "year": 2022,
+  "venue": "Psychophysiology",
+  "doi": "10.1111/psyp.13994",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David D. Preiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego J. Cosmelli"
+    }
+  ],
+  "citedByCount": 19,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

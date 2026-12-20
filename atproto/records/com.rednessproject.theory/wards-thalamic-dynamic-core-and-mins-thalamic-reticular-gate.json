@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Thalamic Dynamic Core and Thalamic Reticular Gate",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Lawrence Ward and Byoung-Kyong Min each propose that consciousness comes from recurrent, synchronised exchanges between thalamus and cortex, with the thalamus actively organising activity rather than just relaying sensory signals. The cortex supplies detailed content, while thalamic dynamics help decide whether that content forms a unified conscious field. The two models differ in their specific neurophysiological mechanisms.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/byoung-kyong-min"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/byoung-kyong-min"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wards-thalamic-dynamic-core-and-mins-thalamic-reticular-gate"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,93 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Collatability of Experience",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Johannes Kleiner, 2020",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Which aspects of experience can meaningfully be identified and compared between subjects?"
+  },
+  "scenario": {
+    "text": "Two people look at the sky and both call its colour 'blue'; their eyes receive the same wavelengths and their neural responses may be similar. Johannes Kleiner (2020) asks whether there is any reasonable method to establish that the colour each experiences is the same. He calls an aspect of experience 'collatable' if its identity across subjects can be established, and 'non-collatable' if it cannot.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 143,
+          "byteEnd": 159
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Individual colour qualities are non-collatable, but the relations between them, such as similarity and mixing, are collatable. Mathematical models of consciousness should therefore describe experience only up to symmetries that preserve these relations."
+  },
+  "responses": [
+    {
+      "text": "Neurophenomenal structuralism (Holger Lyre 2022): only the structure of experience, the pattern of similarity relations among qualities, can be mapped onto neural structure, so a science of consciousness should aim at structural correspondence rather than at individual qualia."
+    },
+    {
+      "text": "Structural turn (Johannes Kleiner, 'Towards a Structural Turn in Consciousness Science', 2024): Kleiner generalises the point into a research programme in which theories of consciousness are tested on the relational structure of experience that subjects can report and compare.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 17,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 96,
+            "byteEnd": 103
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2020-mathematical-models-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

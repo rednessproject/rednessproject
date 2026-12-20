@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/james-alvarez",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/perception-census",
+  "position": 5,
+  "role": "research team",
+  "institution": "University of Sussex",
+  "joined": "2022",
+  "source": "https://www.gla.ac.uk/news/archiveofnews/2022/december/headline_904051_en.html",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Electromagnetic Field—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "This section covers electromagnetic field theories, which treat the mind as identical to or derived from the brain-wide electromagnetic fields produced by the combined activity of many neural currents. The brain contains a complex three-dimensional web of such fields, and the theories here ask what role these fields play and whether they bear on consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tamlyn-hunt"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-2023-electromagnetic-field-theories-of-consciousness-opportunities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drabkin-2025-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/electromagnetic-field-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

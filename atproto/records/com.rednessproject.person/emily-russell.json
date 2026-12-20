@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Emily Russell",
+  "institution": "Boston University",
+  "identifiers": {
+    "openalex": "A5111963921"
+  },
+  "metrics": {
+    "works": 3,
+    "citations": 0,
+    "hIndex": 0,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/russell-2016-shape-heavy-vocabulary-does-not-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/romine-2013-effects-of-causal-relations-and-propositional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

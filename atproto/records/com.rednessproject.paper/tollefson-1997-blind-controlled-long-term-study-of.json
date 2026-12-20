@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Blind, controlled, long-term study of the comparative incidence of treatment-emergent tardive dyskinesia with olanzapine or haloperidol",
+  "year": 1997,
+  "venue": "American Journal of Psychiatry",
+  "doi": "10.1176/ajp.154.9.1248",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gary D. Tollefson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-beasley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Tamura"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P.V. Tran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janet H. Potvin"
+    }
+  ],
+  "citedByCount": 306,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

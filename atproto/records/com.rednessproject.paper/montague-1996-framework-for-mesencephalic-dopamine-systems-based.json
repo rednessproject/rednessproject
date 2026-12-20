@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A framework for mesencephalic dopamine systems based on predictive Hebbian learning",
+  "year": 1996,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.16-05-01936.1996",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. Read Montague"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Dayan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/terrence-j-sejnowski"
+    }
+  ],
+  "citedByCount": 2333,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

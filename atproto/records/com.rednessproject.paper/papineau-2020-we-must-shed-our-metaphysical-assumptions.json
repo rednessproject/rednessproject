@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "We must shed our metaphysical assumptions",
+  "year": 2020,
+  "url": "https://iai.tv/articles/we-must-shed-our-metaphysical-assumptions-auid-1367",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

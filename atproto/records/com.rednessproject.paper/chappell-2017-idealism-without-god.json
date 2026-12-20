@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Idealism Without God",
+  "year": 2017,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/helen-yetter-chappell"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

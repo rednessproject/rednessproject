@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The epistemology of thought experiments: A non-eliminativist, non-platonic account",
+  "year": 2013,
+  "venue": "European Journal for Philosophy of Science",
+  "doi": "10.1007/s13194-013-0069-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

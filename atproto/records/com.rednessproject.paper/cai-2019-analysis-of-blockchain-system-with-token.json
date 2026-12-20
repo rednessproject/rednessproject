@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Analysis of Blockchain System With Token-Based Bookkeeping Method",
+  "year": 2019,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2019.2911124",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tianqi-cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hao Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiji Cheng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linfeng Wang"
+    }
+  ],
+  "citedByCount": 27,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

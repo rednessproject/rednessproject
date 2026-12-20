@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "FOLK ATTRIBUTIONS OF UNDERSTANDING: IS THERE A ROLE FOR EPISTEMIC LUCK?",
+  "year": 2016,
+  "venue": "Episteme",
+  "doi": "10.1017/epi.2016.38",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel A. Wilkenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dillon-plunkett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tania Lombrozo"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

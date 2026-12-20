@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "‘QBism’: quantum mechanics is not a description of objective reality – it reveals a world of genuine free will",
+  "year": 2023,
+  "venue": "The Conversation",
+  "doi": "10.64628/ab.ec4akm6p5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruediger-schack"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

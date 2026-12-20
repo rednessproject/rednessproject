@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contents of Visual Predictions Oscillate at Alpha Frequencies",
+  "year": 2025,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.0474-25.2025",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dorottya-hetenyi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joost Haarsma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    }
+  ],
+  "citedByCount": 10,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

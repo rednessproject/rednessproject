@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Nondual Naturalism and Living Mirror Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "James Cooke pairs two ideas. Nondual Naturalism is a worldview in which reality is wholly relational, and the Living Mirror Theory places consciousness within the dynamics of life. Organisms persist by reducing entropy through predictive models of their environment, and this process yields the epistemic interface experienced as consciousness, which is neither a substance nor a neural computation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/james-cooke"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-cooke"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cooke-2020-living-mirror-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cooke-2021-what-is-consciousness-integrated-information-vs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cooke-2024-dawn-of-mind-how-matter-became"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cooke-s-nondual-naturalism-living-mirror-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transient DREADD Manipulation of the Dorsal Dentate Gyrus in Rats Impairs Initial Learning of Place‐Outcome Associations",
+  "year": 2025,
+  "venue": "Hippocampus",
+  "doi": "10.1002/hipo.70014",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Judith Lim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Souiki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Parvaiz Ahmad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlotte A. Oomen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carien S. Lansink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

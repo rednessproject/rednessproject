@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Informational Substrate as Collective Unconscious",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Mossbridge proposes that a quantum-level informational substrate underlies reality and is the same as Jung's collective unconscious. Her model is motivated by two gaps she sees in other theories: they rarely treat the collective unconscious as real, and they rarely separate pure awareness from its contents. Consciousness alone can write intentions into this substrate, influencing future events in space-time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mossbridge-2023-10-questions-for-people-who-create"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mossbridge-s-informational-substrate-as-collective-unconscious"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

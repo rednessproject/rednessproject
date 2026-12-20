@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "History repeats itself: repeat queries in Yahoo's logs",
+  "year": 2006,
+  "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+  "doi": "10.1145/1148170.1148326",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jaime B. Teevan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eytan Adar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosie Jones"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-potts"
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

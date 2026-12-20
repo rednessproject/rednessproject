@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Robust Nonreductive Materialism",
+  "year": 2002,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/3655563",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+    }
+  ],
+  "citedByCount": 285,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural basis of human moral cognition",
+  "year": 2005,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn1768",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-moll"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roland Zahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo de Oliveira‐Souza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Krüeger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jordan Henry Grafman"
+    }
+  ],
+  "citedByCount": 1130,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

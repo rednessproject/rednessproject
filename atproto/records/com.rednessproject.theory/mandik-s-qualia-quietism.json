@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Qualia Quietism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Pete Mandik pairs qualia quietism with a theory he calls neurofunctionalism, which combines representationalism, self-representation and neurobiology. Conscious states are physical brain states with causal powers and content, structured to represent themselves, while the term \"qualia\" is set aside as conceptually empty, avoiding both realism and eliminativism about it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-mandik"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2001-shaving-the-neural-net-with-occams",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2006-phenomenal-consciousness-and-the-introspective-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mandik-2016-meta-illusionism-and-qualia-quietism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mandik-s-qualia-quietism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

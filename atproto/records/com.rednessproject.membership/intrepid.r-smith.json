@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/r-smith",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+  "position": 40,
+  "role": "member (preregistration co-author)",
+  "section": "Contributors",
+  "source": "https://arc-intrepid.com/publications/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

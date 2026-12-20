@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Embodied Perception and the Lived Body",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Merleau-Ponty places consciousness in the lived body rather than an inner theater of mental states. The body's pre-reflective, motor engagement with the world is what makes any field of experience possible. Experience is perceptual, bodily, emotional, spatial, temporal and shared, with the world showing up first as invitations, possibilities, obstacles and meanings rather than neutral information.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/merleau-pontys-embodied-perception-and-the-lived-body"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

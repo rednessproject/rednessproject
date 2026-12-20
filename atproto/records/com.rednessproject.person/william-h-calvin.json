@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William H. Calvin",
+  "identifiers": {
+    "orcid": "0000-0001-6315-008X",
+    "wikidata": "Q712351",
+    "openalex": "A5027443341",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_H._Calvin"
+  },
+  "external": {
+    "description": "American academic",
+    "institution": "University of Washington",
+    "website": "http://williamcalvin.com/brief_bio.htm"
+  },
+  "metrics": {
+    "works": 91,
+    "citations": 5312,
+    "hIndex": 33,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreietb2fsg2hm5x6jx647d6dwbhvqkbxwwpmhkcpjdmgs5czqrgamru"
+      },
+      "mimeType": "image/jpeg",
+      "size": 49925
+    },
+    "author": "Bob Lee",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:William_Calvin-9Aug2008_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/howe-1977-mechanosensitivity-of-dorsal-root-ganglia-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1968-synaptic-noise-and-other-sources-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1983-stones-throw-and-its-launch-window",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davidson-1989-archaeology-of-perception-traces-of-depiction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-2000-lingua-ex-machina-reconciling-darwin-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1982-did-throwing-stones-shape-hominid-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1988-global-brain-theory-neural-darwinism-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/calvin-1976-fast-and-slow-pyramidal-tract-neurons"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

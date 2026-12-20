@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychophysical isolation of movement sensitivity by removal of familiar position cues",
+  "year": 1981,
+  "venue": "Vision Research",
+  "doi": "10.1016/0042-6989(81)90089-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ken Nakayama"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-w-tyler"
+    }
+  ],
+  "citedByCount": 258,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

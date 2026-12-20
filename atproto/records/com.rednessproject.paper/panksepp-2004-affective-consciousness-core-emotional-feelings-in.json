@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Affective consciousness: Core emotional feelings in animals and humans",
+  "year": 2004,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2004.10.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaak-panksepp"
+    }
+  ],
+  "citedByCount": 1570,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

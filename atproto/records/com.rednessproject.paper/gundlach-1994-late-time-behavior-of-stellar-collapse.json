@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Late-time behavior of stellar collapse and explosions. I. Linearized perturbations",
+  "year": 1994,
+  "venue": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+  "doi": "10.1103/physrevd.49.883",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carsten Gundlach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard H. Price"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jorge-pullin"
+    }
+  ],
+  "citedByCount": 791,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

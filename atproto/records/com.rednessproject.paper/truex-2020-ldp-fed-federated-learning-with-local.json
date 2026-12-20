@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "LDP-Fed: federated learning with local differential privacy",
+  "year": 2020,
+  "doi": "10.1145/3378679.3394533",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stacey Truex"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ka-Ho Chow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mehmet Emre Gürsoy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wenqi Wei"
+    }
+  ],
+  "citedByCount": 609,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

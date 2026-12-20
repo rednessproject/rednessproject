@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Supersizing the Mind: Embodiment, Action, and Cognitive Extension",
+  "year": 2008,
+  "doi": "10.1093/acprof:oso/9780195333213.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andy-clark"
+    }
+  ],
+  "citedByCount": 3434,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

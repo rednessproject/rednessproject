@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attentional resolution and the locus of visual awareness",
+  "year": 1996,
+  "venue": "Nature",
+  "doi": "10.1038/383334a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sheng He"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M Intriligator"
+    }
+  ],
+  "citedByCount": 1073,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

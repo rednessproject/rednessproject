@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Identifying epileptogenic abnormality by decomposing intracranial EEG and MEG power spectra",
+  "year": 2024,
+  "venue": "Journal of Neuroscience Methods",
+  "doi": "10.1016/j.jneumeth.2024.110180",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/csaba-kozma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gabrielle M. Schroeder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jane de Tisi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew W. McEvoy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Miserocchi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

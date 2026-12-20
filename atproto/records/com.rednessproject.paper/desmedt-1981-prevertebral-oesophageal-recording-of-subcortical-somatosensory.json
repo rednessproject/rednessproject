@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Prevertebral (oesophageal) recording of subcortical somatosensory evoked potentials in man: The spinal P13 component and the dual nature of the spinal generators",
+  "year": 1981,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(81)90055-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John E. Desmedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    }
+  ],
+  "citedByCount": 274,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

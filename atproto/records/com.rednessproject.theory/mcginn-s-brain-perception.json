@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Brain Perception",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Colin McGinn proposes that all consciousness is perception of one's own brain, stated as an identity between mental states and perceptual states of brain awareness. We perceive brain activity directly without recognizing it as the brain. Consciousness therefore has a double intentionality, directed outward at the world and inward at the brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcginn-2025-brain-perception"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mcginn-s-brain-perception"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Large-Scale Gamma-Band Phase Synchronization and Selective Attention",
+  "year": 2007,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhm073",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam M. Doesburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. B. Roggeveen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keiichi Kitajo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    }
+  ],
+  "citedByCount": 295,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

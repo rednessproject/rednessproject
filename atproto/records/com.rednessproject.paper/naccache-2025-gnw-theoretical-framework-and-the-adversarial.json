@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GNW theoretical framework and the “adversarial testing of global neuronal workspace and integrated information theories of consciousness”",
+  "year": 2025,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niaf037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiao-Jing Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michele Farisco"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jean-pierre-changeux"
+    }
+  ],
+  "note": {
+    "text": "Response by GNWT proponents to the Nature paper; not a consortium paper",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

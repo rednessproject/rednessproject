@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference",
+  "position": 1,
+  "role": "co-organiser of first conference (1994); Director and Co-Founder of the Center for Consciousness Studies (from 2004)",
+  "section": "Center for Consciousness Studies",
+  "institution": "University of Arizona",
+  "joined": "1994",
+  "source": "https://hameroff.arizona.edu/center-consciousness-studies/2024-conference",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

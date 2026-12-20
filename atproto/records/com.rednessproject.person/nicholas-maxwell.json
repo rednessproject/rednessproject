@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nicholas Maxwell",
+  "identifiers": {
+    "orcid": "0000-0003-4517-8323",
+    "wikidata": "Q7025862",
+    "openalex": "A5010822308",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_Maxwell"
+  },
+  "external": {
+    "description": "British philosopher (1937-2025)",
+    "institution": "Midwestern State University"
+  },
+  "metrics": {
+    "works": 54,
+    "citations": 513,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buchanan-2019-english-semantic-feature-production-norms-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pavlacic-2019-meta-analysis-of-expressive-writing-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bowman-2018-understanding-the-link-between-noncognitive-attributes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maxwell-2022-reactivity-from-judgments-of-learning-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maxwell-2022-is-discriminability-a-requirement-for-reactivity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maxwell-2023-judgment-of-learning-reactivity-reflects-enhanced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/buchanan-2025-measuring-the-semantic-priming-effect-across",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/maxwell-2020-deceptive-nature-of-associative-word-pairs"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

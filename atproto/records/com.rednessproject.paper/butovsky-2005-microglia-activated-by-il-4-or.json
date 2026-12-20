@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Microglia activated by IL-4 or IFN-γ differentially induce neurogenesis and oligodendrogenesis from adult stem/progenitor cells",
+  "year": 2005,
+  "venue": "Molecular and Cellular Neuroscience",
+  "doi": "10.1016/j.mcn.2005.10.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oleg Butovsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yaniv-ziv"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adi Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gennady Landa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adolfo E. Talpalar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefano Pluchino"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1048,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

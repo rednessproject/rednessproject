@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Resolving the Hard Problem of Consciousness: A New Computational Ontology of the Mind",
+  "year": 2025,
+  "url": "https://medium.com/@bill.giannakopoulos/resolving-the-hard-problem-of-consciousness-a-new-computational-ontology-of-the-mind-4c1da28fc502",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bill-giannakopoulos"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

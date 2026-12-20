@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hsa_circ_0012152 and Hsa_circ_0001857 Accurately Discriminate Acute Lymphoblastic Leukemia From Acute Myeloid Leukemia",
+  "year": 2020,
+  "venue": "Frontiers in Oncology",
+  "doi": "10.3389/fonc.2020.01655",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shanshan Guo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bixia Li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ying Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Duobing Zou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shujun-yang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yi Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 34,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

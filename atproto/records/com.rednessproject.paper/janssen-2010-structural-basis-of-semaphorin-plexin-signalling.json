@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Structural basis of semaphorin–plexin signalling",
+  "year": 2010,
+  "venue": "Nature",
+  "doi": "10.1038/nature09468",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bert J. C. Janssen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R.A. Robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesc Pérez‐Brangulí"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Bell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Siebold"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 282,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

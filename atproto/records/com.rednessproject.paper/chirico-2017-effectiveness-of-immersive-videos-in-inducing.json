@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effectiveness of Immersive Videos in Inducing Awe: An Experimental Study",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-017-01242-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alice Chirico"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Cipresso"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Federica Biassoni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giuseppe Riva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Gaggioli"
+    }
+  ],
+  "citedByCount": 419,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

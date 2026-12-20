@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andrew Corcoran",
+  "institution": "Monash University",
+  "social": {
+    "x": "mr_corcorana"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0449-4883",
+    "wikidata": "Q59695967",
+    "openalex": "A5035909452",
+    "googleScholar": "TTmcjH0AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-0449-4883",
+    "institution": "University of Copenhagen",
+    "website": "https://www.monash.edu/arts/cognition-and-philosophy-lab/people/andrew-corcoran"
+  },
+  "metrics": {
+    "works": 70,
+    "citations": 1281,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2018-toward-a-reliable-automated-method-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2020-from-allostatic-agents-to-counterfactual-cognisers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/parr-2019-perceptual-awareness-and-active-inference",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2018-allostasis-interoception-and-the-free-energy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/arnaldo-2022-stress-and-its-sequelae-an-active",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cross-2022-oscillatory-and-aperiodic-neural-activity-jointly",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/corcoran-2018-commentary-respiration-entrained-brain-rhythms-are",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liebherr-2021-eeg-and-behavioral-correlates-of-attentional"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

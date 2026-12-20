@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Carruthers",
+  "identifiers": {
+    "orcid": "0000-0002-7149-2327",
+    "wikidata": "Q15485635",
+    "openalex": "A5037189034",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Carruthers_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "University of Maryland, College Park"
+  },
+  "metrics": {
+    "works": 533,
+    "citations": 23601,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreigaglfa2p34mh5f4brmp7wvfgvc7gq5tudscck7wtvpk4viakg7my"
+      },
+      "mimeType": "image/jpeg",
+      "size": 53714
+    },
+    "author": "Mark Pharoah",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Petercarruthers.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-1968-phase-and-angle-variables-in-quantum",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-1996-theories-of-theories-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2006-architecture-of-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2000-phenomenal-consciousness-a-naturalistic-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2002-cognitive-functions-of-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2009-how-we-know-our-own-minds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-1961-theory-of-thermal-conductivity-of-solids",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/carruthers-2011-opacity-of-mindan-integrative-theory-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

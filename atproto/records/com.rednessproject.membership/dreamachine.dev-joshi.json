@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/dev-joshi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine",
+  "position": 7,
+  "role": "technologist / Technical Director",
+  "source": "https://dreamachine.world/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

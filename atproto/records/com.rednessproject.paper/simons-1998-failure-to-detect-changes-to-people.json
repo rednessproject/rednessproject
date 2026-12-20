@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Failure to detect changes to people during a real-world interaction",
+  "year": 1998,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/bf03208840",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel T. Levin"
+    }
+  ],
+  "citedByCount": 928,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

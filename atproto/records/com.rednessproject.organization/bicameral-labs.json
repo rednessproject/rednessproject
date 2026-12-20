@@ -1,0 +1,90 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Bicameral Labs",
+  "kind": "organization",
+  "location": "Massachusetts, USA",
+  "url": "https://www.bicamerallabs.org",
+  "description": {
+    "text": "Bicameral Labs is a US 501(c)(3) nonprofit research institute founded by neuroscientist Erik Hoel with the goal of solving consciousness scientifically. Its approach is to narrow the constraints any falsifiable, non-trivial theory of consciousness must meet (no-go theorems), so most existing theories are ruled out, combined with curated datasets, experiments designed to shrink the space of possible theories, and a planned international consortium of neuroscience labs.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 88,
+          "byteEnd": 97
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2025-12-14",
+      "description": {
+        "text": "Earliest public trace: Hoel's arXiv preprint 'A Disproof of Large Language Model Consciousness' lists the affiliation Bicameral Labs, MA, USA.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 23,
+              "byteEnd": 27
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arxiv.org/abs/2512.12802"
+    },
+    {
+      "date": "2026-02-05",
+      "description": {
+        "text": "Public launch announced in Hoel's Substack post 'My new org to solve consciousness (or die trying)'.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 27,
+              "byteEnd": 31
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://www.theintrinsicperspective.com/p/my-new-org-to-solve-consciousness"
+    },
+    {
+      "date": "2026-11-09",
+      "description": {
+        "text": "Qualiaphobic AI preprint posted to arXiv and featured on the Bicameral Labs site.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 0,
+              "byteEnd": 15
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.project/qualiaphobic-ai"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arxiv.org/abs/2611.12809"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

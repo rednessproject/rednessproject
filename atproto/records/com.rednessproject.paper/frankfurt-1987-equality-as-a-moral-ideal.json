@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Equality as a Moral Ideal",
+  "year": 1987,
+  "venue": "Ethics",
+  "doi": "10.1086/292913",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+    }
+  ],
+  "citedByCount": 1285,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

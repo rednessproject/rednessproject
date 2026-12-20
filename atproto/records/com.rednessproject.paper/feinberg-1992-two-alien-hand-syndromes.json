@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Two alien hand syndromes",
+  "year": 1992,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.42.1.19",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel J. Schindler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Natalie Gilson Flanagan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurence D. Haber"
+    }
+  ],
+  "citedByCount": 291,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

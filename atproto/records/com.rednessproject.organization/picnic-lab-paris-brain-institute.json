@@ -1,0 +1,72 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "PICNIC Lab (Neuropsychology and Functional Neuroimaging)",
+  "kind": "lab",
+  "institution": "Paris Brain Institute (ICM); Inserm; Sorbonne Université; AP-HP",
+  "institutionRor": [
+    "050gn5214",
+    "02vjkv261",
+    "02en5vm52",
+    "00pg5jh14"
+  ],
+  "location": "Paris, France",
+  "url": "https://parisbraininstitute.org/paris-brain-institute-research-teams/picnic-neuropsychology-and-functional-neuroimaging",
+  "description": {
+    "text": "PICNIC is a Paris Brain Institute team that studies cognitive functions developed mainly in humans, in patients and healthy participants, with consciousness as a central theme. Its research lines include the brain mechanisms of consciousness and imaging tools to diagnose disorders of consciousness, alongside reading, spatial attention and visual cortex function after brain damage. It is co-led by Paolo Bartolomeo, Lionel Naccache and Jacobo Sitt.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 400,
+          "byteEnd": 416
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 418,
+          "byteEnd": 433
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 438,
+          "byteEnd": 449
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jacobo-sitt"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2024-05-30",
+      "description": {
+        "text": "Team news: multimodal prognosis for disorders of consciousness."
+      },
+      "source": "https://parisbraininstitute.org/paris-brain-institute-research-teams/picnic-neuropsychology-and-functional-neuroimaging"
+    },
+    {
+      "date": "2025-12-26",
+      "description": {
+        "text": "Team news: brain signature of mind blanking."
+      },
+      "source": "https://parisbraininstitute.org/paris-brain-institute-research-teams/picnic-neuropsychology-and-functional-neuroimaging"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

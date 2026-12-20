@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual Performance of a Quadrifocal (Trifocal) Intraocular Lens Following Removal of the Crystalline Lens",
+  "year": 2017,
+  "venue": "American Journal of Ophthalmology",
+  "doi": "10.1016/j.ajo.2017.09.016",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Kohnen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eva Hemkeppler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sabrina Schönbrunn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nina De Lorenzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kerstin Petermann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 185,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

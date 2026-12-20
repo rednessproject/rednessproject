@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pupil Size Is Sensitive to Low-Level Stimulus Features, Independent of Arousal-Related Modulation",
+  "year": 2023,
+  "venue": "eNeuro",
+  "doi": "10.1523/eneuro.0005-23.2023",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "June Hee Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine Yin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisha P. Merriam"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

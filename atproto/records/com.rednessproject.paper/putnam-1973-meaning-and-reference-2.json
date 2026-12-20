@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Meaning and Reference",
+  "year": 1973,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.1515/9781400838684-021",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+    }
+  ],
+  "citedByCount": 983,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Came Before Life",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Building on Penrose-Hameroff theory, Stuart Hameroff proposes that consciousness is a basic feature of the universe that existed before life and may have made life possible. Proto-conscious moments are quantum self-collapses, Penrose objective reductions tied to Planck-scale spacetime, some with pleasurable valence. On early Earth, aromatic ring molecules coupled by quantum forces could have reached this threshold, and seeking pleasure may have driven the origin and evolution of life.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 37,
+          "byteEnd": 52
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chopra-2012-quantum-soul-a-scientific-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lauretta-2024-consciousness-came-before-life"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hameroff-s-consciousness-came-before-life"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

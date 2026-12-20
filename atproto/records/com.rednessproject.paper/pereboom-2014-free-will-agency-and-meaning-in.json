@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Free Will, Agency, and Meaning in Life",
+  "year": 2014,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199685516.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derk-pereboom"
+    }
+  ],
+  "citedByCount": 878,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

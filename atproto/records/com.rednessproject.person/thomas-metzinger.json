@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Thomas Metzinger",
+  "title": "Professor Emeritus of Theoretical Philosophy",
+  "institution": "Johannes Gutenberg University Mainz",
+  "bio": {
+    "text": "Develops the self-model theory of subjectivity."
+  },
+  "social": {
+    "x": "ThomasMetzinger",
+    "mastodon": "metzinger@mastodon.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2514-7191",
+    "wikidata": "Q67007",
+    "openalex": "A5036226202",
+    "googleScholar": "x_CsYPMAAAAJ",
+    "googleScholarSource": "https://thomasmetzinger.com/de/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Metzinger"
+  },
+  "external": {
+    "description": "German philosopher",
+    "institution": "Johannes Gutenberg University Mainz",
+    "website": "https://thomasmetzinger.com/"
+  },
+  "metrics": {
+    "works": 178,
+    "citations": 9703,
+    "hIndex": 33,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidiycmllt3qso3qf6fvh2wtxydcmxzkg7fsjxfe3bzf2xsxp54qva"
+      },
+      "mimeType": "image/jpeg",
+      "size": 11717
+    },
+    "author": "Jumpilo",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_2023_free.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2003-being-no-one-the-self-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2009-ego-tunnel"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2003-being-no-one-the-self-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lenggenhager-2007-video-ergo-sum-manipulating-bodily-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blanke-2008-full-body-illusions-and-minimal-phenomenal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/madary-2016-recommendations-for-good-scientific-practice-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2021-artificial-suffering-an-argument-for-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2020-minimal-phenomenal-experience-meditation-tonic-alertness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2013-myth-of-cognitive-agency-subpersonal-thinking",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzinger-2003-phenomenal-transparency-and-cognitive-self-reference"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

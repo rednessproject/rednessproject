@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in memory and cognition during the SARS-CoV-2 human challenge study",
+  "year": 2024,
+  "venue": "EClinicalMedicine",
+  "doi": "10.1016/j.eclinm.2024.102842",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William R. Trender"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter John Hellyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Killingley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariya Kalinova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Mann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew P. Catchpole"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 28,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

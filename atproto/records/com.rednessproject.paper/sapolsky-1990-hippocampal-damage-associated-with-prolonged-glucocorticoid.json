@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hippocampal damage associated with prolonged glucocorticoid exposure in primates",
+  "year": 1990,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.10-09-02897.1990",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-sapolsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hideo Uno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles S. Rebert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C E Finch"
+    }
+  ],
+  "citedByCount": 1260,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

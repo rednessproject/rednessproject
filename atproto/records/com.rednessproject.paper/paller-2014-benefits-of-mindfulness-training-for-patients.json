@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Benefits of Mindfulness Training for Patients With Progressive Cognitive Decline and Their Caregivers",
+  "year": 2014,
+  "venue": "American Journal of Alzheimer s Disease & Other Dementias®",
+  "doi": "10.1177/1533317514545377",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ken A. Paller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica D. Creery"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan M. Florczak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sandra Weıntraub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marsel M. Mesulam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul J. Reber"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 178,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

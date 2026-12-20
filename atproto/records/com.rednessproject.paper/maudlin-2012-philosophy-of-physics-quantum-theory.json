@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophy of Physics: Quantum Theory",
+  "year": 2012,
+  "venue": "Princeton University Press eBooks",
+  "doi": "10.1515/9781400842339",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+    }
+  ],
+  "citedByCount": 219,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Comodification of Brain Activity, Functional Connectivity, and Behavior Following Learning",
+  "year": 2026,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1775-25.2026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yael Coldham"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neta Haluts"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eden-elbaz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tamar Ben-David"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nell Racabi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shachar Gal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

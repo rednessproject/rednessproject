@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scientific Perspectives on Divine Action: Twenty Years of Challenge and Progress",
+  "year": 2009,
+  "openalex": "W138122647",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert John Russell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nancey-murphy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W. R. Stoeger"
+    }
+  ],
+  "citedByCount": 56,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

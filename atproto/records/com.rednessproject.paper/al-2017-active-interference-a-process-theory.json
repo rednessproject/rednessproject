@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Active interference: a process theory",
+  "year": 2017,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl Friston, Thomas FitzGerald, et al"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

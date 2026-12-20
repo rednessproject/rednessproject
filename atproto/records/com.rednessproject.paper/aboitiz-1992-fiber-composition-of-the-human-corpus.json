@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fiber composition of the human corpus callosum",
+  "year": 1992,
+  "venue": "Brain Research",
+  "doi": "10.1016/0006-8993(92)90178-c",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francisco Aboitiz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnold B. Scheibel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin S. Fisher"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    }
+  ],
+  "citedByCount": 1614,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

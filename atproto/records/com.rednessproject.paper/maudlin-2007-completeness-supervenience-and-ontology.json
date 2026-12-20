@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Completeness, supervenience and ontology",
+  "year": 2007,
+  "venue": "Journal of Physics A Mathematical and Theoretical",
+  "doi": "10.1088/1751-8113/40/12/s16",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-maudlin"
+    }
+  ],
+  "citedByCount": 186,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Incarnation : a philosophy of flesh",
+  "year": 2015,
+  "venue": "Northwestern University Press eBooks",
+  "openalex": "W1779047996",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl Hefty"
+    }
+  ],
+  "citedByCount": 87,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

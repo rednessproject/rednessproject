@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention Reverses the Effect of Prediction in Silencing Sensory Signals",
+  "year": 2011,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhr310",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Kok"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dobromir Rahnev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Janneke F. M. Jehee"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 502,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

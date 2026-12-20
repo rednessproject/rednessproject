@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alfred North Whitehead",
+  "identifiers": {
+    "wikidata": "Q183372",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead"
+  },
+  "external": {
+    "description": "English mathematician and philosopher (1861–1947)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieakwoyxbidyqvrkopqrhtqwnvlgklkha33orwmurmehccbch4ijq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 37008
+    },
+    "author": "unknown",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ANWhitehead.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

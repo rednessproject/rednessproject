@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness as a physical process caused by the organization of energy in the brain",
+  "year": 2018,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2018.02091",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+    }
+  ],
+  "citedByCount": 82,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

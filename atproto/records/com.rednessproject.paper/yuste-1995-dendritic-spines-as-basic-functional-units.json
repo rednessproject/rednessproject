@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Dendritic spines as basic functional units of neuronal integration",
+  "year": 1995,
+  "venue": "Nature",
+  "doi": "10.1038/375682a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-yuste"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winfried T. Denk"
+    }
+  ],
+  "citedByCount": 1088,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contrast in complex images",
+  "year": 1990,
+  "venue": "Journal of the Optical Society of America A",
+  "doi": "10.1364/josaa.7.002032",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eli-peli"
+    }
+  ],
+  "citedByCount": 1623,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

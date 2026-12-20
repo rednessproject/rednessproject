@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kevin J. Mitchell",
+  "account": "did:plc:ubgit6dc7iwrk2wyqdmhbqqz",
+  "social": {
+    "bluesky": "wiringthebrain.bsky.social",
+    "x": "WiringtheBrain",
+    "evidence": {
+      "note": "https://www.tcd.ie/research/profiles/?profile=kemitche (TCD profile names @WiringtheBrain); Bluesky bio: neurogeneticist, author of Innate",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3433-4530",
+    "wikidata": "Q55763058",
+    "openalex": "A5082858330"
+  },
+  "external": {
+    "description": "researcher in the genetics of brain wiring",
+    "institution": "Trinity College Dublin",
+    "website": "http://people.tcd.ie/kemitche"
+  },
+  "metrics": {
+    "works": 193,
+    "citations": 7570,
+    "hIndex": 38,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kidd-1998-roundabout-controls-axon-crossing-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kolodziej-1996-frazzled-encodes-a-drosophila-member-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mitchell-1996-genetic-analysis-of-netrin-genes-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leighton-2001-defining-brain-wiring-patterns-and-mechanisms",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mitchell-2001-functional-analysis-of-secreted-and-transmembrane",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winberg-1998-genetic-analysis-of-the-mechanisms-controlling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/janssen-2010-structural-basis-of-semaphorin-plexin-signalling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dolan-2007-extracellular-leucine-rich-repeat-superfamily-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

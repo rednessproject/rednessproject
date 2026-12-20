@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Može li računalna igra biti dio hrvatske filozofske baštine? Primjer serijala The Talos Principle",
+  "year": 2026,
+  "venue": "Prilozi za istraživanje hrvatske filozofske baštine",
+  "doi": "10.52685/pihfb.52.2(104).8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Viktor Ivanković"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nino-kadic"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

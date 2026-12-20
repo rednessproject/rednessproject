@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Conscious Photodiode",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Giulio Tononi, 2004 onward",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Could an extremely simple circuit possess a minimal experience?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2004-information-integration-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* `dark:` follows an explicit data-theme on <html>, falling back to the OS
+   preference when no theme is set (the "System" option). */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+      @slot;
+    }
+  }
+}
+
+/* Native controls and scrollbars follow the same choice. */
+:root {
+  color-scheme: light dark;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* Search matches in the command palette (CSS Custom Highlight API).
+   Highlight pseudos inherit from their element, so the theme selectors
+   mirror the `dark` variant above. */
+::highlight(palette-match) {
+  color: var(--color-red-700);
+  background-color: color-mix(in oklab, var(--color-red-400) 20%, transparent);
+}
+[data-theme="dark"] ::highlight(palette-match) {
+  color: var(--color-red-400);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) ::highlight(palette-match) {
+    color: var(--color-red-400);
+  }
+}

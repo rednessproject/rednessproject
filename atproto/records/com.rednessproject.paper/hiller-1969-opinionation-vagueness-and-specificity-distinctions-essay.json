@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Opinionation, Vagueness, and Specificity-Distinctions: Essay Traits Measured by Computer",
+  "year": 1969,
+  "venue": "American Educational Research Journal",
+  "doi": "10.3102/00028312006002271",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jack-h-hiller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Donald R. Marcotte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timothy Martin"
+    }
+  ],
+  "citedByCount": 32,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

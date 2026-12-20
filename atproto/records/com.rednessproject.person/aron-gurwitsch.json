@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aron Gurwitsch",
+  "identifiers": {
+    "wikidata": "Q215031",
+    "openalex": "A5109927352",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aron_Gurwitsch"
+  },
+  "external": {
+    "description": "Lithuanian philosopher",
+    "institution": "Pontifícia Universidade Católica do Paraná",
+    "website": "http://www.gurwitsch.net/"
+  },
+  "metrics": {
+    "works": 162,
+    "citations": 2421,
+    "hIndex": 22,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1964-field-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1979-human-encounters-in-the-social-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1941-non-egological-conception-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgill-1968-studies-in-phenomenology-and-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1976-die-mitmenschlichen-begegnungen-in-der-milieuwelt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1974-das-bewu-tseinsfeld",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gurwitsch-1964-phenomenology-of-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schutz-1971-das-problem-der-sozialen-wirklichkeit"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

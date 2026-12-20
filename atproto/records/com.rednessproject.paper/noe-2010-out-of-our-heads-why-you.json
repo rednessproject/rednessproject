@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Out of Our Heads: Why You Are Not Your Brain, and Other Lessons from the Biology of Consciousness",
+  "year": 2010,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alva-noe"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

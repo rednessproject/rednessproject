@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Convolutional Neural Networks as a Model of the Visual System: Past, Present, and Future",
+  "year": 2021,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn_a_01544",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/grace-lindsay"
+    }
+  ],
+  "citedByCount": 758,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

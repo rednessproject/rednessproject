@@ -1,0 +1,244 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Cartesian Theater",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Daniel Dennett, 1991",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether there must be a privileged internal location where information becomes conscious."
+  },
+  "scenario": {
+    "text": "Daniel Dennett describes a picture many people hold without noticing it: somewhere in the brain, information arrives at a central place where it is presented to an inner observer, and only then becomes conscious. On that picture there must be a precise moment and place at which each content enters consciousness. Dennett uses timing puzzles such as the colour phi phenomenon, in which a moving dot seems to change colour before the second dot is shown, to argue that no such place or moment can be found.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 314,
+          "byteEnd": 321
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "There is no Cartesian theatre: the brain runs many parallel drafts of content, and asking exactly when a content became conscious has no determinate answer (Dennett 1991; Dennett and Marcel Kinsbourne 1992).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 157,
+          "byteEnd": 164
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 171,
+          "byteEnd": 178
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Begging the question (Ned Block 1992): rejecting a central finish line does not show that there is no fact about when phenomenal consciousness occurs; Dennett's argument works only if consciousness is identified with access in advance.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 22,
+            "byteEnd": 31
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 151,
+            "byteEnd": 158
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Theatre without a homunculus (Bernard Baars, In the Theater of Consciousness, 1997): global workspace theory keeps the theatre metaphor, with contents broadcast to many specialised unconscious processes, but places no audience or single location in the brain.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 43
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bernard-baars"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 45,
+            "byteEnd": 76
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/baars-1997-in-the-theater-of-consciousness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Denial of consciousness (John Searle 1995, The Mystery of Consciousness 1997): Searle argued that Dennett's account explains reports and dispositions while leaving out subjective experience itself.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 25,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 47,
+            "byteEnd": 71
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/s-harris-s-mystery-of-consciousness"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 79,
+            "byteEnd": 85
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 98,
+            "byteEnd": 105
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Fame in the brain (Daniel Dennett 2001): Dennett later restated his view as 'cerebral celebrity': a content is conscious to the extent that it gains lasting influence over other processes, a matter of degree rather than of arrival at a place.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 19,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 41,
+            "byteEnd": 48
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "No: there is no single place or moment in the brain where contents become conscious."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dennett-1991-consciousness-explained"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

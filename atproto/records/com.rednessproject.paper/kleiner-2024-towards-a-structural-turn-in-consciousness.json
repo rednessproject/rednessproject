@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards a structural turn in consciousness science",
+  "year": 2024,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2024.103653",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+    }
+  ],
+  "citedByCount": 59,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

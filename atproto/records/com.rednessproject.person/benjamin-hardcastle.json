@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Benjamin Hardcastle",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "googleScholar": "EG6VHtcAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Profile name 'Ben J Hardcastle', Allen Institute for Neural Dynamics; sensory processing, neocortex pattern completion paper"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

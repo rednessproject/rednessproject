@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Acquisition of English Number Marking: The Singular-Plural Distinction",
+  "year": 2005,
+  "venue": "Language Learning and Development",
+  "doi": "10.1207/s15473341lld0201_1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin Halberda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Justin Newell Wood"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan E. Carey"
+    }
+  ],
+  "citedByCount": 232,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness is a state of matter",
+  "year": 2015,
+  "doi": "10.48550/arxiv.1401.1219",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

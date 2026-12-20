@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Scalable Quantum Simulation of Molecular Energies",
+  "year": 2016,
+  "venue": "Physical Review X",
+  "doi": "10.1103/physrevx.6.031007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. J. J. O’Malley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan Babbush"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Kivlichan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Romero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jarrod R. McClean"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Barends"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1297,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "L-Threonine in the Treatment of Spasticity",
+  "year": 1991,
+  "venue": "Clinical Neuropharmacology",
+  "doi": "10.1097/00002826-199110000-00003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John H. Growdon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Schoenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Jay Wurtman"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

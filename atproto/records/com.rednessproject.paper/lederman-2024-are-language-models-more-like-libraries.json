@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Are Language Models More Like Libraries or Like Librarians? Bibliotechnism, the Novel Reference Problem, and the Attitudes of LLMs",
+  "year": 2024,
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "doi": "10.1162/tacl_a_00690",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harvey-lederman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kyle Mahowald"
+    }
+  ],
+  "citedByCount": 73,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A geometric shape regularity effect in the human brain",
+  "year": 2026,
+  "venue": "eLife",
+  "doi": "10.7554/elife.106464.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathias Sablé-Meyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucas Benjamin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cassandra Potier Watkins"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chenxi He"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maxence Pajot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Théo Morfoisse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

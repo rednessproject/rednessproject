@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Naïve Realism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "William Fish's naïve realism, or relationalism, treats conscious experiences as direct relations to mind-independent objects and their properties rather than internal representations. In accurate perception, the phenomenal character of experience is made up of the perceived world itself, so the redness of an apple is the redness one experiences.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-fish"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2022-naive-realism-and-the-phenomenology-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2008-relationalism-and-the-problems-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fish-2009-perception-hallucination-and-illusion"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/fish-s-naive-realism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

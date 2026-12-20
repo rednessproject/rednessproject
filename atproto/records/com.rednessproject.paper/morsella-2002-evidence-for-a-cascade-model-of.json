@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for a cascade model of lexical access in speech production.",
+  "year": 2002,
+  "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+  "doi": "10.1037/0278-7393.28.3.555",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ezequiel-morsella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michele Miozzo"
+    }
+  ],
+  "citedByCount": 296,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

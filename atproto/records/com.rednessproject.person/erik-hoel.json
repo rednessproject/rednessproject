@@ -1,0 +1,81 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Erik Hoel",
+  "aliases": [
+    "Eric Hoel"
+  ],
+  "title": "Neuroscientist and writer",
+  "institution": "Bicameral Labs",
+  "website": "https://www.theintrinsicperspective.com",
+  "bio": {
+    "text": "Neuroscientist known for causal emergence and, with Kleiner, the substitution argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 65,
+          "byteEnd": 86
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/substitution-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "erikphoel",
+    "evidence": {
+      "note": "https://yespress.io/erik-hoel.md",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-2970-0057",
+    "wikidata": "Q104560531",
+    "openalex": "A5063739037",
+    "googleScholar": "kQX3m7kAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user",
+    "wikipedia": "https://en.wikipedia.org/wiki/Erik_Hoel"
+  },
+  "external": {
+    "description": "American neuroscientist, neurophilosopher and fiction writer",
+    "institution": "Tufts University"
+  },
+  "metrics": {
+    "works": 30,
+    "citations": 1702,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibethxnks6xeicvfn2zqrx6u5stb6pv4xkklmi6c3w2iwco3lapr4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 29070
+    },
+    "author": "Dotori1001",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Erik-hoel.jpg"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-falsification-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2025-disproof-of-large-language-model-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2026-qualiaphobic-artificial-neural-networks-and-why"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2013-quantifying-causal-emergence-shows-that-macro",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2016-can-the-macro-beat-the-micro",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/klein-2020-emergence-of-informative-higher-scales-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hoel-2021-overfitted-brain-dreams-evolved-to-assist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biswas-2021-gene-regulatory-networks-exhibit-several-kinds",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2019-what-caused-what-a-quantitative-account",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-falsification-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/varley-2022-emergence-as-the-conversion-of-information"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

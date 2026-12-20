@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shared Neural Mechanisms of Visual Perception and Imagery",
+  "year": 2019,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2019.02.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sander Bosch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcel A. J. van Gerven"
+    }
+  ],
+  "citedByCount": 494,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

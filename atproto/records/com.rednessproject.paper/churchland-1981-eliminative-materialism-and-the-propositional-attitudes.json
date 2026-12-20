@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Eliminative materialism and the propositional attitudes",
+  "year": 1981,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Churchland"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

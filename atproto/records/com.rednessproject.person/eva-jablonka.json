@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eva Jablonka",
+  "institution": "London School of Economics and Political Science",
+  "identifiers": {
+    "orcid": "0000-0002-4549-8063",
+    "wikidata": "Q5415079",
+    "openalex": "A5010382770",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eva_Jablonka"
+  },
+  "external": {
+    "description": "Israeli biologist (born 1952)",
+    "institution": "Tel Aviv University",
+    "website": "http://www.tau.ac.il/~cohn/staff/eva-jablonka.htm"
+  },
+  "metrics": {
+    "works": 199,
+    "citations": 15967,
+    "hIndex": 54,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-2009-transgenerational-epigenetic-inheritance-prevalence-mechanisms-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laland-2015-extended-evolutionary-synthesis-its-structure-assumptions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laland-2014-does-evolutionary-theory-need-a-rethink",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-1995-epigenetic-inheritance-and-evolution-the-lamarckian",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-2002-changing-concept-of-epigenetics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jablonka-2014-evolution-in-four-dimensions-genetic-epigenetic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/avital-2000-animal-traditions-behavioural-inheritance-in-evolution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ginsburg-2019-evolution-of-the-sensitive-soul-learning"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

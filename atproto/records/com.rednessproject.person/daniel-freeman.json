@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Daniel Freeman",
+  "identifiers": {
+    "orcid": "0000-0003-1603-3942",
+    "wikidata": "Q112429760",
+    "openalex": "A5053008601",
+    "googleScholar": "VbZtCmcAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "professor of clinical psychology and a National Institute of Health Research (NIHR) Research Professor in the Department of Psychiatry, University of Oxford",
+    "institution": "Saint Louis University",
+    "website": "https://www.psych.ox.ac.uk/research/oxford-cognitive-approaches-to-psychosis-o-cap"
+  },
+  "metrics": {
+    "works": 41,
+    "citations": 583,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dykema-2004-ellipsoidal-tight-frames-and-projection-decompositions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freeman-2019-discretization-problem-for-continuous-frames",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/casazza-2016-weaving-schauder-frames",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freeman-2014-unconditional-structures-of-translates-for-l",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freeman-2010-universality-of-l-1-as-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freeman-2023-stable-phase-retrieval-in-function-spaces",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freeman-2018-on-spreading-sequences-and-asymptotic-structures",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alharbi-2024-locality-and-stability-for-phase-retrieval"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

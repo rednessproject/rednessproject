@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intelligence is associated with the modular structure of intrinsic brain networks",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-017-15795-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kirsten Hilger"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-ekman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian J. Fiebach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ulrike Basten"
+    }
+  ],
+  "citedByCount": 152,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

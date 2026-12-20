@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The deep history of ourselves: the four-billion-year story of how we got conscious brains",
+  "year": 2023,
+  "doi": "10.1080/09515089.2022.2160311",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

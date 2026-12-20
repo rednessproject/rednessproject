@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hengjin Cai",
+  "identifiers": {
+    "orcid": "0000-0002-3477-8334",
+    "openalex": "A5034644271"
+  },
+  "external": {
+    "institution": "Wuhan University"
+  },
+  "metrics": {
+    "works": 69,
+    "citations": 465,
+    "hIndex": 11,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dupar-2002-environment-livelihoods-and-local-institutions-decentralization",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ebell-2021-towards-intellectual-freedom-in-an-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2010-predicting-criminal-recidivism-with-support-vector",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wu-2022-deep-learning-approach-to-secure-vehicle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cai-2019-analysis-of-blockchain-system-with-token",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wu-2021-sgx-uam-a-secure-unified-access",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wu-2023-reinforced-practical-byzantine-fault-tolerance-consensus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wu-2021-energy-efficient-adaptive-sensing-scheduling-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A simple argument for a higher-order representation theory of consciousness",
+  "year": 2001,
+  "venue": "Analysis",
+  "doi": "10.1093/analys/61.1.3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-lycan"
+    }
+  ],
+  "citedByCount": 153,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

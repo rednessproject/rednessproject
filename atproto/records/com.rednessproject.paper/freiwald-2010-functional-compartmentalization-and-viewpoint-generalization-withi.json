@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Functional Compartmentalization and Viewpoint Generalization Within the Macaque Face-Processing System",
+  "year": 2010,
+  "venue": "Science",
+  "doi": "10.1126/science.1194908",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Winrich A. Freiwald"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/doris-tsao"
+    }
+  ],
+  "citedByCount": 752,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

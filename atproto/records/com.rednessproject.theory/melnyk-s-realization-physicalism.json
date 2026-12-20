@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Realization Physicalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Andrew Melnyk defends a physicalism that reduces phenomenal properties without eliminating them: they are real but not fundamental, best seen as physically realised representational properties of sensations. He attributes the hard problem mainly to a strong but misleading intuition that such properties are distinct from anything physical or functional.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-melnyk"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-melnyk"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/melnyk-s-realization-physicalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

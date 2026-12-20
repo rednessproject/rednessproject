@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Simulated Brain vs. Physical Brain",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "scenarioLabel": true,
+  "origin": {
+    "text": "Giulio Tononi & Christof Koch, 2015",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether an exact computational simulation of a brain experiences anything resembling what the original brain experiences."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi",
+    "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2015-consciousness-here-there-and-everywhere"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

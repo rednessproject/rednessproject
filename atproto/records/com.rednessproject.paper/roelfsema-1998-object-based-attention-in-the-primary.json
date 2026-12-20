@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Object-based attention in the primary visual cortex of the macaque monkey",
+  "year": 1998,
+  "venue": "Nature",
+  "doi": "10.1038/26475",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk Spekreijse"
+    }
+  ],
+  "citedByCount": 943,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

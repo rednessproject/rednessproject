@@ -1,0 +1,857 @@
+{
+  "active-inference": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "theories[1]"
+    }
+  ],
+  "baars-s-global-workspace-dynamics-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[2]"
+    }
+  ],
+  "birch-s-comparative-sentience-consciousness-profiles-across-diverse-minds": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/asent",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/new-york-declaration-on-animal-consciousness",
+      "path": "theories[0]"
+    }
+  ],
+  "computational-theories": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[6]"
+    }
+  ],
+  "frankish-s-illusionism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[7].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[7].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[7].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[7].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[6].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[5].theory"
+    }
+  ],
+  "functionalism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/brain-activity-replay",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/chinese-room",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/split-brain-consciousness",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/superblindsight",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[0].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[0].theory"
+    }
+  ],
+  "global-neuronal-workspace-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cogitate-adversarial-collaboration",
+      "path": "investigates.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cogitate-adversarial-collaboration",
+      "path": "scenario.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/unicog-neurospin",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/naccache-2025-gnw-theoretical-framework-and-the-adversarial",
+      "path": "note.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/superblindsight",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "theories[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[0].description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "timeline[0].description.facets[3]",
+      "mention": true
+    }
+  ],
+  "goff-s-panpsychism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[8].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[8].theory"
+    }
+  ],
+  "graziano-s-attention-schema-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "description.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[5]"
+    }
+  ],
+  "higher-order-representation-of-a-representation": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "theories[2]"
+    }
+  ],
+  "higher-order-state-space": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming",
+      "path": "bio.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "timeline[0].description.facets[2]",
+      "mention": true
+    }
+  ],
+  "higher-order-theories": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "theories[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[3]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "theories[2]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "theories[0]"
+    }
+  ],
+  "hunt-and-schooler-s-general-resonance-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/schooler-s-general-resonance-theory-and-subjective-time",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "integrated-information-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/brain-activity-replay",
+      "path": "responses[2].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cogitate-adversarial-collaboration",
+      "path": "investigates.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cogitate-adversarial-collaboration",
+      "path": "responses[0].facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cogitate-adversarial-collaboration",
+      "path": "scenario.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/fading-qualia",
+      "path": "responses[1].facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/substitution-argument",
+      "path": "responses[1].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument",
+      "path": "responses[2].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument",
+      "path": "scenario.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument",
+      "path": "scenario.facets[5]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cogitate.christof-koch",
+      "path": "note.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.membership/cogitate.melanie-boly",
+      "path": "note.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/tononi-lab-uw-madison",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch",
+      "path": "bio.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/brain-activity-replay",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/chinese-room",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/split-brain-consciousness",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[1].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[5]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "theories[2]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+      "path": "timeline[0].description.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "theories[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "timeline[1].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "timeline[6].description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "timeline[11].description.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/luminous",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "theories[1]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+      "path": "timeline[0].description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "path": "notes[0].facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/chalmers-and-mcqueen-s-quantum-collapse",
+      "path": "summary.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/critiques-of-integrated-information-theory",
+      "path": "summary.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/koch-compares-integrated-information-theory-with-panpsychism",
+      "path": "summary.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/morch-s-phenomenal-causal-powers-panpsychism",
+      "path": "summary.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/qualia-space",
+      "path": "summary.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/safron-s-integrated-world-modeling-theory",
+      "path": "summary.facets[1]",
+      "mention": true
+    }
+  ],
+  "libets-conscious-mental-field": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/libets-mind-time-readiness-potential-unconscious-initiation-delayed-awareness-antedating-consciousness",
+      "path": "summary.facets[2]",
+      "mention": true
+    }
+  ],
+  "list-s-many-worlds-theory-of-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christian-list",
+      "path": "bio.facets[0]",
+      "mention": true
+    }
+  ],
+  "neurorepresentationalism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "theories[2]"
+    }
+  ],
+  "perceptual-reality-monitoring": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "description.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "timeline[0].description.facets[3]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "theories[3]"
+    }
+  ],
+  "predictive-processing": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[6].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[6].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[6].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[6].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[4]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "theories[4]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/erc-conscious",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/erc-xspect",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid",
+      "path": "theories[3]"
+    }
+  ],
+  "recurrent-processing-theory": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/brain-activity-replay",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/split-brain-consciousness",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/superblindsight",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[5].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[6]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "theories[3]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "description.facets[2]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/consciousness-in-ai-report",
+      "path": "theories[0]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "theories[3]"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast",
+      "path": "timeline[1].description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+      "path": "theories[1]"
+    }
+  ],
+  "rosenthal-s-higher-order-thought": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/phenomenal-overflow",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/superblindsight",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[4].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[3].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/arc-circuit-mechanisms-visual-consciousness",
+      "path": "description.facets[4]",
+      "mention": true
+    }
+  ],
+  "s-harris-s-mystery-of-consciousness": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/cartesian-theater",
+      "path": "responses[2].facets[1]",
+      "mention": true
+    }
+  ],
+  "searle-s-biological-naturalism": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/blockhead",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/brain-activity-replay",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/china-brain-chinese-nation",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/chinese-room",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/gradual-neuron-replacement",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/philosophical-zombies",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/simulated-brain-vs-physical-brain",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/swampman",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/the-conscious-grid",
+      "path": "verdicts[2].theory"
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.prediction/unfolding-argument",
+      "path": "verdicts[2].theory"
+    }
+  ],
+  "self-organizing-metacognitive-account": [
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.person/axel-cleeremans",
+      "path": "bio.facets[0]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "description.facets[1]",
+      "mention": true
+    },
+    {
+      "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos",
+      "path": "timeline[0].description.facets[4]",
+      "mention": true
+    }
+  ]
+}

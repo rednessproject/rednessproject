@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantitative Analysis of Culture Using Millions of Digitized Books",
+  "year": 2010,
+  "venue": "Science",
+  "doi": "10.1126/science.1199644",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Baptiste Michel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuan Kui Shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aviva Presser Aiden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Veres"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew K. Gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "The Google Books Team"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3838,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

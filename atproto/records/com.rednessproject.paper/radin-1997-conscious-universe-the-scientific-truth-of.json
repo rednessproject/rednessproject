@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The conscious universe : the scientific truth of psychic phenomena",
+  "year": 1997,
+  "openalex": "W1564635689",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "citedByCount": 423,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

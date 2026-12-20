@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "THE \"ANOXEMIA TEST\" AS AN INDEX OF THE CORONARY RESERVE: SERIAL OBSERVATIONS ON ONE HUNDRED AND THIRTY-SEVEN PATIENTS WITH THEIR APPLICATION TO THE DETECTION AND CLINICAL COURSE OF CORONARY INSUFFICIENCY",
+  "year": 1941,
+  "venue": "JAMA",
+  "doi": "10.1001/jama.1941.02820510001001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert L. Levy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James E. Patterson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Howard G. Bruenn"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

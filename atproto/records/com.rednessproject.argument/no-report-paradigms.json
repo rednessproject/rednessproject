@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "No-Report Paradigms",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Naotsugu Tsuchiya et al., 2015",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Separating neural correlates of experience from neural correlates of reporting."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Some activity found with report-based tasks tracks reporting rather than experience, so experience and report can be partly separated."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "tests",
+      "claim": "Conscious perception can be inferred from physiological markers without asking for reports."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya",
+    "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2015-no-report-paradigms-extracting-the-true"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

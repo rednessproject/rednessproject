@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Problem of Evil",
+  "year": 2005,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oxfordhb/9780195331356.003.0009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "citedByCount": 369,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

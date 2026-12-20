@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Grouping of contextual elements that affect vernier thresholds",
+  "year": 2007,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/7.2.1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maka Malania"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-h-herzog"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gerald Westheimer"
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What is Russellian Monism",
+  "year": 2012,
+  "venue": "University of Birmingham Research Portal (University of Birmingham)",
+  "openalex": "W76534758",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Torin Alter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    }
+  ],
+  "citedByCount": 128,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Temporo-Spatial Sentience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Georg Northoff treats sentience, the capacity to feel, as the most basic layer of consciousness. It arises from the brain's spontaneous activity and its temporal and spatial structure, through which internal and external inputs are integrated. The approach shifts attention from cognitive content to the form and flow of brain activity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/al-2020-spatiotemporal-neuroscience-what-is-it-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2021-why-is-there-sentience"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/northoff-s-temporo-spatial-sentience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

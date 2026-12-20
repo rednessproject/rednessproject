@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Taking particle physics seriously: A critique of the algebraic approach to quantum field theory",
+  "year": 2011,
+  "venue": "Studies in History and Philosophy of Science Part B Studies in History and Philosophy of Modern Physics",
+  "doi": "10.1016/j.shpsb.2010.12.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-wallace"
+    }
+  ],
+  "citedByCount": 144,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

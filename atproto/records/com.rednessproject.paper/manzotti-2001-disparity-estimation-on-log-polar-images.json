@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Disparity Estimation on Log-Polar Images and Vergence Control",
+  "year": 2001,
+  "venue": "Computer Vision and Image Understanding",
+  "doi": "10.1006/cviu.2001.0924",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/riccardo-manzotti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonios C. Gasteratos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giorgio Metta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulio Sandini"
+    }
+  ],
+  "citedByCount": 53,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

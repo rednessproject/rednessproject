@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Numerical Integration of the Barotropic Vorticity Equation",
+  "year": 1950,
+  "venue": "Tellus A Dynamic Meteorology and Oceanography",
+  "doi": "10.3402/tellusa.v2i4.8607",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. G. Charney"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ragnar Fjørtoft"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-von-neumann"
+    }
+  ],
+  "citedByCount": 1203,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

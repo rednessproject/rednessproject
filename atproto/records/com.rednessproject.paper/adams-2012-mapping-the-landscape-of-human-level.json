@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mapping the Landscape of Human‐Level Artificial General Intelligence",
+  "year": 2012,
+  "venue": "AI Magazine",
+  "doi": "10.1609/aimag.v33i1.2322",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sam S. Adams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Itamar Arel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joscha-bach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Coop"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rod Furlan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Goertzel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 287,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

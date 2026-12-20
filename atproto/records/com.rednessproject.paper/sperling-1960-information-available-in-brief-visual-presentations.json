@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Information Available in Brief Visual Presentations",
+  "year": 1960,
+  "venue": "Psychological Monographs",
+  "doi": "10.1037/h0093759",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 4692,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

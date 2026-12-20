@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Imperative Theory of Pain",
+  "year": 2007,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.5840/jphil2007104104",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-klein"
+    }
+  ],
+  "citedByCount": 204,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Conversation with Einstein's Brain",
+  "year": 1981,
+  "venue": "The Mind's I (ed. Douglas Hofstadter and Daniel Dennett), Basic Books",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

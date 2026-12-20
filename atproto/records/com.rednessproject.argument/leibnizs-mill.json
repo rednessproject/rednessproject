@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Leibniz's Mill",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Gottfried Leibniz, 1714",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gottfried-wilhelm-leibniz"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "If a thinking machine were enlarged so that one could walk inside, would inspecting its mechanisms reveal perception?"
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: inspecting a mechanism reveals only parts pushing one another, never perception."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/scaling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/gottfried-wilhelm-leibniz"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/leibniz-1714-monadology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

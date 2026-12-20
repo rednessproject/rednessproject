@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Accelerating scientific progress through Bayesian adversarial collaboration",
+  "year": 2023,
+  "venue": "Neuron 111(22): 3505-3516",
+  "doi": "10.1016/j.neuron.2023.08.027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

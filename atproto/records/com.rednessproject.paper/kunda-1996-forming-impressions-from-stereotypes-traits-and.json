@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Forming impressions from stereotypes, traits, and behaviors: A parallel-constraint-satisfaction theory.",
+  "year": 1996,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.103.2.284",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ziva Kunda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-thagard"
+    }
+  ],
+  "citedByCount": 989,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

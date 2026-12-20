@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Relations in biomedical ontologies",
+  "year": 2005,
+  "venue": "Genome biology",
+  "doi": "10.1186/gb-2005-6-5-r46",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Werner M Ceusters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bert R. E. Klagges"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacob Köhler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anand Kumar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jane Lomax"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1243,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Semantic Foam: Unifying Spatial and Semantic Scene Decomposition",
+  "year": 2026,
+  "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+  "doi": "10.48550/arxiv.2604.26262",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/abdelrahman-sharafeldin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shrisudhan Govindarajan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas D. Walker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aryan Mikaeili"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Rebain"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kwang Moo Yi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

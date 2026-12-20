@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Progressing, not regressing: A possible solution to the problem of regression to the mean in unconscious processing studies",
+  "year": 2023,
+  "venue": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-023-02326-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/itay-yaron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yoav Zeevi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uri Korisky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    }
+  ],
+  "citedByCount": 31,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

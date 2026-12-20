@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Damage to White Matter Pathways in Subacute and Chronic Spatial Neglect: A Group Study and 2 Single-Case Studies with Complete Virtual \"In Vivo\" Tractography Dissection",
+  "year": 2012,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhs351",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michel Thiebaut de Schotten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Tomaiuolo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marilena Aiello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sheila Merola"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Massimo Silvetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesca Lecce"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 387,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

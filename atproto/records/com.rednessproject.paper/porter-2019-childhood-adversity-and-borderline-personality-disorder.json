@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Childhood adversity and borderline personality disorder: a meta‐analysis",
+  "year": 2019,
+  "venue": "Acta Psychiatrica Scandinavica",
+  "doi": "10.1111/acps.13118",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Porter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jasper E. Palmier‐Claus"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alison Branitsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/warren-mansell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen Warwick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Filippo Varese"
+    }
+  ],
+  "citedByCount": 568,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

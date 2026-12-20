@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anatomical-behavioral relationships: Corpus callosum morphometry and hemispheric specialization",
+  "year": 1994,
+  "venue": "Behavioural Brain Research",
+  "doi": "10.1016/0166-4328(94)90131-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeffrey M. Clarke"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    }
+  ],
+  "citedByCount": 331,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

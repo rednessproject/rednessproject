@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wandering in Darkness: Narrative and the Problem of Suffering",
+  "year": 2010,
+  "doi": "10.1093/acprof:oso/9780199277421.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eleonore-stump"
+    }
+  ],
+  "citedByCount": 824,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

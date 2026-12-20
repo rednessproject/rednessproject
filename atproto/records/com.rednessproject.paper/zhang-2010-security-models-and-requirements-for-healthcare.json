@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Security Models and Requirements for Healthcare Application Clouds",
+  "year": 2010,
+  "venue": "IEEE ... International Conference on Cloud Computing",
+  "doi": "10.1109/cloud.2010.62",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rui Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    }
+  ],
+  "citedByCount": 471,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

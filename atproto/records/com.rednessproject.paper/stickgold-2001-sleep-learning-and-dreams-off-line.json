@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep, Learning, and Dreams: Off-line Memory Reprocessing",
+  "year": 2001,
+  "venue": "Science",
+  "doi": "10.1126/science.1063530",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Stickgold"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-allan-hobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Roar Fosse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Magdalena J. Fosse"
+    }
+  ],
+  "citedByCount": 901,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

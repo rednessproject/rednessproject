@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Yuri Saalmann Lab",
+  "kind": "lab",
+  "institution": "University of Wisconsin-Madison",
+  "institutionRor": [
+    "01y2jtd41"
+  ],
+  "location": "Madison, USA",
+  "description": {
+    "text": "Primate systems neuroscience lab that directs the Primates & Mice adversarial collaboration.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 50,
+          "byteEnd": 65
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,147 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Wigner's Friend",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Eugene Wigner, 1961",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a conscious observer inside a closed laboratory brings about a definite measurement outcome that an outside observer would describe as still undetermined."
+  },
+  "scenario": {
+    "text": "Wigner's friend measures a quantum system inside a sealed laboratory and sees a definite result. From outside, Wigner describes the whole laboratory, friend included, using quantum mechanics, so for him the friend is in a superposition of having seen each result until Wigner asks. When asked, the friend reports that she saw the result before Wigner enquired.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 111,
+          "byteEnd": 117
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 269,
+          "byteEnd": 275
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 344,
+          "byteEnd": 350
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Eugene Wigner, in Remarks on the Mind-Body Question, argued that it is absurd to treat his friend as being in a suspended superposition of experiences, and concluded that consciousness must affect the physical process, so quantum mechanics does not apply unchanged to conscious beings.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 51
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/wigner-1961-remarks-on-the-mind-body-question"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Daniela Frauchiger and Renato Renner (2018) extended the case to two friends and two outside observers and showed that standard quantum theory, applied to agents who use it, yields contradictory predictions under seemingly mild assumptions."
+    },
+    {
+      "text": "Massimiliano Proietti and colleagues (2019) tested an extended Wigner's friend scenario with photons standing in for observers and reported results that violate the assumption that observers' facts are independent of the observer.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 63,
+            "byteEnd": 69
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "argues",
+      "claim": "Wigner argued that consciousness plays a role in physical reality by completing quantum measurement."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/eugene-wigner"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wigner-1961-remarks-on-the-mind-body-question"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

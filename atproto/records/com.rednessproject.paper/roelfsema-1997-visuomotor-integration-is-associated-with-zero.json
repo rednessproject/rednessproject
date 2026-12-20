@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visuomotor integration is associated with zero time-lag synchronization among cortical areas",
+  "year": 1997,
+  "venue": "Nature",
+  "doi": "10.1038/385157a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Karl Engel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter König"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 1265,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

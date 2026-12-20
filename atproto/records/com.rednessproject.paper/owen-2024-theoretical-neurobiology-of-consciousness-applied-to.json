@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theoretical Neurobiology of Consciousness Applied to Human Cerebral Organoids",
+  "year": 2024,
+  "venue": "Cambridge Quarterly of Healthcare Ethics",
+  "doi": "10.1017/s0963180123000543",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zirui Huang"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/catherine-duclos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Lavazza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Grasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony G. Hudetz"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

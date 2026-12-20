@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The universality of ℓ 1 as a dual space",
+  "year": 2010,
+  "venue": "Mathematische Annalen",
+  "doi": "10.1007/s00208-010-0601-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-freeman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward William Odell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Schlumprecht"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

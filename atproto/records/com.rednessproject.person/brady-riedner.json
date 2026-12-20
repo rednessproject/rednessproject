@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Brady Riedner",
+  "identifiers": {
+    "orcid": "0000-0002-8393-1737",
+    "openalex": "A5085904395"
+  },
+  "external": {
+    "institution": "National Institutes of Health"
+  },
+  "metrics": {
+    "works": 132,
+    "citations": 10490,
+    "hIndex": 48,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/siclari-2017-neural-correlates-of-dreaming",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huber-2006-arm-immobilization-causes-cortical-plastic-changes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrarelli-2010-breakdown-in-cortical-effective-connectivity-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrarelli-2007-reduced-sleep-spindle-activity-in-schizophrenia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/massimini-2007-triggering-sleep-slow-waves-by-transcranial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2009-source-modeling-sleep-slow-waves",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/riedner-2007-sleep-homeostasis-and-cortical-synchronization-iii",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/murphy-2011-propofol-anesthesia-and-sleep-a-high"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

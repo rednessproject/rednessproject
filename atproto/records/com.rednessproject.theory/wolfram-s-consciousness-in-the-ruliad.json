@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness in the Ruliad",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Stephen Wolfram aims to turn questions about consciousness into formal questions in mathematics and computation. He places consciousness within the ruliad, the entangled limit of all possible computations. Minds with bounded computational capacity sample it and extract simplified descriptions, producing coherent, sequential experience; consciousness is thus a step down from maximal computation that allows definite perception of a branching universe.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-2021-concept-of-the-ruliad",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wolfram-2021-what-is-consciousness-some-new-perspectives"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/wolfram-s-consciousness-in-the-ruliad"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

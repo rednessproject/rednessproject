@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Exploring Common Ground between Integrated Information Theory and Aristotelian Metaphysics",
+  "year": 2019,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W3165637403",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

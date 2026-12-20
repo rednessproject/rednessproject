@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decoding Sound and Imagery Content in Early Visual Cortex",
+  "year": 2014,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2014.04.020",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petra Vetter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fraser W. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lars-muckli"
+    }
+  ],
+  "citedByCount": 356,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

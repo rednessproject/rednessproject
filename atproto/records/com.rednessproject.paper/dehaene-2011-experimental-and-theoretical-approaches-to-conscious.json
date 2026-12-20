@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Experimental and theoretical approaches to conscious processing",
+  "year": 2011,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2011.03.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean‐Pierre Changeux"
+    }
+  ],
+  "citedByCount": 3196,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

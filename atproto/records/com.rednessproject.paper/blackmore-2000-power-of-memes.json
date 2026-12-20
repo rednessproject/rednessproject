@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Power of Memes",
+  "year": 2000,
+  "venue": "Scientific American",
+  "doi": "10.1038/scientificamerican1000-64",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    }
+  ],
+  "citedByCount": 238,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sound-Colour Synaesthesia: to What Extent Does it Use Cross-Modal Mechanisms Common to us All?",
+  "year": 2006,
+  "venue": "Cortex",
+  "doi": "10.1016/s0010-9452(08)70352-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B Huckstep"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elias Tsakanikos"
+    }
+  ],
+  "citedByCount": 534,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

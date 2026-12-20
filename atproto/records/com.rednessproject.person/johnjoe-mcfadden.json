@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Johnjoe McFadden",
+  "social": {
+    "x": "johnjoemcfadden",
+    "evidence": {
+      "note": "https://johnjoemcfadden.co.uk/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2145-0046",
+    "wikidata": "Q3182831",
+    "openalex": "A5028497882",
+    "wikipedia": "https://en.wikipedia.org/wiki/Johnjoe_McFadden"
+  },
+  "external": {
+    "description": "British biologist",
+    "institution": "University of Surrey",
+    "website": "https://johnjoemcfadden.co.uk/"
+  },
+  "metrics": {
+    "works": 238,
+    "citations": 10087,
+    "hIndex": 55,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/green-1989-sequence-and-characteristics-or-is900-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vary-1990-use-of-highly-specific-dna-probes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saboor-1992-detection-of-mycobacterial-dna-in-sarcoidosis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heister-2009-triple-functionalisation-of-single-walled-carbon",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcfadden-1987-crohns-disease-isolated-mycobacteria-are-identical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcfadden-2018-origins-of-quantum-biology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/heister-2010-higher-dispersion-efficacy-of-functionalized-carbon",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/beste-2007-gsmn-tb-a-web-based-genome"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Ethics of Artificial Intelligence",
+  "year": 2011,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nick Bostrom, Eliezer Yudkowsky"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

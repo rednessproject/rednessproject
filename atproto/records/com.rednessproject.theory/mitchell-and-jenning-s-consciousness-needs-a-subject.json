@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Needs a Subject",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.relational",
+  "summary": {
+    "text": "Kevin J. Mitchell and Carolyn Dicey Jennings hold that being conscious means being an experiencing subject. A subject is a living being with interests, and such subjects come before consciousness both conceptually and in evolution. Consciousness involves more than a momentary point of view; it requires an integrated self that persists and extends through time.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 44
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/carolyn-dicey-jennings"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carolyn-dicey-jennings"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jennings-2025-commentary-on-seth-ak-conscious-artificial"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mitchell-and-jenning-s-consciousness-needs-a-subject"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

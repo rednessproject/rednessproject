@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neurobiology of Attention",
+  "year": 2005,
+  "venue": "Academic Press (eds. L. Itti, G. Rees, J. K. Tsotsos)",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

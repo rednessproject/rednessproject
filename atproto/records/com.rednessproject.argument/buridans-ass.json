@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Buridan's Ass",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Aristotle, On the Heavens, c. 350 BCE; later named after Jean Buridan",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aristotle"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "How an agent chooses between perfectly equivalent alternatives."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/aristotle"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

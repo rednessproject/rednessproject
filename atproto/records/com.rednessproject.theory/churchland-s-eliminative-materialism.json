@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Eliminative Materialism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Eliminative materialism, as Patricia Churchland develops it, holds that common-sense psychology misdescribes the mind and that consciousness as we ordinarily conceive it is largely a brain-made illusion that evolved because it aided survival and reproduction. A mature neuroscience is expected to replace folk psychological categories rather than reduce them.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/patricia-churchland"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patricia-churchland"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/churchland-1981-eliminative-materialism-and-the-propositional-attitudes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/churchland-1986-neurophilosophy-toward-a-unified-science-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/churchland-s-eliminative-materialism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "xlinkit: a consistency checking and smart link generation service",
+  "year": 2002,
+  "venue": "ACM Transactions on Internet Technology",
+  "doi": "10.1145/514183.514186",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Nentwich"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Licia Capra"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "W. Emmerich"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    }
+  ],
+  "citedByCount": 304,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

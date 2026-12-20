@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Emergence of Informative Higher Scales in Complex Networks",
+  "year": 2020,
+  "venue": "Complexity",
+  "doi": "10.1155/2020/8932526",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brennan Klein"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+    }
+  ],
+  "citedByCount": 118,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

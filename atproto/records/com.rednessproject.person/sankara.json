@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Śaṅkara",
+  "identifiers": {
+    "wikidata": "Q180967",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adi_Shankara"
+  },
+  "external": {
+    "description": "Indian philosopher and theologian who consolidated the doctrine of Advaita Vedanta and revitalized Sanskrit scholasticism"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifondowiiweqjnplgcyh6tvrw4wb7jp5zttagtvx2rtqmgpmtw3ii"
+      },
+      "mimeType": "image/jpeg",
+      "size": 69355
+    },
+    "author": "Raja Ravi Varma",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

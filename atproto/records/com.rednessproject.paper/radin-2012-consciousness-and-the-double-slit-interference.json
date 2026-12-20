@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and the double-slit interference pattern: Six experiments",
+  "year": 2012,
+  "venue": "Physics Essays",
+  "doi": "10.4006/0836-1398-25.2.157",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leena Michel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karla M. Galdamez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul H. Wendland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Rickenbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Arnaud Delorme"
+    }
+  ],
+  "citedByCount": 168,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

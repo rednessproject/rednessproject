@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The new hypothesis of everyday amnesia: An effect of criterion placement, not memory",
+  "year": 2021,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2021.108114",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adva-levi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Mickes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yonatan Goshen‐Gottstein"
+    }
+  ],
+  "citedByCount": 6,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Relational, Creative-Process Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "McGilchrist describes consciousness as irreducible, primordial and present everywhere, but as a creative process rather than a thing, with matter being one phase of it. He sees the cosmos as evolving toward knowing itself, with the arrival of life bringing the capacity for value into cosmic consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/iain-mcgilchrist"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2009-master-and-his-emissary-the-divided",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2021-iain-mcgilchrist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgilchrist-2021-matter-with-things-our-brains-our"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mcgilchrist-s-relational-creative-process-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

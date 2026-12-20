@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Sensorimotor Loops and Embodied Interaction",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Susan Hurley rejects the picture of perception as input and action as output with cognition sandwiched between. She treats perception and action as interwoven parts of cognition, so consciousness comes from sensorimotor loops and embodied interaction with the world rather than from internal representations processed in isolation.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-1998-consciousness-in-action"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hurley-s-sensorimotor-loops-and-embodied-interaction"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alex Lepauvre",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "identifiers": {
+    "orcid": "0000-0002-4191-1578",
+    "openalex": "A5054504976",
+    "googleScholar": "-6-_qK4AAAAJ",
+    "googleScholarSource": "https://www.arc-cogitate.com/alex-lepauvre"
+  },
+  "external": {
+    "institution": "Max Planck Institute for Empirical Aesthetics",
+    "website": "https://www.arc-cogitate.com/alex-lepauvre"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 722,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lepauvre-2021-search-for-the-neural-correlate-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lepauvre-2024-standardized-framework-to-test-event-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grassi-2024-relevance-acquisition-through-motivational-incentives-modeling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lepauvre-2025-variational-representational-similarity-analysis-vrsa-for"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

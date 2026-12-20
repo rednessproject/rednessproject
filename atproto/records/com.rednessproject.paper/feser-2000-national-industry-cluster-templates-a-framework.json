@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "National Industry Cluster Templates: A Framework for Applied Regional Cluster Analysis",
+  "year": 2000,
+  "venue": "Regional Studies",
+  "doi": "10.1080/00343400050005844",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/edward-feser"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward M. Bergman"
+    }
+  ],
+  "citedByCount": 580,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

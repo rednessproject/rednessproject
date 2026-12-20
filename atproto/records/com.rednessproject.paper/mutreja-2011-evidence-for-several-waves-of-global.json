@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evidence for several waves of global transmission in the seventh cholera pandemic",
+  "year": 2011,
+  "venue": "Nature",
+  "doi": "10.1038/nature10392",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ankur Mutreja"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dong Wook Kim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Robert Thomson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas R. Connor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jehee Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samuel Kariuki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 819,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

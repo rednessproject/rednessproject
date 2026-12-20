@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Atomic Compass: Detecting 3D Magnetic Field Alignment with Vector Vortex Light",
+  "year": 2021,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.127.233202",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesco Castellucci"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Selyem"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jinwen Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sonja Franke‐Arnold"
+    }
+  ],
+  "citedByCount": 88,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

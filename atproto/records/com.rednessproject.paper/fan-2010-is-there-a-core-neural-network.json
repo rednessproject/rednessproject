@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is there a core neural network in empathy? An fMRI based quantitative meta-analysis",
+  "year": 2010,
+  "venue": "Neuroscience & Biobehavioral Reviews",
+  "doi": "10.1016/j.neubiorev.2010.10.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yan Fan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niall W. Duncan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moritz de Greck"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/georg-northoff"
+    }
+  ],
+  "citedByCount": 1043,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

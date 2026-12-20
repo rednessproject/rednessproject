@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Philosophical conceptions of the self: implications for cognitive science",
+  "year": 2000,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/s1364-6613(99)01417-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaun-gallagher"
+    }
+  ],
+  "citedByCount": 3764,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

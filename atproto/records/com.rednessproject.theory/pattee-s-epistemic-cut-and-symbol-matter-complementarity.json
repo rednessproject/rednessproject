@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Epistemic Cut and Symbol–Matter Complementarity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Howard Hunt Pattee holds that any system that knows, measures or controls needs two complementary, mutually irreducible descriptions: lawful physical dynamics and symbols that record and constrain them. Their boundary, the epistemic cut, is a matter of knowledge, not of separate substances, and first appears at the origin of life with genetic symbols. He treats the mind-brain problem as one late instance of this cut, with subjective and objective accounts as complementary models of one system.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pattee-s-epistemic-cut-and-symbol-matter-complementarity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

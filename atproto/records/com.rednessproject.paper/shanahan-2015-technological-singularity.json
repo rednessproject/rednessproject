@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Technological Singularity",
+  "year": 2015,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/10058.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/murray-shanahan"
+    }
+  ],
+  "citedByCount": 500,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

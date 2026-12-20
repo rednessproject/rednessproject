@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On Psychic Phenomenon and the Magical Power of Consciousness",
+  "year": 2022,
+  "url": "https://www.consciousconnectionmagazine.com/2022/01/dean-radin",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

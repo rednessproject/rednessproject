@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transforming Perceptions: Exploring the Multifaceted Potential of Generative AI for People With Cognitive Disabilities",
+  "year": 2025,
+  "venue": "JMIR Neurotechnology",
+  "doi": "10.2196/64182",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dorit Hadar‐Shoval"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuval Haber"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amir-tal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tomer Simon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tal Elyoseph"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zohar Elyoseph"
+    }
+  ],
+  "citedByCount": 38,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

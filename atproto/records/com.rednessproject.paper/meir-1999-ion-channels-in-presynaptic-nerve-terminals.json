@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ion Channels in Presynaptic Nerve Terminals and Control of Transmitter Release",
+  "year": 1999,
+  "venue": "Physiological Reviews",
+  "doi": "10.1152/physrev.1999.79.3.1019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alon Meir"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simona-ginsburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander Butkevich"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sylvia G. Kachalsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Igor Kaiserman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronit Ahdut-HaCohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 342,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

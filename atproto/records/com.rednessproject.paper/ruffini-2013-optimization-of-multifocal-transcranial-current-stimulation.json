@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Optimization of multifocal transcranial current stimulation for weighted cortical pattern targeting from realistic modeling of electric fields",
+  "year": 2013,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2013.12.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-ruffini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Fox"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oscar Ripollés"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro Cavaleiro Miranda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Álvaro Pascual‐Leone"
+    }
+  ],
+  "citedByCount": 381,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

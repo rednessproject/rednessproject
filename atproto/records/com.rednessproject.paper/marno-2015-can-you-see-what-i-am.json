@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Can you see what I am talking about? Human speech triggers referential expectation in four-month-old infants",
+  "year": 2015,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/srep13594",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hanna Marno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Teresa Farroni"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yamil-vidal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milad Ekramnia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marina Nespor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques Mehler"
+    }
+  ],
+  "citedByCount": 69,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human consciousness and its relationship to social neuroscience: A novel hypothesis",
+  "year": 2011,
+  "venue": "Cognitive Neuroscience",
+  "doi": "10.1080/17588928.2011.565121",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sabine Kastner"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

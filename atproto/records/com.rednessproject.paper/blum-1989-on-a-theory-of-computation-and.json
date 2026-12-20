@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "On a theory of computation and complexity over the real numbers: 𝑁𝑃- completeness, recursive functions and universal machines",
+  "year": 1989,
+  "venue": "Bulletin of the American Mathematical Society",
+  "doi": "10.1090/s0273-0979-1989-15750-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lenore-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mike Shub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steve Smale"
+    }
+  ],
+  "citedByCount": 1274,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

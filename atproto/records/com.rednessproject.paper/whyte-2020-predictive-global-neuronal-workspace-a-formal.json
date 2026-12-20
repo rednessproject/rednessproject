@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The predictive global neuronal workspace: A formal active inference model of visual consciousness",
+  "year": 2020,
+  "venue": "Progress in Neurobiology",
+  "doi": "10.1016/j.pneurobio.2020.101918",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-whyte"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ryan S. Smith"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

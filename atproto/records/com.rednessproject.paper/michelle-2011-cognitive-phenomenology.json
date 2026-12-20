@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognitive Phenomenology",
+  "year": 2011,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199579938.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Montague, Michelle"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    }
+  ],
+  "citedByCount": 369,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

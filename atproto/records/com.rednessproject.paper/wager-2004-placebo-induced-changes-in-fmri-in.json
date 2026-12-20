@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Placebo-Induced Changes in fMRI in the Anticipation and Experience of Pain",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1093065",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tor Dessart Wager"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James K. Rilling"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward E. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Sokolik"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kenneth L. Casey"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-j-davidson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2248,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

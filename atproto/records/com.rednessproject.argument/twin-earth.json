@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Twin Earth",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Hilary Putnam, 1975",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether internally identical individuals can have different mental contents because of their environments."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "argues",
+      "claim": "Mental content is not fixed by what is in the head; the environment helps fix it."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1975-meaning-of-meaning"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

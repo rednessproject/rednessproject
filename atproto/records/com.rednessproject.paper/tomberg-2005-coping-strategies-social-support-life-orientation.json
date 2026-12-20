@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coping strategies, social support, life orientation and health-related quality of life following traumatic brain injury",
+  "year": 2005,
+  "venue": "Brain Injury",
+  "doi": "10.1080/02699050500150153",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiiu Tomberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aleksander Pulver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Tikk"
+    }
+  ],
+  "citedByCount": 145,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Contextual Emergence in the Description of Properties",
+  "year": 2006,
+  "venue": "Foundations of Physics",
+  "doi": "10.1007/s10701-006-9082-8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert C. Bishop"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    }
+  ],
+  "citedByCount": 198,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

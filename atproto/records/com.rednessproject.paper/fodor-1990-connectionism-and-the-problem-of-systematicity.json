@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Connectionism and the problem of systematicity: Why Smolensky's solution doesn't work",
+  "year": 1990,
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(90)90014-b",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerry A. Fodor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    }
+  ],
+  "citedByCount": 543,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

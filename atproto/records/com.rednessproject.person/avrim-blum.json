@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Avrim Blum",
+  "identifiers": {
+    "orcid": "0000-0003-2450-5102",
+    "wikidata": "Q4829472",
+    "openalex": "A5024803432",
+    "googleScholar": "Jlv4MR4AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Avrim_Blum"
+  },
+  "external": {
+    "description": "American computer scientist",
+    "institution": "Toyota Technological Institute at Chicago",
+    "website": "http://www.cs.cmu.edu/~avrim/"
+  },
+  "metrics": {
+    "works": 438,
+    "citations": 34717,
+    "hIndex": 77,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreibsnqdrytkwcrs3rvpx3772xa3mogdz6vzu4bmqp3u5kqkbwv44wa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 8571
+    },
+    "author": "Rweba",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wikipedia_avrimblum1.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1998-combining-labeled-and-unlabeled-data-with",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1997-selection-of-relevant-features-and-examples",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1997-fast-planning-through-planning-graph-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bansal-2004-correlation-clustering",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2005-practical-privacy-the-sulq-framework",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2003-noise-tolerant-learning-the-parity-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-1992-training-a-3-node-neural-network",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blum-2015-variational-dropout-and-the-local-reparameterization"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

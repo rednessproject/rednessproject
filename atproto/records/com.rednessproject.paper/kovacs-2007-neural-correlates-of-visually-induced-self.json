@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural Correlates of Visually Induced Self-Motion Illusion in Depth",
+  "year": 2007,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhm203",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gyula-kovacs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Markus Raabe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark W. Greenlee"
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

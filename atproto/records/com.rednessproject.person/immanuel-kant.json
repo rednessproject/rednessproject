@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Immanuel Kant",
+  "identifiers": {
+    "wikidata": "Q9312",
+    "googleScholar": "xJTpOQ8AAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+  },
+  "external": {
+    "description": "German philosopher (1724-1804)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig33w2oq6qlvbqbrwuj666pjtautnvhgdlpli5bunq2gzice65v5y"
+      },
+      "mimeType": "image/jpeg",
+      "size": 73100
+    },
+    "author": "Becker",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_2.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

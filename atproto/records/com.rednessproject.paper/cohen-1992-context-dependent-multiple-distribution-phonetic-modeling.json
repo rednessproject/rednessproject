@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Context-Dependent Multiple Distribution Phonetic Modeling with MLPs",
+  "year": 1992,
+  "venue": "neural information processing systems",
+  "openalex": "W2144578449",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Horacio Franco"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nelson H. Morgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David E. Rumelhart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Victor Abrash"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

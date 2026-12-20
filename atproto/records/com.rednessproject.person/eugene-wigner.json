@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eugene Wigner",
+  "identifiers": {
+    "wikidata": "Q155790",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eugene_Wigner"
+  },
+  "external": {
+    "description": "Hungarian-American physicist and mathematician (1902–1995)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifivmz3sxgxkfohczzxf5o7tv57fzsygcoicoglgmk3y3aeorm3y4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 63685
+    },
+    "author": "Nobel foundation",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wigner.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

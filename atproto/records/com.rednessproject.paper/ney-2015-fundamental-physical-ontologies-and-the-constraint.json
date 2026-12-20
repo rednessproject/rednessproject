@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fundamental physical ontologies and the constraint of empirical coherence: a defense of wave function realism",
+  "year": 2015,
+  "venue": "Synthese",
+  "doi": "10.1007/s11229-014-0633-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alyssa-ney"
+    }
+  ],
+  "citedByCount": 95,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

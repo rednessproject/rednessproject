@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness as a Memory System",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Andrew Budson argues that consciousness evolved as part of the episodic memory system, to allow information to be flexibly recombined, and was later recruited for problem-solving, abstract thought and language. The brain stores selected inputs as unified memories that consciousness replays to imagine and plan. Experience is therefore delayed: we remember the world rather than perceive it in real time."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-e-budson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kensinger-2022-consciousness-as-a-memory-system"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/budsons-consciousness-as-a-memory-system"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

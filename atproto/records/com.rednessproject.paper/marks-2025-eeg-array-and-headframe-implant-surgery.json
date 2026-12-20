@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "EEG Array and Headframe Implant Surgery v1",
+  "year": 2025,
+  "doi": "10.17504/protocols.io.x54v9rbr4v3e/v1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lydia C. Marks"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irene Rembado"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leslie D. Claar"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

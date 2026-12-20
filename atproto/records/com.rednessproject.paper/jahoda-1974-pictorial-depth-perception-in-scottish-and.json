@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Pictorial Depth Perception in Scottish and Ghanaian Children, A Critique of Some Findings with the Hudson Test",
+  "year": 1974,
+  "venue": "International Journal of Psychology",
+  "doi": "10.1080/00207597408247109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gustav Jahoda"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-mcgurk"
+    }
+  ],
+  "citedByCount": 69,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

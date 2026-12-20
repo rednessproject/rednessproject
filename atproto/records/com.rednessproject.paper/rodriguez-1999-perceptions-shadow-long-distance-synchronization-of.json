@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perception's shadow: long-distance synchronization of human brain activity",
+  "year": 1999,
+  "venue": "Nature",
+  "doi": "10.1038/17120",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eugenio Rodríguez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathalie George"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jean-Philippe Lachaux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacques M. Martinerie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Renault"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francisco-j-varela"
+    }
+  ],
+  "citedByCount": 2114,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

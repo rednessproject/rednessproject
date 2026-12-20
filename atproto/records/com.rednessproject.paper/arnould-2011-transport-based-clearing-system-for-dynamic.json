@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A transport based clearing system for dynamic carpooling business services",
+  "year": 2011,
+  "venue": "International Conference on ITS Telecommunications",
+  "doi": "10.1109/itst.2011.6060114",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gérald Arnould"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Djamel Khadraoui"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marcelo-armendariz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Juan C. Burguillo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana M. Peleteiro"
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

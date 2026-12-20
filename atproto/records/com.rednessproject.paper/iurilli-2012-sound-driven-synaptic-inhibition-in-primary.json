@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sound-Driven Synaptic Inhibition in Primary Visual Cortex",
+  "year": 2012,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2011.12.026",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giuliano Iurilli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego Ghezzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Glenda Lassi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cristiano Nazzaro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raffaella Tonini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 449,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

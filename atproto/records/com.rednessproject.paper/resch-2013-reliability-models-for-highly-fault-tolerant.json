@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reliability Models for Highly Fault-tolerant Storage Systems",
+  "year": 2013,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1310.4702",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-resch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilya Volvovski"
+    }
+  ],
+  "citedByCount": 7,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

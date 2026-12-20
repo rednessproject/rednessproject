@@ -1,0 +1,17 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher-Order—Overview",
+  "kind": "overview",
+  "abbreviation": "HOT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "This overview introduces higher-order theories, on which a perception is conscious when it is accompanied by a cognitive state about that perception. Phenomenal consciousness is then not immediate awareness of sensations but a second-level registering of them, arising from thoughts or representations about first-order mental states in a two-level process."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/higher-order-overview",
+    "https://www.acceleratingresearch.org/theories",
+    "https://www.acceleratingresearch.org/ethos",
+    "https://www.acceleratingresearch.org/first-order-higher-order"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

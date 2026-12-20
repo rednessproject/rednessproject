@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sentience in decapod crustaceans: A general framework and review of the evidence",
+  "year": 2022,
+  "venue": "Animal Sentience",
+  "doi": "10.51291/2377-7478.1691",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-crump"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/heather-browning"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Schnell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charlotte C. Burn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-birch"
+    }
+  ],
+  "citedByCount": 250,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

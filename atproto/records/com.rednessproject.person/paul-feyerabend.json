@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Paul Feyerabend",
+  "identifiers": {
+    "wikidata": "Q78497",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paul_Feyerabend"
+  },
+  "external": {
+    "description": "Austrian-born philosopher of science"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifqonwwfpnjgjiuunvt4f4de77adzd52sinuotoegeyklxbzrnzdm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22698
+    },
+    "author": "Grazia Borrini-Feyerabend",
+    "license": "Attribution",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Paul_Feyerabend_Berkeley.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

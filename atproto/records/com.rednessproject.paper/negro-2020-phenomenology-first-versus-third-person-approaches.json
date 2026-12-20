@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenology-first versus third-person approaches in the science of consciousness: the case of the integrated information theory and the unfolding argument",
+  "year": 2020,
+  "venue": "Phenomenology and the Cognitive Sciences",
+  "doi": "10.1007/s11097-020-09681-3",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/niccolo-negro"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

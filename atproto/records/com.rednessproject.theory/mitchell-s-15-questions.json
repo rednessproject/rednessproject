@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "15 Questions",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Neuroscientist Kevin Mitchell sets out fifteen questions that an integrated, explanatory theory of consciousness ought to address. He proposes that a framework which accommodated all of these elements and showed how they relate to one another would count as a theory of consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mitchell-2025-what-questions-should-a-comprehensive-theory"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mitchell-s-15-questions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

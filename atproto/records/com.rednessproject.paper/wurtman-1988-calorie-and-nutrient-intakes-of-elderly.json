@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Calorie and Nutrient Intakes of Elderly and Young Subjects Measured Under Identical Conditions",
+  "year": 1988,
+  "venue": "Journal of Gerontology",
+  "doi": "10.1093/geronj/43.6.b174",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Judith J. Wurtman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harris R. Lieberman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Tsay"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Beverly Chew"
+    }
+  ],
+  "citedByCount": 151,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

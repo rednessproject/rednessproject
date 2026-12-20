@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Orienting to social stimuli differentiates social cognitive impairment in autism and schizophrenia",
+  "year": 2007,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/j.neuropsychologia.2007.03.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noah J. Sasson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/naotsugu-tsuchiya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert S. E. Hurley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shannon M. Couture"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David L. Penn"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ralph Adolphs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 268,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

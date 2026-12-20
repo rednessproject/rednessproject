@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tissue Receptor for Cholera Exotoxin: Postulated Structure from Studies with G M1 Ganglioside and Related Glycolipids",
+  "year": 1973,
+  "venue": "Infection and Immunity",
+  "doi": "10.1128/iai.8.2.208-214.1973",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jan-holmgren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ivar Lönnroth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lars T. Svennerholm"
+    }
+  ],
+  "citedByCount": 504,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

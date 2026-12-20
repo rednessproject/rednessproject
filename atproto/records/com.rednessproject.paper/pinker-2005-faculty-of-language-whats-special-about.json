@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The faculty of language: what's special about it?",
+  "year": 2005,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2004.08.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-pinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "citedByCount": 1677,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

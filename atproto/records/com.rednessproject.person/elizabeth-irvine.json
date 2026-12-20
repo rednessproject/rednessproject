@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Elizabeth Irvine",
+  "identifiers": {
+    "orcid": "0000-0003-1861-9533",
+    "wikidata": "Q83088201",
+    "openalex": "A5049458650"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Australian National University"
+  },
+  "metrics": {
+    "works": 78,
+    "citations": 318,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2012-old-problems-with-new-measures-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2013-measures-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-1952-observations-on-the-aims-and-methods",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2014-explaining-what",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2011-rich-experience-and-sensory-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-1966-children-in-kibbutzim-thirteen-years-after",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2014-models-robustness-and-non-causal-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/irvine-2008-signal-detection-theory-the-exclusion-failure"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

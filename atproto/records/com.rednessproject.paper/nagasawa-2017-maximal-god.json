@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Maximal God",
+  "year": 2017,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oso/9780198758686.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yujin-nagasawa"
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

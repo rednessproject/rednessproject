@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Culture, Temperament, and the “Difficult Child”: A Study in Seven Western Cultures",
+  "year": 2008,
+  "venue": "International Journal of Developmental Science",
+  "doi": "10.3233/dev-2008-21209",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles M. Super"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giovanna Axia"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sara Harkness"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barbara Welles‐Nyström"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Piotr Olaf Żylicz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Parminder Parmar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 132,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

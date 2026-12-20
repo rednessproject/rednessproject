@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Further evidence that Whorfian effects are stronger in the right visual field than the left",
+  "year": 2007,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.0610132104",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "G. V. Drivonikou"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terry Regier"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard B. Ivry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aubrey L. Gilbert"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anna-franklin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 201,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

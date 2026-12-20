@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tim Crane",
+  "account": "did:plc:7liavwbhp7yrxz2on3fxl7oe",
+  "social": {
+    "bluesky": "timcrane.bsky.social",
+    "x": "timcrane102"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9455-3957",
+    "wikidata": "Q7803365",
+    "openalex": "A5072628222",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tim_Crane"
+  },
+  "external": {
+    "description": "British philosopher",
+    "institution": "Central European University",
+    "website": "http://www.timcrane.com/"
+  },
+  "metrics": {
+    "works": 249,
+    "citations": 6060,
+    "hIndex": 35,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidxuqwo24oachm2it77adj6ikwgfr4w5eiaof54jechowlzddy3pa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 42641
+    },
+    "author": "New Directions Project",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Crane_at_a_seminar_on_consciousness.png"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-1990-there-is-no-question-of-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-2009-is-perception-a-propositional-attitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-2013-objects-of-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-2001-elements-of-mind-an-introduction-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-1992-nonconceptual-content-of-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-1992-contents-of-experience-essays-on-perception",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-1998-intentionality-as-the-mark-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/crane-2006-is-there-a-perceptual-relation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

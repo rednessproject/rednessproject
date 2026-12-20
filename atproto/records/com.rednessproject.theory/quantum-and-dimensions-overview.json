@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum & Dimensions—Overview",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "This overview introduces quantum theories of consciousness, which hold that quantum mechanics plays a necessary, though perhaps not sufficient, role in producing consciousness in particular systems such as brains, beyond its general role in all physical matter. The models proposed under this heading differ greatly from one another."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/quantum-and-dimensions-overview"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

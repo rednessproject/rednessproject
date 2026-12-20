@@ -1,0 +1,16 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From Sensor Variables to Phenomenal Facts",
+  "year": 2019,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W3124141011",
+  "url": "https://www.umsu.de/papers/sensorfacts.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-schwarz"
+    }
+  ],
+  "citedByCount": 20,
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

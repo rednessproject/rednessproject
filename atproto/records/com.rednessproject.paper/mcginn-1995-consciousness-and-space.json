@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consciousness and Space",
+  "year": 1995,
+  "venue": "Journal of Consciousness Studies",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

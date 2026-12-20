@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Changing Concept of Epigenetics",
+  "year": 2002,
+  "venue": "Annals of the New York Academy of Sciences",
+  "doi": "10.1111/j.1749-6632.2002.tb04913.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marion J. Lamb"
+    }
+  ],
+  "citedByCount": 671,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

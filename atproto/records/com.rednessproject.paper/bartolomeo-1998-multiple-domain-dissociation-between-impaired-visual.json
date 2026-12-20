@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiple-domain dissociation between impaired visual perception and preserved mental imagery in a patient with bilateral extrastriate lesions",
+  "year": 1998,
+  "venue": "Neuropsychologia",
+  "doi": "10.1016/s0028-3932(97)00103-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paolo-bartolomeo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne‐Catherine Bachoud‐Lévi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Béatrice de Gelder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gianfranco Denes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gianfranco-dalla-barba"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Brugières"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 163,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

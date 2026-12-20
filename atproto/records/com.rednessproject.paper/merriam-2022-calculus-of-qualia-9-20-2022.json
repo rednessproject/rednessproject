@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Calculus of Qualia 9 20 2022",
+  "year": 2022,
+  "url": "https://philarchive.org/archive/MERACO-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-merriam"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

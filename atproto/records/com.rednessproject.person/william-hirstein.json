@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Hirstein",
+  "identifiers": {
+    "orcid": "0000-0003-3208-5152",
+    "wikidata": "Q23437",
+    "openalex": "A5062889756",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Hirstein"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Elmhurst University"
+  },
+  "metrics": {
+    "works": 81,
+    "citations": 2716,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramachandran-1999-science-of-art-a-neurological-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-1997-capgras-syndrome-a-novel-probe-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2001-autonomic-responses-of-autistic-children-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2004-brain-fiction-self-deception-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ramachandran-1997-three-laws-of-qualia-what-neurology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2018-responsible-brains-neuroscience-law-and-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2009-misidentification-syndromes-as-mindreading-disorders",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hirstein-2005-brain-fiction-self-deception-and-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

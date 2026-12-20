@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "PHENOMENAL EPISTEMOLOGY: WHAT IS CONSCIOUSNESS THAT WE MAY KNOW IT SO WELL?",
+  "year": 2007,
+  "venue": "Philosophical Issues",
+  "doi": "10.1111/j.1533-6077.2007.00126.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terry G. Horgan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uriah-kriegel"
+    }
+  ],
+  "citedByCount": 152,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

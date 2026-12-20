@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/yuri-saalmann",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/saalmann-lab",
+  "position": 1,
+  "role": "PI",
+  "source": "https://www.templetonworldcharity.org/projects-resources/project-database/0590",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

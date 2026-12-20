@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "PANIC Representationalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.first-order",
+  "summary": {
+    "text": "Michael Tye identifies what an experience is like with Poised, Abstract, Nonconceptual, Intentional Content (PANIC): phenomenal character is fixed by the properties represented, provided the content is ready to guide belief and action. Motivated by the transparency of experience and a tracking theory of content, the view is reductive and externalist, so physically identical brains in different environments could differ in experience. Tye applies it to pain, emotion and honeybees and keeps it within his later panpsychism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 253,
+          "byteEnd": 279
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-transparent-experience"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 438,
+          "byteEnd": 441
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-tye"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/tye-s-panic-representationalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

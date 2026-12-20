@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A new perspective on the functioning of the brain and the mechanisms behind conscious processes",
+  "year": 2013,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2013.00242",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joachim-keppler"
+    }
+  ],
+  "citedByCount": 48,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

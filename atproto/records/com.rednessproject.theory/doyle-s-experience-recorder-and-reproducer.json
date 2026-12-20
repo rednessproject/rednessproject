@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Experience Recorder and Reproducer",
+  "kind": "theory",
+  "abbreviation": "ERR",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Bob Doyle models the mind as immaterial information, likening it to software while denying that the brain is a computer processing digital data. His Experience Recorder and Reproducer holds that a basic mind replays stored past experiences, along with their emotions, when current events resemble them, which aids survival. Because experiences are stored already integrated in neural assemblies, he argues the binding problem does not arise.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bob-doyle"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bob-doyle"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/doyle-s-experience-recorder-and-reproducer"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

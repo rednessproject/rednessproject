@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "TOWARDS AN INTEGRATIVE THEORY OF COGNITION",
+  "year": 2002,
+  "venue": "Journal of Integrative Neuroscience",
+  "doi": "10.1142/s0219635202000086",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

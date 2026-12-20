@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fred Dretske",
+  "identifiers": {
+    "wikidata": "Q1452279",
+    "openalex": "A5012067962",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Dretske"
+  },
+  "external": {
+    "description": "American professor of Philosophy at Stanford University (1932–2013)",
+    "institution": "University of Minnesota"
+  },
+  "metrics": {
+    "works": 194,
+    "citations": 17044,
+    "hIndex": 41,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicfmfppncxpafiusjubhnjajjdgzz4d7yxcf7kd4gvazcxdcepqj4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 32381
+    },
+    "author": "Fred I. Dretske",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fred_Dretske.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1995-naturalizing-the-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1981-knowledge-the-flow-of-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1988-explaining-behavior-reasons-in-a-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1970-epistemic-operators",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1977-laws-of-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1971-conclusive-reasons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alston-1983-knowledge-and-the-flow-of-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dretske-1993-conscious-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

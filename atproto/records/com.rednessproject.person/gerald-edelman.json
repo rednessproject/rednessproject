@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gerald Edelman",
+  "identifiers": {
+    "wikidata": "Q271766",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Edelman"
+  },
+  "external": {
+    "description": "American biologist (1929–2014)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid7rfe26jibs2sj2cqdkvz2nbrtl6fg3nfk73d5sguemz73ed2grm"
+      },
+      "mimeType": "image/jpeg",
+      "size": 30217
+    },
+    "author": "Bernard Gotfryd",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gerald_Edelman_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

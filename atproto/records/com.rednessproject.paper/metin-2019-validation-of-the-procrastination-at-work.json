@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Validation of the Procrastination at Work Scale: A Seven-Language Study",
+  "year": 2019,
+  "venue": "European Journal of Psychological Assessment",
+  "doi": "10.1027/1015-5759/a000554",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "U. Baran Metin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Toon W. Taris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria C. W. Peeters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Max Korpinen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Urška Smrke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josip Razum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 44,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

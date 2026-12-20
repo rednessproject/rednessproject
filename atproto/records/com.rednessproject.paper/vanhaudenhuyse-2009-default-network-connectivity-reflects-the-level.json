@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Default network connectivity reflects the level of consciousness in non-communicative brain-damaged patients",
+  "year": 2009,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awp313",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Audrey Vanhaudenhuyse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Quentin Noirhomme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luaba Tshibanda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marie‐Aurélie Bruno"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Boveroux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caroline Schnakers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1016,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

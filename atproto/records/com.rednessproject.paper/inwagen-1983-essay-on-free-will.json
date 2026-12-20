@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An essay on free will",
+  "year": 1983,
+  "venue": "Clarendon Press eBooks",
+  "openalex": "W2128567037",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "citedByCount": 1318,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

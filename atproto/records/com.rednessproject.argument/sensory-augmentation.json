@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Sensory Augmentation",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Saskia Nagel et al., 2005"
+  },
+  "investigates": {
+    "text": "Whether novel information channels can develop into new perceptual capacities."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/embodiment-and-the-boundaries-of-the-mind",
+      "role": "tests",
+      "claim": "New information channels, such as a vibrating compass belt, can become integrated into perception with training."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/the-artificial-sensory-organ",
+      "relation": "tests"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nagel-2005-beyond-sensory-substitution-learning-the-sixth"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

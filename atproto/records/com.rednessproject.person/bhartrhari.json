@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Bhartṛhari",
+  "identifiers": {
+    "wikidata": "Q335161",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bhari"
+  },
+  "external": {
+    "description": "Indian linguist, poet and writer"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreieicplmk3ifm2qeogvaj4yyy5jliyiw7b72vgjhgxulj4afnfgo7q"
+      },
+      "mimeType": "image/jpeg",
+      "size": 47286
+    },
+    "author": "Unknown artist",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Painting_of_the_Indian_philosopher_and_grammarian_Bhart%E1%B9%9Bhari_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

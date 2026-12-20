@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/biyu-jade-he",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/foho",
+  "position": 1,
+  "role": "Project Director; Experiment Lead (PI), FOHO-HO branch",
+  "section": "FOHO-HO",
+  "institution": "New York University Grossman School of Medicine",
+  "joined": "2020",
+  "source": "https://www.acceleratingresearch.org/first-order-higher-order/team-he",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

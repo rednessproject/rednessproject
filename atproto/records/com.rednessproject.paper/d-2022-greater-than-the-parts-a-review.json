@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Greater than the parts: a review of the information decomposition approach to causal emergence",
+  "year": 2022,
+  "venue": "Philosophical Transactions of the Royal Society A",
+  "doi": "10.1098/rsta.2021.0246",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mediano PAM, Rosas FE, Luppi AI, Jensen HJ, Seth AK, Barrett AB, Carhart-Harris RL, Bor D"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

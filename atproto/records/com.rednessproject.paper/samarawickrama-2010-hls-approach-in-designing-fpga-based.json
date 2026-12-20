@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "HLS approach in designing FPGA-based custom coprocessor for image preprocessing",
+  "year": 2010,
+  "venue": "International Conference on Information and Automation for Sustainability (ICIAfS)",
+  "doi": "10.1109/iciafs.2010.5715654",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ranga P. Rodrigo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ajith A. Pasqual"
+    }
+  ],
+  "citedByCount": 8,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

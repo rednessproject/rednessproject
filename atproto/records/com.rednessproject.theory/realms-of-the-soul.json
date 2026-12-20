@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Realms of the Soul",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This section covers the structured levels, stages or realms of the soul found in nearly all religious traditions. They map the soul's journey before birth and after death. Examples include Yogācāra Buddhism, Sufism, Kabbalah, Christian mysticism and Theosophy."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/realms-of-the-soul"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

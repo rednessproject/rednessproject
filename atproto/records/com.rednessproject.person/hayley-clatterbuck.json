@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Hayley Clatterbuck",
+  "institution": "Rethink Priorities",
+  "identifiers": {
+    "orcid": "0000-0003-3041-8232",
+    "openalex": "A5028482989"
+  },
+  "external": {
+    "institution": "Universitat de Barcelona"
+  },
+  "metrics": {
+    "works": 24,
+    "citations": 253,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2024-risk-alignment-in-agentic-ai-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2016-darwin-hume-morgan-and-the-verae",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2013-epistemology-of-thought-experiments-a-non",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/slater-2018-pragmatic-approach-to-the-possibility-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2012-puzzles-for-zfel-mcshea-and-brandons",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiller-2026-initial-results-of-the-digital-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2016-logical-problem-and-the-theoreticians-dilemma",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clatterbuck-2013-selection-never-dominates-drift-nor-vice"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

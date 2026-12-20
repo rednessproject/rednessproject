@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Predictive Mind",
+  "year": 2013,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199682737.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "citedByCount": 3011,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jacqulyn R. Kuyat",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "openalex": "A5068734645",
+    "googleScholar": "4cO46HoAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Verified University of Oregon email; neuroscience, mouse EEG and claustrum papers. Affiliation not shown as Allen Institute"
+  },
+  "external": {
+    "institution": "University of Oregon"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 162,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcbride-2022-influence-of-claustrum-on-cortex-varies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/claar-2023-cortico-thalamo-cortical-interactions-modulate-electrically",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/freels-2024-sex-differences-in-response-contingent-cannabis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/suzuki-2026-tachykinin-1-neurons-in-the-lateral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marks-2025-eeg-array-and-headframe-implant-surgery",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/claar-2023-author-response-cortico-thalamo-cortical-interactions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/claar-2023-author-response-cortico-thalamo-cortical-interactions-2"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

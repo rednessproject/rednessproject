@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Noncommuting Mixed States Cannot Be Broadcast",
+  "year": 1996,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.76.2818",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Howard Barnum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Carlton M. Caves"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Jozsa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin W. Schumacher"
+    }
+  ],
+  "citedByCount": 829,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

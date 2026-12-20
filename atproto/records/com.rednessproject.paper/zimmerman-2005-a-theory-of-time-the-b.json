@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The A-Theory of Time, the B-Theory of Time, and `Taking Tense Seriously'",
+  "year": 2005,
+  "venue": "dialectica",
+  "doi": "10.1111/j.1746-8361.2005.01041.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-zimmerman"
+    }
+  ],
+  "citedByCount": 282,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

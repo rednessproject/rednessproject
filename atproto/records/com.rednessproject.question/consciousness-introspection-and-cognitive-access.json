@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.question",
+  "title": "Consciousness, introspection and cognitive access",
+  "question": {
+    "text": "Is having an experience the same thing as knowing, remembering or being able to report that one has it?"
+  },
+  "position": 8,
+  "notes": [
+    {
+      "text": "This category is particularly problematic for scientific methodology: researchers often rely on reports about consciousness as evidence, even though whether reporting requires experience is itself disputed."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Predictive, Pattern-Driven Interface",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Jason Ostendorf describes consciousness as a recursive illusion, a simulated interface produced by a pattern-completing brain shaped for survival rather than accuracy. Sensory input, memory that supports prediction and a running self-narrative combine to create the impression of experience, which is neither a real inner self nor a cause of behaviour.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jason-ostendorf"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-ostendorf"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ostendorf-2025-you-are-not-alive-the-illusion"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/ostendorf-s-predictive-pattern-driven-interface"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

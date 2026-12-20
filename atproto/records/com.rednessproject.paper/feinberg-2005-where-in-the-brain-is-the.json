@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Where in the brain is the self?",
+  "year": 2005,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2005.01.002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/todd-feinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julian Paul Keenan"
+    }
+  ],
+  "citedByCount": 202,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

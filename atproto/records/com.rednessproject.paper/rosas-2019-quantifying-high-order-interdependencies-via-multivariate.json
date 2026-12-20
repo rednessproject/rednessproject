@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Quantifying high-order interdependencies via multivariate extensions of the mutual information",
+  "year": 2019,
+  "venue": "Physical review. E",
+  "doi": "10.1103/physreve.100.032305",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro A. M. Mediano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Gastpar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henrik Jeldtoft Jensen"
+    }
+  ],
+  "citedByCount": 348,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

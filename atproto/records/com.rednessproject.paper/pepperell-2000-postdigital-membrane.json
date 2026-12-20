@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Postdigital Membrane",
+  "year": 2000,
+  "doi": "10.13140/2.1.4499.4241",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Punt, Michael"
+    }
+  ],
+  "citedByCount": 193,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

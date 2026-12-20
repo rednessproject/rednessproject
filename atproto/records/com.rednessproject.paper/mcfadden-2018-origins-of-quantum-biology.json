@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The origins of quantum biology",
+  "year": 2018,
+  "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+  "doi": "10.1098/rspa.2018.0674",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jim Al-Khalili"
+    }
+  ],
+  "citedByCount": 262,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

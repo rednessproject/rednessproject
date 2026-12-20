@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Therapeutic Potentials of Ayahuasca: Possible Effects against Various Diseases of Civilization",
+  "year": 2016,
+  "venue": "Frontiers in Pharmacology",
+  "doi": "10.3389/fphar.2016.00035",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ede Frecska"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Petra Bokor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-j-winkelman"
+    }
+  ],
+  "citedByCount": 306,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

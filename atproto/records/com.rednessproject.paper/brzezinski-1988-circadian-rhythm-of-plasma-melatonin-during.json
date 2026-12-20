@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Circadian Rhythm of Plasma Melatonin During the Normal Menstrual Cycle and in Amenorrheic Women*",
+  "year": 1988,
+  "venue": "The Journal of Clinical Endocrinology & Metabolism",
+  "doi": "10.1210/jcem-66-5-891",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amnon Brzezinski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harry J. Lynch"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Markus J. Seibel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Meihua Deng"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tony-nader"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Jay Wurtman"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

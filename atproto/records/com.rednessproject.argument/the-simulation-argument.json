@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Simulation Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Nick Bostrom, 2003",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether our experienced universe could be generated computationally."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/nick-bostrom"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bostrom-2003-are-you-living-in-a-computer"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ataol Burak Ozsu",
+  "institution": "University College London",
+  "account": "did:plc:k7ec2rds7yfam25iwwtkt2oz",
+  "social": {
+    "bluesky": "aozsu.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/aozsu.bsky.social (bio: Researcher @imagingneuroucl, imaginerealitylab.org)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5114309141",
+    "googleScholar": "MawcBTkAAAAJ",
+    "googleScholarSource": "web search (high confidence): University College London; predictive processing, visual attention, imagination (OSF papers on imagination feeling real)"
+  },
+  "external": {
+    "institution": "Memorial University of Newfoundland"
+  },
+  "metrics": {
+    "works": 6,
+    "citations": 3,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/urgen-2025-role-of-predictive-processing-and-perceptual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ozsu-2025-distraction-by-a-human-or-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ozsu-2026-building-world-models-by-learning-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peters-2026-representational-structure-of-imagined-and-perceived",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ozsu-2025-biological-motion-as-a-multisensory-signal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ozsu-2025-humans-learn-to-trace-meaningful-relationships"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

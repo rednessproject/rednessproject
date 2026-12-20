@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious., Microtub. ‘Orch OR’. J. Conscious. Stud., 21 (3–4)",
+  "year": 2014,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

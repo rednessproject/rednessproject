@@ -1,0 +1,74 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rachel Denison",
+  "title": "Assistant Professor of Psychological & Brain Sciences",
+  "institution": "Boston University",
+  "website": "https://sites.bu.edu/denisonlab/",
+  "bio": {
+    "text": "Vision scientist studying perception, attention, awareness and decision making with psychophysics, neuroimaging and modelling. Co-leads FOHO-LO and ETHOS Experiment 1.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 136,
+          "byteEnd": 140
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/foho"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 148,
+          "byteEnd": 153
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "rndenison",
+    "evidence": {
+      "note": "https://sites.bu.edu/denisonlab/",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6304-5236",
+    "wikidata": "Q88205349",
+    "openalex": "A5010819292",
+    "googleScholar": "_IE9C_EAAAAJ",
+    "googleScholarSource": "web search (high confidence): Assistant Professor, Boston University; visual perception, attention, time"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Boston University"
+  },
+  "metrics": {
+    "works": 105,
+    "citations": 2070,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tian-2025-when-awareness-outstrips-performance-critical-tests"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2018-suboptimality-in-perceptual-decision-making",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2020-confidence-database",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2018-humans-incorporate-attention-dependent-uncertainty-into",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2014-functional-mapping-of-the-magnocellular-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2021-dynamic-normalization-model-of-temporal-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2018-directing-voluntary-temporal-attention-increases-fixational",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kay-2023-tasks-and-their-role-in-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/denison-2017-attention-flexibly-trades-off-across-points"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

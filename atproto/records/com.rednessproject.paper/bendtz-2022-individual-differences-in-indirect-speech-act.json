@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Individual Differences in Indirect Speech Act Processing Found Outside the Language Network",
+  "year": 2022,
+  "venue": "Neurobiology of Language",
+  "doi": "10.1162/nol_a_00066",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katarina-bendtz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Ericsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josephine Schneider"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Borg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jana Bašnáková"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julia Uddén"
+    }
+  ],
+  "citedByCount": 26,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

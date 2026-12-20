@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hydrodynamics of charged Dirac electrons in two dimensions. II. Role of collective modes",
+  "year": 2022,
+  "venue": "Physical Review B",
+  "doi": "10.1103/physrevb.106.205127",
+  "openalex": "W4309186945",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kitinan Pongsangangan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-ludwig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk T. C. Stoof"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lars Fritz"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

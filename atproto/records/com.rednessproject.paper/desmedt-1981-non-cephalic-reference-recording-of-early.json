@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Non-cephalic reference recording of early somatosensory potentials to finger stimulation in adult or aging normal: differentiation of widespread N18 and contralateral N20 from the prerolandic p22 and N30 components",
+  "year": 1981,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(81)91430-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John E. Desmedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    }
+  ],
+  "citedByCount": 403,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

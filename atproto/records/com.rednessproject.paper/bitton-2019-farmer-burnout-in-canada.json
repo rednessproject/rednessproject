@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Farmer Burnout in Canada",
+  "year": 2019,
+  "venue": "International Journal of Environmental Research and Public Health",
+  "doi": "10.3390/ijerph16245074",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andria Jones‐Bitton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Briana N. M. Hagen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sandra Hoy"
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rufin VanRullen",
+  "identifiers": {
+    "orcid": "0000-0002-3611-7716",
+    "wikidata": "Q41045465",
+    "openalex": "A5078188438"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 310,
+    "citations": 19965,
+    "hIndex": 66,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/busch-2009-phase-of-ongoing-eeg-oscillations-predicts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/thorpe-2001-spike-based-strategies-for-rapid-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fei-2002-rapid-natural-scene-categorization-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vanrullen-2001-time-course-of-visual-processing-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vanrullen-2003-is-perception-discrete-or-continuous",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vanrullen-2016-perceptual-cycles",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/busch-2010-spontaneous-eeg-oscillations-reveal-periodic-sampling"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

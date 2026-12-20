@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interactive Coding of Visual Spatial Frequency and Auditory Amplitude-Modulation Rate",
+  "year": 2012,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2012.01.004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emmanuel Guzman-Martinez"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Ortega"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marcia Grabowecky"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satoru Suzuki"
+    }
+  ],
+  "citedByCount": 79,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

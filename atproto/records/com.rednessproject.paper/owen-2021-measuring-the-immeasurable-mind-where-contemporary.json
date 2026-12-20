@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measuring the Immeasurable Mind: Where Contemporary Neuroscience Meets the Aristotelian Tradition",
+  "year": 2021,
+  "venue": "Lexington Books",
+  "doi": "10.5040/9781666994896",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-owen"
+    }
+  ],
+  "citedByCount": 18,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

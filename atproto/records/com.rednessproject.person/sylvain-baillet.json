@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sylvain Baillet",
+  "institution": "Montreal Neurological Institute, McGill University",
+  "account": "did:plc:rpk4hgxsoaxpm7kmo5vczknb",
+  "social": {
+    "bluesky": "sylvainbaillet.bsky.social",
+    "x": "sylvain_baillet"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6762-5713",
+    "wikidata": "Q43632147",
+    "openalex": "A5039434268",
+    "googleScholar": "5GTopjMAAAAJ",
+    "googleScholarSource": "https://www.neurospeed-bailletlab.org/sylvain-baillet"
+  },
+  "external": {
+    "description": "professor and researcher in neurology",
+    "institution": "Montreal Neurological Institute and Hospital",
+    "website": "https://www.neurospeed-bailletlab.org/sylvain-baillet"
+  },
+  "metrics": {
+    "works": 344,
+    "citations": 23798,
+    "hIndex": 63,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tadel-2011-brainstorm-a-user-friendly-application-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baillet-2001-electromagnetic-brain-mapping",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baillet-2017-magnetoencephalography-for-brain-electrophysiology-and-imaging",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2005-timing-of-the-brain-events-underlying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hansen-2022-mapping-neurotransmitter-systems-to-the-structural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cul-2007-brain-dynamics-underlying-the-nonlinear-threshold",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/evans-2012-brain-templates-and-atlases",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gro-2012-good-practice-for-conducting-and-reporting"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

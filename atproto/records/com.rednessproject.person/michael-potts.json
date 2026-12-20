@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Potts",
+  "identifiers": {
+    "wikidata": "Q109369524",
+    "openalex": "A5033368958"
+  },
+  "external": {
+    "description": "American philosopher and university professor (1961-)",
+    "institution": "Yahoo (United States)"
+  },
+  "metrics": {
+    "works": 5,
+    "citations": 488,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/teevan-2007-information-re-retrieval-repeat-queries-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/teevan-2006-history-repeats-itself-repeat-queries-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/broomhead-1996-cancelling-deterministic-noise-by-constructing-nonlinear",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/potts-1991-time-series-prediction-with-a-radial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/potts-1996-approximating-differentiable-relationships-between-delay-embedded"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

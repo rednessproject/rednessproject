@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theories of consciousness",
+  "year": 2022,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/s41583-022-00587-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    }
+  ],
+  "citedByCount": 1288,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

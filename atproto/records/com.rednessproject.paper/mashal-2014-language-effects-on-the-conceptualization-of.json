@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Language effects on the conceptualization of hybrids",
+  "year": 2014,
+  "venue": "Language and Cognition",
+  "doi": "10.1017/langcog.2014.6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nira Mashal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yeshayahu Shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Gil"
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

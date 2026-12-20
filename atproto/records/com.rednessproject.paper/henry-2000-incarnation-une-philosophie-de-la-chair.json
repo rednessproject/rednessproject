@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Incarnation : une philosophie de la chair",
+  "year": 2000,
+  "venue": "Seuil eBooks",
+  "openalex": "W568252691",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    }
+  ],
+  "citedByCount": 471,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

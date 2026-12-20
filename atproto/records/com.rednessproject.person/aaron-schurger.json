@@ -1,0 +1,57 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aaron Schurger",
+  "title": "Cognitive neuroscientist",
+  "bio": {
+    "text": "Co-author of the unfolding argument; known for work on the readiness potential.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 17,
+          "byteEnd": 35
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "social": {
+    "x": "AaronSchurger",
+    "evidence": {
+      "note": "https://x.com/AaronSchurger (posts own readiness-potential papers; tagged as author by @TrendsCognSci)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2985-3253",
+    "wikidata": "Q58494874",
+    "openalex": "A5047710624",
+    "googleScholar": "lBSjfagAAAAJ",
+    "googleScholarSource": "web search (high confidence): Provided by the user"
+  },
+  "external": {
+    "description": "American neuroscientist and consciousness researcher",
+    "institution": "Inserm"
+  },
+  "metrics": {
+    "works": 115,
+    "citations": 3602,
+    "hIndex": 30,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schurger-2012-accumulator-model-for-spontaneous-neural-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2021-hard-criteria-for-empirical-theories-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/doerig-2019-unfolding-argument-why-iit-and-other",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schurger-2021-what-is-the-readiness-potential",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/king-2013-single-trial-decoding-of-auditory-novelty",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schurger-2015-cortical-activity-is-more-stable-when",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schurger-2009-reproducibility-distinguishes-conscious-from-nonconscious-neural",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/king-2014-two-distinct-dynamic-modes-subtend-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Self-Reference",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Vișan identifies consciousness with self-reference, a basic act of looking back at itself, within an idealist framework. Self-reference repeatedly includes and goes beyond itself, building layered structures and meanings in experience. The qualities of qualia come from these meanings, which arise from the different ways self-reference perceives itself.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/cosmin-visan"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cosmin-visan"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2023-how-self-reference-builds-the-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/visan-2023-how-self-reference-builds-the-world-2"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/visan-s-self-reference"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

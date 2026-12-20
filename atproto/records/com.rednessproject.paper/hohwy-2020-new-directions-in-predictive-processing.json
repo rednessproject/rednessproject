@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "New directions in predictive processing",
+  "year": 2020,
+  "venue": "Mind & Language",
+  "doi": "10.1111/mila.12281",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    }
+  ],
+  "citedByCount": 337,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

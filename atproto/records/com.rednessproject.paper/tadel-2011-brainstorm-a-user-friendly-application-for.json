@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brainstorm: A User-Friendly Application for MEG/EEG Analysis",
+  "year": 2011,
+  "venue": "Computational Intelligence and Neuroscience",
+  "doi": "10.1155/2011/879716",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "François Tadel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sylvain-baillet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Mosher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dimitrios Pantazis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard M. Leahy"
+    }
+  ],
+  "citedByCount": 4110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

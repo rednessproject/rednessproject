@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/michael-pitts",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 3,
+  "role": "co-PI (project co-lead)",
+  "section": "Leadership",
+  "institution": "Reed College",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Funding acquisition, consortium design and management per Nature author contributions"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

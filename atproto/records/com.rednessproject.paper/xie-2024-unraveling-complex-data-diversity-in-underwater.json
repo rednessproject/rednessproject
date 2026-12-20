@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unraveling complex data diversity in underwater acoustic target recognition through convolution-based mixture of experts",
+  "year": 2024,
+  "venue": "Expert Systems with Applications",
+  "doi": "10.1016/j.eswa.2024.123431",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuan Xie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jiawei Ren"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/xu-ji"
+    }
+  ],
+  "citedByCount": 79,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

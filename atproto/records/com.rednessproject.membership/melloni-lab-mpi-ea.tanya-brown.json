@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/tanya-brown",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/melloni-lab-mpi-ea",
+  "position": 2,
+  "role": "project manager",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

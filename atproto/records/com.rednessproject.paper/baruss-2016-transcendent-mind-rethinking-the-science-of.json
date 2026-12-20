@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transcendent mind: Rethinking the science of consciousness.",
+  "year": 2016,
+  "venue": "American Psychological Association eBooks",
+  "doi": "10.1037/15957-000",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/imants-baruss"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    }
+  ],
+  "citedByCount": 70,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

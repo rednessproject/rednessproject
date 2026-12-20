@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "John Locke",
+  "lifespan": "1632–1704",
+  "title": "Philosopher",
+  "bio": {
+    "text": "English empiricist whose account of personal identity in terms of consciousness and memory set the agenda for later debates."
+  },
+  "identifiers": {
+    "wikidata": "Q9353",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Locke"
+  },
+  "external": {
+    "description": "English philosopher and physician (1632-1704)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiec6sddyuismhfq4u2alglmizszks5rgdhspwvvuutzigoyj23ggu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 192596
+    },
+    "author": "Godfrey Kneller",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JohnLocke.png"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/locke-1690-essay-concerning-human-understanding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

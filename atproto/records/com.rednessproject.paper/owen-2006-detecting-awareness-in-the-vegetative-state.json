@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Detecting Awareness in the Vegetative State",
+  "year": 2006,
+  "venue": "Science",
+  "doi": "10.1126/science.1130197",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Mark Owen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin R. Coleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew H. Davis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven Laureys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Douglas Pickard"
+    }
+  ],
+  "citedByCount": 2523,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

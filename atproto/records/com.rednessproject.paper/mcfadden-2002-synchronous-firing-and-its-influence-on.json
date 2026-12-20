@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synchronous firing and its influence on the brain's electromagnetic field",
+  "year": 2002,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

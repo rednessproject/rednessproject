@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jack-carroll-rose",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/eleos-ai-research",
+  "position": 6,
+  "role": "head of operations",
+  "source": "https://eleosai.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

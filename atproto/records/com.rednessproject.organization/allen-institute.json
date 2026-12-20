@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Allen Institute",
+  "kind": "institute",
+  "institution": "Allen Institute",
+  "identifiers": {
+    "ror": "03cpe7c52"
+  },
+  "location": "Seattle, WA, USA",
+  "url": "https://alleninstitute.org/",
+  "description": {
+    "text": "Christof Koch's institution; hosted the March 2018 TWCF meeting that set up the collaboration.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 51,
+          "byteEnd": 55
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/templeton-world-charity-foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

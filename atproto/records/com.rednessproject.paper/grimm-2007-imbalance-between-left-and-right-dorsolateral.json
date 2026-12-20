@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Imbalance between Left and Right Dorsolateral Prefrontal Cortex in Major Depression Is Linked to Negative Emotional Judgment: An fMRI Study in Severe Major Depressive Disorder",
+  "year": 2007,
+  "venue": "Biological Psychiatry",
+  "doi": "10.1016/j.biopsych.2007.05.033",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Grimm"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes Beck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Schuepbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Hell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Boesiger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Felix Bermpohl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 799,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Complex Adaptive Systems Models",
+  "kind": "theory",
+  "abbreviation": "CAS",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "This entry, associated with Charles Laughlin, treats consciousness as an emergent property of the brain understood as a complex adaptive system: a dynamic network whose collective behaviour cannot be predicted from its parts and which changes itself to produce novelty. The brain adapts through nonlinear, self-organising interactions at many levels, and consciousness shows the traits of such systems, including unpredictability, recursion, dependence on history and open boundaries."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laughlin-2023-consciousness-as-an-intelligent-complex-adapttive"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/complex-adaptive-systems-models"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

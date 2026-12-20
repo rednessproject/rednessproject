@@ -1,0 +1,47 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Putnam's Computational Triviality Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Hilary Putnam, 1988",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether almost any sufficiently complex physical system can be mapped onto arbitrary computations."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Every open physical system implements every finite automaton, so computation alone cannot suffice for mind."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/the-distribution-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/referential-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/hilary-putnam"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/putnam-1988-representation-and-reality"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

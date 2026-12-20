@@ -1,0 +1,26 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "J. P. Moreland",
+  "identifiers": {
+    "wikidata": "Q6106703",
+    "wikipedia": "https://en.wikipedia.org/wiki/J._P._Moreland"
+  },
+  "external": {
+    "description": "American theologian",
+    "website": "http://www.jpmoreland.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreidtzbpzjtpdxoerpsj5c42fzfjvwz555cuwonouu6jbwcuxxlu4sq"
+      },
+      "mimeType": "image/jpeg",
+      "size": 24447
+    },
+    "author": "J.P. Moreland",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JP_Moreland.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

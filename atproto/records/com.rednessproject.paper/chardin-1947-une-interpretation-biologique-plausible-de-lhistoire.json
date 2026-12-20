@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Une interprétation biologique plausible de l'histoire humaine",
+  "year": 1947,
+  "venue": "Gallica (Bibliothèque nationale de France)",
+  "openalex": "W7205118401",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-teilhard-de-chardin"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

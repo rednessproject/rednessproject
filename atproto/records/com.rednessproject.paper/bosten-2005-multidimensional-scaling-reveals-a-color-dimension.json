@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multidimensional scaling reveals a color dimension unique to ‘color-deficient’ observers",
+  "year": 2005,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2005.11.031",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jenny-bosten"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joanna D. Robinson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gabriele Jordan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Dixon Mollon"
+    }
+  ],
+  "citedByCount": 83,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

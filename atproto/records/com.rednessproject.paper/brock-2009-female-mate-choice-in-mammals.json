@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Female Mate Choice in Mammals",
+  "year": 2009,
+  "venue": "The Quarterly Review of Biology",
+  "doi": "10.1086/596461",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim H. Clutton-Brock"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/katherine-mcauliffe"
+    }
+  ],
+  "citedByCount": 270,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

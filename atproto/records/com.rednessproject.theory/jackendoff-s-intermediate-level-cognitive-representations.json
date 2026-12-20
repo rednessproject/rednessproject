@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Intermediate-Level Cognitive Representations",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.computational-functionalism",
+  "summary": {
+    "text": "Ray Jackendoff's theory explains consciousness by which kinds of mental representation can become conscious, not by where they occur in the brain. We experience an intermediate level of representation, such as shapes, sounds and spatial layouts, rather than raw input or abstract concepts. The account rejects any central observer or Cartesian Theatre.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ray-jackendoff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jackendoff-1987-consciousness-and-the-computational-mind"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/jackendoff-s-intermediate-level-cognitive-representations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

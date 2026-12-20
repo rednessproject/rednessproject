@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Blind Mindmaker: Explaining Consciousness without Magic or Misrepresentation",
+  "year": 2016,
+  "url": "https://www.amazon.com/dp/1541283953",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-morrison"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

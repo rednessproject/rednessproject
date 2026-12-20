@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Imaging unconscious semantic priming",
+  "year": 1998,
+  "venue": "Nature",
+  "doi": "10.1038/26967",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gurvan Le Clec’H"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Étienne Koechlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Mueller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ghislaine Dehaene‐Lambertz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1251,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

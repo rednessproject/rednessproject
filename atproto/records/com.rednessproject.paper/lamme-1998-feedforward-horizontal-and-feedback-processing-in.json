@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Feedforward, horizontal, and feedback processing in the visual cortex",
+  "year": 1998,
+  "venue": "Current Opinion in Neurobiology",
+  "doi": "10.1016/s0959-4388(98)80042-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hans Supèr"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henk Spekreijse"
+    }
+  ],
+  "citedByCount": 742,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

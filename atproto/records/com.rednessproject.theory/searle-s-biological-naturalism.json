@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Biological Naturalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "John Searle's biological naturalism treats consciousness as a real biological feature of the brain, starting from the everyday sense of the states of awareness that begin on waking and end in dreamless sleep. Brain processes cause conscious states, which are higher-level features with their own causal powers. Consciousness has a subjective, first-person mode of existence that cannot be reduced to third-person description.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/searle-2007-biological-naturalism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/searle-s-biological-naturalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

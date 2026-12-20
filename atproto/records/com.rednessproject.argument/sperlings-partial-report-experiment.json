@@ -1,0 +1,120 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Sperling's Partial-Report Experiment",
+  "kind": "experiment",
+  "foundational": true,
+  "origin": {
+    "text": "George Sperling, 1960",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether perceptual experience exceeds reportable information."
+  },
+  "scenario": {
+    "text": "George Sperling (1960) flashed a grid of 12 letters, in three rows of four, for 50 ms. Asked to report all the letters, people managed about 4, yet said they had seen more. When a high, middle or low tone just after the display told them which row to report, they could report about 3 of the 4 letters in whichever row was cued.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Much more information is briefly available after a display than can be reported in full; it fades within about a second. The question is whether that information was also experienced."
+  },
+  "responses": [
+    {
+      "text": "Iconic memory (Ulric Neisser, Cognitive Psychology, 1967): Neisser named the brief, high-capacity visual store revealed by partial report 'iconic memory', treating it as a stage of information processing."
+    },
+    {
+      "text": "Fragile visual memory (Ilja Landman, Henk Spekreijse and Victor Lamme 2003): a retro-cue given up to 1.5 s after the display shows a large-capacity representation that lasts much longer than iconic memory, which Lamme argues is phenomenally conscious.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 57,
+            "byteEnd": 69
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 212,
+            "byteEnd": 217
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/victor-lamme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Overflow (Ned Block 2007, 2011): the results show that subjects experience all the letters but can access only some, so phenomenal consciousness overflows access.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 10,
+            "byteEnd": 19
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Experience shaped after the fact (Ian Phillips 2011): the cue may influence what the subject experiences as the trace is processed, so the results do not show that all the letters were experienced at once."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Subjects can report any cued row but not the whole array, which suggests more is seen than can be reported, though this is disputed."
+    }
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/phenomenal-overflow",
+      "relation": "tests"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sperling-1960-information-available-in-brief-visual-presentations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

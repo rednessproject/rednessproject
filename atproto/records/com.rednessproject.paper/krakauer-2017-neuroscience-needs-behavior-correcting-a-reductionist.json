@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neuroscience Needs Behavior: Correcting a Reductionist Bias",
+  "year": 2017,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2016.12.041",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John W. Krakauer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Asif A. Ghazanfar"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alex-gomez-marin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Malcolm A. MacIver"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Poeppel"
+    }
+  ],
+  "citedByCount": 1566,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

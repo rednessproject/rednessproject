@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Harvey Lederman",
+  "account": "did:plc:xkkj5jw27l3ncojln3z4w34c",
+  "social": {
+    "bluesky": "harveylederman.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9438-097X",
+    "openalex": "A5030561669",
+    "googleScholar": "zhJaWkMAAAAJ",
+    "googleScholarSource": "http://www.harveylederman.com"
+  },
+  "external": {
+    "institution": "New York University",
+    "website": "http://www.harveylederman.com"
+  },
+  "metrics": {
+    "works": 46,
+    "citations": 786,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lederman-2017-two-paradoxes-of-common-knowledge-coordinated",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lederman-2024-are-language-models-more-like-libraries",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lederman-2022-introspective-model-of-genuine-knowledge-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lederman-2017-uncommon-knowledge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/field-2017-prospects-for-a-naive-theory-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/blumberg-2020-revisionist-reporting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goldstein-2026-what-does-chatgpt-want-an-interpretationist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/song-2025-privileged-self-access-matters-for-introspection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Expectation in perceptual decision making: neural and computational mechanisms",
+  "year": 2014,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3838",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Summerfield"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 991,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

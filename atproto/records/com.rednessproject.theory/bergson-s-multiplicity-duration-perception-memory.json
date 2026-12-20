@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Multiplicity, Duration, Perception, Memory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Henri Bergson rejects materialist accounts and distinguishes consciousness from matter as duration, or lived time, is distinguished from space. In consciousness, states follow one another without being separate. In space, things exist side by side as distinct but without succession."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henri-louis-bergson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergson-1889-time-and-free-will-an-essay",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergson-1896-matter-and-memory-1990-matiere-et",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bergson-1920-life-and-consciousness-mind-energy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bergson-s-multiplicity-duration-perception-memory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

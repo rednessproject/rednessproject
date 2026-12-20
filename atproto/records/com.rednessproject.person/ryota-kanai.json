@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ryota Kanai",
+  "social": {
+    "x": "kanair"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0186-2687",
+    "wikidata": "Q11646396",
+    "openalex": "A5049957600",
+    "googleScholar": "zaAL6YEAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "Japanese neuroscientist (born 1977)",
+    "institution": "Araya Inc. (Japan)"
+  },
+  "metrics": {
+    "works": 309,
+    "citations": 18370,
+    "hIndex": 72,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanai-2011-structural-basis-of-inter-individual-differences",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grasby-2020-genetic-architecture-of-the-human-cerebral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/initiative-2015-common-genetic-variants-influence-human-subcortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanai-2011-political-orientations-are-correlated-with-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanai-2015-cerebral-hierarchies-predictive-processing-precision-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanai-2011-online-social-network-size-is-reflected",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kanai-2008-frequency-dependent-electrical-stimulation-of-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

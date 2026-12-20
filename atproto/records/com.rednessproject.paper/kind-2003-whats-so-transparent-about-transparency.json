@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What’s so Transparent about Transparency?",
+  "year": 2003,
+  "venue": "Philosophical Studies",
+  "doi": "10.1023/a:1025124607332",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+    }
+  ],
+  "citedByCount": 212,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

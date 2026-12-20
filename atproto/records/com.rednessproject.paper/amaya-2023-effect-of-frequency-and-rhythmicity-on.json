@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of frequency and rhythmicity on flicker light-induced hallucinatory phenomena",
+  "year": 2023,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0284271",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ioanna Alicia Amaya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nele Behrens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David John Schwartzman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/trevor-hewitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Timo Torsten Schmidt"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

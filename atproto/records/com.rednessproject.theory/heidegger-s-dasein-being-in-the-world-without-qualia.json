@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dasein (Being-In-The-World) Without Qualia",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Heidegger rejects the Cartesian picture of an inner subject inspecting mental contents or qualia. What gets called phenomenal consciousness is derived from Dasein's more basic being-in-the-world: a mood-laden, practically engaged, temporal and socially shaped opening onto things as meaningful. The primary phenomenon is a finite being already involved with tools, other people, tasks, possibilities and its own mortality.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/martin-heidegger"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/heidegger-s-dasein-being-in-the-world-without-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

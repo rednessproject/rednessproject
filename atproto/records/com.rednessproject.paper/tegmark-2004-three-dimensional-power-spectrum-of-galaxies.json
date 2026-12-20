@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Three‐Dimensional Power Spectrum of Galaxies from the Sloan Digital Sky Survey",
+  "year": 2004,
+  "venue": "The Astrophysical Journal",
+  "doi": "10.1086/382125",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-tegmark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Rogers Blanton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael A. Strauss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Hoyle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David J. Schlegel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Román Scoccimarro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2188,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

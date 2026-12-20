@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Chronic Traumatic Encephalopathy in Blast-Exposed Military Veterans and a Blast Neurotrauma Mouse Model",
+  "year": 2012,
+  "venue": "Science Translational Medicine",
+  "doi": "10.1126/scitranslmed.3003716",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lee E. Goldstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew M Fisher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chad A. Tagge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaolei Zhang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Libor Velíšek"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John A. Sullivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1034,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

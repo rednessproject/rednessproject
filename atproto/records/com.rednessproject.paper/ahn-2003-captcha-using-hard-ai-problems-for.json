@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CAPTCHA: Using Hard AI Problems for Security",
+  "year": 2003,
+  "venue": "Lecture notes in computer science",
+  "doi": "10.1007/3-540-39200-9_18",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luis von Ahn"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manuel-blum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Hopper"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Langford"
+    }
+  ],
+  "citedByCount": 1662,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

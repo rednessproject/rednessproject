@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Aaro Toomela",
+  "identifiers": {
+    "orcid": "0000-0002-8520-9676",
+    "wikidata": "Q28933623",
+    "openalex": "A5077197383"
+  },
+  "external": {
+    "description": "Estonian psychologist (born 1961)",
+    "institution": "Tallinn University"
+  },
+  "metrics": {
+    "works": 132,
+    "citations": 3075,
+    "hIndex": 30,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig2ytiii3zuct2e4zrdvd2mbwennwrlhtkr6pyq7ki4uyyo2y2eoe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 17225
+    },
+    "author": "Andres Tennus",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aaro_Toomela_2023.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2008-variables-in-psychology-a-critique-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2007-culture-of-science-strange-history-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tomberg-2005-coping-strategies-social-support-life-orientation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tomberg-2007-changes-in-coping-strategies-social-support",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2002-drawing-as-a-verbally-mediated-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2010-methodological-thinking-in-psychology-60-years",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2010-quantitative-methods-in-psychology-inevitable-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/toomela-2000-activity-theory-is-a-dead-end"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

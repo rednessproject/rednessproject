@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Attention Schema Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Michael Graziano's attention schema theory proposes that the brain builds a simplified internal model of its own attention to monitor and control it. Because the model is a rough sketch, the brain describes attention to itself as a ghostly, non-physical ability to possess things mentally, and this self-description is what we take to be consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2019-true-nature-of-consciousness-solving-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/graziano-2019-rethinking-consciousness-a-scientific-theory-of"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/graziano-s-attention-schema-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

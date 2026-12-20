@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Studies of Maternal Retrieving in Rats. Iii. Sensory Cues Involved in the Lactating Female's Response To Her Young 1)",
+  "year": 1956,
+  "venue": "Behaviour",
+  "doi": "10.1163/156853956x00129",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Ambrose Beach"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "citedByCount": 199,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

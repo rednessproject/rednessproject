@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Anomalous Edge States and the Bulk-Edge Correspondence for Periodically Driven Two-Dimensional Systems",
+  "year": 2013,
+  "venue": "Physical Review X",
+  "doi": "10.1103/physrevx.3.031005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark Spencer Rudner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Netanel H. Lindner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erez Berg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "citedByCount": 1294,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

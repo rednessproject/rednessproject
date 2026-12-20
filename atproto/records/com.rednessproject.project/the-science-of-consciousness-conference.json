@@ -1,0 +1,353 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "TSC",
+  "fullName": "The Science of Consciousness conference (formerly Toward a Science of Consciousness)",
+  "url": "https://consciousness.arizona.edu/",
+  "description": {
+    "text": "The Science of Consciousness (TSC) is an interdisciplinary conference series on consciousness run by the Center for Consciousness Studies at the University of Arizona, which describes it as the longest-running conference of its kind. The first meeting, 'Toward a Science of Consciousness', was held in Tucson in April 1994, organised by Stuart Hameroff, Alfred Kaszniak, Alwyn Scott and Jim Laukes; the series was later renamed The Science of Consciousness. Meetings have generally alternated between Tucson in even-numbered years and international venues in odd-numbered years. Stuart Hameroff has directed the Center since 2004, after Alfred Kaszniak and David Chalmers (1999-2004). TSC 2026 is scheduled for San Diego in October 2026, billed as a relaunch.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 105,
+          "byteEnd": 137
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/center-for-consciousness-studies-arizona"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 337,
+          "byteEnd": 352
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 354,
+          "byteEnd": 369
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 371,
+          "byteEnd": 382
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alwyn-scott"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 387,
+          "byteEnd": 397
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jim-laukes"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 579,
+          "byteEnd": 594
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/stuart-hameroff"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 637,
+          "byteEnd": 652
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 657,
+          "byteEnd": 671
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "funding": {
+    "text": "University of Arizona Center for Consciousness Studies (founded with a Fetzer Institute seed grant)",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 22,
+          "byteEnd": 54
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/center-for-consciousness-studies-arizona"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "1994",
+  "status": "active",
+  "timeline": [
+    {
+      "date": "1994",
+      "description": {
+        "text": "TSC 1, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "1995",
+      "description": {
+        "text": "TSC 2, Ischia, Italy."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "1996",
+      "description": {
+        "text": "TSC 3, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "1997",
+      "description": {
+        "text": "TSC 4, Elsinore, Denmark."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "1998",
+      "description": {
+        "text": "TSC 5, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "1999",
+      "description": {
+        "text": "TSC 6, Tokyo, Japan."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2000",
+      "description": {
+        "text": "TSC 7, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2001",
+      "description": {
+        "text": "TSC 8, Skövde, Sweden."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2002",
+      "description": {
+        "text": "TSC 9, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2003",
+      "description": {
+        "text": "TSC 10, Prague, Czech Republic."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2004",
+      "description": {
+        "text": "TSC 11, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2005",
+      "description": {
+        "text": "TSC 12, Copenhagen, Denmark."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2006",
+      "description": {
+        "text": "TSC 13, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2007",
+      "description": {
+        "text": "TSC 14, Budapest, Hungary."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2008",
+      "description": {
+        "text": "TSC 15, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2009",
+      "description": {
+        "text": "TSC 16, Hong Kong."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2010",
+      "description": {
+        "text": "TSC 17, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2011",
+      "description": {
+        "text": "TSC 18, Stockholm, Sweden."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2012",
+      "description": {
+        "text": "TSC 19, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2013",
+      "description": {
+        "text": "TSC 20, Agra, India."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2014",
+      "description": {
+        "text": "TSC 21, Tucson, AZ (20th anniversary)."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2015",
+      "description": {
+        "text": "TSC 22, Helsinki, Finland."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2016",
+      "description": {
+        "text": "TSC 23, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2017",
+      "description": {
+        "text": "TSC 24, San Diego, CA."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2018",
+      "description": {
+        "text": "TSC 25, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2019",
+      "description": {
+        "text": "TSC 26, Interlaken, Switzerland."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2020",
+      "description": {
+        "text": "TSC 27, Tucson, AZ (held online)."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2022",
+      "description": {
+        "text": "TSC 28, Tucson, AZ (hybrid)."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2023",
+      "description": {
+        "text": "TSC 29, Taormina, Sicily, Italy."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2024",
+      "description": {
+        "text": "TSC 30, Tucson, AZ."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2025",
+      "description": {
+        "text": "TSC 31, Barcelona, Spain."
+      },
+      "source": "https://consciousness.arizona.edu/science-consciousness-past-conferences"
+    },
+    {
+      "date": "2026-10-11",
+      "description": {
+        "text": "TSC 2026 scheduled for San Diego, 11-16 October 2026, billed as a relaunch."
+      },
+      "source": "https://tsc2026.org/"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

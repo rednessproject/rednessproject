@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Natural scene sampling reveals reliable coarse-scale orientation tuning in human V1",
+  "year": 2022,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-022-34134-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kendrick Kay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisha P. Merriam"
+    }
+  ],
+  "citedByCount": 35,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

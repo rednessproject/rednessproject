@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Attentional Blink",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Jane Raymond, Kimron Shapiro & Karen Arnell, 1992"
+  },
+  "investigates": {
+    "text": "Whether consciousness has a temporal processing bottleneck."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "tests",
+      "claim": "A second target shown 200-500 ms after a first often goes unreported, so conscious access has a limited temporal capacity."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Unreported second targets can still be processed for meaning, so processing does not guarantee conscious access."
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/raymond-1992-temporary-suppression-of-visual-processing-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

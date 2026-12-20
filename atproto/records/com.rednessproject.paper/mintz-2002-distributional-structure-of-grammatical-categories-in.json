@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The distributional structure of grammatical categories in speech to young children",
+  "year": 2002,
+  "venue": "Cognitive Science",
+  "doi": "10.1207/s15516709cog2604_1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Toben Herbert Mintz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elissa L. Newport"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-bever"
+    }
+  ],
+  "citedByCount": 328,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

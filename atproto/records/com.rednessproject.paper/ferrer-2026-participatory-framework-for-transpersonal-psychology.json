@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Participatory Framework for Transpersonal Psychology",
+  "year": 2026,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Da, G. Hartelius, J. N. Ferrer"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

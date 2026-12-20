@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "If I Were You: Perceptual Illusion of Body Swapping",
+  "year": 2008,
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0003832",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valeria Petkova"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+    }
+  ],
+  "citedByCount": 1140,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

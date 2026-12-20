@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Inconsistency handling in multiperspective specifications",
+  "year": 1994,
+  "venue": "IEEE Transactions on Software Engineering",
+  "doi": "10.1109/32.310667",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anthony-finkelstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dov M. Gabbay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anthony Hunter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeff Kramer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bashar Nuseibeh"
+    }
+  ],
+  "citedByCount": 586,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dynamic Organicity Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "This materialist framework from Roman Poznanski rests on 'quasi-strong emergence', positioned between Polanyi-style emergence and non-reductive physicalism. Consciousness is described as a self-intending projection of agential dynamics in embodied, quantum-delocalised information systems in living brains. Multiscale, nested brain dynamics combine quantum effects with shifting boundary conditions to produce intentional agency, and a self-reference principle takes the place of plain emergence, with emphasis on functional pathways over structure.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 32,
+          "byteEnd": 47
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/poznanski-2024-dynamic-organicity-theory-of-consciousness-how",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/drabkin-2025-personal-communication"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/poznanski-s-dynamic-organicity-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

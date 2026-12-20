@@ -1,0 +1,44 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Robert Sapolsky",
+  "identifiers": {
+    "wikidata": "Q3118802",
+    "openalex": "A5109070922",
+    "wikipedia": "https://en.wikipedia.org/wiki/Robert_Sapolsky"
+  },
+  "external": {
+    "description": "American neuroendocrinology researcher (b. 1957)",
+    "institution": "Stanford University",
+    "website": "https://profiles.stanford.edu/robert-sapolsky"
+  },
+  "metrics": {
+    "works": 33,
+    "citations": 8916,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreignrvhekmayvha7l5egsf7os63yy2wtzxtftglx4pdwolqvqtrr3i"
+      },
+      "mimeType": "image/jpeg",
+      "size": 31708
+    },
+    "author": "Christopher Michel",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Robert_Sapolsky_in_2023_A_16.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wingfield-2003-reproduction-and-resistance-to-stress-when",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-1990-hippocampal-damage-associated-with-prolonged-glucocorticoid",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-1985-prolonged-glucocorticoid-exposure-reduces-hippocampal-neuron",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-1984-glucocorticoid-sensitive-hippocampal-neurons-are-involved",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/uno-1989-hippocampal-damage-associated-with-prolonged-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-1992-neuroendocrinology-of-the-stress-response",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sapolsky-1985-mechanism-for-glucocorticoid-toxicity-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/behrens-1994-stress-exacerbates-neuron-loss-and-cytoskeletal"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

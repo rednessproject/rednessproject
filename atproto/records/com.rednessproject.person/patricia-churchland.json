@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Patricia Churchland",
+  "account": "did:plc:b6zo7ea6mjo5zandut5lyurh",
+  "social": {
+    "bluesky": "synapsekid.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-7330-7287",
+    "wikidata": "Q242616",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patricia_Churchland"
+  },
+  "external": {
+    "description": "Canadian philosopher",
+    "website": "http://patriciachurchland.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid7qu4fv2thxdp2zovbirikevswrkssxbrkposk2jxzswqewzar7y"
+      },
+      "mimeType": "image/jpeg",
+      "size": 40696
+    },
+    "author": "Vera de Kok",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Patricia_Churchland,_2015_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

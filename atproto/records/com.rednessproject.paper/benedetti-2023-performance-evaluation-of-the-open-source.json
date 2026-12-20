@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Performance evaluation of the open-source Yet Another Spindle Algorithm sleep staging algorithm against gold standard manual evaluation of polysomnographic records in adolescence",
+  "year": 2023,
+  "venue": "Sleep Health",
+  "doi": "10.1016/j.sleh.2023.07.019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emma Frati"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Orsolya Kiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dilara Yüksel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ugo Faraguna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brant P. Hasler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

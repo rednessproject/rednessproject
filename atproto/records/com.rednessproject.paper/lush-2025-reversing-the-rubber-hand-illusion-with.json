@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reversing the rubber hand illusion with demand characteristics and phenomenological control",
+  "year": 2025,
+  "venue": "PsyArXiv preprint",
+  "url": "https://www.arc-ethos.org/s/Reversing-the-RHI-Stage-1.pdf",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-lush"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zoltan-dienes"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Arturo Tozzi",
+  "identifiers": {
+    "orcid": "0000-0001-8426-4860",
+    "wikidata": "Q57312053",
+    "openalex": "A5053639899"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of North Texas",
+    "website": "http://arturotozzi.webnode.it/"
+  },
+  "metrics": {
+    "works": 269,
+    "citations": 1513,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sengupta-2016-towards-a-neuronal-gauge-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/staiano-2000-effect-of-the-dietary-fiber-glucomannan",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/auricchio-1999-double-heterozygosity-for-a-ret-substitution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tozzi-2016-towards-a-fourth-spatial-dimension-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tozzi-2017-topodynamics-of-metastable-brains",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tozzi-2016-topological-approach-unveils-system-invariances-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/miele-2000-persistence-of-abnormal-gastrointestinal-motility-after",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koczkodaj-2017-on-normalization-of-inconsistency-indicators-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Structured Field of Experience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Gurwitsch argued that consciousness is always an organized field rather than a series of separate contents. The field has three fixed parts: a theme held in focus, a thematic field of contents felt as relevant to it, and a margin of things present but irrelevant. Experience is therefore a dynamically ordered whole, not isolated sensations or a narrow spotlight of attention.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gurwitsch-s-structured-field-of-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

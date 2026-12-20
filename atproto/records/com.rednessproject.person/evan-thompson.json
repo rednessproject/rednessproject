@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Evan Thompson",
+  "account": "did:plc:hnw73zyzchyrpeonzowjrnab",
+  "social": {
+    "bluesky": "evanthompson.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-0084-8477",
+    "wikidata": "Q329249",
+    "googleScholar": "ehhuawYAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Evan_Thompson"
+  },
+  "external": {
+    "description": "Canadian philosopher",
+    "website": "https://evanthompson.me/"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

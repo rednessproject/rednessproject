@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Rupert Sheldrake",
+  "social": {
+    "x": "DrRupertS",
+    "evidence": {
+      "note": "https://www.sheldrake.org/ (official site links twitter.com/DrRupertS)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "wikidata": "Q349077",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rupert_Sheldrake"
+  },
+  "external": {
+    "description": "English biochemist, author and parapsychological researcher (*1942)",
+    "website": "https://www.sheldrake.org"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifl6mheumbqxksfwujhifddddlrf47llge5d6fnyfng2v6d5lxesa"
+      },
+      "mimeType": "image/jpeg",
+      "size": 22996
+    },
+    "author": "Zereshk",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheldrake_TASC2008.JPG"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

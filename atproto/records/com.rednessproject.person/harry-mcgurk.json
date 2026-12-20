@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Harry McGurk",
+  "lifespan": "1936–1998",
+  "title": "Psychologist",
+  "bio": {
+    "text": "Co-discovered the McGurk effect.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/mcgurk-effect"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "wikidata": "Q2784387",
+    "openalex": "A5025793697",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harry_McGurk"
+  },
+  "external": {
+    "description": "British psychologist (1936–1998)",
+    "institution": "University of Cape Town"
+  },
+  "metrics": {
+    "works": 63,
+    "citations": 9533,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgurk-1976-hearing-lips-and-seeing-voices"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgurk-1976-hearing-lips-and-seeing-voices",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macdonald-1978-visual-influences-on-speech-perception-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/super-2008-culture-temperament-and-the-difficult-child",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lewis-1972-evaluation-of-infant-intelligence-infant-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgurk-1993-controversy-theory-and-social-context-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jahoda-1974-pictorial-depth-perception-a-developmental-study",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jahoda-1974-pictorial-depth-perception-in-scottish-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/davies-1992-color-terms-in-setswana-a-linguistic"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

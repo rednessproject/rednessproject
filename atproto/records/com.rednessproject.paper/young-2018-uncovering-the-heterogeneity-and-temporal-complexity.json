@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Uncovering the heterogeneity and temporal complexity of neurodegenerative diseases with Subtype and Stage Inference",
+  "year": 2018,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-018-05892-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexandra L. Young"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Razvan Valentin Marinescu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil P. Oxtoby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martina Bocchetta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keir X. X. Yong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas C. Firth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 714,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

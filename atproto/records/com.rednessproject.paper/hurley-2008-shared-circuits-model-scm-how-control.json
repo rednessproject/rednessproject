@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The shared circuits model (SCM): How control, mirroring, and simulation can enable imitation, deliberation, and mindreading",
+  "year": 2008,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x07003123",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    }
+  ],
+  "citedByCount": 548,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

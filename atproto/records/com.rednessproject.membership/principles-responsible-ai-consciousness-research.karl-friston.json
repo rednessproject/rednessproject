@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/principles-responsible-ai-consciousness-research",
+  "position": 8,
+  "role": "initial signatory",
+  "joined": "2025",
+  "source": "https://conscium.com/open-letter-guiding-research-into-machine-consciousness/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

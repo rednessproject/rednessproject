@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind in Life: Biology, Phenomenology, and the Sciences of Mind",
+  "year": 2007,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/evan-thompson"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

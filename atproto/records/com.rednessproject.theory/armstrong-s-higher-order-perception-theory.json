@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Higher-Order Perception Theory",
+  "kind": "theory",
+  "abbreviation": "HOP",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.higher-order",
+  "summary": {
+    "text": "David Malet Armstrong proposes that a first-order mental state becomes introspectively conscious when the subject has a separate, perception-like awareness of it. Both levels are neural, with one brain process scanning or representing another. This is regarded as the founding modern form of higher-order perception, or inner-sense, theory, and it carries his materialism over to consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-malet-armstrong"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-malet-armstrong"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/armstrong-s-higher-order-perception-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

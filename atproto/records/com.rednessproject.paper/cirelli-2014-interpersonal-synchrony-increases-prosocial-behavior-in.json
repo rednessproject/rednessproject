@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Interpersonal synchrony increases prosocial behavior in infants",
+  "year": 2014,
+  "venue": "Developmental Science",
+  "doi": "10.1111/desc.12193",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura K. Cirelli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kathleen M. Einarson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurel-trainor"
+    }
+  ],
+  "citedByCount": 697,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

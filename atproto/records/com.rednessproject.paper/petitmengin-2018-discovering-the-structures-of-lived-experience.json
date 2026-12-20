@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Discovering the structures of lived experience: Towards a micro-phenomenological analysis method",
+  "year": 2018,
+  "venue": "Phenomenology and the Cognitive Sciences",
+  "doi": "10.1007/s11097-018-9597-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-petitmengin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne Remillieux"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Camila Valenzuela-Moguillansky"
+    }
+  ],
+  "citedByCount": 332,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

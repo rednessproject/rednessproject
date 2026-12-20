@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychologism and Behaviorism",
+  "year": 1981,
+  "venue": "The Philosophical Review",
+  "doi": "10.2307/2184371",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "citedByCount": 601,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

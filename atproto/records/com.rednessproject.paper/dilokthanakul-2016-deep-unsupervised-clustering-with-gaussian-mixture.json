@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deep Unsupervised Clustering with Gaussian Mixture Variational Autoencoders",
+  "year": 2016,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.1611.02648",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nat Dilokthanakul"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro A. M. Mediano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marta Garnelo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthew Chung Hai Lee"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hugh Salimbeni"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kai Arulkumaran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 961,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

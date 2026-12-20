@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind in a Physical World: An Essay on the Mind-Body Problem and Mental Causation",
+  "year": 1998,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/4629.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 1643,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

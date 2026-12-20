@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Fifth Miracle: The Search for the Origin and Meaning of Life",
+  "year": 1999,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-davies"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

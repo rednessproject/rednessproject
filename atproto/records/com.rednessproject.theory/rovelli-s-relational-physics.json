@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Relational Physics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Carlo Rovelli emphasises that modern physics, especially quantum mechanics, describes how systems appear to one another rather than what they are in themselves. Entities show up only through interactions, so every description is relative to some physical system and reality is perspectival. Applied to mind, this relational view narrows the gap between mental and physical by treating both as perspective-dependent.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/carlo-rovelli"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carlo-rovelli"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rovelli-2021-relations-and-panpsychism"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/rovelli-s-relational-physics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

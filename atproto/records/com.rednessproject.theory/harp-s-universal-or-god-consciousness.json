@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Universal or God Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Harp, seeking to unify theoretical physics with spiritual teachings, holds that each of us is consciousness joined to a mind and body, understanding the universe by experiencing states in causal order. Consciousness is the union of Universal or God Consciousness with mind and body. By detaching from body and mind one can experience the universe beyond space and time, where all quantum states exist together without causal interaction.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 4
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/dennis-harp"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dennis-harp"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/harp-s-universal-or-god-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Spatial Resolution of Visual Attention",
+  "year": 2001,
+  "venue": "Cognitive Psychology",
+  "doi": "10.1006/cogp.2001.0755",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M Intriligator"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-cavanagh"
+    }
+  ],
+  "citedByCount": 811,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

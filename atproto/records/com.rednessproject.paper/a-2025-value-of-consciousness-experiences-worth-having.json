@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The value of consciousness: experiences worth having",
+  "year": 2025,
+  "venue": "Philosophical Transactions of the Royal Society B",
+  "doi": "10.1098/rstb.2024.0303",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Moncoucy L, Dołęga K, Tallon-Baudry C, Cleeremans A"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

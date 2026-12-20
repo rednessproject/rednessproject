@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "New Method of Testing Long-term Retention with Special Reference to Amnesic Patients",
+  "year": 1968,
+  "venue": "Nature",
+  "doi": "10.1038/217972a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth K. Warrington"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+    }
+  ],
+  "citedByCount": 758,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

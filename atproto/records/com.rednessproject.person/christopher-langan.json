@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Christopher Langan",
+  "identifiers": {
+    "wikidata": "Q2918499",
+    "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Langan"
+  },
+  "external": {
+    "description": "American horse rancher and author who scored high on IQ tests"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihzqaadkyddokslwvsrrkwwj7qtrv7tbpf45tg56d5imlksysmnd4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 46439
+    },
+    "author": "Gtl12345",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chris_Langan.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

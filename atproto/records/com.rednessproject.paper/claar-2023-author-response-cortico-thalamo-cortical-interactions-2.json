@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Author Response: Cortico-thalamo-cortical interactions modulate electrically evoked EEG responses in mice",
+  "year": 2023,
+  "venue": "eLife",
+  "doi": "10.7554/elife.84630.2.sa0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leslie D. Claar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irene Rembado"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Russo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lydia C. Marks"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Consciousness Endomitosis Theory",
+  "kind": "theory",
+  "abbreviation": "CET",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Drawing on Advaita Vedānta, this theory pictures reality unfolding as consciousness repeatedly dividing and recognizing itself, by analogy with cell division. Awareness copies itself into units of being and knowing that appear as particles, planets and people. The thought 'I am aware that I am aware' is described as the original vibration that produces multiplicity from unity, so the cosmos is a living, recursive grammar of self-consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-pulido-moyano"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/moyano-2025-all-this-is-verily-brahman-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pulido-moyano-s-consciousness-endomitosis-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

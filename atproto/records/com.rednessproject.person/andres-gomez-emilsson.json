@@ -1,0 +1,58 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Andrés Gómez-Emilsson",
+  "title": "Director of Research",
+  "institution": "Qualia Research Institute",
+  "bio": {
+    "text": "Co-author of the slicing problem for computational theories of consciousness.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 13,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-slicing-problem"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:iifjsfjp5hahcjxcukenzowj",
+  "social": {
+    "bluesky": "algekalipso.bsky.social",
+    "x": "algekalipso",
+    "evidence": {
+      "note": "https://www.podbean.com/ew/dir-8z43c-28df4e6d",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5055327566"
+  },
+  "external": {
+    "institution": "Stanford University"
+  },
+  "metrics": {
+    "works": 17,
+    "citations": 75,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2022-slicing-problem-for-computational-theories-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2023-dont-forget-the-boundary-problem-how",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vogel-2014-learning-to-reason-pragmatically-with-cognitive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2022-slicing-problem-for-computational-theories-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2016-hyperbolic-geometry-of-dmt-experiences-symmetries",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/percy-2025-integrated-information-theory-and-the-phenomenal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ostrand-2026-defining-psychedelic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hinojosa-2025-heavy-tail-of-extreme-pain-exacerbates",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/emilsson-2023-heavy-tailed-valence-hypothesis-the-human"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

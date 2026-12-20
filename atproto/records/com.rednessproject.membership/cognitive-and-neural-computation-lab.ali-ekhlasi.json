@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/ali-ekhlasi",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/cognitive-and-neural-computation-lab",
+  "position": 2,
+  "role": "postdoc",
+  "joined": "2025",
+  "source": "https://www.arc-ethos.org/news",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Observables for the Analysis of Event Shapes in e+e− Annihilation and Other Processes",
+  "year": 1978,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.41.1581",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Geoffrey Fox"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-wolfram"
+    }
+  ],
+  "citedByCount": 1321,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

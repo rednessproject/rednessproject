@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Backward Masking",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "No single originating study"
+  },
+  "investigates": {
+    "text": "Whether stimuli can be processed without becoming consciously accessible."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "tests",
+      "claim": "Masked stimuli can be processed and influence responses without being reported as seen."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/temporality-and-the-stream-of-consciousness",
+      "role": "tests",
+      "claim": "A later stimulus can stop an earlier one from reaching awareness, so conscious perception takes time to form."
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

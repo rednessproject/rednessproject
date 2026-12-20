@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate",
+  "position": 28,
+  "role": "PhD student",
+  "section": "Researchers",
+  "institution": "Max Planck Institute for Empirical Aesthetics",
+  "joined": "2024",
+  "source": "https://www.arc-cogitate.com/our-team",
+  "note": {
+    "text": "Joined Feb 2024"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

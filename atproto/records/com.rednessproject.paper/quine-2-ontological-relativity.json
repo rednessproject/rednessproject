@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "2. Ontological Relativity",
+  "venue": "Columbia University Press eBooks",
+  "doi": "10.7312/quin92204-003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wvo-quine"
+    }
+  ],
+  "citedByCount": 387,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

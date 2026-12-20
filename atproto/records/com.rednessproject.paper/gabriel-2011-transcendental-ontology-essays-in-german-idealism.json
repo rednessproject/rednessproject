@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Transcendental Ontology: Essays in German Idealism",
+  "year": 2011,
+  "openalex": "W1615629128",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/markus-gabriel"
+    }
+  ],
+  "citedByCount": 147,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

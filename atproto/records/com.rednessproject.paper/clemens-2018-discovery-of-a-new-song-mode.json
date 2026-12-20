@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Discovery of a New Song Mode in Drosophila Reveals Hidden Structure in the Sensory and Neural Drivers of Behavior",
+  "year": 2018,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2018.06.011",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jan Clemens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip Coen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frederic A Roemschied"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Talmo Pereira"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-r-mazumder"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Diego E. Aldarondo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

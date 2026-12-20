@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Chaotic Attractor and Autopoietic Systems",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Combs uses nonlinear dynamics and chaos theory to explain how the elements of experience hold together into the states and structures of conscious life. Consciousness behaves like a self-generating chaotic attractor, producing patterns that keep changing yet stay recognizable. Drawing also on autopoiesis, he treats each person's flow of experience as a unique self-organizing pattern that is never repeated exactly.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/allan-combs"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/allan-combs"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/combs-2022-states-of-consciousness-and-self-organization"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/combs-s-chaotic-attractor-and-autopoietic-systems"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

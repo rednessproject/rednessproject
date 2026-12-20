@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Marshall",
+  "identifiers": {
+    "orcid": "0000-0002-4779-6734",
+    "wikidata": "Q59676859",
+    "openalex": "A5124240132"
+  },
+  "external": {
+    "institution": "Brock University"
+  },
+  "metrics": {
+    "works": 13,
+    "citations": 1108,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albantakis-2023-integrated-information-theory-iit-40-formulating",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mayner-2018-pyphi-a-toolbox-for-integrated-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/spano-2019-sleep-deprivation-by-exposure-to-novel",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-2018-black-boxing-and-cause-effect-power",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-2017-how-causal-analysis-can-reveal-autonomy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-2016-integrated-information-and-state-differentiation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-2023-system-integrated-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2022-iit-half-masked-and-half-disfigured"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

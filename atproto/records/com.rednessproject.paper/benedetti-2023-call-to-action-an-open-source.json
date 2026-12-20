@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Call to action: an open-source pipeline for standardized performance evaluation of sleep-tracking technology",
+  "year": 2023,
+  "venue": "SLEEP",
+  "doi": "10.1093/sleep/zsac304",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/davide-benedetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luca Menghini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Raphaël Vallat"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Remington Mallett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Orsolya Kiss"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ugo Faraguna"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 12,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

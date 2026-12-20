@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Urantia Theocosmic Cosmopsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Based on The Urantia Book, this model treats consciousness as personal participation in a structure of mind that originates in an infinite personal Deity and flows downward through increasingly complex levels. A cosmic mind mediates between spirit and matter, and personality unifies mental states across levels. Unlike impersonal forms of cosmopsychism, it centers consciousness on a purposeful, personal God."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jj-johnson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bob-debold"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/johnson-and-debold-s-urantia-theocosmic-cosmopsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

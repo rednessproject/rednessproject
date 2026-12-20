@@ -1,0 +1,20 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The case for neurons: a no-go theorem for consciousness on a chip",
+  "year": 2024,
+  "venue": "Neuroscience of Consciousness",
+  "doi": "10.1093/nc/niae037",
+  "openalex": "W4405850587",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-ludwig"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-16T00:00:00.000Z"
+}

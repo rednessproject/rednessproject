@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain templates and atlases",
+  "year": 2012,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2012.01.024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alan Charles Evans"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew L. Janke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Louis Collins"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sylvain-baillet"
+    }
+  ],
+  "citedByCount": 837,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Beautiful Loop Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Beautiful Loop Theory holds that an active-inference system becomes conscious when it has a unified model of reality, admits into that model only inferences that coherently reduce long-term uncertainty, and shares the model recursively through its hierarchy so that it knows itself. A global hyper-model regulates precision at every level without needing an ego. Different configurations cover rich experience, lucid dreaming and nearly contentless awareness, though the mechanisms remain hypotheses.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 411,
+          "byteEnd": 425
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/lucid-dreaming"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ruben-laukkonen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shamil-chandaria"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/laukkonen-friston-and-chandaria-s-beautiful-loop-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

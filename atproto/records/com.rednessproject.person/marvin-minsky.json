@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Marvin Minsky",
+  "identifiers": {
+    "wikidata": "Q204815",
+    "googleScholar": "g_7VKegAAAAJ",
+    "googleScholarSource": "web search (high confidence): MIT; AI and cognitive psychology; Society of Mind, Perceptrons; only exact-name profile",
+    "wikipedia": "https://en.wikipedia.org/wiki/Marvin_Minsky"
+  },
+  "external": {
+    "description": "American cognitive scientist (1927-2016)",
+    "website": "https://www.mit.edu/~dxh/marvin/web.media.mit.edu/~minsky/minskybiog.html"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreihkie5ack6wd6gq723i3tlgvhrw6ayfkprbmeqsov27tiuhi5bjym"
+      },
+      "mimeType": "image/jpeg",
+      "size": 53660
+    },
+    "author": "The original uploader was Sethwoodworth at English Wikipedia.",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

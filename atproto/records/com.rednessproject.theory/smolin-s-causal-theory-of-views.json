@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Causal Theory of Views",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Lee Smolin addresses how qualia fit into the physical world through his causal theory of views, a relational and realist completion of quantum theory. Every event has a view of its causal past, and conscious moments correspond to rare views that are new and not duplicated. This limits panpsychism to a small set of events and ties qualia to physical novelty.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smolin-2020-on-the-place-of-qualia-in"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/smolin-s-causal-theory-of-views"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jack H. Hiller",
+  "identifiers": {
+    "openalex": "A5110240640"
+  },
+  "external": {
+    "institution": "Northrop Grumman (United States)"
+  },
+  "metrics": {
+    "works": 48,
+    "citations": 252,
+    "hIndex": 6,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-1969-computer-investigation-of-verbal-characteristics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-1974-learning-from-prose-text-effects-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-1971-verbal-response-indicators-of-conceptual-vagueness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/newman-1974-delay-of-information-feedback-in-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-1969-opinionation-vagueness-and-specificity-distinctions-essay",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/holtz-1994-determinants-of-effective-unit-performance-research",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-1973-expectancy-to-teach-a-possible-incentive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hiller-2022-on-the-natural-state-of-subatomic"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

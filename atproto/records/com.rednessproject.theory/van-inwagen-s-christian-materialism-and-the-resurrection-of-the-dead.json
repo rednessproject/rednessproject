@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Christian Materialism and Resurrection of the Dead",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Peter van Inwagen holds that human persons are entirely material and also affirms the Christian hope of resurrection. No immortal soul is needed; God could preserve a bare kernel of a person's present material being to secure continuity after death. He regards soul-body dualism as a Greek import into Christianity.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-van-inwagen"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1995-dualism-and-materialism-athens-and-jerusalem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-2007-materialist-ontology-of-the-human-person",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-2007-what-is-the-nature-of-personal"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/van-inwagen-s-christian-materialism-and-the-resurrection-of-the-dead"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

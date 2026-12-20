@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Brain-to-brain coupling during handholding is associated with pain reduction",
+  "year": 2018,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1703643115",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pavel Goldstein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Irit Weissman‐Fogel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillaume-dumas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Simone Shamay‐Tsoory"
+    }
+  ],
+  "citedByCount": 372,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

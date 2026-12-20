@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A modified concept of consciousness.",
+  "year": 1969,
+  "venue": "Psychological Review",
+  "doi": "10.1037/h0028156",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roger-sperry"
+    }
+  ],
+  "citedByCount": 557,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

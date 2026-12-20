@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jacqulyn-r-kuyat",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+  "position": 12,
+  "role": "member (protocol co-author)",
+  "section": "Allen Institute",
+  "institution": "Allen Institute",
+  "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342770",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

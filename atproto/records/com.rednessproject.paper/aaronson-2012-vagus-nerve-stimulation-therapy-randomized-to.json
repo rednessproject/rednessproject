@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vagus Nerve Stimulation Therapy Randomized to Different Amounts of Electrical Charge for Treatment-Resistant Depression: Acute and Chronic Effects",
+  "year": 2012,
+  "venue": "Brain stimulation",
+  "doi": "10.1016/j.brs.2012.09.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Linda L. Carpenter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles R. Conway"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frederick W. Reimherr"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sarah Hollingsworth Lisanby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas L. Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 184,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

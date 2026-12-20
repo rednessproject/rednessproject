@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Theory of Thermal Conductivity of Solids at Low Temperatures",
+  "year": 1961,
+  "venue": "Reviews of Modern Physics",
+  "doi": "10.1103/revmodphys.33.92",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    }
+  ],
+  "citedByCount": 700,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

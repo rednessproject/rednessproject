@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "J. J. C. Smart",
+  "identifiers": {
+    "orcid": "0000-0003-2070-3208",
+    "wikidata": "Q600759",
+    "openalex": "A5076376418",
+    "wikipedia": "https://en.wikipedia.org/wiki/J._J._C._Smart"
+  },
+  "external": {
+    "description": "Australian philosopher and academic (1920–2012)",
+    "institution": "Flinders University"
+  },
+  "metrics": {
+    "works": 193,
+    "citations": 9297,
+    "hIndex": 33,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1973-utilitarianism-for-and-against",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1959-sensations-and-brain-processes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1973-critique-of-utilitarianism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1973-outline-of-a-system-of-utilitarian",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1956-extreme-and-restricted-utilitarianism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1961-i-free-will-praise-and-blame",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/smart-1949-iv-the-river-of-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dworkin-1975-utilitarianism-for-and-against"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

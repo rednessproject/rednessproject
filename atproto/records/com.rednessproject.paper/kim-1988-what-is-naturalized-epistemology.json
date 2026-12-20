@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Is \"Naturalized Epistemology?\"",
+  "year": 1988,
+  "venue": "Philosophical Perspectives",
+  "doi": "10.2307/2214082",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 576,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

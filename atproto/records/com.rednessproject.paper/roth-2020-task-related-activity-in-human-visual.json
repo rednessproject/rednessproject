@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Task-related activity in human visual cortex",
+  "year": 2020,
+  "venue": "PLoS Biology",
+  "doi": "10.1371/journal.pbio.3000921",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/zvi-n-roth"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Minyoung Ryoo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elisha P. Merriam"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

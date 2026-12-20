@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Composite Dualism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Building on Descartes's division of mind, which thinks but has no extension, from body, which is extended but does not think, this view treats a human person as needing both. The body allows public interaction, while the soul carries the ultimate, unanalysable differences between individuals. Souls could exist without bodies but are usually identified and told apart through their bodily links."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-swinburne"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/swinburne-2016-personal-communication-as-reported-in-the"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/composite-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

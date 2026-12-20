@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Benjamin Libet",
+  "lifespan": "1916–2007",
+  "title": "Neurophysiologist",
+  "institution": "University of California, San Francisco",
+  "bio": {
+    "text": "Timed the readiness potential relative to the reported intention to move."
+  },
+  "identifiers": {
+    "wikidata": "Q817604",
+    "openalex": "A5003912572",
+    "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Libet"
+  },
+  "external": {
+    "description": "American academic (1916–2007)",
+    "institution": "University of California, Davis"
+  },
+  "metrics": {
+    "works": 189,
+    "citations": 17301,
+    "hIndex": 55,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1983-time-of-conscious-intention-to-act"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1983-time-of-conscious-intention-to-act-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1985-unconscious-cerebral-initiative-and-the-role",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1979-subjective-referral-of-the-timing-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-2005-mind-time-the-temporal-factor-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1982-readiness-potentials-preceding-unrestricted-spontaneous-vs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/eccles-1961-origin-and-blockade-of-the-synaptic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1967-responses-of-human-somatosensory-cortex-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/libet-1983-preparation-or-intention-to-act-in"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

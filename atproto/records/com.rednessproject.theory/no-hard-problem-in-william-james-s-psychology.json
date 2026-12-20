@@ -1,0 +1,48 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "No Hard Problem in William James’s Psychology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Tracy Witham argues that William James reversed the framing that produces the hard problem by asking what problem consciousness solves. For James, consciousness evolved to handle a selection problem, favouring adaptive responses in particular environmental situations. On this reading it is a practical means of sorting options in decisions rather than a mystery.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 25,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 140,
+          "byteEnd": 145
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-1890-principles-of-psychology"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/no-hard-problem-in-william-james-s-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tanmatras: The Missing Link between Matter and Consciousness",
+  "year": 2026,
+  "url": "https://richardgauthier.academia.edu/research",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-gauthier"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

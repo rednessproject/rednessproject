@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Equality or Priority",
+  "year": 1991,
+  "venue": "KU ScholarWorks (University of Kansas)",
+  "openalex": "W2097701195",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/derek-parfit"
+    }
+  ],
+  "citedByCount": 355,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

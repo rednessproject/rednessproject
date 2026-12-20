@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Katarina Bendtz",
+  "institution": "Harvard University",
+  "identifiers": {
+    "orcid": "0000-0002-8262-3652",
+    "openalex": "A5101661012"
+  },
+  "external": {
+    "institution": "Boston Children's Hospital",
+    "website": "https://www.su.se/profiles/bendtz"
+  },
+  "metrics": {
+    "works": 22,
+    "citations": 735,
+    "hIndex": 7,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/zhang-2022-look-twice-a-generalist-computational-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bendtz-2022-individual-differences-in-indirect-speech-act",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/udden-2019-toward-robust-functional-neuroimaging-genetics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lepauvre-2024-standardized-framework-to-test-event-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

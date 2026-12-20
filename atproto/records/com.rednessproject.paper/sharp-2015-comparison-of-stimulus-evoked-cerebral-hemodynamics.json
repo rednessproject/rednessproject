@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Comparison of stimulus-evoked cerebral hemodynamics in the awake mouse and under a novel anesthetic regime",
+  "year": 2015,
+  "venue": "Scientific Reports",
+  "doi": "10.1038/srep12621",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul S. Sharp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kira Shaw"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luke W. Boorman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aneurin J. Kennerley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mimoun Azzouz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 54,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

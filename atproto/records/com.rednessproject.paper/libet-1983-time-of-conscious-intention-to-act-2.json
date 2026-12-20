@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "TIME OF CONSCIOUS INTENTION TO ACT IN RELATION TO ONSET OF CEREBRAL ACTIVITY (READINESS-POTENTIAL): THE UNCONSCIOUS INITIATION OF A FREELY VOLUNTARY ACT",
+  "year": 1983,
+  "venue": "Brain",
+  "doi": "10.1093/brain/106.3.623",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-libet"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Curtis A. Gleason"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "E. W. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dennis K. Pearl"
+    }
+  ],
+  "citedByCount": 3264,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

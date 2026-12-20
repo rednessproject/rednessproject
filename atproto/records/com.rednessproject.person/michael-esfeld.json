@@ -1,0 +1,50 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Michael Esfeld",
+  "title": "Professor of Philosophy of Science",
+  "institution": "University of Lausanne",
+  "bio": {
+    "text": "Philosopher of physics; co-author of the small network argument.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 41,
+          "byteEnd": 63
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/small-network-argument"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9456-3258",
+    "wikidata": "Q16664248",
+    "openalex": "A5088631436"
+  },
+  "external": {
+    "description": "German philosopher",
+    "institution": "University of Lausanne",
+    "website": "http://www.michaelesfeld.com"
+  },
+  "metrics": {
+    "works": 209,
+    "citations": 3405,
+    "hIndex": 29,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2006-moderate-structural-realism-about-space-time",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2004-quantum-entanglement-and-a-metaphysics-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2013-ontology-of-bohmian-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2017-minimalist-ontology-of-the-natural-world",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2009-modal-nature-of-structures-in-ontic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2010-ontic-structural-realism-as-a-metaphysics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esfeld-2014-quantum-humeanism-or-physicalism-without-properties",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dorato-2009-grw-as-an-ontology-of-dispositions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

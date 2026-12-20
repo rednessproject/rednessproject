@@ -1,0 +1,24 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Saïd-Iraj Hashemi",
+  "institution": "Université Libre de Bruxelles",
+  "identifiers": {
+    "openalex": "A5144044619"
+  },
+  "external": {
+    "institution": "Université Libre de Bruxelles"
+  },
+  "metrics": {
+    "works": 4,
+    "citations": 2,
+    "hIndex": 1,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hashemi-2025-eeg-oscillations-and-related-brain-generators",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hashemi-2026-etude-des-oscillations-eeg-et-de",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cebolla-2026-modulation-of-somatosensory-evoked-potentials-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/demolin-2025-regulation-and-control-of-subglottic-pressure"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Four ethical priorities for neurotechnologies and AI",
+  "year": 2017,
+  "venue": "Nature",
+  "doi": "10.1038/551159a",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-yuste"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sara Goering"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/blaise-aguera-y-arcas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guo‐Qiang Bi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jose M. Carmena"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Carter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1164,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

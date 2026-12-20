@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Predictive Theories (Top-Down)",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "This section covers top-down predictive theories, which stress the brain's outgoing influence on sensory processing over incoming sensory signals. These models may not themselves explain consciousness, but they shed light on its nature and evolution, since top-down prediction is taken to be a basic principle of how brains work."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2022-theories-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/predictive-theories-top-down"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

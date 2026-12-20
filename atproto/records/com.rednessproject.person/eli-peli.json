@@ -1,0 +1,52 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eli Peli",
+  "title": "Replication lead, Experiment 2b",
+  "institution": "Schepens Eye Research Institute, Harvard Medical School",
+  "bio": {
+    "text": "Vision researcher leading the replication of INTREPID's scotoma experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 45,
+          "byteEnd": 53
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-1340-9257",
+    "wikidata": "Q55446038",
+    "openalex": "A5007382338",
+    "googleScholar": "Xu4Sb_kAAAAJ",
+    "googleScholarSource": "web search (high confidence): Professor of Ophthalmology, Harvard Medical School; low vision, psychophysics, eye movements (matches Schepens/INTREPID role)"
+  },
+  "external": {
+    "description": "American ophthalmologist and vision rehabilitation researcher",
+    "institution": "Massachusetts Eye and Ear Infirmary",
+    "website": "https://pelilab.partners.org/"
+  },
+  "metrics": {
+    "works": 534,
+    "citations": 11857,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peli-1990-contrast-in-complex-images",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baker-2005-reorganization-of-visual-processing-in-macular",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/timberlake-1986-reading-with-a-macular-scotoma-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tang-2003-image-enhancement-using-a-contrast-measure",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yitzhaky-2003-method-for-objective-edge-detection-evaluation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peli-2000-field-expansion-for-homonymous-hemianopia-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/timberlake-1987-reading-with-a-macular-scotoma-ii",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/peli-1998-visual-effects-of-head-mounted-display"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

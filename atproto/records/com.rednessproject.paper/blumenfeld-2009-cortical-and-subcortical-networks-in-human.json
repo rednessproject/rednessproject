@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cortical and subcortical networks in human secondarily generalized tonic–clonic seizures",
+  "year": 2009,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awp028",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hal-blumenfeld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "George I. Varghese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael J. Purcaro"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua E. Motelow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Miro Enev"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly A. McNally"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 380,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Basic mechanisms of cerebral rhythmic activities",
+  "year": 1990,
+  "venue": "Electroencephalography and Clinical Neurophysiology",
+  "doi": "10.1016/0013-4694(90)90001-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mircea Steriade"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pierre Gloor"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. H. da Silva Lopes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marsel M. Mesulam"
+    }
+  ],
+  "citedByCount": 1316,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

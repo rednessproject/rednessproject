@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Location Privacy in Mobile Systems: A Personalized Anonymization Model",
+  "year": 2005,
+  "venue": "IEEE International Conference on Distributed Computing Systems (ICDCS)",
+  "doi": "10.1109/icdcs.2005.48",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Buğra Gedik"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ling-liu"
+    }
+  ],
+  "citedByCount": 773,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

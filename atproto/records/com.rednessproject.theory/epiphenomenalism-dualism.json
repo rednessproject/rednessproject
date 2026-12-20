@@ -1,0 +1,77 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Epiphenomenalism (Dualism)",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Epiphenomenalism, a form of property dualism, holds that experiences have real, nonphysical phenomenal properties produced by brain processes but have no effect on the physical world. Huxley's conscious-automaton hypothesis is its classic model, Frank Jackson defended it in 1982, and Chalmers classes it as type-E dualism and grants his own view implies a weak version. The entry asks whether experience can be real and knowable without causing behaviour or reports, and notes that denying a soul does not make the view materialist.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 184,
+          "byteEnd": 190
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 203,
+          "byteEnd": 223
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/the-automaton-hypothesis"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 246,
+          "byteEnd": 259
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 285,
+          "byteEnd": 293
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/t-h-huxley"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/frank-jackson"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/epiphenomenalism-dualism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

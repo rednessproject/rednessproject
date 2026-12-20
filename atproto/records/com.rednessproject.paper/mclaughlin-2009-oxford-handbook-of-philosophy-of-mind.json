@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Oxford Handbook of Philosophy of Mind",
+  "year": 2009,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/oxfordhb/9780199262618.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brian-p-mclaughlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ansgar Beckermann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sven Walter"
+    }
+  ],
+  "citedByCount": 155,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

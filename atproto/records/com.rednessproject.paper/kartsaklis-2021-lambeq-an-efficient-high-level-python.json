@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "lambeq: An Efficient High-Level Python Library for Quantum NLP",
+  "year": 2021,
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2110.04236",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dimitri Kartsaklis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ian Fan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richie Wai Kit Yeung"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Pearson"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robin-lorenz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexis Toumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 163,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

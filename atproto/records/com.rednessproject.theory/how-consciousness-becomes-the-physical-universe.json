@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "How Consciousness Becomes the Physical Universe",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Kafatos takes consciousness alone as fundamental, with matter and energy as its complementary expressions. Drawing on quantum theory, where observer, observed and observation are linked, he proposes that the physical world arises from such observation and that consciousness can direct causation, producing matter and energy through quantum-like interactions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/menas-kafatos"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/menas-kafatos"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chopra-2011-how-consciousness-becomes-the-physical-universe"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/how-consciousness-becomes-the-physical-universe"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

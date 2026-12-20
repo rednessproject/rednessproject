@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eden Elbaz",
+  "title": "PhD student, Mudrik Lab",
+  "institution": "Sagol School of Neuroscience, Tel Aviv University",
+  "bio": {
+    "text": "Studies individual differences in unconscious processing and its methodology."
+  },
+  "account": "did:plc:jijspcmz6xdzecz56xw2itbk",
+  "social": {
+    "bluesky": "edenelbaz.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0009-0005-9004-9493",
+    "openalex": "A5116484852",
+    "googleScholar": "UoyHyd0AAAAJ",
+    "googleScholarSource": "web search (high confidence): Sagol School of Neuroscience, Tel Aviv University; cognitive neuroscience, papers with L. Mudrik"
+  },
+  "external": {
+    "institution": "Tel Aviv University"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 13,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elbaz-2021-fast-computation-of-born-approximated-multistatic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coldham-2025-distinct-neural-representations-of-different-linguistic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/negro-2026-prediction-maps-as-a-gateway-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elbaz-2025-subliminal-threshold-estimation-procedure-step-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elbaz-2021-hierarchical-interpolation-algorithm-for-fast-born",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamy-2026-data-and-analyses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lamy-2026-assessing-target-contamination-in-online-objective",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/coldham-2026-comodification-of-brain-activity-functional-connectivity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

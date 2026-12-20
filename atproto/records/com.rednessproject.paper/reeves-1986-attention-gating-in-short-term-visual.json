@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Attention gating in short-term visual memory.",
+  "year": 1986,
+  "venue": "Psychological Review",
+  "doi": "10.1037/0033-295x.93.2.180",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adam Reeves"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 458,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

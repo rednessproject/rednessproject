@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Oeuvres ; 1. Le phénomène humain. Tome 1 / Pierre Teilhard de Chardin",
+  "year": 1955,
+  "venue": "Gallica (Bibliothèque nationale de France)",
+  "openalex": "W7205417723",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-teilhard-de-chardin"
+    }
+  ],
+  "citedByCount": 1,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

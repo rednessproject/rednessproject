@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Mathematical Structure of Integrated Information Theory",
+  "year": 2021,
+  "venue": "Frontiers in Applied Mathematics and Statistics",
+  "doi": "10.3389/fams.2020.602973",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sean Tull"
+    }
+  ],
+  "citedByCount": 71,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

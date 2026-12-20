@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predicting the unpredictable: critical analysis and practical implications of predictive anticipatory activity",
+  "year": 2014,
+  "venue": "Frontiers in Human Neuroscience",
+  "doi": "10.3389/fnhum.2014.00146",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julia-mossbridge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrizio Emmanuele Tressoldi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jessica M. Utts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John A. Ives"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/dean-radin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wayne B. Jonas"
+    }
+  ],
+  "citedByCount": 80,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

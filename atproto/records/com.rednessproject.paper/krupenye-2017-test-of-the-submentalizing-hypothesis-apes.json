@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A test of the submentalizing hypothesis: Apes' performance in a false belief task inanimate control",
+  "year": 2017,
+  "venue": "Communicative & Integrative Biology",
+  "doi": "10.1080/19420889.2017.1343771",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-krupenye"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fumihiro Kano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satoshi Hirata"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Josep Call"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Tomasello"
+    }
+  ],
+  "citedByCount": 113,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

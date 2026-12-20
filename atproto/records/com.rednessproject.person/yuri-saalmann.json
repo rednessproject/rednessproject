@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Yuri Saalmann",
+  "title": "Project Director; Department of Psychology",
+  "institution": "University of Wisconsin-Madison",
+  "bio": {
+    "text": "Systems neuroscientist working with non-human primates at UW-Madison and the Wisconsin National Primate Research Center. Director of the Primates & Mice collaboration (TWCF0590).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 137,
+          "byteEnd": 152
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8880-6698",
+    "wikidata": "Q38327685",
+    "openalex": "A5024140873",
+    "googleScholar": "H70LL4oAAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Wisconsin-Madison; neuroscience, pulvinar/thalamus, thalamic contributions to consciousness"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Wisconsin–Madison"
+  },
+  "metrics": {
+    "works": 75,
+    "citations": 5418,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibbons-2026-protocol-for-testing-global-neuronal-workspace"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saalmann-2012-pulvinar-regulates-information-transmission-between-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saalmann-2011-cognitive-and-perceptual-functions-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saalmann-2007-neural-mechanisms-of-visual-attention-how",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fiebelkorn-2013-rhythmic-sampling-within-and-between-objects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/redinbaugh-2020-thalamus-modulates-consciousness-via-layer-specific",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saalmann-2014-intralaminar-and-medial-thalamic-influence-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/szczepanski-2013-functional-and-structural-architecture-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/saalmann-2009-gain-control-in-the-visual-thalamus"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

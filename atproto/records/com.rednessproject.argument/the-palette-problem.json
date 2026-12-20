@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Palette Problem",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "David Chalmers, 2016",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "How a limited set of fundamental experiential qualities could combine into the richness of human experience."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2016-combination-problem-for-panpsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

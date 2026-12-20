@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Decision-making in sensorimotor control",
+  "year": 2018,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/s41583-018-0045-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jason P. Gallivan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/craig-chapman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel M. Wolpert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Randall Flanagan"
+    }
+  ],
+  "citedByCount": 780,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

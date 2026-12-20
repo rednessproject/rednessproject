@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fiona Macpherson",
+  "institution": "University of Glasgow",
+  "account": "did:plc:l6gaedblgbvtge4fxwckxoqb",
+  "social": {
+    "bluesky": "macpherson.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4950-3309",
+    "wikidata": "Q20528587",
+    "openalex": "A5031041863",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fiona_Macpherson"
+  },
+  "external": {
+    "description": "Professor of Philosophy",
+    "institution": "University of Glasgow"
+  },
+  "metrics": {
+    "works": 76,
+    "citations": 2708,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2011-cognitive-penetration-of-colour-experience-rethinking",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2008-disjunctivism-perception-action-knowledge",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/winlove-2018-neural-correlates-of-visual-imagery-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2013-hallucination-philosophy-and-psychology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2010-taxonomising-the-senses",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2006-ambiguous-figures-and-the-content-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2010-senses-classic-and-contemporary-philosophical-perspectives",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/macpherson-2011-xv-cross-modal-experiences"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

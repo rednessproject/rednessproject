@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Recurrent pattern completion drives the neocortical representation of sensory inference",
+  "year": 2025,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/s41593-025-02055-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hyeyoung Shin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mora Belén Ogando"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lamiae Abdeladim"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Uday K. Jagadisan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Séverine Durand"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Hardcastle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

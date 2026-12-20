@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Frequency-Dependent Electrical Stimulation of the Visual Cortex",
+  "year": 2008,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2008.10.027",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ryota-kanai"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leila Chaieb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea Antal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vincent Walsh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter Paulus"
+    }
+  ],
+  "citedByCount": 472,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

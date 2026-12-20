@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Gerjan Huis in 't Veld",
+  "identifiers": {
+    "orcid": "0000-0002-3237-1047",
+    "openalex": "A5092007499"
+  },
+  "external": {
+    "institution": "University of Amsterdam",
+    "website": "https://www.uva.nl/en/profile/h/u/g.j.huisintveld/g.j.huis-in--t-veld.html"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 40,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fiorilli-2024-neural-correlates-of-object-identity-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ruikes-2024-theta-phase-entrainment-of-single-cell",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bassler-2026-continuous-flash-suppression-responses-in-mouse",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lim-2025-transient-dreadd-manipulation-of-the-dorsal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-protocol-for-synthesizing-implanting-and-using",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wang-2026-behavioral-arousal-organizes-visual-cortical-population",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bassler-2026-selective-binocular-integration-in-mouse-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fiorilli-2023-neural-correlates-of-object-identity-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

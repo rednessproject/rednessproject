@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "W.V.O. Quine",
+  "identifiers": {
+    "openalex": "A5099866980"
+  },
+  "external": {
+    "institution": "Harvard University"
+  },
+  "metrics": {
+    "works": 148,
+    "citations": 6999,
+    "hIndex": 15,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-ontological-relativity-and-other-essays",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goodman-1947-steps-toward-a-constructive-nominalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-1987-quiddities",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-1968-ontological-relativity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-2-ontological-relativity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-1976-worlds-away",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-1962-paradox",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/quine-1978-facts-of-the-matter"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

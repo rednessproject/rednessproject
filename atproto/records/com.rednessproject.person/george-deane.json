@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Deane",
+  "identifiers": {
+    "orcid": "0000-0003-2418-8282",
+    "openalex": "A5039686781"
+  },
+  "external": {
+    "institution": "Université de Montréal"
+  },
+  "metrics": {
+    "works": 20,
+    "citations": 1697,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nave-2020-wilding-the-predictive-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deane-2020-losing-ourselves-active-inference-depersonalization-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nave-2022-expecting-some-action-predictive-processing-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deane-2020-dissolving-the-self-active-inference-psychedelics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/deane-2021-consciousness-in-active-inference-deep-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilkinson-2019-getting-warmer-predictive-processing-and-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Origins and Current Status of Behavioral Activation Treatments for Depression",
+  "year": 2011,
+  "venue": "Annual Review of Clinical Psychology",
+  "doi": "10.1146/annurev-clinpsy-032210-104535",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sona-dimidjian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Manuel Barrera"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher R. Martell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ricardo F. Muñoz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter M. Lewinsohn"
+    }
+  ],
+  "citedByCount": 904,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

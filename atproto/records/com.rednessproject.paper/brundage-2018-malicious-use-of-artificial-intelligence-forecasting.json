@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation",
+  "year": 2018,
+  "venue": "arXiv",
+  "doi": "10.17863/cam.22520",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Miles Brundage"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shahar Avin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jack Clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helen Toner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Eckersley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ben Garfinkel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 2180,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Jensen lab, Centre for Human Brain Health",
+  "kind": "lab",
+  "institution": "University of Birmingham",
+  "institutionRor": [
+    "03angcq70"
+  ],
+  "location": "Birmingham, UK",
+  "description": {
+    "text": "M-EEG data collection site. Ole Jensen is listed at the University of Oxford in the 2025 paper.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 28,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ole-jensen"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

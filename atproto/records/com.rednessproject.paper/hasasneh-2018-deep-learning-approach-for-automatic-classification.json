@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Deep Learning Approach for Automatic Classification of Ocular and Cardiac Artifacts in MEG Data",
+  "year": 2018,
+  "venue": "Journal of Engineering",
+  "doi": "10.1155/2018/1350692",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ahmad Hasasneh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nikolas Kampel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/praveen-sripad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nadim Jon Shah"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jürgen Dammers"
+    }
+  ],
+  "citedByCount": 46,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

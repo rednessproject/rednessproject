@@ -1,0 +1,69 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jorge Morales",
+  "title": "Professor (tenured at Duke from summer 2026; previously Northeastern University)",
+  "institution": "Duke University",
+  "website": "https://subjectivitylab.org",
+  "bio": {
+    "text": "Philosopher and cognitive scientist studying mental imagery and subjectivity in the Subjectivity Lab. Co-leads ETHOS Experiment 2A.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 84,
+          "byteEnd": 100
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/subjectivity-lab"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 111,
+          "byteEnd": 116
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:r5l7sy3fwbv47sbashyi4pns",
+  "social": {
+    "bluesky": "jorge-morales.subjectivitylab.org",
+    "evidence": {
+      "note": "https://subjectivitylab.org/team",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-5825-4909",
+    "openalex": "A5083223041"
+  },
+  "external": {
+    "institution": "Northeastern University",
+    "website": "https://subjectivitylab.org"
+  },
+  "metrics": {
+    "works": 43,
+    "citations": 1041,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morales-2018-domain-general-and-domain-specific-patterns",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2019-minority-reports-consciousness-and-the-prefrontal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morales-2020-sustained-representation-of-perspectival-shape",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/concerned-2025-what-makes-a-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2024-aphantasia-as-imagery-blindsight",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dobbs-2023-democrats-are-better-than-republicans-at",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/plunkett-2025-self-interpretability-llms-can-describe-complex",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/morales-2021-introspection-is-signal-detection"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

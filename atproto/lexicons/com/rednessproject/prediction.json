@@ -1,0 +1,58 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.prediction",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "What several theories predict about one scenario: whether the system in it would be conscious. Record key is the argument slug.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["argument", "scenario", "verdicts", "createdAt"],
+        "properties": {
+          "argument": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "The com.rednessproject.argument that poses the scenario."
+          },
+          "scenario": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "verdicts": {
+            "type": "array",
+            "minLength": 1,
+            "items": {
+              "type": "ref",
+              "ref": "#verdict"
+            }
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "required": ["theory", "label", "verdict"],
+      "properties": {
+        "theory": {
+          "type": "string",
+          "format": "at-uri",
+          "description": "A com.rednessproject.theory record."
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Short column label for the theory, e.g. IIT."
+        },
+        "verdict": {
+          "type": "string",
+          "knownValues": ["conscious", "not-conscious", "conditional"]
+        }
+      }
+    }
+  }
+}

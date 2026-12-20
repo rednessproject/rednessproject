@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human observers have optimal introspective access to perceptual processes even for visually masked stimuli",
+  "year": 2015,
+  "venue": "eLife",
+  "doi": "10.7554/elife.09651",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/megan-peters"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "citedByCount": 223,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

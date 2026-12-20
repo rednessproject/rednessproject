@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reasons for Variability in the Reported Rate of Occurrence of Unilateral Spatial Neglect After Stroke",
+  "year": 1999,
+  "venue": "Stroke",
+  "doi": "10.1161/01.str.30.6.1196",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Audrey Bowen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kate McKenna"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/raymond-tallis"
+    }
+  ],
+  "citedByCount": 475,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

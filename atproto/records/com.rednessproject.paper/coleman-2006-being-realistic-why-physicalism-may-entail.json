@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Being realistic - why physicalism may entail panexperientialism",
+  "year": 2006,
+  "venue": "Journal of Consciousness Studies",
+  "openalex": "W3126932570",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sam-coleman"
+    }
+  ],
+  "citedByCount": 59,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

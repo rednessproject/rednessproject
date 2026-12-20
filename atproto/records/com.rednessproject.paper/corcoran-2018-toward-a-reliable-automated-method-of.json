@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward a reliable, automated method of individual alpha frequency (IAF) quantification",
+  "year": 2018,
+  "venue": "Psychophysiology",
+  "doi": "10.1111/psyp.13064",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Phillip M. Alday"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matthias Schlesewsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ina Bornkessel‐Schlesewsky"
+    }
+  ],
+  "citedByCount": 236,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

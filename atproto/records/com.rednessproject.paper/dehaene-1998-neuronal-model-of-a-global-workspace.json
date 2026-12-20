@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A neuronal model of a global workspace in effortful cognitive tasks",
+  "year": 1998,
+  "doi": "10.1073/pnas.95.24.14529",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

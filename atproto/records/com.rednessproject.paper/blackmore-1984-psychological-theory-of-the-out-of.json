@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A psychological theory of the out-of-body experience.",
+  "year": 1984,
+  "venue": "Journal of Parapsychology",
+  "openalex": "W2469443646",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-blackmore"
+    }
+  ],
+  "citedByCount": 124,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

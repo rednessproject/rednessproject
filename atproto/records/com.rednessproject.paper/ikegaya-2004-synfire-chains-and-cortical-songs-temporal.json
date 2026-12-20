@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synfire Chains and Cortical Songs: Temporal Modules of Cortical Activity",
+  "year": 2004,
+  "venue": "Science",
+  "doi": "10.1126/science.1093173",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuji Ikegaya"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gloster B. Aaron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rosa Cossart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dmitriy Aronov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ilan Lampl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Ferster"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 943,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

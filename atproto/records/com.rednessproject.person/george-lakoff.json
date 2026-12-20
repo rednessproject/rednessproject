@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "George Lakoff",
+  "account": "did:plc:o6lffvaodidzhle6k7pcm67m",
+  "social": {
+    "bluesky": "george-lakoff.com",
+    "evidence": {
+      "note": "https://bsky.app/profile/george-lakoff.com (domain-verified handle; bio: Professor Emeritus UC Berkeley)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8972-2856",
+    "openalex": "A5000829187"
+  },
+  "external": {
+    "institution": "University of California, Berkeley"
+  },
+  "metrics": {
+    "works": 379,
+    "citations": 84703,
+    "hIndex": 76,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-1987-women-fire-and-dangerous-things",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-2003-metaphors-we-live-by",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-1993-contemporary-theory-of-metaphor",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-1989-more-than-cool-reason-a-field",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gallese-2005-brains-concepts-the-role-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-2004-dont-think-of-an-elephant-know",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-1990-invariance-hypothesis-is-abstract-reason-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lakoff-1980-metaphorical-structure-of-the-human-conceptual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

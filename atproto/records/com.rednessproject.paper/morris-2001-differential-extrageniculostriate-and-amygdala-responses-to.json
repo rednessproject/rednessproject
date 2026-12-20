@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Differential extrageniculostriate and amygdala responses to presentation of emotional faces in a cortically blind field",
+  "year": 2001,
+  "venue": "Brain",
+  "doi": "10.1093/brain/124.6.1241",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John S. Morris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B DeGelder"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-weiskrantz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R J Dolan"
+    }
+  ],
+  "citedByCount": 700,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Universal Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Kak argues that consciousness cannot be a property of the brain and is therefore nonmaterial and primary, illuminating the physical universe while going beyond it. He holds that quantum principles underlie mind-brain processes, with consciousness shaping perception, memory and free will, and that patterns in the outer cosmos mirror the structures of the inner, mental one.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 3
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/subhash-kak"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-2023-no-go-theorems-on-machine-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-1995-quantum-neural-computing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kak-1996-three-languages-of-the-brain"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kak-s-universal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

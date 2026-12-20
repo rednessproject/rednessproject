@@ -1,0 +1,175 @@
+{
+  "$type": "com.rednessproject.project",
+  "name": "Consciousness in AI report",
+  "fullName": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+  "url": "https://arxiv.org/abs/2308.08708",
+  "description": {
+    "text": "A 2023 report by 19 philosophers, neuroscientists and AI researchers, led by Patrick Butlin and Robert Long, on whether current or near-term AI systems could be conscious. It adopts computational functionalism as a working hypothesis and derives 'indicator properties' of consciousness from scientific theories including recurrent processing theory, global workspace theory, higher-order theories, predictive processing and attention schema theory. The authors assess several recent AI systems against these indicators. They conclude that no current AI system appears to be conscious, but that there are no obvious technical barriers to building systems that satisfy the indicators. A follow-up paper presenting the method, with Tim Bayne and David Chalmers added as authors, appeared in Trends in Cognitive Sciences.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 77,
+          "byteEnd": 91
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-butlin"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 96,
+          "byteEnd": 107
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-long"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 321,
+          "byteEnd": 348
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 424,
+          "byteEnd": 447
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/graziano-s-attention-schema-theory"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 729,
+          "byteEnd": 738
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 743,
+          "byteEnd": 757
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "start": "2023",
+  "end": "2023",
+  "status": "completed",
+  "theories": [
+    "at://did:web:rednessproject.com/com.rednessproject.theory/recurrent-processing-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/global-neuronal-workspace-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/baars-s-global-workspace-dynamics-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/higher-order-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/predictive-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/graziano-s-attention-schema-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.theory/computational-theories"
+  ],
+  "timeline": [
+    {
+      "date": "2023-08-17",
+      "description": {
+        "text": "Version 1 posted on arXiv (2308.08708), submitted by Robert Long.",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 53,
+              "byteEnd": 64
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/robert-long"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://arxiv.org/abs/2308.08708"
+    },
+    {
+      "date": "2023-08-22",
+      "description": {
+        "text": "Version 3 (current) posted on arXiv."
+      },
+      "source": "https://arxiv.org/abs/2308.08708"
+    },
+    {
+      "date": "2025-10-15",
+      "description": {
+        "text": "Follow-up paper 'Identifying indicators of consciousness in AI systems' (adding Tim Bayne and David Chalmers as authors) accepted by Trends in Cognitive Sciences; printed in vol. 30, issue 6 (June 2026).",
+        "facets": [
+          {
+            "index": {
+              "byteStart": 17,
+              "byteEnd": 70
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 80,
+              "byteEnd": 89
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+              }
+            ]
+          },
+          {
+            "index": {
+              "byteStart": 94,
+              "byteEnd": 108
+            },
+            "features": [
+              {
+                "$type": "com.rednessproject.richtext.facet#entity",
+                "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "https://researchonline.lse.ac.uk/id/eprint/130322"
+    }
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

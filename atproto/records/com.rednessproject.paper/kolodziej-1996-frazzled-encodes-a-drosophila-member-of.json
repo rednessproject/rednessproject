@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "frazzled Encodes a Drosophila Member of the DCC Immunoglobulin Subfamily and Is Required for CNS and Motor Axon Guidance",
+  "year": 1996,
+  "venue": "Cell",
+  "doi": "10.1016/s0092-8674(00)81338-0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter A. Kolodziej"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leslie C. Timpe"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kevin-j-mitchell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sharon R. Fried"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Corey S. Goodman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lily Yeh Jan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 564,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

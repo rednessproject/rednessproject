@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Ruben Laukkonen",
+  "account": "did:plc:ckvliuxgwa5i4ujn4itsr2tr",
+  "social": {
+    "bluesky": "rubenlaukkonen.bsky.social",
+    "x": "RubenLaukkonen",
+    "evidence": {
+      "note": "https://rubenlaukkonen.com (X link); Bluesky bio links rubenlaukkonen.com",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8848-9231",
+    "openalex": "A5066145746"
+  },
+  "external": {
+    "institution": "University of Oxford"
+  },
+  "metrics": {
+    "works": 270,
+    "citations": 1568,
+    "hIndex": 19,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2021-from-many-to-n-one-meditation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2019-dark-side-of-eureka-artificially-induced",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tulver-2023-restructuring-insight-an-integrative-review-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2023-cessations-of-consciousness-in-meditation-advancing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcgovern-2024-integrated-theory-of-false-insights-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/robson-2021-promoting-open-science-a-holistic-approach",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laukkonen-2023-insight-and-the-selection-of-ideas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chowdhury-2023-investigation-of-advanced-mindfulness-meditation-cessation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

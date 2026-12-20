@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Joshua Shepherd",
+  "institution": "Carleton University / University of Barcelona",
+  "account": "did:plc:o3uqohhd3j22xtdpiujgbvnm",
+  "social": {
+    "bluesky": "philosophyshepherd.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2008-649X",
+    "wikidata": "Q90465963",
+    "openalex": "A5013384495"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0003-2008-649X)",
+    "institution": "Institució Catalana de Recerca i Estudis Avançats"
+  },
+  "metrics": {
+    "works": 118,
+    "citations": 2739,
+    "hIndex": 28,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2024-tests-for-consciousness-in-humans-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shepherd-2018-consciousness-and-moral-status",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shepherd-2021-shape-of-agency-control-action-skill",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shepherd-2012-free-will-and-consciousness-experimental-studies",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/brod-2023-agency-in-educational-technology-interdisciplinary-perspectives",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sawai-2021-mapping-the-ethical-issues-of-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shepherd-2013-contours-of-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shepherd-2017-skilled-action-and-the-double-life"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

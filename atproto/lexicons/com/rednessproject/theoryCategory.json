@@ -1,0 +1,29 @@
+{
+  "lexicon": 1,
+  "id": "com.rednessproject.theoryCategory",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A category or subcategory of the Landscape of Consciousness taxonomy. Record key is the category's slug; a subcategory's key is <category slug>.<subcategory slug>.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["name", "position", "createdAt"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 200 },
+          "position": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Order among its siblings. Top-level categories run from physicalist to nonphysicalist."
+          },
+          "parent": {
+            "type": "string",
+            "format": "at-uri",
+            "description": "The parent com.rednessproject.theoryCategory, for subcategories."
+          },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    }
+  }
+}

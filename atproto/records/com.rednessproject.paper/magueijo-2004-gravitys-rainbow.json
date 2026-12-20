@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gravity's rainbow",
+  "year": 2004,
+  "venue": "Classical and Quantum Gravity",
+  "doi": "10.1088/0264-9381/21/7/001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "João Magueijo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lee-smolin"
+    }
+  ],
+  "citedByCount": 692,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Tobacco Use among Massachusetts Youth: Is Tobacco Control Working?",
+  "year": 2000,
+  "venue": "Preventive Medicine",
+  "doi": "10.1006/pmed.2000.0727",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen Soldz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter W. Kreiner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-w-clark"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milly Krakow"
+    }
+  ],
+  "citedByCount": 33,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Statistical parametric maps in functional imaging: A general linear approach",
+  "year": 1994,
+  "venue": "Human Brain Mapping",
+  "doi": "10.1002/hbm.460020402",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew P. Holmes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith J. Worsley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-B. Poline"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chris-frith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard S. J. Frackowiak"
+    }
+  ],
+  "citedByCount": 10315,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

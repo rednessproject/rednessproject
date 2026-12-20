@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Troubles with Functionalism",
+  "year": 1978,
+  "venue": "Minnesota Studies in the Philosophy of Science",
+  "url": "https://philpapers.org/rec/BLOTWF",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

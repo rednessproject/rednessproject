@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Sense of Control and the Sense of Agency",
+  "year": 2007,
+  "venue": "Psyche",
+  "openalex": "W2161620994",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elisabeth-pacherie"
+    }
+  ],
+  "citedByCount": 313,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

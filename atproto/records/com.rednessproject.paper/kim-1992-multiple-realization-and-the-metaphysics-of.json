@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiple Realization and the Metaphysics of Reduction",
+  "year": 1992,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2107741",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaegwon-kim"
+    }
+  ],
+  "citedByCount": 680,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

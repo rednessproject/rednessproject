@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Contentless Consciousness Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "Drawing on Buddhist thought, Shiah holds that true consciousness is an eternal, non-dual state without independent mental contents. What we usually call consciousness, the flow of perceptions, desires and ego-driven thoughts, is a temporary illusion that wrongly takes self and world to be permanent and separate. Compassion, meditation and detachment can undo it, revealing a consciousness that the brain does not produce.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/yung-jong-shiah"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yung-jong-shiah"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shiah-2024-nature-of-consciousness-contentless-consciousness-theory"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shiah-s-contentless-consciousness-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

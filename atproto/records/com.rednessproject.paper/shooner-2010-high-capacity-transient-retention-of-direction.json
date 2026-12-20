@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "High-capacity, transient retention of direction-of-motion information for multiple moving objects",
+  "year": 2010,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/10.6.8",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Shooner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/srimant-p-tripathy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Harold E. Bedell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Haluk Öğmen"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

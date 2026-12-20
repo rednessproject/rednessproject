@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Halligan",
+  "identifiers": {
+    "orcid": "0000-0003-2784-6690",
+    "wikidata": "Q22005156",
+    "openalex": "A5016823100",
+    "googleScholar": "5h7tlzoAAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "British cognitive neuroscientist",
+    "institution": "Cardiff University"
+  },
+  "metrics": {
+    "works": 310,
+    "citations": 22607,
+    "hIndex": 75,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wade-2017-biopsychosocial-model-of-illness-a-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilson-1987-development-of-a-behavioral-test-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wade-2004-do-biomedical-models-of-illness-make",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fink-1996-where-in-the-brain-does-visual",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/halligan-2003-spatial-cognition-evidence-from-visual-neglect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/halligan-1991-left-neglect-for-near-but-not",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fink-1999-neural-consequences-of-conflict-between-intention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marshall-1988-blindsight-and-insight-in-visuo-spatial"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

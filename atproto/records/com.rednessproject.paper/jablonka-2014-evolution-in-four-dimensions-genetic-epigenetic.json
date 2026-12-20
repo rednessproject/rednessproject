@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Evolution in Four Dimensions: Genetic, Epigenetic, Behavioral, and Symbolic Variation in the History of Life",
+  "year": 2014,
+  "venue": "The MIT Press eBooks",
+  "doi": "10.7551/mitpress/9689.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eva-jablonka"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marion J. Lamb"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Zeligowski"
+    }
+  ],
+  "citedByCount": 669,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

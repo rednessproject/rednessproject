@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Systematic evaluation of fMRI data-processing pipelines for consistent functional connectomics",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "doi": "10.1038/s41467-024-48781-5",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrea I. Luppi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Helena Marie Gellersen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zhen-Qi Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alexander R. D. Peattie"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anne E. Manktelow"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adapa Ram"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 117,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

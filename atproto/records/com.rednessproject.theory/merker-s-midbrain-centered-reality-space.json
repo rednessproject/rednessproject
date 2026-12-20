@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Midbrain-Centered Reality Space",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Björn Merker argues that basic consciousness can arise without the cerebral cortex, mainly through an ancient upper-brainstem system. That system matches a mobile body's needs to available opportunities by combining perception, motivation and action within a self-centred model of the world. The cortex adds content but does not produce consciousness itself, a view he supports with evidence from decorticated mammals and children born without cortex.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bjorn-merker"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bjorn-merker"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/merker-s-midbrain-centered-reality-space"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

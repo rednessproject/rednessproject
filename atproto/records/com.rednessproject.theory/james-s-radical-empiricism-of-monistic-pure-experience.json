@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Radical Empiricism of Monistic Pure Experience",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "William James's radical empiricism is a pluralistic neutral monism. Consciousness and physical reality are not two substances but two functional organisations of a more basic field of 'pure experience'. That pure experience is itself neither mental nor physical.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/james-s-radical-empiricism-of-monistic-pure-experience"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

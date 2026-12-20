@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthias Michel",
+  "institution": "Massachusetts Institute of Technology",
+  "account": "did:plc:gytwmibpimqhphrcxoheqo64",
+  "social": {
+    "bluesky": "matthiasmichel.bsky.social",
+    "x": "MatthiasMichel_",
+    "evidence": {
+      "note": "https://www.matthiasmichel.org",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5780-5702",
+    "openalex": "A5052506483",
+    "googleScholar": "h6bf4Z8AAAAJ",
+    "googleScholarSource": "web search (high confidence): Assistant Professor, Linguistics and Philosophy, MIT; philosophy of science, cognitive science, consciousness"
+  },
+  "external": {
+    "institution": "Massachusetts Institute of Technology"
+  },
+  "metrics": {
+    "works": 52,
+    "citations": 3295,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dumouchel-2022-putting-the-mental-back-in-mental",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2019-opportunities-and-challenges-for-a-maturing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michel-2019-minority-reports-consciousness-and-the-prefrontal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/concerned-2023-integrated-information-theory-of-consciousness-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lau-2022-mnemonic-basis-of-subjective-experience",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2020-little-history-goes-a-long-way"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

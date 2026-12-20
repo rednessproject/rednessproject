@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The structure of (self-) consciousness",
+  "year": 1986,
+  "venue": "Topoi",
+  "doi": "10.1007/bf00139228",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-woodruff-smith"
+    }
+  ],
+  "citedByCount": 165,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

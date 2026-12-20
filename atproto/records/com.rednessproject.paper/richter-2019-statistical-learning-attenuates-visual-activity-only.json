@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Statistical learning attenuates visual activity only for attended stimuli",
+  "year": 2019,
+  "venue": "eLife",
+  "doi": "10.7554/elife.47869",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-richter"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/floris-de-lange"
+    }
+  ],
+  "citedByCount": 109,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

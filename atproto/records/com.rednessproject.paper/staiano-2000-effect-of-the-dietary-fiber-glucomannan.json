@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Effect of the dietary fiber glucomannan on chronic constipation in neurologically impaired children",
+  "year": 2000,
+  "venue": "The Journal of Pediatrics",
+  "doi": "10.1016/s0022-3476(00)90047-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annamaria Staiano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Domenico Simeone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ennio Del Giudice"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erasmo Miele"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Caterina Toraldo"
+    }
+  ],
+  "citedByCount": 133,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiple-Realizability, Explanation and the Disjunctive Move",
+  "year": 2002,
+  "venue": "Philosophical Studies",
+  "doi": "10.1023/a:1015799029176",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-jaworski"
+    }
+  ],
+  "citedByCount": 15,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

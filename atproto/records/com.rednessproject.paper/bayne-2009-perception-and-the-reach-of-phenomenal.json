@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "PERCEPTION AND THE REACH OF PHENOMENAL CONTENT",
+  "year": 2009,
+  "venue": "The Philosophical Quarterly",
+  "doi": "10.1111/j.1467-9213.2009.631.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    }
+  ],
+  "citedByCount": 403,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

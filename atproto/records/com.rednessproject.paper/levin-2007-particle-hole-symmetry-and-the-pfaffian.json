@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Particle-Hole Symmetry and the Pfaffian State",
+  "year": 2007,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.99.236806",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bertrand I. Halperin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernd Rosenow"
+    }
+  ],
+  "citedByCount": 511,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

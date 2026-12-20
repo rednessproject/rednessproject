@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sarah Kusch",
+  "institution": "Donders Institute",
+  "identifiers": {
+    "orcid": "0000-0002-7148-4212",
+    "openalex": "A5023967418"
+  },
+  "external": {
+    "institution": "Ghent University"
+  },
+  "metrics": {
+    "works": 9,
+    "citations": 152,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kusch-2019-environmental-impact-judgments-of-meat-vegetarian",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2023-successor-like-representation-guides-the-prediction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/racine-2021-making-autonomy-an-instrument-a-pragmatist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kusch-2025-value-through-cognitive-effort-working-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kusch-2026-performance-and-choice-measures-in-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kusch-2026-students-are-willing-to-invest-personal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/krebs-2025-investing-cognitive-effort-to-avoid-negative",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ekman-2022-author-response-successor-like-representation-guides"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

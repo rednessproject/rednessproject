@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Caterpillars, consciousness and the origins of mind",
+  "year": 2016,
+  "doi": "10.51291/2377-7478.1124",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-reber"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

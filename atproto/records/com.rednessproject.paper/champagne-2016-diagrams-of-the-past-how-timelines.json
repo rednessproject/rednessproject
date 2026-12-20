@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Diagrams of the past: How timelines can aid the growth of historical knowledge",
+  "year": 2016,
+  "venue": "Cognitive Semiotics",
+  "doi": "10.1515/cogsem-2016-0002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/marc-champagne"
+    }
+  ],
+  "citedByCount": 25,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dual-Aspect Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/neutral-monism",
+  "summary": {
+    "text": "Harald Atmanspacher treats mind and matter as inseparable aspects of a deeper, psychophysically neutral reality. He distinguishes how we know the separate domains from the actual existence of this neutral domain. Mental and physical states arise when the symmetry of the underlying holistic domain breaks, and he uses quantum holism and Bohm's implicate and explicate order to account for mind-matter correlations.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/atmanspacher-2020-quantum-approaches-to-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rickles-2022-dual-aspect-monism-and-the-deep"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/atmanspacher-s-dual-aspect-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

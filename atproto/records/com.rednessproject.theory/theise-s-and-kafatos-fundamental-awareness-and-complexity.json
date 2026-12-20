@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Fundamental Awareness and Complexity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "This framework places awareness, not matter, at the base of reality, so it is a foundational feature of everything rather than something that emerges in complex systems such as brains. It draws on quantum physics and systems biology to describe a non-dual, interconnected reality in which observer and observed cannot be separated, and treats living systems as self-organizing processes taking part in a universal field of awareness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/neil-theise"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/menas-kafatos"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nadeau-2000-conscious-universe-parts-and-wholes-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kafatos-2013-complementarity-in-biological-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kafatos-2013-sentience-everywhere-complexity-theory-panpsychism-and"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/theise-s-and-kafatos-fundamental-awareness-and-complexity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

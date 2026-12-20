@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Psychic Monism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Heymans held that every real process is psychical and that physical things, brains included, are how those processes appear when perceived by other minds. He defended this as an empirical hypothesis, weighed against materialism, dualism and other rivals, that explains mental causation without two interacting substances. The psychical series is extended inward to unconscious processes and outward to nature, ending in a single World Consciousness that contains nested minds.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gerard-heymans"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerard-heymans"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/heymans-s-psychic-monism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

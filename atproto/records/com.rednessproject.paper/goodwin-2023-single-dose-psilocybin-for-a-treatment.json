@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Single-dose psilocybin for a treatment-resistant episode of major depression: Impact on patient-reported depression severity, anxiety, function, and quality of life",
+  "year": 2023,
+  "venue": "Journal of Affective Disorders",
+  "doi": "10.1016/j.jad.2023.01.108",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guy M. Goodwin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/scott-aaronson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Óscar Álvarez Bobo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Merve Atli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James C. Bennett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Megan Croal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 214,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

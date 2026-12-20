@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jacqueline Harding",
+  "identifiers": {
+    "orcid": "0000-0002-2239-7817",
+    "openalex": "A5060073175"
+  },
+  "external": {
+    "institution": "Stanford University"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 663,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/long-2024-taking-ai-welfare-seriously",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2023-ai-language-models-cannot-replace-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2023-operationalising-representation-in-natural-language-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2025-what-is-ai-safety-what-do",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2024-what-is-it-for-a-machine",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2021-proxy-selection-in-transitive-proxy-voting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/geiger-2026-how-causal-abstraction-underpins-computational-explanation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/harding-2018-everettian-quantum-mechanics-and-the-metaphysics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

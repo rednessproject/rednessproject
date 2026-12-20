@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Direct perception in the intersubjective context",
+  "year": 2008,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2008.03.003",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaun-gallagher"
+    }
+  ],
+  "citedByCount": 816,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "From ERPs to MVPA Using the Amsterdam Decoding and Modeling Toolbox (ADAM)",
+  "year": 2018,
+  "venue": "Frontiers in Neuroscience",
+  "doi": "10.3389/fnins.2018.00368",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johannes J. Fahrenfort"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joram van Driel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-van-gaal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian N. L. Olivers"
+    }
+  ],
+  "citedByCount": 189,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

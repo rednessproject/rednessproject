@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Earlier philosophical writings : the Cartesian principles and thoughts on metaphysics",
+  "year": 1963,
+  "venue": "Bobbs-Merrill eBooks",
+  "openalex": "W632896849",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/baruch-spinoza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Frank Hayes"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Bidney"
+    }
+  ],
+  "citedByCount": 9,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

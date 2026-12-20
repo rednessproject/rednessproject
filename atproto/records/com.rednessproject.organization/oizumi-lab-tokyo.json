@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Oizumi Lab",
+  "kind": "lab",
+  "institution": "The University of Tokyo",
+  "institutionRor": [
+    "057zh3y96"
+  ],
+  "location": "Tokyo, Japan",
+  "url": "https://oizumi-lab-website.vercel.app/",
+  "description": {
+    "text": "Masafumi Oizumi's lab, which uses mathematics to relate neural activity to subjective experience: comparing qualia structures across individuals, inter-brain information translation, and the thermodynamics and control of brain states.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/masafumi-oizumi"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

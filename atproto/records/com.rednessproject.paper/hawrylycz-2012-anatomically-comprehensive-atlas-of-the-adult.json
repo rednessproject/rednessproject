@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+  "year": 2012,
+  "venue": "Nature",
+  "doi": "10.1038/nature11405",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Hawrylycz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ed S. Lein"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Angela L. Guillozet-Bongaarts"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elaine Shen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lydia Ng"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy A. Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3265,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

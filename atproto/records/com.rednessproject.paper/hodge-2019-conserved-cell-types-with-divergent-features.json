@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conserved cell types with divergent features in human versus mouse cortex",
+  "year": 2019,
+  "venue": "Nature",
+  "doi": "10.1038/s41586-019-1506-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rebecca D. Hodge"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trygve E. Bakken"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jeremy A. Miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kimberly A. Smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eliza R. Barkan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucas T. Graybuck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1847,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

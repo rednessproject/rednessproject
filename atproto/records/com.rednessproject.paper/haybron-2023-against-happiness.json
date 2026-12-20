@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Against Happiness",
+  "year": 2023,
+  "venue": "Columbia University Press eBooks",
+  "doi": "10.7312/flan20948",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel M. Haybron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Batja Mesquita"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michele Moody‐Adams"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Songyao Ren"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Xiao Dong Sun"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yolonda Y. Wilson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 5,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

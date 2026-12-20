@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cueing Attention after the Stimulus Is Gone Can Retrospectively Trigger Conscious Perception",
+  "year": 2013,
+  "venue": "Current Biology",
+  "doi": "10.1016/j.cub.2012.11.047",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Valentin Wyart"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariana Babo-Rebelo"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-cohen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-naccache"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Catherine Tallon‐Baudry"
+    }
+  ],
+  "citedByCount": 216,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Planta Sapiens: Unmasking Plant Intelligence by Paco Calvo and Natalie Lawrence",
+  "year": 2024,
+  "venue": "Journal of Consciousness Studies",
+  "doi": "10.53765/20512201.31.1.227",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/uziel-awret"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

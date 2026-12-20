@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Amit Goswami",
+  "identifiers": {
+    "openalex": "A5105369071"
+  },
+  "external": {
+    "institution": "University of Oregon"
+  },
+  "metrics": {
+    "works": 52,
+    "citations": 439,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1996-creativity-and-the-quantum-a-unified",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1964-treatment-of-neutron-proton-correlations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1990-consciousness-in-quantum-physics-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1989-idealistic-interpretation-of-quantum-mechanics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1997-consciousness-and-biological-order-toward-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1988-creativity-and-the-quantum-theory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-2001-physics-within-nondual-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goswami-1991-quantum-mechanics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

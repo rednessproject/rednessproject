@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The OBO Foundry: coordinated evolution of ontologies to support biomedical data integration",
+  "year": 2007,
+  "venue": "Nature Biotechnology",
+  "doi": "10.1038/nbt1346",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/barry-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Ashburner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cornelius Rosse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan Bard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William Bug"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Werner M Ceusters"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 3083,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

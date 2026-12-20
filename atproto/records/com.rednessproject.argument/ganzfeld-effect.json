@@ -1,0 +1,40 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Ganzfeld Effect",
+  "kind": "experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Wolfgang Metzger, 1930",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-metzger"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Experiences arising under homogeneous sensory stimulation."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "tests",
+      "claim": "Uniform, featureless input produces hallucinated percepts, so the brain generates content when the world supplies little."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/wolfgang-metzger"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/metzger-1930-optische-untersuchungen-am-ganzfeld"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

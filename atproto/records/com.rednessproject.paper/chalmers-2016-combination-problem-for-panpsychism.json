@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Combination Problem for Panpsychism",
+  "year": 2016,
+  "venue": "Panpsychism: Contemporary Perspectives (ed. Godehard Brüntrup and Ludwig Jaskolla), Oxford University Press",
+  "doi": "10.1093/acprof:oso/9780199359943.003.0008",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

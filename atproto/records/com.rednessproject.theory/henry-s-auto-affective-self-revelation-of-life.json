@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Auto-Affective Self-Revelation of Life",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Henry argues that consciousness in its most basic form is not intentional awareness of objects or of a world. It is life feeling itself, an immediate self-affection with no distance or otherness inside it, an invisible and affective self-revelation that stays wholly within itself.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michel-henry"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/henry-s-auto-affective-self-revelation-of-life"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Cartography and Structured Spectrum",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/phenomenology",
+  "summary": {
+    "text": "Shanon presents consciousness as a differentiated but coherent system that runs from basic sentience through ordinary awareness and reflective thinking about the mind to non-ordinary and self-transcending states. The theory maps the kinds, parameters, regions and transformations of experience. Its main claim is that ordinary consciousness cannot be properly described without comparing it to dreams, hallucinations, psychedelic visions and mystical states.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 6
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benny-shanon"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/shanons-cartography-and-structured-spectrum"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

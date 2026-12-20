@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Revisable, Disposable Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.eliminative-illusionism",
+  "summary": {
+    "text": "Paul Feyerabend's early work allowed that experience is real while doubting that everyday concepts like pain, sensation or thought reveal what it ultimately is. He questioned whether introspective certainty proves irreducibly mental properties and helped found eliminative materialism by suggesting neuroscience might replace folk psychology, though his later pluralism declined to give scientific language sole authority.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paul-feyerabend"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paul-feyerabend"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/feyerabends-revisable-disposable-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

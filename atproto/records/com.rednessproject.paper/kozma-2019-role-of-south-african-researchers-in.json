@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The role of South African researchers in intercontinental collaboration",
+  "year": 2019,
+  "venue": "Scientometrics",
+  "doi": "10.1007/s11192-019-03230-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/csaba-kozma"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clara Calero‐Medina"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

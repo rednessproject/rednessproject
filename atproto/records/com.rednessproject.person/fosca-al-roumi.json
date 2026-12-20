@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fosca Al Roumi",
+  "institution": "UNICOG, NeuroSpin, CEA Saclay",
+  "identifiers": {
+    "orcid": "0000-0001-9590-080X",
+    "openalex": "A5062652324",
+    "googleScholar": "N0ULxGUAAAAJ",
+    "googleScholarSource": "web search (high confidence): UNICOG, NeuroSpin, CEA Saclay; cognitive neuroscience (sequence compression)"
+  },
+  "external": {
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 30,
+    "citations": 587,
+    "hIndex": 10,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2022-symbols-and-mental-programs-a-hypothesis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dotan-2019-track-it-to-crack-it-dissecting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roumi-2021-mental-compression-of-spatial-sequences-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roumi-2023-brain-imaging-evidence-for-compression-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alles-2015-lagrangian-theory-of-structure-formation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/meyer-2026-geometric-shape-regularity-effect-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roumi-2017-lagrangian-theory-of-structure-formation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benjamin-2024-long-horizon-associative-learning-explains-human"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

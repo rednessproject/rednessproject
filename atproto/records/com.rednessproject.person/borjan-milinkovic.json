@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Borjan Milinkovic",
+  "account": "did:plc:4ci62ccgdbnhvevkawdgmj2s",
+  "social": {
+    "bluesky": "neuromorphicboki.bsky.social",
+    "evidence": {
+      "note": "https://bsky.app/profile/neuromorphicboki.bsky.social (bio: Postdoc @ Destexhe Lab, CNRS, Paris-Saclay)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6621-3824",
+    "openalex": "A5114354065",
+    "googleScholar": "AwaZbzsAAAAJ",
+    "googleScholarSource": "web search (high confidence): NeuroPSI, CNRS; interests include consciousness and IIT; only exact-name profile"
+  },
+  "external": {
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 7,
+    "citations": 80,
+    "hIndex": 4,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2025-on-biological-and-artificial-consciousness-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2026-emergent-multiscale-organisation-of-neural-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2025-capturing-the-emergent-dynamical-structure-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/barrett-2026-integrated-information-theory-the-good-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/johnson-2026-from-synergy-to-redundancy-an-information",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2026-somnodynamics-68-region-desikan-killiany-atlas",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/milinkovic-2024-towards-measuring-and-capturing-emergent-dynamical"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

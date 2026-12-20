@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Davide Benedetti",
+  "identifiers": {
+    "orcid": "0000-0003-3881-5742",
+    "openalex": "A5009350438",
+    "googleScholar": "MbdcTF4AAAAJ",
+    "googleScholarSource": "web search (high confidence): University of California, San Francisco; sleep research, optogenetics in mice; matches INTREPID affiliation"
+  },
+  "external": {
+    "institution": "University of California, San Francisco"
+  },
+  "metrics": {
+    "works": 24,
+    "citations": 159,
+    "hIndex": 8,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benedetti-2021-heart-rate-detection-by-fitbit-chargehrtm",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benedetti-2022-obstructive-sleep-apnoea-syndrome-screening-through",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bruno-2022-poor-sleep-quality-and-unhealthy-lifestyle",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benedetti-2023-performance-evaluation-of-the-open-source",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/benedetti-2023-call-to-action-an-open-source",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2025-testing-the-role-of-spontaneous-activity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bruno-2025-optimizing-timing-and-dose-of-exogenous",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bruno-2023-school-attendance-chronotype-and-day-of"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

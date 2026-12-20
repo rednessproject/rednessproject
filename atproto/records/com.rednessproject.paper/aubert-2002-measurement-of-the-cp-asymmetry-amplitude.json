@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measurement of the CP Asymmetry Amplitude sin2β with B0 Mesons",
+  "year": 2002,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.89.201802",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernard Aubert"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "D. Boutigny"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J.-M. Gaillard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adlène Hicheur"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Y. Karyotakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. P. Lees"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 406,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

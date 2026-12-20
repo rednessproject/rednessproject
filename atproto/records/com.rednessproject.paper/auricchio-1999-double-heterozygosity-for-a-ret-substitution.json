@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Double Heterozygosity for a RET Substitution Interfering with Splicing and an EDNRB Missense Mutation in Hirschsprung Disease",
+  "year": 1999,
+  "venue": "The American Journal of Human Genetics",
+  "doi": "10.1086/302329",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alberto Auricchio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paola Griseri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maria Luisa Carpentieri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicola Betsos"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annamaria Staiano"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arturo-tozzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 94,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

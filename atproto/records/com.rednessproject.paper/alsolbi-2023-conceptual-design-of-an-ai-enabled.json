@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Conceptual Design of an AI-Enabled Decision Support System for Analysing Donor Behaviour in Nonprofit Organisations",
+  "year": 2023,
+  "venue": "Information",
+  "doi": "10.3390/info14100578",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Idrees Nasser Alsolbi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renu Agarwal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bhuvan Unhelkar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tareq Al-Jabri"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/mahendra-samarawickrama"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Siamak Tafavogh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 21,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

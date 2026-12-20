@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Indian Personal Consciousness: Plural Selves and Real Matter",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry covers a sizeable minority of Indian schools, including Sāṃkhya, Nyāya-Vaiśeṣika, Jainism and the theistic Vedāntas of Rāmānuja, Madhva and Caitanya, that hold consciousness to be plural and matter to be real. They reject Advaita's reduction of matter to appearance and of many subjects to one, treating each individual subject as eternal. Sāṃkhya places intellect, ego, memory and emotion on the material side, so its dualism separates consciousness from mind rather than mind from body."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Indian Personal Consciousness Schools"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/swami-medhananda"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/indian-personal-consciousness-plural-selves-and-real-matter"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

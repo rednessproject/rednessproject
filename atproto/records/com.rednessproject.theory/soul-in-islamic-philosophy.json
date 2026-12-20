@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Soul in Islamic Philosophy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "This entry covers the soul in Islam, which resembles Jewish and Christian views given the traditions' shared medieval development. Drawing on ancient and Neoplatonist thought, al-Kindi, al-Farabi, Avicenna and Averroes worked out an account of intellect, soul, nafs and body. The soul is a self-aware, lasting essence that unites with and organises the body, rises through a hierarchy of faculties toward reason, and can survive bodily death.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 197,
+          "byteEnd": 205
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/avicenna"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hamza-yusuf"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/seyyed-hossein-nasr"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/soul-in-islamic-philosophy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

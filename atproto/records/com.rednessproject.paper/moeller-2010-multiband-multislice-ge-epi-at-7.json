@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Multiband multislice GE‐EPI at 7 tesla, with 16‐fold acceleration using partial parallel imaging with application to high spatial and temporal whole‐brain fMRI",
+  "year": 2010,
+  "venue": "Magnetic Resonance in Medicine",
+  "doi": "10.1002/mrm.22361",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steen Moeller"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/essa-yacoub"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cheryl A. Olman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edward J. Auerbach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Strupp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Noam Harel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1689,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

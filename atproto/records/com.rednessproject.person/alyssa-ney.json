@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Alyssa Ney",
+  "account": "did:plc:zlvwibqwke4ivqyn76amnx7y",
+  "social": {
+    "bluesky": "alyssaney.bsky.social"
+  },
+  "identifiers": {
+    "wikidata": "Q125973022",
+    "openalex": "A5057988153",
+    "googleScholar": "6mrCMzgAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alyssa_Ney"
+  },
+  "external": {
+    "description": "American philosopher of science",
+    "institution": "Ludwig-Maximilians-Universität München"
+  },
+  "metrics": {
+    "works": 72,
+    "citations": 1619,
+    "hIndex": 20,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2013-wave-function-essays-on-the-metaphysics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2021-world-in-the-wave-function-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2006-physicalism-as-an-attitude",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2012-neo-positivist-metaphysics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2008-defining-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2015-fundamental-physical-ontologies-and-the-constraint",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2009-physical-causation-and-difference-making",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ney-2010-status-of-our-ordinary-three-dimensions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

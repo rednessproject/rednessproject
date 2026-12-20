@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Jon Kabat-Zinn",
+  "social": {
+    "x": "jonkabatzinn"
+  },
+  "identifiers": {
+    "wikidata": "Q1381788",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jon_Kabat-Zinn"
+  },
+  "external": {
+    "description": "American professor emeritus of medicine and the creator of the Stress Reduction Clinic and the Center for Mindfulness in Medicine",
+    "website": "https://jonkabat-zinn.com/"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreid43t2m426r6rhctno5ao33ss7eviyg6uumquhudrekwuwefy7qyu"
+      },
+      "mimeType": "image/jpeg",
+      "size": 217352
+    },
+    "author": "ExperienceLifeMag",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jon_Kabat-Zinn_(2018).png"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Of dreaming and wakefulness",
+  "year": 1991,
+  "venue": "Neuroscience",
+  "doi": "10.1016/0306-4522(91)90075-y",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rodolfo-llinas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Denis Paré"
+    }
+  ],
+  "citedByCount": 717,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

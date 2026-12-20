@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Claire Sergent",
+  "account": "did:plc:ei5wo5pct6iawvntztc4ix6n",
+  "social": {
+    "bluesky": "clairesergent.bsky.social",
+    "x": "MmeJeanserre",
+    "evidence": {
+      "note": "https://x.com/MmeJeanserre and https://bsky.app/profile/clairesergent.bsky.social (bio: Université Paris Cité / CNRS, consciousness lab)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6011-5780",
+    "wikidata": "Q90646732",
+    "openalex": "A5045953328"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0001-6011-5780)",
+    "institution": "Centre National de la Recherche Scientifique"
+  },
+  "metrics": {
+    "works": 59,
+    "citations": 7194,
+    "hIndex": 24,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2006-conscious-preconscious-and-subliminal-processing-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2005-timing-of-the-brain-events-underlying",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2003-neuronal-network-model-linking-subjective-reports",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2004-is-consciousness-a-gradual-phenomenon-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2021-bifurcation-in-brain-dynamics-reveals-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faugeras-2011-probing-consciousness-with-event-related-potentials",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2013-cueing-attention-after-the-stimulus-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/faugeras-2012-event-related-potentials-elicited-by-violations"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

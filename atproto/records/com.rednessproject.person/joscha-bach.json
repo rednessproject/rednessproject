@@ -1,0 +1,51 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Joscha Bach",
+  "social": {
+    "x": "plinz",
+    "mastodon": "joscha@mastodon.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8553-9974",
+    "wikidata": "Q56605600",
+    "openalex": "A5042931763",
+    "googleScholar": "Q_yeuCUAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Joscha_Bach"
+  },
+  "external": {
+    "description": "cognitive scientist",
+    "institution": "Intel (United States)",
+    "website": "http://bach.ai/"
+  },
+  "metrics": {
+    "works": 70,
+    "citations": 1069,
+    "hIndex": 14,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreiapb3dbm7kctygmili2ng6b4i2r2zorprrmdaey5sffarrvblkkum"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28946
+    },
+    "author": "Joi Ito from Cambridge, MA, USA",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Joscha_Bach_(11524872763).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/adams-2012-mapping-the-landscape-of-human-level",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2009-principles-of-synthetic-intelligence-psi-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/monett-2020-special-issue-on-defining-artificial-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lotzsch-2004-designing-agent-behavior-with-the-extensible",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2015-modeling-motivation-in-micropsi-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2003-micropsi-agent-architecture",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2008-seven-principles-of-synthetic-intelligence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bach-2012-framework-for-emergent-emotions-based-on"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

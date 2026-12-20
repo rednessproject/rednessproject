@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sean Hill",
+  "institution": "Krembil Centre for Neuroinformatics (CAMH); University of Toronto",
+  "account": "did:plc:jqifx7nz5bkh4xcshpcemc6r",
+  "social": {
+    "bluesky": "wakesleep.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8055-860X",
+    "wikidata": "Q27981064",
+    "openalex": "A5048268124",
+    "googleScholar": "dnK5QYMAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sean_Hill_(scientist)"
+  },
+  "external": {
+    "description": "American neuroscientist",
+    "institution": "Centre for Addiction and Mental Health",
+    "website": "http://hill-lab.org"
+  },
+  "metrics": {
+    "works": 119,
+    "citations": 9863,
+    "hIndex": 39,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/markram-2015-reconstruction-and-simulation-of-neocortical-microcircuitry",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/massimini-2004-sleep-slow-oscillation-as-a-traveling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/defelipe-2013-new-insights-into-the-classification-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cirelli-2005-reduced-sleep-in-drosophila-shaker-mutants",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hill-2004-modeling-sleep-and-wakefulness-in-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huber-2004-sleep-homeostasis-in-drosophila-melanogaster",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hay-2011-models-of-neocortical-layer-5b-pyramidal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/esser-2007-sleep-homeostasis-and-cortical-synchronization-i"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

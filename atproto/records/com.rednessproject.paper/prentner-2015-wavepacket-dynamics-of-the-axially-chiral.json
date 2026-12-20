@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Wavepacket Dynamics of the Axially Chiral Molecule Cl–O–O–Cl under Coherent Radiative Excitation and Including Electroweak Parity Violation",
+  "year": 2015,
+  "venue": "The Journal of Physical Chemistry A",
+  "doi": "10.1021/acs.jpca.5b08958",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-prentner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Qüack"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jürgen Stohner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Willeke"
+    }
+  ],
+  "citedByCount": 30,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

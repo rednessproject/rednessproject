@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "AI Assertion",
+  "year": 2025,
+  "venue": "Ergo an Open Access Journal of Philosophy",
+  "doi": "10.3998/ergo.7960",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/patrick-butlin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emanuel Viebahn"
+    }
+  ],
+  "citedByCount": 39,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

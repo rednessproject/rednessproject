@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "NYU Center for Mind, Ethics, and Policy (CMEP)",
+  "kind": "institute",
+  "institution": "New York University",
+  "institutionRor": [
+    "0190ak572"
+  ],
+  "location": "New York, NY, USA",
+  "url": "https://nonhumanminds.org/",
+  "description": {
+    "text": "CMEP studies the minds, moral status, and legal and political status of nonhuman beings, both animals and AI systems, through research, teaching, outreach and field building. It launched as the NYU Mind, Ethics, and Policy Program in fall 2022 and relaunched as an endowed center in fall 2024 with a $6 million endowment. It is directed by Jeff Sebo.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 340,
+          "byteEnd": 349
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jeff-sebo"
+          }
+        ]
+      }
+    ]
+  },
+  "founded": "2022",
+  "timeline": [
+    {
+      "date": "2022",
+      "description": {
+        "text": "Launched as the NYU Mind, Ethics, and Policy Program (fall 2022)."
+      },
+      "source": "https://sites.google.com/nyu.edu/mindethicspolicy/about"
+    },
+    {
+      "date": "2024",
+      "description": {
+        "text": "Relaunched as an endowed center with a $6 million endowment (fall 2024)."
+      },
+      "source": "https://sites.google.com/nyu.edu/mindethicspolicy/about"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

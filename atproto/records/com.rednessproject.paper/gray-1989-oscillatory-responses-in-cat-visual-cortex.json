@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Oscillatory responses in cat visual cortex exhibit inter-columnar synchronization which reflects global stimulus properties",
+  "year": 1989,
+  "venue": "Nature",
+  "doi": "10.1038/338334a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles Montgomery Gray"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter König"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Karl Engel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wolf-singer"
+    }
+  ],
+  "citedByCount": 4589,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

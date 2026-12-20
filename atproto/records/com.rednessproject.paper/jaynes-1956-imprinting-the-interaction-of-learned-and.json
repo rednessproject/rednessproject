@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Imprinting: the interaction of learned and innate behavior: I. Development and generalization.",
+  "year": 1956,
+  "venue": "Journal of Comparative and Physiological Psychology",
+  "doi": "10.1037/h0042705",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/julian-jaynes"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

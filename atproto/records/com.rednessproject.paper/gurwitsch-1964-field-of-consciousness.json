@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The field of consciousness",
+  "year": 1964,
+  "venue": "Duquesne University Press eBooks",
+  "openalex": "W1543803072",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    }
+  ],
+  "citedByCount": 680,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

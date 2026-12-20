@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human cingulate cortex and autonomic control: converging neuroimaging and clinical evidence",
+  "year": 2003,
+  "venue": "Brain",
+  "doi": "10.1093/brain/awg216",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hugo-critchley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher J. Mathias"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Oliver Josephs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Philip O’Doherty"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sergio Zanini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bonnie‐Kate Dewar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1368,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

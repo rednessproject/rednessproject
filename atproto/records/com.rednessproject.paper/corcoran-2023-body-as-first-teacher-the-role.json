@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Body as First Teacher: The Role of Rhythmic Visceral Dynamics in Early Cognitive Development",
+  "year": 2023,
+  "venue": "Perspectives on Psychological Science",
+  "doi": "10.1177/17456916231185343",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-corcoran"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelsey Perrykkad"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Feuerriegel"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-robinson"
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A theory of cortical responses",
+  "year": 2005,
+  "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+  "doi": "10.1098/rstb.2005.1622",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-friston"
+    }
+  ],
+  "citedByCount": 5433,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

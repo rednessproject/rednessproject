@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Laboratory formation of a scaled protostellar jet by coaligned poloidal magnetic field",
+  "year": 2014,
+  "venue": "Science",
+  "doi": "10.1126/science.1259694",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "B. Albertazzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Ciardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "M. Nakatsutsumi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "T. Vinci"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Béard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "R. Bonito"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 255,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

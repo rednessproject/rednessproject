@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Generalization performance of reservoir computing implemented by asynchronously tuned elementary cellular automaton on parity task",
+  "year": 2025,
+  "venue": "Artificial Life and Robotics",
+  "doi": "10.1007/s10015-025-01045-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kota Nakada"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/kengo-takahashi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daisuke Uragami"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ramón Alonso‐Sanz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andrew Adamatzky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yuta Nishiyama"
+    }
+  ],
+  "citedByCount": 2,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

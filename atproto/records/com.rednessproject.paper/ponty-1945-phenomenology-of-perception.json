@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Phenomenology of Perception",
+  "year": 1945,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/maurice-merleau-ponty"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

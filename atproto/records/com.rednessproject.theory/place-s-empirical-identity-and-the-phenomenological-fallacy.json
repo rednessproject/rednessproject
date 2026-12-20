@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Empirical Identity and the Phenomenological Fallacy",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "U. T. Place held that experience is not just caused by or correlated with brain activity but actually consists of brain processes. Reports of experience and physiological descriptions differ in meaning and in how they are checked, yet can pick out the same event. He also identified a \"phenomenological fallacy\": treating descriptions of how things look as descriptions of private inner objects that have those qualities."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ut-place"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/place-s-empirical-identity-and-the-phenomenological-fallacy"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

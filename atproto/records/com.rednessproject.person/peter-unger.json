@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter Unger",
+  "lifespan": "b. 1942",
+  "title": "Philosopher",
+  "identifiers": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Unger"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

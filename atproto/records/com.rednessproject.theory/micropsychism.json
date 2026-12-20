@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Micropsychism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/panpsychisms",
+  "summary": {
+    "text": "Associated here with Philip Goff, micropsychism places consciousness at the microphysical level and treats it as the basis of all larger-scale experience. Macro-level experience comes from micro-level experience, either by constitution or by strong emergence. Supporters present it as a way to avoid both materialism's difficulty in explaining consciousness and dualism's division of reality in two.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 21,
+          "byteEnd": 32
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hermanson-2022-panpsychism-the-stanford-encyclopedia-of-philosophy"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/micropsychism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

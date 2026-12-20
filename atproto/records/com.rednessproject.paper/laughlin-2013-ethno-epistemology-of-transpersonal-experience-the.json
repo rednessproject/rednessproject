@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Ethno-Epistemology of Transpersonal Experience: The View from Transpersonal Anthropology",
+  "year": 2013,
+  "venue": "International Journal of Transpersonal Studies",
+  "doi": "10.24972/ijts.2013.32.1.43",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/charles-d-laughlin"
+    }
+  ],
+  "citedByCount": 51,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

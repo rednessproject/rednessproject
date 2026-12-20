@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Daniel Stoljar",
+  "identifiers": {
+    "orcid": "0000-0003-4506-3614",
+    "wikidata": "Q56043537",
+    "openalex": "A5040625146",
+    "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Stoljar"
+  },
+  "external": {
+    "description": "Australian philosopher and professor at Australian National University",
+    "institution": "Australian National University",
+    "website": "https://sites.google.com/site/danielstoljar/"
+  },
+  "metrics": {
+    "works": 166,
+    "citations": 3387,
+    "hIndex": 26,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2010-physicalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2001-two-conceptions-of-the-physical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2005-physicalism-and-phenomenal-concepts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2006-ignorance-and-imagination-the-epistemic-origin",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ludlow-2004-theres-something-about-mary-essays-on",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2017-philosophical-progress",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gold-1999-neuron-doctrine-in-the-philosophy-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-1993-emotivism-and-truth-conditions"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

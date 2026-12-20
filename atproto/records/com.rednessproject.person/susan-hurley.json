@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Susan Hurley",
+  "identifiers": {
+    "wikidata": "Q7647988",
+    "openalex": "A5108486582",
+    "wikipedia": "https://en.wikipedia.org/wiki/Susan_Hurley"
+  },
+  "external": {
+    "description": "American philosopher (1954–2007)",
+    "institution": "University of Bristol"
+  },
+  "metrics": {
+    "works": 73,
+    "citations": 4475,
+    "hIndex": 25,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-1998-consciousness-in-action",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2008-shared-circuits-model-scm-how-control",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2001-perception-and-action-alternative-views",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2003-neural-plasticity-and-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2003-animal-action-in-the-space-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2010-varieties-of-externalism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-2005-perspectives-on-imitation-from-neuroscience-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hurley-1998-vehicles-contents-conceptual-structure-and-externalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

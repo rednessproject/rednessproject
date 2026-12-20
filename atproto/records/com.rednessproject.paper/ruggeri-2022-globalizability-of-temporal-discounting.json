@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The globalizability of temporal discounting",
+  "year": 2022,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-022-01392-w",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kai Ruggeri"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amma Panin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Milica Vdović"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bojana Većkalov"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nazeer Abdul-Salaam"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jascha Achterberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 130,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

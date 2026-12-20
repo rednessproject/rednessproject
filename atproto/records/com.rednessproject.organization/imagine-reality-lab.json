@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Imagine Reality Lab",
+  "kind": "lab",
+  "institution": "University College London",
+  "institutionRor": [
+    "02jx3x895"
+  ],
+  "location": "London, United Kingdom",
+  "url": "https://imaginerealitylab.org/",
+  "description": {
+    "text": "Nadine Dijkstra's lab studying imagination and reality monitoring; runs ETHOS Experiment 2B (MEG).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/nadine-dijkstra"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 72,
+          "byteEnd": 77
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/ethos"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

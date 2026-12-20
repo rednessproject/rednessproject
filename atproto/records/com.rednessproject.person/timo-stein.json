@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Timo Stein",
+  "institution": "University of Amsterdam",
+  "identifiers": {
+    "orcid": "0000-0002-8484-0933",
+    "wikidata": "Q104745114",
+    "openalex": "A5001194282"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "University of Amsterdam"
+  },
+  "metrics": {
+    "works": 127,
+    "citations": 3543,
+    "hIndex": 36,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stein-2011-breaking-continuous-flash-suppression-a-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sterzer-2014-neural-processing-of-visual-information-under",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stein-2011-eye-contact-facilitates-awareness-of-faces",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stein-2012-privileged-detection-of-conspecifics-evidence-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/papeo-2017-two-body-inversion-effect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stein-2013-rapid-fear-detection-relies-on-high",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stein-2015-content-specific-expectations-enhance-stimulus-detectability",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/battistoni-2017-preparatory-attention-in-visual-cortex"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

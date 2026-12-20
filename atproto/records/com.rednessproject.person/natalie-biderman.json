@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Natalie Biderman",
+  "social": {
+    "x": "Natalie_Bid",
+    "evidence": {
+      "note": "https://communities.springernature.com/users/natalie-biderman",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-6691-4188",
+    "openalex": "A5088895715",
+    "googleScholar": "NVs6pSsAAAAJ",
+    "googleScholarSource": "web search (medium confidence): Stanford University; memory and decision-making, Columbia PhD thesis (matches Zuckerman Institute); affiliation now differs"
+  },
+  "external": {
+    "institution": "Mortimer B. Zuckerman Mind Brain Behavior Institute"
+  },
+  "metrics": {
+    "works": 15,
+    "citations": 421,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2020-what-are-memories-for-the-hippocampus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2017-evidence-for-implicit-but-not-unconscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2021-memory-and-decision-making-interact-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2017-contingent-capture-is-weakened-in-search",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kolodny-2019-fronto-parietal-engagement-in-response-inhibition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kay-2024-emergent-neural-dynamics-and-geometry-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2018-working-memory-has-better-fidelity-than",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/biderman-2023-role-of-memory-in-counterfactual-valuation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

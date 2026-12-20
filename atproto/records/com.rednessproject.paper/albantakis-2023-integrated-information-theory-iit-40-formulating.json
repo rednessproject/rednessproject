@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Integrated information theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms",
+  "year": 2023,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.1011465",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/larissa-albantakis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo S. Barbosa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Graham Findlay"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Matteo Grasso"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/andrew-haun"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-marshall"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 573,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

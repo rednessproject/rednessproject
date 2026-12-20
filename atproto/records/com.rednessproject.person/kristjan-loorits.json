@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Kristjan Loorits",
+  "identifiers": {
+    "orcid": "0000-0001-8777-8744",
+    "wikidata": "Q65255140",
+    "openalex": "A5060431155"
+  },
+  "external": {
+    "description": "Estonian philosopher",
+    "institution": "University of Helsinki"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 70,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2014-structural-qualia-a-solution-to-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2018-location-and-boundaries-of-consciousness-a",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2017-dreaming-about-perceiving-a-challenge-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2019-phenomenal-consciousness-as-a-structure-in-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2022-qualities-in-the-world-in-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2026-explanatory-relevance-of-ineffable-qualia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elere-2013-electricity-market-liberalization-in-estonia",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/loorits-2024-what-theory-did-mary-develop"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

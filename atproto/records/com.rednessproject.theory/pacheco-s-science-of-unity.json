@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Science of Unity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Paulo De Luca Pacheco's model treats matter and consciousness as one fractal continuum that differs only in density and vibrational state. Reality spans higher frequency dimensions where different Standard Models share space but have distinct physical properties, and consciousness passes through layered densities in an inverted fractal pattern. A 'non-causal dimension' of mathematical indeterminacy is introduced to allow free will beyond determinism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 21
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/paulo-de-luca-pacheco"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/paulo-de-luca-pacheco"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pacheco-2024-science-of-unity-the-connection-between"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pacheco-s-science-of-unity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

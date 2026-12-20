@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Laplace's Demon",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Pierre-Simon Laplace, 1814",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/pierre-simon-laplace"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether complete physical predictability leaves room for conscious agency."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/mental-causation-agency-and-free-will",
+      "role": "poses"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/pierre-simon-laplace"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/laplace-1814-philosophical-essay-on-probabilities"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

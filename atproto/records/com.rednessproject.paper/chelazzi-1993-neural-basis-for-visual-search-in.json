@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A neural basis for visual search in inferior temporal cortex",
+  "year": 1993,
+  "venue": "Nature",
+  "doi": "10.1038/363345a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leonardo Chelazzi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/earl-k-miller"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Duncan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Desimone"
+    }
+  ],
+  "citedByCount": 1283,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Some Like It HOT: Consciousness and Higher-Order Thoughts",
+  "year": 1997,
+  "venue": "Philosophical Studies",
+  "doi": "10.1023/a:1017959107565",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Byrne"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

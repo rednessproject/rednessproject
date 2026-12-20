@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Superposition Formation",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Hartmut Neven proposes that the physical basis of consciousness is one specific quantum event: the formation of a superposition. Conscious experience is produced neither by classical neural computation alone nor by the collapse of a quantum state, but whenever a quantum superposition comes into being.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hartmut-neven"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hartmut-neven"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nevens-quantum-superposition-formation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

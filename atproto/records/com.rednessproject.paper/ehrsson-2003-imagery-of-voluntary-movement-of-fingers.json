@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Imagery of Voluntary Movement of Fingers, Toes, and Tongue Activates Corresponding Body-Part-Specific Motor Representations",
+  "year": 2003,
+  "venue": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.01113.2002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/henrik-ehrsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stefan Geyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Eiichi Naito"
+    }
+  ],
+  "citedByCount": 746,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Reframing the Hard Problem of Consciousness",
+  "year": 2025,
+  "url": "https://medium.com/@bill.giannakopoulos/reframing-the-hard-problem-of-consciousness-819577067a97",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bill-giannakopoulos"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

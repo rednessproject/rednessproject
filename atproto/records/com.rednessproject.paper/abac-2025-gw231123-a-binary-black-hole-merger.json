@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M ⊙",
+  "year": 2025,
+  "venue": "The Astrophysical Journal Letters",
+  "doi": "10.3847/2041-8213/ae0c9c",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adrian Abac"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "I. Abouelfettouh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "F. Acernese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "K. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christian Adamcewicz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Adhicary"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 392,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

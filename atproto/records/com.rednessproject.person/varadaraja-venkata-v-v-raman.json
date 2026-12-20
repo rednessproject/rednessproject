@@ -1,0 +1,25 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Varadaraja Venkata (V. V.) Raman",
+  "identifiers": {
+    "wikidata": "Q7915388",
+    "wikipedia": "https://en.wikipedia.org/wiki/Varadaraja_V._Raman"
+  },
+  "external": {
+    "description": "American physicist"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreih3dgrlg3evqizumaw6xlicv43tck7d234t2z2yb2ofxb7clenz5y"
+      },
+      "mimeType": "image/jpeg",
+      "size": 15582
+    },
+    "author": "Jlrobertson",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:VVRaman.jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

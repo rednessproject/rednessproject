@@ -1,0 +1,45 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Markus Gabriel",
+  "identifiers": {
+    "orcid": "0000-0002-5232-1813",
+    "wikidata": "Q1901497",
+    "openalex": "A5113079322",
+    "wikipedia": "https://en.wikipedia.org/wiki/Markus_Gabriel"
+  },
+  "external": {
+    "description": "German philosopher",
+    "institution": "University of Bonn",
+    "website": "https://markusgabriel.net/"
+  },
+  "metrics": {
+    "works": 226,
+    "citations": 1758,
+    "hIndex": 18,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreifec45iax5ta7t4bimwzxoqmeuz4zcvswa62ofnvjtu2y65d6mqia"
+      },
+      "mimeType": "image/jpeg",
+      "size": 33458
+    },
+    "author": "Büro Markus Gabriel",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Er%C3%B6ffnung_phil.Cologne0283_(cropped).jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2015-fields-of-sense-a-new-realist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2013-warum-es-die-welt-nicht-gibt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2011-transcendental-ontology-essays-in-german-idealism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2015-why-the-world-does-not-exist",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2014-der-neue-realismus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2015-ich-ist-nicht-gehirn-philosophie-des",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gabriel-2016-sinn-und-existenz-eine-realistische-ontologie",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boghossian-2013-angst-vor-der-wahrheit-ein-pladoyer"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

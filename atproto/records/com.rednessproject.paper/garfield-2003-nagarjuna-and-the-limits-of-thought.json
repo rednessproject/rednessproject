@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nagarjuna and the Limits of Thought",
+  "year": 2003,
+  "venue": "Philosophy East and West",
+  "doi": "10.1353/pew.2003.0004",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Graham Priest"
+    }
+  ],
+  "citedByCount": 250,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

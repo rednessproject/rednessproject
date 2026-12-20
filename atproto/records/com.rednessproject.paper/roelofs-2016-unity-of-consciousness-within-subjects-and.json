@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The unity of consciousness, within subjects and between subjects",
+  "year": 2016,
+  "venue": "Philosophical Studies",
+  "doi": "10.1007/s11098-016-0658-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/luke-roelofs"
+    }
+  ],
+  "citedByCount": 66,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

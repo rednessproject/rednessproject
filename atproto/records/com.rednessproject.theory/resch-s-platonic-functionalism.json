@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Platonic Functionalism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/information",
+  "summary": {
+    "text": "Jason Resch combines functionalism, the view that a mind depends on how it works rather than its material, with mathematical Platonism, the view that mathematical objects exist independently. Together they imply that every possible computation, and so every mind, really exists. Physical reality is then said to emerge from computation, making minds and worlds lawful Platonic structures.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jason-resch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jason-resch"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/resch-science-of-the-soul"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/resch-s-platonic-functionalism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

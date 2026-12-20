@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Gradient-based learning applied to document recognition",
+  "year": 1998,
+  "venue": "Proceedings of the IEEE",
+  "doi": "10.1109/5.726791",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yann LeCun"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Léon Bottou"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/yoshua-bengio"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick Haffner"
+    }
+  ],
+  "citedByCount": 75747,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Philosophical History of Idealism",
+  "kind": "overview",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "This section introduces the philosophical history of idealism in both Eastern and Western thought. The entry contains no further detail beyond its title."
+  },
+  "sources": [
+    "https://loc.closertotruth.com/theory/philosophical-history-of-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

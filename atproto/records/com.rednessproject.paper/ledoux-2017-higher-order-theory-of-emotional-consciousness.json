@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A higher-order theory of emotional consciousness",
+  "year": 2017,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1619316114",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joseph-ledoux"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/richard-brown"
+    }
+  ],
+  "citedByCount": 887,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

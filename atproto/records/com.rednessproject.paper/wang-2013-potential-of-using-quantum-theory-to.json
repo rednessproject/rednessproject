@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Potential of Using Quantum Theory to Build Models of Cognition",
+  "year": 2013,
+  "venue": "Topics in Cognitive Science",
+  "doi": "10.1111/tops.12043",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zheng Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jerome R. Busemeyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Emmanuel M. Pothos"
+    }
+  ],
+  "citedByCount": 235,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Conscious Action and the Self: How the Organism Constructs a Biographical Entity That Comes to Carry Out Actions",
+  "year": 2026,
+  "doi": "10.5281/zenodo.21722674",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guillermo-brand-deisler"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

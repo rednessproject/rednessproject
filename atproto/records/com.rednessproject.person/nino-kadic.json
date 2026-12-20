@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nino Kadić",
+  "account": "did:plc:s3psuaf2c2dmykeahohf2np3",
+  "social": {
+    "bluesky": "ninokadic.com"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-6107-4244",
+    "openalex": "A5043775592"
+  },
+  "external": {
+    "institution": "Institut za filozofiju",
+    "website": "https://kclpure.kcl.ac.uk/portal/en/persons/c2740c3f-5908-4fc0-8de1-637f59626d27"
+  },
+  "metrics": {
+    "works": 10,
+    "citations": 23,
+    "hIndex": 2,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2017-grounding-problem-for-panpsychism-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2024-monadic-panpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ivankovic-2026-moze-li-racunalna-igra-biti-dio",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2026-correction-to-talliss-take-on-panpsychism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2026-talliss-take-on-panpsychism-a-thorough",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2024-panpsihizam-i-kozmopsihizam-mjesto-frane-petrica",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2022-monadicki-panpsihizam-i-problem-kombinacije",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kadic-2016-fundamental-consciousness-panpsychism-priority-cosmopsychism-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

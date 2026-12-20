@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Mind-Body Problem",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.philosophical",
+  "summary": {
+    "text": "Rebecca Newberger Goldstein frames the mind-body problem around the person, who can be described in two ways: as a body and brain that science can in principle analyse fully, and as a bearer of inner thoughts, feelings and dreams that science cannot fully reach. She holds that we are entirely physical, but that both scientific and literary descriptions are needed to capture a mind.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 27
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rebecca-newberger-goldstein"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rebecca-newberger-goldstein"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/goldstein-s-mind-body-problem"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

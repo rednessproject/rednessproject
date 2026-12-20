@@ -1,0 +1,10 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/guillaume-dumas",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/cifar-brain-mind-consciousness",
+  "position": 25,
+  "role": "CIFAR Global Scholar",
+  "institution": "Université de Montréal",
+  "source": "https://cifar.ca/research-programs/brain-mind-consciousness/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

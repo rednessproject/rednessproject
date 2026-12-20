@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Nir Lahav",
+  "account": "did:plc:tnhmahoqx6tzqurnmox7ifyt",
+  "social": {
+    "bluesky": "nirlahav.bsky.social"
+  },
+  "identifiers": {
+    "openalex": "A5034972924"
+  },
+  "external": {
+    "institution": "Bar-Ilan University"
+  },
+  "metrics": {
+    "works": 8,
+    "citations": 233,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simon-2017-tired-and-misconnected-a-breakdown-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2022-relativistic-theory-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2022-topological-synchronization-of-chaotic-systems",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2016-k-shell-decomposition-reveals-hierarchical-cortical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2018-synchronization-of-chaotic-systems-a-microscopic",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/simon-2017-tired-and-misconnected-a-breakdown-of-2",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lahav-2021-emergence-and-synchronization-in-chaotic-oscillators"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

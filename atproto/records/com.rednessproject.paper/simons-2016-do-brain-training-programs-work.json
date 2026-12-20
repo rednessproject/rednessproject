@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Do “Brain-Training” Programs Work?",
+  "year": 2016,
+  "venue": "Psychological Science in the Public Interest",
+  "doi": "10.1177/1529100616661983",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-simons"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Walter R. Boot"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Neil H. Charness"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan Elizabeth Gathercole"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher F. Chabris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Zachary Hambrick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1431,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What Forms Could Introspective Systems Take? A Research Programme",
+  "year": 2023,
+  "venue": "Journal of Consciousness Studies",
+  "doi": "10.53765/20512201.30.9.013",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francois-kammerer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+    }
+  ],
+  "citedByCount": 62,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

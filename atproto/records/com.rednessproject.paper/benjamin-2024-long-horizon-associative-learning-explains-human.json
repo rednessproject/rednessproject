@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Long-Horizon Associative Learning Explains Human Sensitivity to Statistical and Network Structures in Auditory Sequences",
+  "year": 2024,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.1369-23.2024",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lucas Benjamin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mathias Sablé-Meyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ana Fló"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ghislaine Dehaene‐Lambertz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fosca-al-roumi"
+    }
+  ],
+  "citedByCount": 14,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

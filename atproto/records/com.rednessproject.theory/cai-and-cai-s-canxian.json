@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Canxian",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Hengjin Cai and Tianqi Cai's Canxian is a non-reductive physicalist monism that replaces the substance distinction between mind and body with a contrast between the locality of the physical world and the non-locality of consciousness. Minds group events into meaningful units called Cognitive Canxians, from which consciousness emerges as a real level of reality with its own principles and downward causation, avoiding both eliminativism and dualism.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 26
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tianqi-cai"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hengjin-cai"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tianqi-cai"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tianqi-2025-qualia-as-an-embodied-meaning-interface",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cai-2025-origin-evolution-and-future-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/cai-and-cai-s-canxian"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

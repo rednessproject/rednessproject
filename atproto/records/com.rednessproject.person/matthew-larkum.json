@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Matthew Larkum",
+  "aliases": [
+    "Matthew E. Larkum"
+  ],
+  "title": "Professor of Neuroscience",
+  "institution": "Humboldt University of Berlin",
+  "bio": {
+    "text": "Studies dendritic computation in pyramidal neurons and its role in conscious processing."
+  },
+  "account": "did:plc:pahdb4kyd6kah4xgq3kkwch3",
+  "social": {
+    "bluesky": "mattlark.bsky.social",
+    "x": "mattlark",
+    "evidence": {
+      "note": "Bluesky bio 'Neuroscientist at the Humboldt University of Berlin'; X @mattlark listed in https://braininspired.co/podcast/138/ show notes",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0001-9799-2656",
+    "openalex": "A5078925464"
+  },
+  "external": {
+    "institution": "Humboldt-Universität zu Berlin",
+    "website": "https://www.projekte.hu-berlin.de/en/larkum/"
+  },
+  "metrics": {
+    "works": 199,
+    "citations": 16378,
+    "hIndex": 59,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-1999-new-cellular-mechanism-for-coupling-inputs",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2012-cellular-mechanism-for-cortical-associations-an",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2009-synaptic-integration-in-tuft-dendrites-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gidon-2020-dendritic-action-potentials-and-computation-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/major-2013-active-properties-of-neocortical-pyramidal-neuron",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/larkum-2001-dendritic-mechanisms-underlying-the-coupling-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nevian-2007-properties-of-basal-dendrites-of-layer",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/takahashi-2016-active-cortical-dendrites-modulate-perception"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

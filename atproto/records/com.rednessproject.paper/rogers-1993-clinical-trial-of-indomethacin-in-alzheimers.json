@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Clinical trial of indomethacin in Alzheimer's disease",
+  "year": 1993,
+  "venue": "Neurology",
+  "doi": "10.1212/wnl.43.8.1609",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jospeh Rogers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lachlan Kirby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stephen R Hempelman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Donald A. Berry"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patrick L. McGeer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/alfred-kaszniak"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1063,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

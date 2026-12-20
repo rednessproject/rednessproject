@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Fluid Concepts and Creative Analogies",
+  "year": 1995,
+  "openalex": "W118351535",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/douglas-hofstadter"
+    }
+  ],
+  "citedByCount": 465,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

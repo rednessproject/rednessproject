@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Willful Modulation of Brain Activity in Disorders of Consciousness",
+  "year": 2010,
+  "venue": "New England Journal of Medicine",
+  "doi": "10.1056/nejmoa0905370",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Max Monti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Audrey Vanhaudenhuyse"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin R. Coleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/melanie-boly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Douglas Pickard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Luaba Tshibanda"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1969,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

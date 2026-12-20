@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Unconscious processing of naturalistic scenes revealed by eye movement dynamics",
+  "year": 2025,
+  "venue": "PsyArXiv (OSF Preprints)",
+  "doi": "10.31234/osf.io/x8eaz_v2",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shaked-lublinsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shlomit Yuval‐Greenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/liad-mudrik"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Synaptic Integration in Tuft Dendrites of Layer 5 Pyramidal Neurons: A New Unifying Principle",
+  "year": 2009,
+  "venue": "Science",
+  "doi": "10.1126/science.1171958",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Nevian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Maya Sandler"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alon Poleg-Polsky"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jackie Schiller"
+    }
+  ],
+  "citedByCount": 759,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

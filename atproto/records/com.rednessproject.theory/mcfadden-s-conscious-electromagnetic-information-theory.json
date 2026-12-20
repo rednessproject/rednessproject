@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Conscious Electromagnetic Information Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Johnjoe McFadden's conscious electromagnetic information (CEMI) field theory places consciousness in information encoded in the brain's electromagnetic field rather than in neurons themselves. The field integrates information across space, unifying brain activity into a conscious whole or gestalt.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/johnjoe-mcfadden"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcfadden-2020-integrating-information-in-the-brains-em",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcfadden-2023-consciousness-matter-or-emf",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mcfadden-2002-synchronous-firing-and-its-influence-on"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/mcfadden-s-conscious-electromagnetic-information-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

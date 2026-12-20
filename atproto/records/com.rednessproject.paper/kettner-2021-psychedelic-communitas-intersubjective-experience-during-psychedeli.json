@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Psychedelic Communitas: Intersubjective Experience During Psychedelic Group Sessions Predicts Enduring Changes in Psychological Wellbeing and Social Connectedness",
+  "year": 2021,
+  "venue": "Frontiers in Pharmacology",
+  "doi": "10.3389/fphar.2021.623985",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hannes Kettner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Timmermann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura Kärtner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robin Lester Carhart-Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leor Roseman"
+    }
+  ],
+  "citedByCount": 264,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

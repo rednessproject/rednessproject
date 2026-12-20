@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Attention-Based Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.homeostatic-affective",
+  "summary": {
+    "text": "Giorgio Marchetti holds that the phenomenal side of consciousness gives an agent a sense of self and tells it how its own activity affects that self. He attributes this to attention, which changes the energy level of a dedicated neural substrate. Features of experience correspond to where attention alters energy, by how much, and in which direction, so attention generates consciousness rather than only selecting its contents.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 17
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giorgio-marchetti"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giorgio-marchetti"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2010-consciousness-attention-and-meaning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2012-against-the-view-that-consciousness-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/marchetti-2018-consciousness-a-unique-way-of-processing"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/marchetti-s-attention-based-theory-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

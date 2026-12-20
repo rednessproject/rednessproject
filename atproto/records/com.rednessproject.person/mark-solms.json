@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Mark Solms",
+  "social": {
+    "x": "Mark_Solms",
+    "evidence": {
+      "note": "https://x.com/Mark_Solms (bio: Neuropsychologist and Psychoanalyst, author of The Hidden Spring; posts own consciousness articles)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4828-3882",
+    "wikidata": "Q1382575",
+    "openalex": "A5056005467",
+    "googleScholar": "vD4p8rQAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mark_Solms"
+  },
+  "external": {
+    "description": "South African psychoanalyst and neuropsychologist",
+    "institution": "University of Cape Town"
+  },
+  "metrics": {
+    "works": 357,
+    "citations": 9361,
+    "hIndex": 50,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreig5fht37dcsxrvvxi7uvyo6gc6cackvaf7twzli25cey6mrt4ikn4"
+      },
+      "mimeType": "image/jpeg",
+      "size": 16759
+    },
+    "author": "News UCT",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mark_Solms_2008.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-2000-dreaming-and-rem-sleep-are-controlled",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-1997-neuropsychology-of-dreams-a-clinico-anatomical",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/savitz-2005-molecular-genetics-of-cognition-dopamine-comt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-2013-conscious-id",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-2012-id-knows-more-than-the-ego",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-2019-hard-problem-of-consciousness-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-clinical-studies-in-neuro-psychoanalysis-introduction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/solms-2018-how-and-why-consciousness-arises-some"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

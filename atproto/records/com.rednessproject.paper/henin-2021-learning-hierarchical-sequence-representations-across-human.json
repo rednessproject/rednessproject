@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Learning hierarchical sequence representations across human cortex and hippocampus",
+  "year": 2021,
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.abc4530",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/simon-henin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas B. Turk‐Browne"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel J. Friedman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anli A. Liu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Patricia C. Dugan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adeen Flinker"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 175,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

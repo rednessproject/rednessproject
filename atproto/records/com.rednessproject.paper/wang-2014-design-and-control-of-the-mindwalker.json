@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Design and Control of the MINDWALKER Exoskeleton",
+  "year": 2014,
+  "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+  "doi": "10.1109/tnsre.2014.2365697",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shiqian Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Letian Wang"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cory Meijneke"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Edwin H. F. van Asseldonk"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas Hoellinger"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/guy-cheron"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 425,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

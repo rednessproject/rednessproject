@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Consensus Definition of Misophonia: A Delphi Study",
+  "year": 2022,
+  "venue": "Frontiers in Neuroscience",
+  "doi": "10.3389/fnins.2022.841816",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan E. Swedo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David Baguley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Damiaan A J P Denys"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laura J. Dixon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mercede Erfanian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandra Barbara Fioretti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 345,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

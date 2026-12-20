@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Integral Psychology: Consciousness, Spirit, Psychology, Therapy",
+  "year": 2004,
+  "venue": "Nova Religio The Journal of Alternative and Emergent Religions",
+  "doi": "10.1525/nr.2004.8.2.125",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ken-wilber"
+    }
+  ],
+  "citedByCount": 358,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

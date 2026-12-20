@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Architecture of the Mind",
+  "year": 2006,
+  "venue": "Oxford University Press eBooks",
+  "doi": "10.1093/acprof:oso/9780199207077.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/peter-carruthers"
+    }
+  ],
+  "citedByCount": 925,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-shutt",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/dreamachine",
+  "position": 6,
+  "role": "sound design",
+  "source": "https://dreamachine.world/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dreaming and Phenomenal Consciousness",
+  "kind": "topic",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/anomalous-altered-states",
+  "summary": {
+    "text": "This section treats dreaming as a natural experiment on consciousness: vivid, emotional, self-centered worlds persist while the brain is largely cut off from sensory input and motor output. Dreams separate experience from accurate perception, self-reflection, voluntary control and later recall, suggesting brain activity alone can sustain experience, though its content depends on past sensory history. It also notes religious and mystical readings of dreams, and argues that dreams constrain theories without settling the ontology of consciousness."
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Many theorists"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/dreaming-and-phenomenal-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mechanosensitivity of dorsal root ganglia and chronically injured axons: A physiological basis for the radicular pain of nerve root compression",
+  "year": 1977,
+  "venue": "Pain",
+  "doi": "10.1016/0304-3959(77)90033-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John F. Howe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John D. Loeser"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    }
+  ],
+  "citedByCount": 505,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

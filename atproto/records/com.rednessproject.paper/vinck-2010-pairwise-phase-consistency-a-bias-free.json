@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The pairwise phase consistency: A bias-free measure of rhythmic neuronal synchronization",
+  "year": 2010,
+  "venue": "NeuroImage",
+  "doi": "10.1016/j.neuroimage.2010.01.073",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin A. Vinck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marijn van Wingerden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thilo Womelsdorf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pascal Fries"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/cyriel-pennartz"
+    }
+  ],
+  "citedByCount": 546,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

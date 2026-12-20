@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Visual experiences in the blind induced by an auditory sensory substitution device",
+  "year": 2009,
+  "venue": "Consciousness and Cognition",
+  "doi": "10.1016/j.concog.2009.10.006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jamie-ward"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Meijer"
+    }
+  ],
+  "citedByCount": 282,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

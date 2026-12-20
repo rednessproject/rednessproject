@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A Non-Egological Conception of Consciousness",
+  "year": 1941,
+  "venue": "Philosophy and Phenomenological Research",
+  "doi": "10.2307/2102762",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aron-gurwitsch"
+    }
+  ],
+  "citedByCount": 122,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

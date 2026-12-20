@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Addressing demand artifacts in psychological research (and beyond)",
+  "year": 2026,
+  "venue": "Behavior Research Methods",
+  "url": "https://www.osf.io/preprints/psyarxiv/harqd_v7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "O. Corneille"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "C. Fournier Bernard"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pete-lush"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

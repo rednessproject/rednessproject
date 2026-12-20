@@ -1,0 +1,29 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "David R. Mazumder",
+  "institution": "Harvard University",
+  "identifiers": {
+    "orcid": "0000-0002-5609-7505",
+    "openalex": "A5052319048"
+  },
+  "external": {
+    "institution": "Boston Children's Hospital"
+  },
+  "metrics": {
+    "works": 11,
+    "citations": 733,
+    "hIndex": 5,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/clemens-2018-discovery-of-a-new-song-mode",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seedat-2025-open-multi-center-intracranial-electroencephalography-dataset",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/baker-2025-evaluating-the-impact-of-a-longitudinal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mazumder-2026-pmbr",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mazumder-2025-attenuation-of-the-post-movement-beta"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The contribution of linguistic and visual cues to physiological synchrony and empathic accuracy",
+  "year": 2020,
+  "venue": "Cortex",
+  "doi": "10.1016/j.cortex.2020.09.001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karine-jospe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shir Genzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nathalie klein Selle"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Desmond C. Ong"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jamil Zaki"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anat Perry"
+    }
+  ],
+  "citedByCount": 78,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

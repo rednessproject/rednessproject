@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Quantum Thermofield Brain Dynamics",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/quantum-dimensions",
+  "summary": {
+    "text": "Gordon Globus connects quantum field theory applied to the brain with the post-phenomenological philosophy of Heidegger and Derrida. On his account the brain discloses a phenomenal world through dissipative quantum thermofield dynamics, rather than through perceptual consciousness. Phenomenal and quantum brain states are tuned by the senses, memory and self-adjustment, yielding a non-Cartesian ontology centred on disclosure.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-2003-quantum-closures-and-disclosures-thinking-together",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-2011-consciousness-and-quantum-physics-a-deconstruction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/globus-2012-consciousness-and-the-brain-a-scientific"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/globus-s-quantum-thermofield-brain-dynamics"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

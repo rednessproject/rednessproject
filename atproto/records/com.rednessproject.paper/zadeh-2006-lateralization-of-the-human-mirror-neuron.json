@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lateralization of the Human Mirror Neuron System",
+  "year": 2006,
+  "venue": "Journal of Neuroscience",
+  "doi": "10.1523/jneurosci.2921-05.2006",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa Aziz‐Zadeh"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa M. Koski"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eran-zaidel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John C. Mazziotta"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Marco Iacoboni"
+    }
+  ],
+  "citedByCount": 330,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

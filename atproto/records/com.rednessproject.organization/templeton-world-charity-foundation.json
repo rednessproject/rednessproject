@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "Templeton World Charity Foundation",
+  "kind": "funder",
+  "institution": "Templeton World Charity Foundation",
+  "identifiers": {
+    "ror": "00x0z1472"
+  },
+  "url": "https://www.templetonworldcharity.org/",
+  "description": {
+    "text": "Private foundation that funds the Accelerating Research on Consciousness initiative and its structured adversarial collaborations, plus the Accelerating Research web platform (grant TWCF 33254).",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 34,
+          "byteEnd": 72
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.organization/accelerating-research-on-consciousness"
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

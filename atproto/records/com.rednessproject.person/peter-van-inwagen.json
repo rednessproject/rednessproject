@@ -1,0 +1,43 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Peter van Inwagen",
+  "identifiers": {
+    "wikidata": "Q1972246",
+    "openalex": "A5053749971",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_van_Inwagen"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "University of Notre Dame"
+  },
+  "metrics": {
+    "works": 359,
+    "citations": 9901,
+    "hIndex": 50,
+    "source": "openalex"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreickn4j6wjoavs5d2vh6m7knqdskjzogsdi662wmasbtpm2mvn6uei"
+      },
+      "mimeType": "image/jpeg",
+      "size": 23382
+    },
+    "author": "Heller jonas",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Peter_van_inwagen.jpg"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1983-essay-on-free-will",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1975-incompatibility-of-free-will-and-determinism",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1981-doctrine-of-arbitrary-undetached-parts",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1977-creatures-of-fiction",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-2005-problem-of-evil",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-2008-how-to-think-about-the-problem",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1990-symposia-papers-four-dimensional-objects",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/inwagen-1989-when-is-the-will-free"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

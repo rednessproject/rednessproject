@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Processual Relational Geometry: Self-Intending Transscale Consciousness",
+  "kind": "theory",
+  "abbreviation": "PRG",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/non-reductive-physicalism",
+  "summary": {
+    "text": "Roman Poznanski's Processual Relational Geometry holds that consciousness is the intrinsic realization of a physically embodied continuity of relational organization across scales. It is not produced by computation, neural integration, complexity or quantum activity alone, but occurs when physical and constitutive realization become reciprocal expressions of one continuity, stabilized through self-intending projective closure. Perception, cognition, memory and affect follow from this rather than constituting it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/poznanski-s-processual-relational-geometry-self-intending-transscale-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

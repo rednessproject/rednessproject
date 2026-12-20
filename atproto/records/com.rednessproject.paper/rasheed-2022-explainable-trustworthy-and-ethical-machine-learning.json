@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Explainable, trustworthy, and ethical machine learning for healthcare: A survey",
+  "year": 2022,
+  "venue": "Computers in Biology and Medicine",
+  "doi": "10.1016/j.compbiomed.2022.106043",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Khansa Rasheed"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Adnan Qayyum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mohammed M. Ghaly"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ala Al‐Fuqaha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adeel-razi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Junaid Qadir"
+    }
+  ],
+  "citedByCount": 504,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

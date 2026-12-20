@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Unreliable Introspection, Indeterminate Boundaries, Metaphysical Humility",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Schwitzgebel accepts that phenomenal consciousness is real but argues introspection is unreliable, so we can be wrong about the character, structure and even presence of our experiences, and should not draw metaphysics directly from first-person certainty. He holds that consciousness has borderline cases where it is neither clearly true nor false that a system is conscious, and that every metaphysics of mind has some strange consequence.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schwitzgebels-unreliable-introspection-indeterminate-boundaries-metaphysical-humility"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

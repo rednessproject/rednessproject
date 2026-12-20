@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Examining the Influence of Stress and Anxiety on Visual Working Memory and Decision-Making",
+  "year": 2025,
+  "venue": "Underline Science Inc.",
+  "doi": "10.48448/bz77-st58",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rochelle-kaper"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Chris R. Sims"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alicia A. Walf"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

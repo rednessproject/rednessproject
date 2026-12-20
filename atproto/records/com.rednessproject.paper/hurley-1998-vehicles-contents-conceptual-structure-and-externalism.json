@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Vehicles, Contents, Conceptual Structure, and Externalism",
+  "year": 1998,
+  "venue": "Analysis",
+  "doi": "10.1093/analys/58.1.1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/susan-hurley"
+    }
+  ],
+  "citedByCount": 137,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

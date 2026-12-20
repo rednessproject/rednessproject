@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Lateral presynaptic inhibition mediates gain control in an olfactory circuit",
+  "year": 2008,
+  "venue": "Nature",
+  "doi": "10.1038/nature06864",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/shawn-olsen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rachel I. Wilson"
+    }
+  ],
+  "citedByCount": 581,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Human brain effects of DMT assessed via EEG-fMRI",
+  "year": 2023,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.2218949120",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christopher Timmermann"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Leor Roseman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Sharad Haridas"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fernando-rosas"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lisa Xiaolu Luan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hannes Kettner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 272,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

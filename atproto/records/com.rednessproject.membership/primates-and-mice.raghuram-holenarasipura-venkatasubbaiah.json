@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/raghuram-holenarasipura-venkatasubbaiah",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/primates-and-mice",
+  "position": 11,
+  "role": "Lead Author",
+  "section": "UW-Madison",
+  "institution": "University of Wisconsin-Madison",
+  "source": "https://www.acceleratingresearch.org/animal-models/team-saalmann",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

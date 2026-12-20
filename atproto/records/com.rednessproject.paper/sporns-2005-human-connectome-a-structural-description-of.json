@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Human Connectome: A Structural Description of the Human Brain",
+  "year": 2005,
+  "venue": "PLoS Computational Biology",
+  "doi": "10.1371/journal.pcbi.0010042",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Olaf Sporns"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rolf Kötter"
+    }
+  ],
+  "citedByCount": 3821,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

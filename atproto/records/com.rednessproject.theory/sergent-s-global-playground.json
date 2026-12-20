@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Global Playground",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Claire Sergent stresses that conscious access is flexible in time: a stimulus can become conscious \"offline\", after it has gone, so awareness can be retrospective. She proposes updating the global neuronal workspace model with a \"global playground\", a shared network where sensory information is held before full conscious access and drawn on when it becomes relevant.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/claire-sergent"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2013-cueing-attention-after-the-stimulus-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2018-offline-stream-of-conscious-representations",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sergent-2021-bifurcation-in-brain-dynamics-reveals-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/sergent-s-global-playground"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

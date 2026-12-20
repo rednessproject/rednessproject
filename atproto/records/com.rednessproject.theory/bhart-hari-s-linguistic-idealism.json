@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Linguistic Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Bhartṛhari's theory, described as linguistic idealism, joins language and metaphysics. Ultimate conscious reality is a single indivisible linguistic principle. Language is therefore not just a tool for communication but the substance from which the universe is made.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/bhartrhari"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/bhartrhari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rahul-kumar"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/bhart-hari-s-linguistic-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Why Machine Ethics?",
+  "year": 2006,
+  "venue": "IEEE Intelligent Systems",
+  "doi": "10.1109/mis.2006.83",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Colin Allen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wendell-wallach"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Iva Smit"
+    }
+  ],
+  "citedByCount": 326,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

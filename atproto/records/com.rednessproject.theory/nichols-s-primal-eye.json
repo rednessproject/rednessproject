@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Primal Eye",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.phylogenetic-evolutionary",
+  "summary": {
+    "text": "Steven Nichols's Primal Eye theory, also called Median Vision Theory, links consciousness to the evolutionary loss of the ancestral median, or parietal, eye. As vertebrates moved from cold-blooded to warm-blooded physiology and this eye atrophied, phenomenal consciousness, REM dreaming, abstract thought and self-directed modelling are said to have emerged.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/steven-nichols"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/steven-nichols"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/nichols-s-primal-eye"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

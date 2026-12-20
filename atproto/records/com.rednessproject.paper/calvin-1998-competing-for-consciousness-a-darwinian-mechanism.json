@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "COMPETING FOR CONSCIOUSNESS: A DARWINIAN MECHANISM AT AN APPROPRIATE LEVEL OF EXPLANATION",
+  "year": 1998,
+  "url": "https://www.worldscientific.com/doi/abs/10.1142/S0219635210002202",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/william-h-calvin"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

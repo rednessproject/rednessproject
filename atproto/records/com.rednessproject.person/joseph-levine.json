@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Joseph Levine",
+  "identifiers": {
+    "orcid": "0009-0003-1245-0084",
+    "wikidata": "Q1707510",
+    "openalex": "A5103710456",
+    "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Levine_(philosopher)"
+  },
+  "external": {
+    "description": "American philosopher",
+    "institution": "Ben-Gurion University of the Negev"
+  },
+  "metrics": {
+    "works": 92,
+    "citations": 4758,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1983-materialism-and-qualia-the-explanatory-gap",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-2001-purple-haze-the-puzzle-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1998-conceivability-and-the-metaphysics-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-2007-phenomenal-concepts-and-the-materialist-constraint",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1993-on-leaving-out-what-its-like",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-2011-on-the-phenomenology-of-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-2010-demonstrative-thought",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levine-1994-out-of-the-closet-a-qualophile"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Warrick Roseboom",
+  "identifiers": {
+    "orcid": "0000-0003-2216-6741",
+    "wikidata": "Q91099872",
+    "openalex": "A5061778071"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0003-2216-6741)",
+    "institution": "University of Sussex"
+  },
+  "metrics": {
+    "works": 102,
+    "citations": 1623,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/suzuki-2019-intentional-binding-without-intentional-action",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/suzuki-2017-deep-dream-virtual-reality-platform-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roseboom-2019-activity-in-perceptual-classification-networks-as",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kawabe-2013-sense-of-agency-is-action-effect",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pinilla-2018-serial-dependence-in-the-perception-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roseboom-2011-twice-upon-a-time-multiple-concurrent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fountas-2022-predictive-processing-model-of-episodic-memory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/roseboom-2013-cross-modal-double-flash-illusion-depends"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

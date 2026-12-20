@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Logical Properties: Identity, Existence, Predication, Necessity, Truth",
+  "year": 2000,
+  "doi": "10.1093/0199241813.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/colin-mcginn"
+    }
+  ],
+  "citedByCount": 235,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

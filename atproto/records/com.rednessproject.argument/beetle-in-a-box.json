@@ -1,0 +1,140 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Beetle in a Box",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Ludwig Wittgenstein, 1953, PI §293",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Everyone has a box whose contents nobody else can inspect. Can the contents establish the public meaning of the word *beetle*?"
+  },
+  "scenario": {
+    "text": "Ludwig Wittgenstein asks us to suppose that everyone has a box containing something they call a 'beetle'. No one can look into anyone else's box, and each person says they know what a beetle is only by looking at their own. The contents might differ from box to box, might keep changing, or a box might be empty.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Whatever is in the box plays no part in the public meaning of 'beetle'; it 'cancels out, whatever it is'. By analogy, words for sensations get their meaning from public use, not from a private inner object."
+  },
+  "responses": [
+    {
+      "text": "Anti-behaviourist reading (Wittgenstein himself, Philosophical Investigations §§304-308, 1953): the sensation is 'not a something, but not a nothing either'; the point is only that a grammar modelled on object and name does not fit it, not that sensations do not exist.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 27,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Sceptical rule-following reading (Saul Kripke, Wittgenstein on Rules and Private Language, 1982): the beetle and the private language passages apply a general sceptical paradox about meaning, which is answered by community agreement rather than by facts about individual minds.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 34,
+            "byteEnd": 45
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 47,
+            "byteEnd": 59
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Qualia eliminativism (Daniel Dennett, 'Quining Qualia', 1988): Dennett takes the argument further, holding that the private, ineffable properties people call qualia are a philosophical confusion and should be dropped.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 22,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 63,
+            "byteEnd": 70
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/private-language-other-minds-and-intersubjectivity",
+      "role": "argues",
+      "claim": "No: private contents drop out of the public meaning of sensation words."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/referential-decoupling"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ludwig-wittgenstein"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/1953-philosophical-investigations-293"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

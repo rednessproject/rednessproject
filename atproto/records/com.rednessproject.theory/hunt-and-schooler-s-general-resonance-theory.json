@@ -1,0 +1,53 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "General Resonance Theory",
+  "kind": "theory",
+  "abbreviation": "GRT",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.electromagnetic-field",
+  "summary": {
+    "text": "Tamlyn Hunt and Jonathan Schooler propose that consciousness comes from synchronised resonance across many scales of nature, with electromagnetic fields as its main seat rather than a mere correlate. Resonance among nested fields in brain and body produces phase transitions that yield more unified and richer experience. The theory links field theories with panpsychism and is offered as an answer to panpsychism's combination problem.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/tamlyn-hunt"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 33
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tamlyn-hunt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jonathan-schooler"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schooler-2019-easy-part-of-the-hard-problem"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/hunt-and-schooler-s-general-resonance-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

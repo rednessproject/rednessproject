@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.operation",
+  "name": "Information restriction",
+  "position": 10,
+  "manipulates": {
+    "text": "Limit a subject's epistemic access."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

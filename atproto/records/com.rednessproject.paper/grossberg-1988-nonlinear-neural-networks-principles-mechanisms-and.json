@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Nonlinear neural networks: Principles, mechanisms, and architectures",
+  "year": 1988,
+  "venue": "Neural Networks",
+  "doi": "10.1016/0893-6080(88)90021-4",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-grossberg"
+    }
+  ],
+  "citedByCount": 1848,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

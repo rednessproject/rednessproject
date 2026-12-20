@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Loop Quantum Gravity",
+  "year": 1998,
+  "venue": "Living Reviews in Relativity",
+  "doi": "10.12942/lrr-1998-1",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carlo-rovelli"
+    }
+  ],
+  "citedByCount": 951,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

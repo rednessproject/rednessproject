@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Perennial Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Albahari offers a mystically inspired answer to the mind-body problem built around an unconditioned ground of consciousness. She confronts the difficulty that real, bounded subjects would compromise that ground's unconditioned nature, and responds by treating subjects and objects as appearances in the ground, much as dreams depend on a dreamer. Unlike cosmopsychism, she does not treat the cosmos as a subject; consciousness comes before any subject.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 8
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/miri-albahari"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2019-beyond-cosmopsychism-and-the-great-i",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/albahari-2019-perennial-idealism-a-mystical-solution-to"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/albahari-s-perennial-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

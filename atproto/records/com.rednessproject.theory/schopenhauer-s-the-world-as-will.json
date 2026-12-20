@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "The World as Will",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Schopenhauer holds that everyday experience is the world as representation, structured by the split between subject and object and by space, time and causality. Through the body, though, the subject also knows itself from within as will, a blind striving that he takes to underlie both emotional life and the inner nature of the whole of nature.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-schopenhauer"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/arthur-schopenhauer"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schopenhauer-s-the-world-as-will"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

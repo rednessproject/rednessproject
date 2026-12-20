@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Shape and color in apparent motion",
+  "year": 1976,
+  "venue": "Vision Research",
+  "doi": "10.1016/0042-6989(76)90192-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Paul A. Kolers"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael von Grünau"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

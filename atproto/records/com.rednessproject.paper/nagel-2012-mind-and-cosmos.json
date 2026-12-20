@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Mind and Cosmos",
+  "year": 2012,
+  "venue": "Oxford University Press",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-nagel"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

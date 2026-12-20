@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Sleep homeostasis in the rat is preserved during chronic sleep restriction",
+  "year": 2010,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1002570107",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Susan Leemburg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Vladyslav V. Vyazovskiy"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/umberto-olcese"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Claudio L. Bassetti"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/chiara-cirelli"
+    }
+  ],
+  "citedByCount": 176,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

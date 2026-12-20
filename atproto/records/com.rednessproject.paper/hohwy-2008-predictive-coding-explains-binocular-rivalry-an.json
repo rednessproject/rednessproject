@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Predictive coding explains binocular rivalry: An epistemological review",
+  "year": 2008,
+  "venue": "Cognition",
+  "doi": "10.1016/j.cognition.2008.05.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jakob-hohwy"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Roepstorff"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karl John Friston"
+    }
+  ],
+  "citedByCount": 645,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

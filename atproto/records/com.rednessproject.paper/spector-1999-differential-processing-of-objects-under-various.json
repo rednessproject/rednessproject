@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Differential Processing of Objects under Various Viewing Conditions in the Human Lateral Occipital Complex",
+  "year": 1999,
+  "venue": "Neuron",
+  "doi": "10.1016/s0896-6273(00)80832-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kalanit Grill-Spector"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tammar Kushnir"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shimon Edelman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Galia Avidan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Yacov Itzchak"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/rafael-malach"
+    }
+  ],
+  "citedByCount": 1290,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

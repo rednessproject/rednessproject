@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Georg Northoff",
+  "identifiers": {
+    "orcid": "0000-0002-5236-0951",
+    "wikidata": "Q2698987",
+    "openalex": "A5076033503"
+  },
+  "external": {
+    "description": "German psychiatrist",
+    "institution": "Pepperdine University"
+  },
+  "metrics": {
+    "works": 997,
+    "citations": 43001,
+    "hIndex": 108,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2006-self-referential-processing-in-our-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/northoff-2004-cortical-midline-structures-and-the-self",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fan-2010-is-there-a-core-neural-network",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/qin-2011-how-is-our-self-related-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grimm-2007-imbalance-between-left-and-right-dorsolateral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/han-2008-culture-sensitive-neural-substrates-of-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/han-2012-cultural-neuroscience-approach-to-the-biosocial",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/grimm-2008-altered-negative-bold-responses-in-the"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/matthias-michel",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/asent",
+  "position": 11,
+  "role": "postdoctoral research assistant (past)",
+  "section": "CPNSS",
+  "institution": "London School of Economics and Political Science",
+  "source": "https://www.lse.ac.uk/cpnss/archived-research-project-and-grants/foundations-of-animal-sentience-asent",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

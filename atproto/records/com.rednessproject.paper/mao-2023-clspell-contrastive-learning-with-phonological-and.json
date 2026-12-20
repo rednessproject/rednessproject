@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "CLSpell: Contrastive learning with phonological and visual knowledge for chinese spelling check",
+  "year": 2023,
+  "venue": "Neurocomputing",
+  "doi": "10.1016/j.neucom.2023.126468",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xingliang Mao"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Youran Shan"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/fangfang-li"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Xiaohong Chen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shichao Zhang"
+    }
+  ],
+  "citedByCount": 24,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

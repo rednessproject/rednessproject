@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Expertise in Moral Reasoning? Order Effects on Moral Judgment in Professional Philosophers and Non‐Philosophers",
+  "year": 2012,
+  "venue": "Mind & Language",
+  "doi": "10.1111/j.1468-0017.2012.01438.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/eric-schwitzgebel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Fiery Andrews Cushman"
+    }
+  ],
+  "citedByCount": 470,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

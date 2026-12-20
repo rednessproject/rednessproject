@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Agency in Educational Technology: Interdisciplinary Perspectives and Implications for Learning Design",
+  "year": 2023,
+  "venue": "Educational Psychology Review",
+  "doi": "10.1007/s10648-023-09749-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Garvin Brod"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Natalia Ingebretsen Kucirkova"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/joshua-shepherd"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dietsje Jolles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Inge Molenaar"
+    }
+  ],
+  "citedByCount": 118,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

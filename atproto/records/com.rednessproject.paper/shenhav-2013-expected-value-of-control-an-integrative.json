@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Expected Value of Control: An Integrative Theory of Anterior Cingulate Cortex Function",
+  "year": 2013,
+  "venue": "Neuron",
+  "doi": "10.1016/j.neuron.2013.07.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Amitai Shenhav"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-botvinick"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jonathan D. Cohen"
+    }
+  ],
+  "citedByCount": 2725,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

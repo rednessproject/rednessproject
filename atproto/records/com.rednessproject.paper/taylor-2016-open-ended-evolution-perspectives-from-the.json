@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Open-Ended Evolution: Perspectives from the OEE Workshop in York",
+  "year": 2016,
+  "venue": "Artificial Life",
+  "doi": "10.1162/artl_a_00210",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Taylor"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mark A. Bedau"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alastair Channon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "David H. Ackley"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Wolfgang Banzhaf"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Guillaume Beslon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 169,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

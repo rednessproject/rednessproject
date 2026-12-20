@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Customer's perception of Neuro-Linguistic Programming (NLP) techniques in sales communication",
+  "year": 2017,
+  "venue": "Hogskolan Ihalmstad (Halmstad University)",
+  "openalex": "W2765082176",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emil-olsson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Johan Rexmyr"
+    }
+  ],
+  "citedByCount": 4,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

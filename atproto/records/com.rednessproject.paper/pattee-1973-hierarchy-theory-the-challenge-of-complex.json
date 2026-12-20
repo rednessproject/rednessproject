@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Hierarchy theory : the challenge of complex systems",
+  "year": 1973,
+  "venue": "G. Braziller eBooks",
+  "openalex": "W595433971",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-hunt-pattee"
+    }
+  ],
+  "citedByCount": 583,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

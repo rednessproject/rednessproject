@@ -1,0 +1,59 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lars Muckli",
+  "title": "Experiment 2a lead",
+  "institution": "University of Glasgow",
+  "bio": {
+    "text": "Neuroscientist at the University of Glasgow leading INTREPID's experiment on spatial experience across the retinal blind spot.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 52,
+          "byteEnd": 60
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/intrepid"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:t7l2bgcmxtsyoaecrs37t6bd",
+  "social": {
+    "bluesky": "larsmuckli.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-0143-4324",
+    "wikidata": "Q30503797",
+    "openalex": "A5014976873",
+    "googleScholar": "2VgRQOEAAAAJ",
+    "googleScholarSource": "web search (high confidence): Profile name Lars F. Muckli, School of Psychology and Neuroscience, University of Glasgow; visual and cognitive neuroscience"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Queen Elizabeth University Hospital",
+    "website": "http://muckli.psy.gla.ac.uk/"
+  },
+  "metrics": {
+    "works": 228,
+    "citations": 8622,
+    "hIndex": 43,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/abbatecola-2026-protocol-for-investigating-the-warping-of"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sterzer-2018-predictive-coding-account-of-psychosis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goebel-1998-constructive-nature-of-vision-direct-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/alink-2010-stimulus-predictability-reduces-responses-in-primary",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muckli-2015-contextual-feedback-to-superficial-layers-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/linden-2003-cortical-capacity-constraints-for-visual-working",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/vetter-2014-decoding-sound-and-imagery-content-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/muckli-2005-primary-visual-cortex-activity-along-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/goebel-2001-sustained-extrastriate-cortical-activation-without-visual"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

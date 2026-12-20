@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Fangfang Li",
+  "identifiers": {
+    "orcid": "0000-0001-7829-1539",
+    "openalex": "A5101993944"
+  },
+  "external": {
+    "institution": "Wannan Medical College"
+  },
+  "metrics": {
+    "works": 73,
+    "citations": 877,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wu-2019-studies-on-different-cnn-algorithms-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shi-2021-two-end-to-end-quantum-inspired",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/li-2017-mir-150-regulates-human-keratinocyte-proliferation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mao-2019-sentiment-aware-word-embedding-for-emotion",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ouyang-2021-trust-based-task-offloading-scheme-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/li-2019-rnf216-regulates-the-migration-of-immortalized",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2017-novel-robust-zero-watermarking-scheme-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/mao-2023-clspell-contrastive-learning-with-phonological-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

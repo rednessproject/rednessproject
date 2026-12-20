@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "European Academy of Neurology guideline on the diagnosis of coma and other disorders of consciousness",
+  "year": 2020,
+  "venue": "European Journal of Neurology",
+  "doi": "10.1111/ene.14151",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Daniel Kondziella"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Andreas Bender"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karin Diserens"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Willemijn Sabien van Erp"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Anna Estraneo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rita Formisano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1173,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

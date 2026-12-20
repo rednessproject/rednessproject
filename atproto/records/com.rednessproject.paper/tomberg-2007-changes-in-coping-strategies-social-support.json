@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Changes in coping strategies, social support, optimism and health-related quality of life following traumatic brain injury: A longitudinal study",
+  "year": 2007,
+  "venue": "Brain Injury",
+  "doi": "10.1080/02699050701311737",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tiiu Tomberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Margus Ennok"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. Tikk"
+    }
+  ],
+  "citedByCount": 136,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

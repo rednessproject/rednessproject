@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The MVGC multivariate Granger causality toolbox: A new approach to Granger-causal inference",
+  "year": 2013,
+  "venue": "Journal of Neuroscience Methods",
+  "doi": "10.1016/j.jneumeth.2013.10.018",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-barnett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/anil-seth"
+    }
+  ],
+  "citedByCount": 1147,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

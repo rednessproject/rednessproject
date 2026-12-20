@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "I: The Lever of Archimedes",
+  "year": 1981,
+  "venue": "The Monist",
+  "doi": "10.5840/monist19816412",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wilfrid-sellars"
+    }
+  ],
+  "citedByCount": 186,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

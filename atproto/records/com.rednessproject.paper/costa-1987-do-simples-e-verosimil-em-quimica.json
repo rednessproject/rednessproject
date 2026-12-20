@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Do simples e verosímil em Química",
+  "year": 1987,
+  "venue": "Boletim da Sociedade Portuguesa de Química",
+  "doi": "10.52590/m3.p551.a3000328",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "A. M. Amorim da Costa"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John P. Dalton"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/karl-popper"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

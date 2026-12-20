@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Self-Knowledge and Self-Identity",
+  "year": 1963,
+  "venue": "Cornell University Press",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sydney-shoemaker"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

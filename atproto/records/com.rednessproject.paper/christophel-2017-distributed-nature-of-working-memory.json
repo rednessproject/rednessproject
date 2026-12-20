@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Distributed Nature of Working Memory",
+  "year": 2017,
+  "venue": "Trends in Cognitive Sciences",
+  "doi": "10.1016/j.tics.2016.12.007",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thomas B. Christophel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter Christiaan Klink"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bernhard Spitzer"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pieter-roelfsema"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John–Dylan Haynes"
+    }
+  ],
+  "citedByCount": 968,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

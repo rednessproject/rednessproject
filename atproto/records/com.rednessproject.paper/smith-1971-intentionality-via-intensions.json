@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Intentionality Via Intensions",
+  "year": 1971,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2025019",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-woodruff-smith"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronald McIntyre"
+    }
+  ],
+  "citedByCount": 99,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

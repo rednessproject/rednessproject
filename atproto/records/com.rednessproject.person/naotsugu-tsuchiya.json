@@ -1,0 +1,80 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Naotsugu Tsuchiya",
+  "aliases": [
+    "Nao Tsuchiya"
+  ],
+  "title": "Professor",
+  "institution": "Monash University",
+  "bio": {
+    "text": "Developed continuous flash suppression and has advocated no-report paradigms.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 10,
+          "byteEnd": 38
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/continuous-flash-suppression"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 57,
+          "byteEnd": 76
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/no-report-paradigms"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:uaj4733a2dqzgibpn7g2wfx7",
+  "social": {
+    "bluesky": "naotsuchiya.bsky.social",
+    "x": "NaoTsuchiya",
+    "evidence": {
+      "note": "https://x.com/NaoTsuchiya (profile lists Melbourne and Monash site; posts on Qualia Structure, consciousness)",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0003-4216-8701",
+    "wikidata": "Q11423875",
+    "openalex": "A5026535553",
+    "googleScholar": "Or751n4AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Okinawa Institute of Science and Technology Graduate University",
+    "website": "http://users.monash.edu.au/~naotsugt/Tsuchiya_Labs_Homepage/HOME.html"
+  },
+  "metrics": {
+    "works": 234,
+    "citations": 10702,
+    "hIndex": 47,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2005-continuous-flash-suppression-reduces-negative-afterimages",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2015-no-report-paradigms-extracting-the-true"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2006-attention-and-consciousness-two-distinct-brain",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2005-continuous-flash-suppression-reduces-negative-afterimages",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tsuchiya-2015-no-report-paradigms-extracting-the-true",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boly-2017-are-the-neural-correlates-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boly-2013-consciousness-in-humans-and-non-human",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/reddy-2009-reading-the-minds-eye-decoding-category",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/sasson-2007-orienting-to-social-stimuli-differentiates-social",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/boxtel-2010-consciousness-and-attention-on-sufficiency-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

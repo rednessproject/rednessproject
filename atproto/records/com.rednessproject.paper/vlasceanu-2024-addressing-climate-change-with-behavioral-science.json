@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Addressing climate change with behavioral science: A global intervention tournament in 63 countries",
+  "year": 2024,
+  "venue": "Science Advances",
+  "doi": "10.1126/sciadv.adj5778",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Madalina Vlasceanu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kimberly C Doell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph B. Bak-Coleman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Boryana Todorova"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Berkebile-Weinberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Samantha Grayson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 436,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,155 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Phenomenal Overflow",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Ned Block, 2007–2011",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 9
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience contains more information than can be cognitively accessed or reported."
+  },
+  "scenario": {
+    "text": "In George Sperling's experiments, people shown an array of 12 letters for a fraction of a second can report only about 4 of them, yet say they saw all 12. If a tone after the display tells them which row to report, they can report most of any cued row. Ned Block (2007, 2011) argues that the subject had a specific experience of all the letters, more than working memory could pass on for report.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 3,
+          "byteEnd": 18
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 253,
+          "byteEnd": 262
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Phenomenal consciousness has a higher capacity than cognitive access, so experience cannot be identified with the information available for report, and the neural basis of consciousness should be looked for apart from the machinery of access."
+  },
+  "responses": [
+    {
+      "text": "Partial awareness (Sid Kouider, Vincent de Gardelle, Jérôme Sackur and Emmanuel Dupoux 2010): subjects may experience the letters only in a generic, fragmentary way, and the impression of richness comes from this partial awareness rather than from specific experience of each letter.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 19,
+            "byteEnd": 30
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/sid-kouider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Consciousness cannot be separated from function (Michael Cohen and Daniel Dennett 2011): a theory on which experience can be fully cut off from access cannot be tested, because every experimental measure of experience is a measure of access.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 49,
+            "byteEnd": 62
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 67,
+            "byteEnd": 81
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Ensemble statistics (Michael Cohen, Daniel Dennett and Nancy Kanwisher 2016): the sense of a rich visual field can be explained by summary statistics of the scene, which are accessed, rather than by unaccessed detailed experience.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 21,
+            "byteEnd": 34
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-cohen"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 36,
+            "byteEnd": 50
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "What Sperling doesn't show (Ian Phillips 2011): the partial-report results are compatible with the cue shaping what the subject experiences after the display, so they do not establish experience of all the letters at once."
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "argues",
+      "claim": "Experience may contain more than can be accessed or reported."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/introspective-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/block-2011-perceptual-consciousness-overflows-cognitive-access"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

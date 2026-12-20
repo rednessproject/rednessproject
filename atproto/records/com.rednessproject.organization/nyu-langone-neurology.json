@@ -1,0 +1,14 @@
+{
+  "$type": "com.rednessproject.organization",
+  "name": "NYU Grossman School of Medicine, Department of Neurology",
+  "kind": "institute",
+  "institution": "NYU Langone",
+  "institutionRor": [
+    "005dvqh91"
+  ],
+  "location": "New York, NY, USA",
+  "description": {
+    "text": "iEEG data collection site with epilepsy patients."
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

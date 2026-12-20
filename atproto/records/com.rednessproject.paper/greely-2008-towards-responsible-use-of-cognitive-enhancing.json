@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Towards responsible use of cognitive-enhancing drugs by the healthy",
+  "year": 2008,
+  "venue": "Nature",
+  "doi": "10.1038/456702a",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Henry T. Greely"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Barbara Jacquelyn Sahakian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Harris"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ronald C. Kessler"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-gazzaniga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Philip Campbell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1009,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

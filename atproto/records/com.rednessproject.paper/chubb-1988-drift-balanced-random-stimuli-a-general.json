@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Drift-balanced random stimuli: a general basis for studying non-Fourier motion perception",
+  "year": 1988,
+  "venue": "Journal of the Optical Society of America A",
+  "doi": "10.1364/josaa.5.001986",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles F. Chubb"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/george-sperling"
+    }
+  ],
+  "citedByCount": 710,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

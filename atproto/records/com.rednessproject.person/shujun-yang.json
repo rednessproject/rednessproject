@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Shujun Yang",
+  "institution": "Peking University",
+  "identifiers": {
+    "orcid": "0000-0002-7882-8321",
+    "openalex": "A5060403874"
+  },
+  "external": {
+    "institution": "Jiangsu University",
+    "website": "https://scholars.cityu.edu.hk/en/persons/d3e222c7-35cc-4ad4-b3f0-2d2695127104"
+  },
+  "metrics": {
+    "works": 19,
+    "citations": 219,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2021-superpixel-guided-discriminative-low-rank-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/guo-2020-hsa-circ-0012152-and-hsa-circ",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2012-novel-quantitative-proteomics-workflow-by-isobaric",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huang-2024-s2gformer-a-transformer-and-graph-convolution",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2022-local-low-rank-approximation-with-superpixel",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2019-hyperspectral-image-classification-via-sparse-representation",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2026-superpixel-level-hypergraph-regularized-multiview-clustering",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/yang-2024-unlabeled-data-guided-partial-label-learning"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

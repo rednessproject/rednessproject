@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is human information processing conscious?",
+  "year": 1991,
+  "venue": "Behavioral and Brain Sciences",
+  "doi": "10.1017/s0140525x00071776",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/max-velmans"
+    }
+  ],
+  "citedByCount": 734,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

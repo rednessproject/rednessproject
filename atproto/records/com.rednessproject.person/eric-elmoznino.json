@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Eric Elmoznino",
+  "account": "did:plc:dqfwk5rmyex4ysarlimlhuok",
+  "social": {
+    "bluesky": "ericelmoznino.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4608-9712",
+    "openalex": "A5027171832"
+  },
+  "external": {
+    "institution": "Google (United States)"
+  },
+  "metrics": {
+    "works": 26,
+    "citations": 1657,
+    "hIndex": 12,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2023-consciousness-in-artificial-intelligence-insights-from",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/butlin-2026-identifying-indicators-of-consciousness-in-ai",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hu-2024-amortizing-intractable-inference-in-large-language",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/elmoznino-2024-high-performing-neural-network-models-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jiang-2019-new-procedure-free-from-human-assessment",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bengio-2025-illusions-of-ai-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ji-2024-sources-of-richness-and-ineffability-for",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kazemian-2025-convolutional-architectures-are-cortex-aligned-de"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

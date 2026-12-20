@@ -1,0 +1,120 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Substitution Argument",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "Johannes Kleiner & Erik Hoel, 2021",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 28
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "A system's internal organization is changed while its observable behavior is preserved. Can a theory distinguish the systems empirically?"
+  },
+  "scenario": {
+    "text": "Johannes Kleiner and Erik Hoel (2021) model an experiment on consciousness as two kinds of data: what subjects report, which is used to infer their experiences, and internal measurements, which a theory uses to predict them. They show that many systems, for example feedforward networks or different implementations of the same function, give identical reports while differing internally. Substituting one such system for another keeps the inferred experiences the same while changing what the theory predicts.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 16
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 21,
+          "byteEnd": 30
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Any theory whose predictions depend on internal structure independent of reports is already falsified, or cannot be falsified; theories of consciousness must make predictions that are tied to the same data used to infer experience."
+  },
+  "responses": [
+    {
+      "text": "Functionalist theories are immune (Natesh Ganesh, 'No Substitute for Functionalism', preprint 2020): for a broad class of functionalist theories, substitutions that preserve reports also preserve the relevant functional organisation, so these theories are not pre-falsified."
+    },
+    {
+      "text": "Levels of description (Jake Hanson and Sara Walker 2021): applying a similar formalism to a circuit described at different computational levels, they found integrated information theory falsified at one level and unfalsifiable at another, so the result depends on the level chosen.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 156,
+            "byteEnd": 185
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/causal-structure-and-the-scientific-testability-of-consciousness",
+      "role": "argues",
+      "claim": "No: if behaviour can be kept while internal structure changes, theories based on structure are either falsified or unfalsifiable."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/unfolding-argument",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/johannes-kleiner",
+    "at://did:web:rednessproject.com/com.rednessproject.person/erik-hoel"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kleiner-2021-falsification-and-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

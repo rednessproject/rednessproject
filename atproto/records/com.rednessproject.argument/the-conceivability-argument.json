@@ -1,0 +1,327 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Conceivability Argument",
+  "kind": "argument",
+  "origin": {
+    "text": "René Descartes, 1641; Saul Kripke, 1980; David Chalmers, 1996, 2002",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/rene-descartes"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 23,
+          "byteEnd": 34
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 42,
+          "byteEnd": 56
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether the conceivability of a physical duplicate without consciousness shows that consciousness is not physical."
+  },
+  "scenario": {
+    "text": "Let P be the complete microphysical truth about the world and Q any truth about phenomenal consciousness, such as that someone is conscious. David Chalmers (2003) states the argument in four steps. (1) It is conceivable that P and not Q. (2) If it is conceivable that P and not Q, it is metaphysically possible. (3) If it is metaphysically possible that P and not Q, materialism is false. (4) So materialism is false. A world where P holds and Q does not is a zombie world, so Philosophical Zombies is the standard case. The Inverted Spectrum supports a version where Q says which experience someone has. Saul Kripke (1980) ran an earlier version against the identity of pain with C-fibre firing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 141,
+          "byteEnd": 155
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 460,
+          "byteEnd": 466
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 477,
+          "byteEnd": 498
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 521,
+          "byteEnd": 542
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/shoemaker-1982-inverted-spectrum"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 605,
+          "byteEnd": 616
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "The physical truths do not necessitate the truths about consciousness, so consciousness involves something over and above the physical."
+  },
+  "responses": [
+    {
+      "text": "Type-A materialism (Daniel Dennett 1995): denies premise 1. Anyone who thinks they are conceiving a zombie is not holding the complete physical truth in mind, and on reflection the scenario is incoherent.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 34
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-dennett"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 100,
+            "byteEnd": 106
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Type-B materialism (Christopher S. Hill 1997; Ned Block and Robert Stalnaker 1999; David Papineau 2002): denies premise 2. Truths such as water is H2O are necessary but known only a posteriori, so conceiving their negation does not show a possibility, and psychophysical identities may be the same.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 20,
+            "byteEnd": 39
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-s-hill"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 46,
+            "byteEnd": 55
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ned-block"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 83,
+            "byteEnd": 97
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-papineau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Phenomenal concept strategy (Brian Loar 1990; Katalin Balog 1999): P and not Q seems conceivable because phenomenal concepts are conceptually isolated from physical ones, not because it is possible."
+    },
+    {
+      "text": "Two-dimensional reply (David Chalmers 2002): what is conceivable in the water case is a world where something else plays water's role, and that world is possible. For consciousness, how it seems is what it is, so conceiving P and not Q supports the possibility the argument needs.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 23,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dilemma for phenomenal concepts (David Chalmers 2007): if a zombie could have the same phenomenal concepts, they do not explain our epistemic situation; if it could not, the concepts themselves are not physically explicable.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 33,
+            "byteEnd": 47
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 60,
+            "byteEnd": 66
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Russellian monism (David Chalmers 2003; Daniel Stoljar 2001): premise 3 fails if physics captures only structure and dispositions and the intrinsic properties underlying them are phenomenal or protophenomenal. Chalmers counts this as an option the argument leaves open.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 19,
+            "byteEnd": 33
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 40,
+            "byteEnd": 54
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/daniel-stoljar"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 210,
+            "byteEnd": 218
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Anti-zombie argument (Keith Frankish 2007): a purely physical duplicate of our world that is still conscious is just as conceivable, and this parity undermines the move from conceivability to possibility.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 5,
+            "byteEnd": 20
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/philosophical-zombies"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 22,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/keith-frankish"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "argues",
+      "claim": "No: the complete physical truth without consciousness is conceivable, so it is possible, and the physical facts do not fix the facts about experience."
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers",
+    "at://did:web:rednessproject.com/com.rednessproject.person/saul-kripke"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2003-consciousness-and-its-place-in-nature",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1996-conscious-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-2002-does-conceivability-entail-possibility",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/kripke-1980-naming-and-necessity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/frankish-2007-anti-zombie-argument"
+  ],
+  "createdAt": "2026-12-20T00:00:00.000Z"
+}

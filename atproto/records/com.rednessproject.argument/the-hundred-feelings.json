@@ -1,0 +1,188 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Hundred Feelings",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "William James, 1890",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Why placing many individual experiences together would not automatically produce a unified experience containing them all."
+  },
+  "scenario": {
+    "text": "William James (The Principles of Psychology, 1890) asks us to take a hundred feelings, shuffle them and pack them as closely together as we can. Each would still remain the same feeling it was, 'shut in its own skin, windowless, ignorant of what the other feelings are and mean'. Similarly, if twelve men each think one word of a sentence, no one is conscious of the whole sentence.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 19,
+          "byteEnd": 43
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/james-1890-principles-of-psychology"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "Experiences do not combine merely by being put together, so a unified consciousness cannot be explained as a sum of smaller experiences. James used this against 'mind-dust' theories that build the mind from elementary mental units.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 137,
+          "byteEnd": 142
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Combination problem (William Seager 1995): Seager named the problem and identified it as the main difficulty for panpsychism, which must explain how micro-experiences make up a human consciousness."
+    },
+    {
+      "text": "James's own later view (William James, A Pluralistic Universe, 1909): James came to accept that states of consciousness can compound, abandoning the logic of identity that his 1890 argument relied on.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 5
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 24,
+            "byteEnd": 37
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 70,
+            "byteEnd": 75
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Subject-summing problem (Philip Goff 2009): Goff restated James's point as a conceivability argument, that any group of subjects could exist without a further subject arising from them.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 23
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/subject-summing-problem"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 25,
+            "byteEnd": 36
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 44,
+            "byteEnd": 48
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/philip-goff"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 58,
+            "byteEnd": 63
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "argues",
+      "claim": "Putting experiences together does not produce a further experience that contains them."
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/composition"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/william-james"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/james-1890-principles-of-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

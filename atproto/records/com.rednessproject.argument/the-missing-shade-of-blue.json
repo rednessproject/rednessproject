@@ -1,0 +1,42 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Missing Shade of Blue",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "David Hume, 1748",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 10
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-hume"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether a person can construct an experiential quality they have never encountered."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/qualia-and-the-explanatory-gap",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/information-restriction"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-hume"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hume-1748-enquiry-concerning-human-understanding"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

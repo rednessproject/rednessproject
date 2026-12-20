@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sona Dimidjian",
+  "identifiers": {
+    "orcid": "0000-0002-6473-114X",
+    "wikidata": "Q114402576",
+    "openalex": "A5002019917"
+  },
+  "external": {
+    "description": "psychology professor",
+    "institution": "University of Colorado Boulder",
+    "website": "https://experts.colorado.edu/display/fisid_140084"
+  },
+  "metrics": {
+    "works": 195,
+    "citations": 17279,
+    "hIndex": 56,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fournier-2010-antidepressant-drug-effects-and-depression-severity",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dimidjian-2006-randomized-trial-of-behavioral-activation-cognitive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jacobson-2001-behavioral-activation-treatment-for-depression-returning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dimidjian-2011-origins-and-current-status-of-behavioral",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dobson-2008-randomized-trial-of-behavioral-activation-cognitive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dimidjian-2003-defining-an-agenda-for-future-research",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/patel-2016-healthy-activity-program-hap-a-lay",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ashar-2021-effect-of-pain-reprocessing-therapy-vs"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

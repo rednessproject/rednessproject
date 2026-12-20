@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "In Defence of the Doxastic Conception of Delusions",
+  "year": 2005,
+  "venue": "Mind & Language",
+  "doi": "10.1111/j.0268-1064.2005.00281.x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/tim-bayne"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/elisabeth-pacherie"
+    }
+  ],
+  "citedByCount": 243,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Born Again Neural Networks",
+  "year": 2018,
+  "venue": "International Conference on Machine Learning",
+  "doi": "10.48550/arxiv.1805.04770",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tommaso Furlanello"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Zachary C. Lipton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Tschannen"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/laurent-itti"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Animashree Anandkumar"
+    }
+  ],
+  "citedByCount": 1110,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

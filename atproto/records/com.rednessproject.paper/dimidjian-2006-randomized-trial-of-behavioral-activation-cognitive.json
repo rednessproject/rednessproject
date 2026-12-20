@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression.",
+  "year": 2006,
+  "venue": "Journal of Consulting and Clinical Psychology",
+  "doi": "10.1037/0022-006x.74.4.658",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/sona-dimidjian"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Steven D. Hollon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Keith Stephen Dobson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Karen B. Schmaling"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert J. Kohlenberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael E. Addis"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 1841,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

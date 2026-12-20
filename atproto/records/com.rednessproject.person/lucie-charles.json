@@ -1,0 +1,60 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Lucie Charles",
+  "institution": "Queen Mary University of London",
+  "bio": {
+    "text": "Founding board member of the ConTraSt hub (2022); not listed on the current steering committee.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 29,
+          "byteEnd": 37
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/contrast"
+          }
+        ]
+      }
+    ]
+  },
+  "account": "did:plc:5wqwnvtgaljrpckxd2nlsed6",
+  "social": {
+    "bluesky": "luciecharlesneuro.bsky.social",
+    "x": "LucieCharlesCog",
+    "evidence": {
+      "note": "https://www.my.qmul.ac.uk/sbbs/staff/lucie-charles.html",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-4481-6779",
+    "wikidata": "Q90989089",
+    "openalex": "A5057873110",
+    "googleScholar": "JQcH7gcAAAAJ",
+    "googleScholarSource": "https://sites.google.com/site/luciecharlesneuro/"
+  },
+  "external": {
+    "description": "researcher (ORCID 0000-0002-4481-6779)",
+    "institution": "Queen Mary University of London",
+    "website": "https://sites.google.com/site/luciecharlesneuro/"
+  },
+  "metrics": {
+    "works": 61,
+    "citations": 1824,
+    "hIndex": 16,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/dehaene-2014-toward-a-computational-theory-of-conscious",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/pitcher-2009-triple-dissociation-of-faces-bodies-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charles-2013-distinct-brain-mechanisms-for-conscious-versus",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/salti-2015-distinct-cortical-codes-and-temporal-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charles-2014-decoding-the-dynamics-of-action-intention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rahnev-2022-consensus-goals-in-the-field-of",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charles-2016-conscious-and-unconscious-performance-monitoring-evidence",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/charles-2019-evidence-for-metacognitive-bias-in-perception"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

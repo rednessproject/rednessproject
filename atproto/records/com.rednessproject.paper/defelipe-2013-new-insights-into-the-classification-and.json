@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "New insights into the classification and nomenclature of cortical GABAergic interneurons",
+  "year": 2013,
+  "venue": "Nature reviews. Neuroscience",
+  "doi": "10.1038/nrn3444",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Javier DeFelipe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro L. López-Cruz"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ruth Benavides‐Piccione"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Concha Bielza"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pedro Larrañaga"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Stewart A. Anderson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 981,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

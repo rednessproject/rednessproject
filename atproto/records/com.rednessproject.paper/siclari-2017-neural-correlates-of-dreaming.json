@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The neural correlates of dreaming",
+  "year": 2017,
+  "venue": "Nature Neuroscience",
+  "doi": "10.1038/nn.4545",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Francesca Siclari"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/benjamin-baird"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lampros Perogamvros"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Giulio Bernardi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joshua J. LaRocque"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/brady-riedner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 824,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

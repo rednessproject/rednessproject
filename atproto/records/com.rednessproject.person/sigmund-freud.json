@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Sigmund Freud",
+  "identifiers": {
+    "wikidata": "Q9215",
+    "googleScholar": "kENAAfAAAAAJ",
+    "googleScholarSource": "wikidata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+  },
+  "external": {
+    "description": "Austrian psychiatrist and founder of psychoanalysis (1856–1939)"
+  },
+  "portrait": {
+    "image": {
+      "$type": "blob",
+      "ref": {
+        "$link": "bafkreicwdfs4ul6b45bwlzk2dr4qjfji4vppuiffnrqxudiyhc6mdwaqoe"
+      },
+      "mimeType": "image/jpeg",
+      "size": 28928
+    },
+    "author": "Max Halberstadt",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

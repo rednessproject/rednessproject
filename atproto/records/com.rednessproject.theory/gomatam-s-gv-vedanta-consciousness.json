@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "GV Vedanta Consciousness",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Ravi Gomatam draws on GV Vedanta's idea of levels of matter. Features of consciousness such as thought and emotion are realised in these levels of matter. Consciousness itself, however, is not reduced to matter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 12
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/ravi-gomatam"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/ravi-gomatam"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gomatam-1987-real-and-artificial-intelligence-toward-a"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gomatam-s-gv-vedanta-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

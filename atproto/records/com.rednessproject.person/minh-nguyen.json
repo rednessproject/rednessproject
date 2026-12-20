@@ -1,0 +1,32 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Minh Nguyen",
+  "institution": "University of California, Irvine",
+  "identifiers": {
+    "orcid": "0000-0002-2757-8350",
+    "wikidata": "Q110274077",
+    "openalex": "A5042399868"
+  },
+  "external": {
+    "description": "researcher (doctor of philosophy)",
+    "institution": "Auckland University of Technology",
+    "website": "https://scholars.latrobe.edu.au/pdnguyen"
+  },
+  "metrics": {
+    "works": 139,
+    "citations": 2082,
+    "hIndex": 23,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/xiao-2023-fruit-ripeness-identification-using-yolov8-model",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/shen-2018-flame-detection-using-deep-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/nguyen-2017-review-on-iot-healthcare-monitoring-applications",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fu-2022-grading-methods-for-fruit-freshness-based",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/liu-2023-sign-language-recognition-from-digital-videos",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/xiao-2023-fruit-ripeness-identification-using-transformers",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lu-2024-bitemporal-attention-transformer-for-building-change",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/le-2021-augmented-reality-and-machine-learning-incorporation"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

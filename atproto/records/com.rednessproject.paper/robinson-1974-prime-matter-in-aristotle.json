@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Prime Matter in Aristotle",
+  "year": 1974,
+  "venue": "Phronesis",
+  "doi": "10.1163/156852874x00185",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/howard-robinson"
+    }
+  ],
+  "citedByCount": 146,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

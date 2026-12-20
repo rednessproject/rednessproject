@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Activity Theory Is a Dead End for Cultural-Historical Psychology",
+  "year": 2000,
+  "venue": "Culture & Psychology",
+  "doi": "10.1177/1354067x0063005",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaro-toomela"
+    }
+  ],
+  "citedByCount": 93,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

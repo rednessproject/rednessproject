@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Robot navigation as hierarchical active inference",
+  "year": 2021,
+  "venue": "Neural Networks",
+  "doi": "10.1016/j.neunet.2021.05.010",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Ozan Çatal"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tim Verbelen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Toon Van de Maele"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Bart Dhoedt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/adam-safron"
+    }
+  ],
+  "citedByCount": 100,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

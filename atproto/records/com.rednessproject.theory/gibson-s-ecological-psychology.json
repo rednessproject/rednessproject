@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Ecological Psychology",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "James J. Gibson offers an embodied, situated and non-representational account of perception, which the entry notes is not the same as phenomenal consciousness but shares features with it. Opposing both behaviourism and information-processing cognitivism, he defends direct perception and direct realism: organisms pick up real invariants in their environment through active engagement, without internal representations.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 15
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/james-j-gibson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/james-j-gibson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/gibson-2014-ecological-approach-to-visual-perception"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/gibson-s-ecological-psychology"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

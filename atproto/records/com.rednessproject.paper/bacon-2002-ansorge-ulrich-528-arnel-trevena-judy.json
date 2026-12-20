@@ -1,0 +1,38 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Ansorge, Ulrich, 528 Arnel Trevena, Judy, 162, 308",
+  "year": 2002,
+  "openalex": "W149964145",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Élisabeth Bacon"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Clive G. Ballard"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "William P. Banks"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James J. Barrell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "John Barresi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Melissa R. Beck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

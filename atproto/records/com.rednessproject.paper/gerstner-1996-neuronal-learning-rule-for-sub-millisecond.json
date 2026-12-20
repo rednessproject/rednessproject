@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A neuronal learning rule for sub-millisecond temporal coding",
+  "year": 1996,
+  "venue": "Nature",
+  "doi": "10.1038/383076a0",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wulfram-gerstner"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard Kempter"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "J. Leo van Hemmen"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Hermann Wagner"
+    }
+  ],
+  "citedByCount": 1299,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

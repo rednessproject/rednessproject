@@ -1,0 +1,158 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "Fading Qualia",
+  "kind": "thought-experiment",
+  "foundational": true,
+  "origin": {
+    "text": "David Chalmers, 1995",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether experience could gradually disappear while cognition and behavior remain unchanged."
+  },
+  "scenario": {
+    "text": "Neurons in your brain are replaced one by one with silicon chips that have the same input-output behaviour. At every step your behaviour stays the same, including what you say about your experiences. David Chalmers (1995) asks what happens to experience along the way: if the final silicon brain has none, it must have faded gradually, so that at some stage you would say 'I see bright red' while experiencing only a faint pink, without noticing.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 200,
+          "byteEnd": 214
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+          }
+        ]
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "A rational subject who is systematically wrong about their own experience in this way is implausible, so experience does not fade; a functionally identical silicon brain would be conscious, and consciousness depends on functional organisation."
+  },
+  "responses": [
+    {
+      "text": "Behaviour and experience can come apart (John Searle, The Rediscovery of the Mind, 1992): Searle had described the same replacement and argued that experience could shrink to nothing while external behaviour stayed the same, with the subject unable to express this.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 41,
+            "byteEnd": 52
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 54,
+            "byteEnd": 81
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.paper/searle-1992-rediscovery-of-the-mind"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 90,
+            "byteEnd": 96
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/john-searle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Substrate-dependent theories (Giulio Tononi and Christof Koch 2015): on integrated information theory, consciousness depends on the physical cause-effect structure of a system rather than its input-output function, so it is not guaranteed to be preserved when the substrate changes.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 30,
+            "byteEnd": 43
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-tononi"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 48,
+            "byteEnd": 61
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+            }
+          ]
+        },
+        {
+          "index": {
+            "byteStart": 72,
+            "byteEnd": 101
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.theory/integrated-information-theory"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/functionalism-computation-and-artificial-consciousness",
+      "role": "argues",
+      "claim": "Yes, organisation: experience cannot fade while cognition and behaviour stay unchanged, so functional organisation fixes experience."
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-introspection-and-cognitive-access",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/gradual-transformation",
+    "at://did:web:rednessproject.com/com.rednessproject.operation/substitution"
+  ],
+  "related": [
+    {
+      "argument": "at://did:web:rednessproject.com/com.rednessproject.argument/gradual-neuron-replacement",
+      "relation": "variant-of"
+    }
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/david-chalmers"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/chalmers-1995-absent-qualia-fading-qualia-dancing-qualia"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

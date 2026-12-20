@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epoche and Sunyata: Skepticism East and West",
+  "year": 1990,
+  "venue": "Philosophy East and West",
+  "doi": "10.2307/1399425",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jay-l-garfield"
+    }
+  ],
+  "citedByCount": 161,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Cognition from the body-brain partnership: exaptation of memory",
+  "year": 2023,
+  "doi": "10.1146/annurev-neuro-101222-110632",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "György Buzsáki, David Tingley"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

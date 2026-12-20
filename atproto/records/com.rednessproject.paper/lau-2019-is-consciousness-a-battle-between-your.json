@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Is consciousness a battle between your beliefs and perceptions?",
+  "year": 2019,
+  "url": "https://aeon.co/ideas/is-consciousness-a-battle-between-your-beliefs-and-perceptions",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hakwan-lau"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

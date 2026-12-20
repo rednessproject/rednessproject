@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Freedom of the Will and the Concept of a Person",
+  "year": 1971,
+  "venue": "The Journal of Philosophy",
+  "doi": "10.2307/2024717",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harry-frankfurt"
+    }
+  ],
+  "citedByCount": 5161,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

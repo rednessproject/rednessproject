@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Topic-Neutral Identity",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.mind-brain-identity",
+  "summary": {
+    "text": "J. J. C. Smart identified sensations with brain processes while denying that everyday reports of experience mean the same as neuroscientific statements. He argued that evidence and simplicity rule out irreducibly mental \"nomological danglers\", and that introspected properties are topic-neutral, so describing experience does not commit us to non-physical properties. Sense data and mental images are not treated as real entities.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 14
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/j-j-c-smart"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/j-j-c-smart"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/smart-s-topic-neutral-identity"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,54 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Marcello Massimini",
+  "title": "Professor of Physiology",
+  "institution": "University of Milan",
+  "bio": {
+    "text": "Developed TMS-EEG measures of brain complexity, including the Perturbational Complexity Index.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 62,
+          "byteEnd": 93
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.argument/perturbational-complexity-index"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0003-2271-957X",
+    "wikidata": "Q29997886",
+    "openalex": "A5031116162",
+    "googleScholar": "HU9jJm0AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Canadian Institute for Advanced Research"
+  },
+  "metrics": {
+    "works": 336,
+    "citations": 31507,
+    "hIndex": 77,
+    "source": "openalex"
+  },
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/casali-2013-theoretically-based-index-of-consciousness-independent"
+  ],
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/tononi-2016-integrated-information-theory-from-consciousness-to",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huber-2004-local-sleep-and-learning",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2016-neural-correlates-of-consciousness-progress-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/massimini-2005-breakdown-of-cortical-effective-connectivity-during",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/casali-2013-theoretically-based-index-of-consciousness-independent",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/massimini-2004-sleep-slow-oscillation-as-a-traveling",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/rosanova-2009-natural-frequencies-of-human-corticothalamic-circuits",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/huber-2006-arm-immobilization-causes-cortical-plastic-changes"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

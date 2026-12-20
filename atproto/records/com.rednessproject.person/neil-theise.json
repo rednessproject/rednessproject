@@ -1,0 +1,13 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Neil Theise",
+  "identifiers": {
+    "orcid": "0000-0002-4048-5140",
+    "wikidata": "Q100393430",
+    "wikipedia": "https://en.wikipedia.org/wiki/Neil_Theise"
+  },
+  "external": {
+    "description": "researcher"
+  },
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

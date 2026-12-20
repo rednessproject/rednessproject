@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A shape-heavy vocabulary does not a shape bias make: A comparison of the content of English-learning children's and Spanish-learning children's typical vocabularies.",
+  "year": 2016,
+  "venue": "Cognitive Science",
+  "openalex": "W2787663154",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/emily-russell"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christina C. Schonberg"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "S. Gómez Barreiro"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

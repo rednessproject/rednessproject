@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Technological Approach to Mind Everywhere",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/challenge",
+  "summary": {
+    "text": "Levin proposes TAME, a framework for detecting, understanding and communicating with cognition in unconventional substrates. Minds can arise in many forms, including ones people find hard to imagine, and must be identified empirically. Cognition comes in degrees and reaches at least down to chemical networks, consciousness probably does too, and it may exist in cellular, engineered or even non-physical spaces of action.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 5
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-levin"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/levin-2022-technological-approach-to-mind-everywhere-an"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/levin-s-technological-approach-to-mind-everywhere"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

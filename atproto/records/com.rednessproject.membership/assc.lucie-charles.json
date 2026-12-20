@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/lucie-charles",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/assc",
+  "position": 4,
+  "role": "executive director",
+  "source": "https://theassc.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Dualism 2.0",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/dualisms",
+  "summary": {
+    "text": "Philosopher Amy Kind defends a modern dualism detached from religious or non-scientific associations. Her argument is that no physicalist framework can capture the qualitative nature of conscious experience. Phenomenal and physical goings-on are treated as equally real and mutually irreducible, without positing mental substances.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 12,
+          "byteEnd": 20
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/amy-kind"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/stoljar-2023-what-is-consciousness-little-debates-about"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/kind-s-dualism-2-0"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

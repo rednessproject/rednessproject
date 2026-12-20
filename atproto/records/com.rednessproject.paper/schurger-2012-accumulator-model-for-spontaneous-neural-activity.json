@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An accumulator model for spontaneous neural activity prior to self-initiated movement",
+  "year": 2012,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1210467109",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/aaron-schurger"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jacobo Diego Sitt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stanislas-dehaene"
+    }
+  ],
+  "citedByCount": 649,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

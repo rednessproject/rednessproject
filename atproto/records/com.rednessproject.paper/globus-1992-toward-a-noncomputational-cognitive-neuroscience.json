@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Toward a Noncomputational Cognitive Neuroscience",
+  "year": 1992,
+  "venue": "Journal of Cognitive Neuroscience",
+  "doi": "10.1162/jocn.1992.4.4.299",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gordon-globus"
+    }
+  ],
+  "citedByCount": 93,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

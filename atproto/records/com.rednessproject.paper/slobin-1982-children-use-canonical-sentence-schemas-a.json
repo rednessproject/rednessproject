@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Children use canonical sentence schemas: A crosslinguistic study of word order and inflections",
+  "year": 1982,
+  "venue": "Cognition",
+  "doi": "10.1016/0010-0277(82)90033-6",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Dan I. Slobin"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/thomas-bever"
+    }
+  ],
+  "citedByCount": 566,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

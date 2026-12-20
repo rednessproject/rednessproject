@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tim Bayne",
+  "institution": "Monash University",
+  "account": "did:plc:bvuotwrr4et66pzu2ahbnb4u",
+  "social": {
+    "bluesky": "timbayne.bsky.social"
+  },
+  "identifiers": {
+    "orcid": "0000-0001-8591-7907",
+    "wikidata": "Q110122299",
+    "openalex": "A5010096301"
+  },
+  "external": {
+    "description": "philosopher",
+    "institution": "Canadian Institute for Advanced Research"
+  },
+  "metrics": {
+    "works": 237,
+    "citations": 9233,
+    "hIndex": 41,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/seth-2022-theories-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2016-are-there-levels-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2009-unity-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2009-perception-and-the-reach-of-phenomenal",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/michelle-2011-cognitive-phenomenology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2003-what-is-the-unity-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2019-what-is-cognition",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/bayne-2024-tests-for-consciousness-in-humans-and"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

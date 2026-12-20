@@ -1,0 +1,84 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Problem of the Many",
+  "kind": "thought-experiment",
+  "origin": {
+    "text": "Peter Unger, 1980",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-unger"
+          }
+        ]
+      }
+    ]
+  },
+  "investigates": {
+    "text": "Whether, when many overlapping collections of matter are equally good candidates to be one object or one thinker, there is one conscious subject or many."
+  },
+  "scenario": {
+    "text": "A cloud has no sharp edge: many slightly different collections of water droplets, differing by a few droplets at the fringe, have equal claim to be the cloud. The same holds for a person's body and brain, since atoms at the boundary are neither clearly in nor clearly out. If each candidate collection would think and feel, there seem to be many nearly coincident thinkers wherever we thought there was one."
+  },
+  "conclusion": {
+    "text": "Peter Unger used the case to argue that ordinary objects do not exist. In later work, The Mental Problems of the Many (2004), he applied it to conscious subjects, arguing that it puts pressure on materialism because experience does not seem to multiply with every candidate brain.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 11
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/peter-unger"
+          }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "David Lewis, in Many, but Almost One (1993), argued that the candidates overlap so much that they are almost identical, so counting them as one is nearly correct.",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 0,
+            "byteEnd": 11
+          },
+          "features": [
+            {
+              "$type": "com.rednessproject.richtext.facet#entity",
+              "uri": "at://did:web:rednessproject.com/com.rednessproject.person/david-lewis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/unity-boundaries-and-the-combination-problem",
+      "role": "poses"
+    },
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/personal-identity-and-continuity-of-consciousness",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/boundary-manipulation"
+  ],
+  "authors": [
+    "at://did:web:rednessproject.com/com.rednessproject.person/peter-unger"
+  ],
+  "papers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/unger-1980-problem-of-the-many"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

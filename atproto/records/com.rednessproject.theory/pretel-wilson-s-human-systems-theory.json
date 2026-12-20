@@ -1,0 +1,37 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Human Systems Theory",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.embodied-enactive",
+  "summary": {
+    "text": "Manel Pretel-Wilson seeks to replace mind-body dualism with spatial and temporal dualities that he says make up everything from the ground up. In his account of human systems, consciousness is superseded by a duality of actual and possible states, which avoids positing either a collective person with its own consciousness or an artificial being without purpose. Human nature is framed as shaping the world, not only thinking about it.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 19
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/manel-pretel-wilson"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/manel-pretel-wilson"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilson-2020-utopics-the-unification-of-human-science",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/wilson-2025-ethics-of-human-systems-creating-economic"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/pretel-wilson-s-human-systems-theory"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Measuring the semantic priming effect across many languages",
+  "year": 2025,
+  "venue": "Nature Human Behaviour",
+  "doi": "10.1038/s41562-025-02254-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Erin Michelle Buchanan"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly Cuccolo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tom Heyman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Niels van Berkel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Nicholas Alvaro Coles"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aishwarya Iyer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 17,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

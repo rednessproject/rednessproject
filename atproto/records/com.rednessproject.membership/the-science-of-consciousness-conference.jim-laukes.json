@@ -1,0 +1,11 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/jim-laukes",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.project/the-science-of-consciousness-conference",
+  "position": 4,
+  "role": "co-organiser of first conference (1994)",
+  "institution": "University of Arizona",
+  "joined": "1994",
+  "source": "https://hameroff.arizona.edu/center-consciousness-studies/2024-conference",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

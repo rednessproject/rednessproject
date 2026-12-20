@@ -1,0 +1,41 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Tara Ghafari",
+  "institution": "University of Birmingham",
+  "account": "did:plc:mjuwkvoe2o223wxtv6o7zszu",
+  "social": {
+    "bluesky": "ghafaritara.bsky.social",
+    "evidence": {
+      "note": "https://bushdrum.com/bsky/ghafaritara.bsky.social",
+      "confidence": "medium"
+    }
+  },
+  "identifiers": {
+    "orcid": "0000-0002-5178-8702",
+    "wikidata": "Q59691398",
+    "openalex": "A5047238040",
+    "googleScholar": "YBCOd68AAAAJ",
+    "googleScholarSource": "web search (high confidence): University of Oxford (moved with Jensen lab); MEG, cognitive neuroscience; lists 2025 Nature COGITATE paper and FLUX MEG pipeline"
+  },
+  "external": {
+    "description": "researcher ORCID ID = 0000-0002-5178-8702",
+    "institution": "University of Oxford"
+  },
+  "metrics": {
+    "works": 36,
+    "citations": 741,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2022-flux-a-pipeline-for-meg-analysis",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/raoufy-2016-classification-of-asthma-based-on-nonlinear",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/raoufy-2017-complexity-analysis-of-respiratory-dynamics",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ghafari-2024-modulation-of-alpha-oscillations-by-attention",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jamaati-2016-role-of-shear-stress-in-ventilator",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/lyons-2024-systematic-review-of-optical-coherence-tomography"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Grief Resulting from Euthanasia and Natural Death of Companion Animals",
+  "year": 2002,
+  "venue": "OMEGA - Journal of Death and Dying",
+  "doi": "10.2190/5qg0-hvh8-jed0-ml16",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Kelly A. McCutcheon"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/stephen-fleming"
+    }
+  ],
+  "citedByCount": 119,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The feasibility of artificial consciousness through the lens of neuroscience",
+  "year": 2023,
+  "venue": "Trends in Neurosciences",
+  "doi": "10.1016/j.tins.2023.09.009",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/jaan-aru"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-larkum"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "James M. Shine"
+    }
+  ],
+  "citedByCount": 188,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

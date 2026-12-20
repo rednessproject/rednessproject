@@ -1,0 +1,46 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Francis Fallon",
+  "institution": "St John's University",
+  "bio": {
+    "text": "Philosopher and COGITATE collaborator; contributed to the initial conceptualization of the experiment.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 16,
+          "byteEnd": 24
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.project/cogitate"
+          }
+        ]
+      }
+    ]
+  },
+  "identifiers": {
+    "orcid": "0000-0002-8534-5774",
+    "openalex": "A5036568490"
+  },
+  "external": {
+    "institution": "St. John's University"
+  },
+  "metrics": {
+    "works": 38,
+    "citations": 808,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/consortium-2025-adversarial-testing-of-global-neuronal-workspace",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/melloni-2023-adversarial-collaboration-protocol-for-testing-contrasting",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ferrante-2023-adversarial-collaboration-to-critically-evaluate-theories",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fallon-1978-prophets-of-the-ot-and-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fallon-2021-iits-scientific-counter-revolution-a-neuroscientific",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fallon-1988-gospel-of-thomas-a-forschungsbericht-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fallon-1979-gnostics-the-undominated-race",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fallon-1976-law-in-philo-and-ptolemy-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

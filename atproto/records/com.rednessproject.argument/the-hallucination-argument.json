@@ -1,0 +1,22 @@
+{
+  "$type": "com.rednessproject.argument",
+  "name": "The Hallucination Argument",
+  "kind": "thought-experiment",
+  "foundational": false,
+  "origin": {
+    "text": "Scenario label; no single originating text"
+  },
+  "investigates": {
+    "text": "Whether indistinguishable veridical and hallucinatory experiences share the same fundamental nature."
+  },
+  "questions": [
+    {
+      "question": "at://did:web:rednessproject.com/com.rednessproject.question/consciousness-perception-and-reality",
+      "role": "poses"
+    }
+  ],
+  "operations": [
+    "at://did:web:rednessproject.com/com.rednessproject.operation/environmental-substitution"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

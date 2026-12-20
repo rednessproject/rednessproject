@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An introduction to QBism with an application to the locality of quantum mechanics",
+  "year": 2014,
+  "venue": "American Journal of Physics",
+  "doi": "10.1119/1.4874855",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christopher-a-fuchs"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "N. David Mermin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rüdiger Schack"
+    }
+  ],
+  "citedByCount": 787,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

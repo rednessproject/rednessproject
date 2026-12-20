@@ -1,0 +1,35 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "What opportunities do large-scale visual neural datasets offer to the vision sciences community?",
+  "year": 2024,
+  "venue": "Journal of Vision",
+  "doi": "10.1167/jov.24.10.152",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alessandro T. Gifford"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Benjamin Lahner"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/pablo-oyarzo"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Aude Oliva"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gemma Roig"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Radoslaw Martin Cichy"
+    }
+  ],
+  "citedByCount": 3,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

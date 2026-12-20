@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Puzzles for ZFEL, McShea and Brandon’s zero force evolutionary law",
+  "year": 2012,
+  "venue": "Biology & Philosophy",
+  "doi": "10.1007/s10539-012-9321-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Martin Barrett"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/hayley-clatterbuck"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Goldsby"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Casey Helgeson"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Brian McLoone"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Trevor Pearce"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 22,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

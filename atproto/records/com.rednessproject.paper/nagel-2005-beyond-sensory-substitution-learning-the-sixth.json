@@ -1,0 +1,30 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Beyond sensory substitution: learning the sixth sense",
+  "year": 2005,
+  "venue": "Journal of Neural Engineering",
+  "doi": "10.1088/1741-2560/2/4/r02",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Saskia K. Nagel"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Christine Carl"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Tobias Kringe"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Robert Märtin"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Peter König"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

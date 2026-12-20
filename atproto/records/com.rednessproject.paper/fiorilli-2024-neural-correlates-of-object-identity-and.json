@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Neural correlates of object identity and reward outcome in the sensory cortical-hippocampal hierarchy: coding of motivational information in perirhinal cortex",
+  "year": 2024,
+  "venue": "Cerebral Cortex",
+  "doi": "10.1093/cercor/bhae002",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Julien Fiorilli"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Pietro Marchesi"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Thijs R Ruikes"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/gerjan-huis-in-t-veld"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rhys Buckton"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Mariana Duque-Quintero"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 13,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

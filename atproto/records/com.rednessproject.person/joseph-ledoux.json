@@ -1,0 +1,34 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Joseph LeDoux",
+  "institution": "London School of Economics and Political Science",
+  "account": "did:plc:husb5loyfprx2znisgjpbqav",
+  "social": {
+    "bluesky": "theamygdaloid.bsky.social",
+    "x": "theamygdaloid",
+    "evidence": {
+      "note": "https://joseph-ledoux.com/ (Bluesky link); X handle @theamygdaloid from a contact listing in search results, not linked on his site",
+      "confidence": "high"
+    }
+  },
+  "identifiers": {
+    "openalex": "A5099261146"
+  },
+  "metrics": {
+    "works": 19,
+    "citations": 44,
+    "hIndex": 3,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-four-realms-of-existence-a-new",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/haybron-2023-against-happiness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2003",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-1990-from-innocent-to-knowing-beings",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-introduction-who-are-you",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-2-self-doubt",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-12-viscerology",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/ledoux-2023-7-bodies"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

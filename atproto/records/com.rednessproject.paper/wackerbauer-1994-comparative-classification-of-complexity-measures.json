@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "A comparative classification of complexity measures",
+  "year": 1994,
+  "venue": "Chaos Solitons & Fractals",
+  "doi": "10.1016/0960-0779(94)90023-x",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Renate Wackerbauer"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Annette Witt"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/harald-atmanspacher"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Jürgen Kurths"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Scheingraber"
+    }
+  ],
+  "citedByCount": 296,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

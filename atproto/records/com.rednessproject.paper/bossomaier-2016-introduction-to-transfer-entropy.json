@@ -1,0 +1,27 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "An Introduction to Transfer Entropy",
+  "year": 2016,
+  "venue": "Springer eBooks",
+  "doi": "10.1007/978-3-319-43222-9",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Terry R. J. Bossomaier"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lionel-barnett"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Michael Harré"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Joseph T. Lizier"
+    }
+  ],
+  "citedByCount": 373,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

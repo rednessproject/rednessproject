@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "Laurel Trainor",
+  "institution": "McMaster University",
+  "identifiers": {
+    "orcid": "0000-0003-3397-2079",
+    "wikidata": "Q89930169",
+    "openalex": "A5004511208",
+    "googleScholar": "PTrdI_0AAAAJ",
+    "googleScholarSource": "wikidata"
+  },
+  "external": {
+    "description": "researcher",
+    "institution": "Canadian Institute for Advanced Research"
+  },
+  "metrics": {
+    "works": 328,
+    "citations": 25330,
+    "hIndex": 87,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/anvari-2002-relations-among-musical-skills-phonological-processing",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/silver-2005-feeling-the-beat-movement-influences-infant",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/fujioka-2012-internalized-timing-of-isochronous-sounds-is",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/schmidt-2001-frontal-brain-electrical-activity-eeg-distinguishes",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/cirelli-2014-interpersonal-synchrony-increases-prosocial-behavior-in",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/hannon-2007-music-acquisition-effects-of-enculturation-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/silver-2006-hearing-what-the-body-feels-auditory",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/trainor-2000-is-infant-directed-speech-prosody-a"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

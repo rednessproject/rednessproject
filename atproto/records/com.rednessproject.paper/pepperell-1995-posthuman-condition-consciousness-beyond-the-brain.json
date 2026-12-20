@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Posthuman Condition: Consciousness Beyond the Brain",
+  "year": 1995,
+  "venue": "Intellect Books",
+  "doi": "10.2307/j.ctv36xvh9t",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/robert-pepperell"
+    }
+  ],
+  "citedByCount": 105,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

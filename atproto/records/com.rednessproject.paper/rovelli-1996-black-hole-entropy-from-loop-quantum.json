@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Black Hole Entropy from Loop Quantum Gravity",
+  "year": 1996,
+  "venue": "Physical Review Letters",
+  "doi": "10.1103/physrevlett.77.3288",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/carlo-rovelli"
+    }
+  ],
+  "citedByCount": 747,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

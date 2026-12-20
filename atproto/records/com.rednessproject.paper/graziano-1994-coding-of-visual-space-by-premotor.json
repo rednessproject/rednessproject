@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Coding of Visual Space by Premotor Neurons",
+  "year": 1994,
+  "venue": "Science",
+  "doi": "10.1126/science.7973661",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/michael-graziano"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Gregory S. Yap"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Charles G. Gross"
+    }
+  ],
+  "citedByCount": 938,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

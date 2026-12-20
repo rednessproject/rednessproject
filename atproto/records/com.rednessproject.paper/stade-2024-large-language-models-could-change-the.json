@@ -1,0 +1,39 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Large language models could change the future of behavioral healthcare: a proposal for responsible development and evaluation",
+  "year": 2024,
+  "venue": "npj Mental Health Research",
+  "doi": "10.1038/s44184-024-00056-z",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Elizabeth Cameron Stade"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shannon Wiltsey Stirman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lyle Ungar"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Cody L. Boland"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "H. Andrew Schwartz"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/david-yaden"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "et al."
+    }
+  ],
+  "citedByCount": 649,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

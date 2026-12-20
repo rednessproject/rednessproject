@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "4D tropospheric tomography using GPS slant wet delays",
+  "year": 2000,
+  "venue": "Annales Geophysicae",
+  "doi": "10.1007/s00585-000-0223-7",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Alex Flores"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/giulio-ruffini"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Antonio Rius"
+    }
+  ],
+  "citedByCount": 330,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

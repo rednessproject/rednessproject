@@ -1,0 +1,15 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Research on \"non-self\" in Buddhism making AI become self-aware",
+  "year": 2023,
+  "venue": "PsycEXTRA Dataset",
+  "doi": "10.1037/e507032024-001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/wenge-huang"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

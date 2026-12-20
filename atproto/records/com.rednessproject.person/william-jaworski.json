@@ -1,0 +1,28 @@
+{
+  "$type": "com.rednessproject.person",
+  "name": "William Jaworski",
+  "identifiers": {
+    "orcid": "0000-0002-5308-6958",
+    "openalex": "A5014513574"
+  },
+  "external": {
+    "institution": "Fordham University"
+  },
+  "metrics": {
+    "works": 47,
+    "citations": 481,
+    "hIndex": 9,
+    "source": "openalex"
+  },
+  "mostCitedPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2016-structure-and-the-metaphysics-of-mind",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2007-logic-of-how-questions",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2014-hylomorphism-and-the-metaphysics-of-structure",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2002-multiple-realizability-explanation-and-the-disjunctive",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2017-psychology-without-a-mental-physical-dichotomy",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2018-hylomorphism-and-the-construct-of-consciousness",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2016-why-materialism-is-false-and-why",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/jaworski-2013-powers-structures-and-minds"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

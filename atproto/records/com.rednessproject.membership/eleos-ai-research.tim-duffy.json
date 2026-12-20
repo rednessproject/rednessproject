@@ -1,0 +1,9 @@
+{
+  "$type": "com.rednessproject.membership",
+  "member": "at://did:web:rednessproject.com/com.rednessproject.person/tim-duffy",
+  "subject": "at://did:web:rednessproject.com/com.rednessproject.organization/eleos-ai-research",
+  "position": 8,
+  "role": "research fellow",
+  "source": "https://eleosai.org/about/",
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

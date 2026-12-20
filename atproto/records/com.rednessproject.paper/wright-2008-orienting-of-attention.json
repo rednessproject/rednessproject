@@ -1,0 +1,18 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Orienting of Attention",
+  "year": 2008,
+  "doi": "10.1093/oso/9780195130492.001.0001",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard D. Wright"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/lawrence-m-ward"
+    }
+  ],
+  "citedByCount": 332,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

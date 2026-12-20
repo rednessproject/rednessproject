@@ -1,0 +1,36 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Intelligent Idealism",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "Forrest argues that reality is Mind operating under constraint, not inert matter that happens to produce mind. Constraint is the grammar of Mind and intelligence is its signature, and the view is developed across topics from agency, qualia and perception to spacetime, biology, suffering and artificial intelligence. Instead of asking how mind emerges from matter, it asks what reality must be like for law, experience and intelligibility to exist.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 7
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-h-forrest"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/matthew-h-forrest"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/forrest-2026-intelligent-idealism-foundation-papers-twelve-papers"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/forrest-s-intelligent-idealism"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

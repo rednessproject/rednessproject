@@ -1,0 +1,31 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Epileptic seizure detection: a comparative study between deep and traditional machine learning techniques",
+  "year": 2020,
+  "venue": "Journal of Integrative Neuroscience",
+  "doi": "10.31083/j.jin.2020.01.24",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Rekha Sahu"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Satya Ranjan Dash"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Lleuvelyn A. Cacha"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/roman-poznanski"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Shantipriya Parida"
+    }
+  ],
+  "citedByCount": 67,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

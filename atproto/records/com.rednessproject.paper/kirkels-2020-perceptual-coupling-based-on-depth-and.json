@@ -1,0 +1,23 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "Perceptual Coupling Based on Depth and Motion Cues in Stereovision-Impaired Subjects",
+  "year": 2020,
+  "venue": "Perception",
+  "doi": "10.1177/0301006620952058",
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Laurens A. M. H. Kirkels"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/reinder-dorman"
+    },
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "Richard J. A. Van Wezel"
+    }
+  ],
+  "citedByCount": 0,
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

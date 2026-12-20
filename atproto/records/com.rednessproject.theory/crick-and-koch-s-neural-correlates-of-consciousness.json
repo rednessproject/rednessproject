@@ -1,0 +1,55 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Neural Correlates of Consciousness",
+  "kind": "theory",
+  "abbreviation": "NCC",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/materialism.neurobiological",
+  "summary": {
+    "text": "Francis Crick and Christof Koch defined the neural correlates of consciousness as the minimal brain activity jointly sufficient, and probably necessary, for a specific conscious percept and, more broadly, for experience in general. Their approach directs research toward the circuits and firing patterns that line up with conscious states rather than toward abstract metaphysical questions.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/francis-crick"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 18,
+          "byteEnd": 31
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/francis-crick"
+    },
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/christof-koch"
+    }
+  ],
+  "keyPapers": [
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2005-what-is-the-function-of-the",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-2016-neural-correlates-of-consciousness-progress-and",
+    "at://did:web:rednessproject.com/com.rednessproject.paper/koch-1990-towards-a-neurobiological-theory-of-consciousness"
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/crick-and-koch-s-neural-correlates-of-consciousness"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

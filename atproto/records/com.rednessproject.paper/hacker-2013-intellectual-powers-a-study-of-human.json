@@ -1,0 +1,12 @@
+{
+  "$type": "com.rednessproject.paper",
+  "title": "The Intellectual Powers: A Study of Human Nature",
+  "year": 2013,
+  "authors": [
+    {
+      "$type": "com.rednessproject.defs#namedAgent",
+      "name": "P. M. S. Hacker"
+    }
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}

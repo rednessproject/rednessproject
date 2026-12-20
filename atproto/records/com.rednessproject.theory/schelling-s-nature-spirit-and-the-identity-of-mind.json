@@ -1,0 +1,33 @@
+{
+  "$type": "com.rednessproject.theory",
+  "name": "Nature, Spirit, and the Identity of Mind",
+  "kind": "theory",
+  "category": "at://did:web:rednessproject.com/com.rednessproject.theoryCategory/idealisms",
+  "summary": {
+    "text": "For Schelling, mind and nature are two aspects of a single absolute reality rather than separate kinds of thing. Nature is a self-organizing productive process with an unconscious, proto-mental side that rises through stages until it becomes fully self-aware in human beings, so consciousness is nature waking up to itself rather than an accident added to matter.",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 4,
+          "byteEnd": 13
+        },
+        "features": [
+          {
+            "$type": "com.rednessproject.richtext.facet#entity",
+            "uri": "at://did:web:rednessproject.com/com.rednessproject.person/friedrich-wilhelm-joseph-schelling"
+          }
+        ]
+      }
+    ]
+  },
+  "proponents": [
+    {
+      "$type": "com.rednessproject.defs#personRef",
+      "person": "at://did:web:rednessproject.com/com.rednessproject.person/friedrich-wilhelm-joseph-schelling"
+    }
+  ],
+  "sources": [
+    "https://loc.closertotruth.com/theory/schelling-s-nature-spirit-and-the-identity-of-mind"
+  ],
+  "createdAt": "2026-12-13T00:00:00.000Z"
+}
