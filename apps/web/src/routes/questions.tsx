@@ -42,6 +42,7 @@ import type {
   Relation,
   Verdict,
 } from "../data/lexicon";
+import { argumentDescription, questionDescription } from "../lib/descriptions";
 import { LINK } from "../lib/link";
 import { usePrerenderedSearchParams } from "../lib/searchParams";
 import { FilterInput, pillActive, pillIdle } from "./theories";
@@ -165,6 +166,7 @@ export function QuestionList() {
       <PageHeader
         icon={ENTITY_ICON.question}
         title="Questions & arguments"
+        description={`${questions.length} open questions about consciousness and the ${args.length} thought experiments, arguments and empirical paradigms that bear on them.`}
         subtitle={`${questions.length} open questions and the ${args.length} thought experiments, arguments and empirical paradigms that bear on them. An argument appears under every question it bears on.`}
       >
         <div className="flex flex-wrap items-end gap-4">
@@ -307,6 +309,7 @@ export function QuestionPage() {
         icon={questionIcon(question.id)}
         eyebrow="Question"
         title={question.title}
+        description={questionDescription(question)}
         subtitle={<RichText value={question.question} />}
       />
       {ROLE_ORDER.map((role) => {
@@ -424,6 +427,7 @@ export function ArgumentPage() {
         eyebrow={KIND_LABEL[a.kind]}
         title={a.name}
         pageTitle={a.name}
+        description={argumentDescription(a)}
         subtitle={<RichText value={a.investigates} />}
       >
         {a.scenarioLabel && (

@@ -30,6 +30,7 @@ import {
   THEORY_CATEGORIES,
   type Theory,
 } from "../data/graph";
+import { theoryDescription } from "../lib/descriptions";
 import { usePrerenderedSearchParams } from "../lib/searchParams";
 
 /** Headings that filter the list: they look like headings until hovered. */
@@ -183,6 +184,7 @@ export function TheoryList() {
       <PageHeader
         icon={ENTITY_ICON.theory}
         title="Theories"
+        description={`${properTheories.length} theories of consciousness, from physicalist to nonphysicalist, with their proponents, key papers and the projects that test them.`}
         subtitle={`${properTheories.length} theories of consciousness in ${all.length} Landscape of Consciousness categories, ordered from physicalist to nonphysicalist.`}
       >
         <FilterInput
@@ -401,6 +403,7 @@ export function TheoryPage() {
           )
         }
         title={t.name}
+        description={theoryDescription(t)}
         subtitle={t.summary ? <RichText value={t.summary} /> : undefined}
       />
       <Dl

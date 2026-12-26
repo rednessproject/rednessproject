@@ -56,9 +56,9 @@ jobs:
         working-directory: apps/web
         run: yarn ts
 
-      # vercel.json serves dist/client and sends unknown URLs to the fallback.
+      # Vercel serves dist/client, and 404.html for unknown URLs.
       - name: Build
         working-directory: apps/web
         run: |
           yarn build
-          test -f dist/client/__spa-fallback.html
+          test -f dist/client/404.html

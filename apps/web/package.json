@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "react-router dev",
-    "build": "react-router build && node scripts/sitemap.ts",
+    "build": "react-router build && cp dist/client/__spa-fallback.html dist/client/404.html && node scripts/sitemap.ts",
     "preview": "vite preview --outDir dist/client",
     "ts": "tsc --version && tsc -b",
     "atproto:facets": "node scripts/atproto/facets.ts",

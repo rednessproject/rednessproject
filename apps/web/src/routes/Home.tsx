@@ -9,8 +9,12 @@ import {
   properTheories,
   args,
 } from "../data/graph";
+import { PageMeta } from "../lib/meta";
 import { usePalette } from "../lib/palette";
 import { PageTitle } from "../lib/title";
+
+const INTRO =
+  "An open map of consciousness research: who argues what, which theories are being tested, and by whom.";
 
 export function Home() {
   const setOpen = usePalette((s) => s.setOpen);
@@ -54,11 +58,11 @@ export function Home() {
   return (
     <div>
       <PageTitle />
+      <PageMeta description={INTRO} />
       <section className="mb-12">
         <h1 className="text-4xl font-semibold tracking-tight">Redness</h1>
         <p className="mt-3 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
-          An open map of consciousness research: who argues what, which theories
-          are being tested, and by whom.
+          {INTRO}
         </p>
         <button
           type="button"

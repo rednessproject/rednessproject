@@ -24,6 +24,7 @@ import {
   dateRange,
 } from "../components/ui";
 import { byId, labs, type Member, projects } from "../data/graph";
+import { labDescription, projectDescription } from "../lib/descriptions";
 import { LINK } from "../lib/link";
 
 export function ProjectList() {
@@ -32,6 +33,7 @@ export function ProjectList() {
       <PageHeader
         icon={ENTITY_ICON.project}
         title="Projects"
+        description={`${projects.length} consciousness research projects: adversarial collaborations and shared resources, with members, timelines and papers.`}
         subtitle="Adversarial collaborations and shared research resources."
       />
       <div className="grid gap-4 sm:grid-cols-2">
@@ -82,6 +84,7 @@ export function ProjectPage() {
         icon={ENTITY_ICON.project}
         eyebrow="Project"
         title={p.name}
+        description={projectDescription(p)}
         subtitle={p.fullName}
       />
       {p.description && (
@@ -165,6 +168,7 @@ export function LabList() {
       <PageHeader
         icon={ENTITY_ICON.lab}
         title="Labs & organizations"
+        description={`${labs.length} research groups, institutes and funders in consciousness research, with their members and projects.`}
         subtitle={`${labs.length} research groups, institutes and funders.`}
       />
       {sorted.map(([kind, list]) => (
@@ -207,6 +211,7 @@ export function LabPage() {
         icon={labKindIcon(l.kind)}
         eyebrow={l.kind ?? "Organization"}
         title={l.name}
+        description={labDescription(l)}
         subtitle={[l.institution, l.location].filter(Boolean).join(" · ")}
       />
       {l.description && (

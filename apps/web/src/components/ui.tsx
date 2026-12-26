@@ -11,6 +11,7 @@ import {
 } from "../data/graph";
 import type { CollectionName } from "../data/lexicon";
 import { LINK, LINK_TEXT } from "../lib/link";
+import { PageMeta } from "../lib/meta";
 import { PageTitle } from "../lib/title";
 import { Avatar } from "./Avatar";
 import { ENTITY_ICON } from "./icons";
@@ -21,6 +22,7 @@ export function PageHeader({
   eyebrow,
   title,
   pageTitle,
+  description,
   subtitle,
   children,
 }: {
@@ -29,6 +31,8 @@ export function PageHeader({
   title: ReactNode;
   /** Tab title, needed when `title` is not plain text. */
   pageTitle?: string;
+  /** Search result snippet, not shown on the page. */
+  description: string;
   subtitle?: ReactNode;
   children?: ReactNode;
 }) {
@@ -37,6 +41,7 @@ export function PageHeader({
       <PageTitle
         title={pageTitle ?? (typeof title === "string" ? title : undefined)}
       />
+      <PageMeta description={description} />
       {eyebrow && (
         <p className="mb-2 flex items-center gap-1.5 text-xs font-medium tracking-wider text-red-700 uppercase dark:text-red-400">
           {Icon && <Icon size={14} aria-hidden />}

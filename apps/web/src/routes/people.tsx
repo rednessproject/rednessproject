@@ -26,6 +26,7 @@ import {
   type Person,
   type Social,
 } from "../data/graph";
+import { personDescription } from "../lib/descriptions";
 import { LINK, LINK_TEXT } from "../lib/link";
 import { FilterInput } from "./theories";
 
@@ -51,6 +52,7 @@ export function PeopleList() {
       <PageHeader
         icon={ENTITY_ICON.person}
         title="People"
+        description={`${peopleList.length} consciousness researchers and philosophers, with their papers, theories, arguments and affiliations.`}
         subtitle={`${peopleList.length} researchers and philosophers.`}
       >
         <div className="flex flex-wrap items-end gap-3">
@@ -165,6 +167,7 @@ export function PersonPage() {
             icon={ENTITY_ICON.person}
             eyebrow="Person"
             title={p.name}
+            description={personDescription(p)}
             subtitle={
               [p.title, p.institution].filter(Boolean).join(" · ") || undefined
             }
